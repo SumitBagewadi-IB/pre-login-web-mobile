@@ -1,0 +1,227 @@
+{
+ "news": [
+  {
+   "source": "Business Standard",
+   "age": "2 hours ago",
+   "text": "Reliance Industries shares edge lower as crude prices firm up; brokerages keep a positive view on the refining and retail businesses."
+  },
+  {
+   "source": "Economic Times",
+   "age": "5 hours ago",
+   "text": "Jio Platforms adds subscribers in the latest TRAI data, extending its lead in 5G fixed wireless access."
+  },
+  {
+   "source": "Moneycontrol",
+   "age": "1 day ago",
+   "text": "Reliance Retail opens new stores across tier-2 cities as festive demand lifts same-store sales."
+  },
+  {
+   "source": "Mint",
+   "age": "2 days ago",
+   "text": "Reliance New Energy outlines timeline for solar module and battery gigafactory commissioning."
+  },
+  {
+   "source": "CNBC-TV18",
+   "age": "3 days ago",
+   "text": "Analysts see limited downside in Reliance Industries ahead of quarterly results; target prices unchanged."
+  },
+  {
+   "source": "Financial Express",
+   "age": "4 days ago",
+   "text": "Reliance Industries board approves fund raise plan through non-convertible debentures for capital expenditure."
+  }
+ ],
+ "mf": [
+  {
+   "name": "SBI Bluechip Fund Direct Growth",
+   "aum": 8.12
+  },
+  {
+   "name": "HDFC Top 100 Fund Direct Growth",
+   "aum": 7.64
+  },
+  {
+   "name": "ICICI Prudential Bluechip Fund Direct Growth",
+   "aum": 7.21
+  },
+  {
+   "name": "Nippon India Large Cap Fund Direct Growth",
+   "aum": 6.85
+  },
+  {
+   "name": "Axis Bluechip Fund Direct Growth",
+   "aum": 5.93
+  },
+  {
+   "name": "Kotak Flexicap Fund Direct Growth",
+   "aum": 5.47
+  },
+  {
+   "name": "UTI Nifty 50 Index Fund Direct Growth",
+   "aum": 9.87
+  },
+  {
+   "name": "Mirae Asset Large Cap Fund Direct Growth",
+   "aum": 6.31
+  }
+ ],
+ "events": [
+  {
+   "date": "2026-10-30",
+   "type": "Quarterly Result",
+   "sub": "Release date"
+  },
+  {
+   "date": "2026-10-14",
+   "type": "Board Meeting",
+   "sub": "To consider quarterly results",
+   "v": "3:00 PM",
+   "vl": "IST"
+  },
+  {
+   "date": "2026-08-29",
+   "type": "AGM",
+   "sub": "49th Annual General Meeting",
+   "v": "11:00 AM",
+   "vl": "IST, online"
+  },
+  {
+   "date": "2026-07-24",
+   "type": "Quarterly Result",
+   "sub": "Release date"
+  },
+  {
+   "date": "2026-07-18",
+   "type": "Board Meeting",
+   "sub": "Results and dividend consideration",
+   "v": "3:00 PM",
+   "vl": "IST"
+  },
+  {
+   "date": "2026-04-24",
+   "type": "Annual Result",
+   "sub": "Release date"
+  },
+  {
+   "date": "2025-10-17",
+   "type": "Quarterly Result",
+   "sub": "Release date"
+  },
+  {
+   "date": "2025-08-29",
+   "type": "AGM",
+   "sub": "48th Annual General Meeting",
+   "v": "11:00 AM",
+   "vl": "IST, online"
+  },
+  {
+   "date": "2025-08-14",
+   "type": "Dividend",
+   "sub": "Ex date",
+   "amount": 5.5
+  },
+  {
+   "date": "2024-10-28",
+   "type": "Bonus",
+   "sub": "Ex date",
+   "v": "1:1",
+   "vl": "1 new for 1 held"
+  },
+  {
+   "date": "2024-08-29",
+   "type": "AGM",
+   "sub": "47th Annual General Meeting",
+   "v": "11:00 AM",
+   "vl": "IST, online"
+  },
+  {
+   "date": "2023-07-20",
+   "type": "Demerger",
+   "sub": "Jio Financial Services, ex date",
+   "v": "1:1",
+   "vl": "share entitlement"
+  },
+  {
+   "date": "2020-05-14",
+   "type": "Rights Issue",
+   "sub": "Ex date",
+   "v": "1:15",
+   "vl": "at ₹1,257"
+  }
+ ],
+ "quarterly": {
+  "labels": [
+   "Dec '24",
+   "Mar '25",
+   "Jun '25",
+   "Sep '25",
+   "Dec '25",
+   "Mar '26",
+   "Jun '26",
+   "Sep '26"
+  ],
+  "revenue": [
+   239986,
+   236217,
+   244810,
+   258027,
+   267335,
+   261388,
+   272910,
+   281540
+  ],
+  "profit": [
+   21930,
+   19407,
+   26994,
+   21930,
+   22145,
+   19641,
+   24780,
+   25310
+  ]
+ },
+ "peers": {
+  "IOC": {
+   "pe": 4.06,
+   "pb": 0.93
+  },
+  "BPCL": {
+   "pe": 8.32,
+   "pb": 1.37
+  },
+  "HINDPETRO": {
+   "pe": 57.19,
+   "pb": 1.73
+  },
+  "MRPL": {
+   "pe": 6.52,
+   "pb": 1.69
+  },
+  "CHENNPETRO": {
+   "pe": 3.37,
+   "pb": 1.44
+  },
+  "GANDHAR": {
+   "pe": 5.24,
+   "pb": 1.5
+  },
+  "KOTYARK": {
+   "pe": 17.61,
+   "pb": 2.57
+  },
+  "RAJPUTANA": {
+   "pe": 14.58,
+   "pb": 3.47
+  }
+ },
+ "analyst": {
+  "count": 38,
+  "buy": 27,
+  "hold": 8,
+  "sell": 3,
+  "low": 1210,
+  "avg": 1495,
+  "high": 1720
+ }
+}

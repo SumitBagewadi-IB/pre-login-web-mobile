@@ -1,0 +1,4 @@
+# Merge into the site robots.txt
+User-agent: *
+Allow: /stock/
+Sitemap: https://www.indiabullssecurities.com/sitemap-reliance.xml

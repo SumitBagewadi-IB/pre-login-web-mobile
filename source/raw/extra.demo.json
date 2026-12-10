@@ -1,0 +1,7 @@
+{
+ "news":[{"source":"Demo News Desk","age":"2 hours ago","text":"Demo headline one for layout testing only, not real news."},{"source":"Demo Markets Wire","age":"1 day ago","text":"Demo headline two for layout testing only. It is long enough to wrap onto a second line on narrow phone screens so spacing can be checked."}],
+ "mf":[{"name":"Demo Large Cap Fund Direct Growth","aum":0.60},{"name":"Demo Hybrid Fund Direct Growth","aum":0.75}],
+ "events":[{"date":"2026-10-30","type":"Quarterly Result","sub":"Release date"},{"date":"2026-06-05","type":"Dividend","sub":"Ex date","amount":6.0},{"date":"2026-04-24","type":"Annual Result","sub":"Release date"}],
+ "quarterly":{"labels":["Q1","Q2","Q3","Q4","Q5"],"revenue":[250000,262000,270000,281000,296000],"profit":[19000,20500,21000,23000,24500]},
+ "peers":{"IOC":{"pe":4.1,"pb":0.9},"BPCL":{"pe":8.3,"pb":1.6},"HINDPETRO":{"pe":57.2,"pb":1.9},"MRPL":{"pe":6.5,"pb":2.0}}
+}

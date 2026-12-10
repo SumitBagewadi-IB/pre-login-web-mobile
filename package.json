@@ -1,0 +1,12 @@
+{
+  "name": "pre-login-web-mobile",
+  "private": true,
+  "scripts": {
+    "build": "python3 source/web/build.py",
+    "dev": "npx wrangler dev",
+    "deploy": "npm run build && npx wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.172.1"
+  }
+}

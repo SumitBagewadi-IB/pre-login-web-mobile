@@ -1,0 +1,9 @@
+/* Tools, screeners and A–Z directory support styles */
+.ds-tl-cmp,.ds-tl-cmp *{box-sizing:border-box}
+.ds-tl-cmp{min-width:0;width:100%}
+.ds-tl-add,.ds-tl-q,.ds-tl-lb,.ds-tl-cmptb,.ds-tl-ctw{max-width:100%;min-width:0}
+.ds-tl-q{width:100%}
+.ds-tl-q input{width:100%;max-width:100%;min-width:0}
+.ds-tl-cmpbtn{display:flex;flex-wrap:wrap;gap:8px}
+.ds-tl-cmptb{display:flex;align-items:center;justify-content:space-between;gap:12px}
+@media(max-width:640px){.ds-tl-cmptb{align-items:flex-start;flex-direction:column}.ds-tl-cmpbtn{width:100%}.ds-tl-cmpbtn .ds-btn{flex:1}}
