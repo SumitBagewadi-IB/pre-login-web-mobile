@@ -1,0 +1,510 @@
+{
+ "compDetails": {
+  "ipoId": 93256,
+  "compName": "Armee Infotech Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0TWE01016",
+  "slug": "armee-infotech-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-09-23",
+  "endDt": "2026-09-25",
+  "listedDt": "2026-09-30",
+  "allotDt": "2026-09-28",
+  "creditOfShares": "2026-09-29",
+  "initiationOfRefunds": "2026-09-29",
+  "compCategory": "Mainboard",
+  "lowLt": 350,
+  "uppLt": 375,
+  "lotSize": 40,
+  "exchange": [
+   "NSE",
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 300
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 963.31,
+    "totalProfit": 45.47,
+    "totalRevenue": 1396.63
+   },
+   {
+    "year": 2025,
+    "totalAssets": 828.84,
+    "totalProfit": 41.67,
+    "totalRevenue": 1313.31
+   },
+   {
+    "year": 2024,
+    "totalAssets": 673.51,
+    "totalProfit": 50.13,
+    "totalRevenue": 1020.57
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 939.7,
+    "totalProfit": 51.27,
+    "totalRevenue": 1455.83
+   },
+   {
+    "year": 2025,
+    "totalAssets": 809.3,
+    "totalProfit": 41.25,
+    "totalRevenue": 1293.94
+   },
+   {
+    "year": 2024,
+    "totalAssets": 659.86,
+    "totalProfit": 47.71,
+    "totalRevenue": 1004.52
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-09-23",
+   "qib": 2.9908642980922,
+   "nii": 2.09313419462691,
+   "employee": 0,
+   "retail": 2.47250666666667,
+   "total": 2.44
+  }
+ ],
+ "strength": [
+  {
+   "id": 5,
+   "desc": "Proven track record in executing projects for Government and PSU clients."
+  },
+  {
+   "id": 6,
+   "desc": "Consistent track record of financial performance."
+  },
+  {
+   "id": 7,
+   "desc": "Ability to service IT Infrastructure and IT managed services to clients engaged in diverse sectors."
+  },
+  {
+   "id": 8,
+   "desc": "Experienced Board of Directors and management with extensive domain knowledge."
+  }
+ ],
+ "risks": [
+  {
+   "id": 73,
+   "desc": "Most of the company's business operations are concentrated in the states of Gujarat, Maharashtra and Tamil Nadu. As of March\r\n31, 2026 more than 86% of the revenue was recognized from projects executed in the states of Gujarat, Maharashtra\r\nand Tamil Nadu. Due to this geographic concentration of the company's business operations, its results of operations and growth\r\nmight be restricted to the economic and demographic conditions of these three states."
+  },
+  {
+   "id": 74,
+   "desc": "The company depends on orders from the Government/PSU clients. As of March 31, 2026, more than 83.84% of the revenue was\r\nrecognized from Government/PSU clients and wherein end users are Government / PSU clients. Additionally, the loss\r\nof or inability to qualify for such orders may adversely affect the company's business, financial condition, results of operations,\r\nand prospects."
+  },
+  {
+   "id": 75,
+   "desc": "The company in-house procurement operations for renewable energy space projects expose it to certain risks. The company may incur\r\nunexpected expenses if the suppliers of components in its power projects default on their warranty obligations."
+  },
+  {
+   "id": 76,
+   "desc": "The company is dependent on its Technology Partners for various hardware and software products which the company provide to its\r\nclients. As of March 31, 2026, 65.84% of the company's purchase from Technology Partners are from top three Technology\r\nPartners. The failures of its Technology Partners to deliver these products in the necessary quantities, on time or to\r\nmeet specified quality standards or technical specifications, could adversely affect the company's business and its ability to deliver\r\norders on time."
+  },
+  {
+   "id": 77,
+   "desc": "Most projects the company operates have been awarded primarily through a competitive bidding process and its financial\r\nperformance is largely dependent on the company's successful bidding for new projects. Its may not always be able to qualify for,\r\ncompete and win projects. If the company is not able to successfully bid for new projects, it may adversely affect the company's business\r\noperations and financial conditions. The success rate of the bids made by the company in Fiscals 2026, 2025, and 2024, were\r\n19.48%, 24.57%, and 30.91%."
+  },
+  {
+   "id": 78,
+   "desc": "The company has experienced negative cash flow from operating activities of Rs.(1,798.14) lakhs in Fiscal 2025 and any negative\r\ncash flows in the future would adversely affect its cash flow requirements, which may adversely affect the company's ability to\r\noperates its business and implement the company's growth plans, thereby affecting its financial condition."
+  },
+  {
+   "id": 79,
+   "desc": "The company's business requires working capital. Any failures in arranging adequate working capital for its operations\r\nmay adversely affect the company's business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 80,
+   "desc": "The company derives a significant portion of its revenues from a limited number of clients. As of March 31, 2026, 76.66% of the\r\nrevenue was recognized from the company's top five clients for the said period. The loss of any significant clients or delay,\r\ncancellation, termination and recission of any specific projects from any of such clients may have an adverse effect on\r\nthe company's business, financial condition, results of operations, and prospects."
+  },
+  {
+   "id": 81,
+   "desc": "Certain portion of the Company's revenue is now derived from, and is dependent upon, the renewable energy sector,\r\nparticularly Renewable Energy EPC and Renewable Energy PPAs, which is a new line of business for the company, in which the\r\nexpertise of its Promoters and senior management is minimal, and which is characterized by significant regulatory,\r\nfinancial, technological and execution complexities."
+  },
+  {
+   "id": 82,
+   "desc": "The company is required to furnish PBGs as part of its business contracts and the company competitively bid for Government/PSU\r\nprojects where such bank guarantees may be required. The company's inability to arrange such guarantees, the invocation of such\r\nguarantees, or its inability to win and service sufficient competitive bids, may adversely affect the company's business, cash flows,\r\nfinancial condition, results of operations and the deployment of the Net Proceeds against the object of ' Funds for the\r\npurpose of securing PBGs for expansion of business'."
+  },
+  {
+   "id": 83,
+   "desc": "Multi locational projects subject the company to additional execution risks. If such risks materialize, it could have a material\r\nadverse effect on its business, financial condition and results of operations."
+  },
+  {
+   "id": 84,
+   "desc": "The company IT Infrastructure, IT Managed Services and Experience Zones segments are highly dependent on the brand owners\r\neffectively maintaining, promoting or developing their brands and maintaining standard quality products including\r\nlaunching new electronic products at regular intervals. In case any of the company's brand partners is unable to do so, its sales\r\nwould get impacted which would have an adverse impact on the operations and financial performance of the Company."
+  },
+  {
+   "id": 85,
+   "desc": "The company has incurred indebtedness and an inability to comply with repayment and other covenants in its financing\r\nagreements could adversely affect the company's business and financial condition."
+  },
+  {
+   "id": 86,
+   "desc": "The company's projects with Government/PSU clients usually contain terms that are framed by them and its ability to negotiate\r\nterms of these projects is limited and the company may have to accept exacting provisions. Its inability to negotiate terms that\r\nare favorable to the company may have a material adverse impact on its financial condition and results of operations."
+  },
+  {
+   "id": 87,
+   "desc": "The company strategic diversification into new lines of business, being Renewable Energy EPC and PPAs and retail sales\r\nthrough Experience Zones, may expose it to more challenges and new risks."
+  },
+  {
+   "id": 88,
+   "desc": "The company relies on independent contractors and third party service providers for some part of its services and on third party\r\nsuppliers for the company's products and any failures on their part to perform their obligations could adversely affect its\r\nreputation, business, results of operations and cash flows."
+  },
+  {
+   "id": 89,
+   "desc": "Any downgrade in the company's credit ratings currently \"Crisil BBB+/Stable\" (long-term) and \"Crisil A2\" (short-term) from\r\nCrisil Ratings, \"IVR BBB with a stable outlook\" (long-term) and \"IVR A3+\" (short-term) from Infomerics, and\r\n\"ACUITE B+\" (long-term) and \"ACUITE A4\" (short-term) from AcuitÃ© Ratings & Research, could increase the company's\r\nborrowing costs, affect its ability to obtain financing, and adversely affect the company's business, results of operations and\r\nfinancial condition."
+  },
+  {
+   "id": 90,
+   "desc": "The Company has availed a Rupee Term Loan facility of Rs.100.10 Crores from Indian Renewable Energy Development\r\nAgency Limited (\"IREDA\") which may be subject to conversion into Equity Shares of the Company upon the\r\noccurrence of a payment-related Event of Default."
+  },
+  {
+   "id": 91,
+   "desc": "The company has delayed in payments of employee state insurance contributions, provident fund and other statutory dues in the\r\npast. Its may be subject to regulatory actions and penalties for any such past or future delays which in turn could have\r\nan adverse impact on the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 92,
+   "desc": "The company had not spent certain allocated portions of its profits towards CSR, as required under the Companies Act, 2013.\r\nThe unspent amounts were transferred to the CSR unspent account and have since been fully utilized in terms of the company's\r\nCSR policy. Failures to adhere to applicable regulation may subject it to penalties, and have an adverse effect on the company's\r\nreputation, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 93,
+   "desc": "The company's Profit After Tax (\"PAT\") declined in Fiscal 2025 despite an increase in its revenue from operations, primarily\r\non account of a shift in the company's revenue mix towards traded goods, which yield lower gross margins than IT Infrastructure\r\nprojects. Any continuation or recurrence of such a revenue-mix shift could continue to compress its gross margins\r\nand adversely affect the company profitability, financial condition and results of operations."
+  },
+  {
+   "id": 94,
+   "desc": "The company's Promoters have provided personal guarantees in respect of the secured and unsecured borrowings availed by the\r\nCompany and its Subsidiary. As of March 31, 2026, 100% of the total secured borrowings of the Company is secured\r\nby personal guarantees and property of the Promoters. Any default in repaying such borrowings will trigger repayment\r\nobligation on its Promoters. In case Promoters fails to effectively satisfy their obligations to the lenders, it could lead\r\nto termination of the credit facilities availed by the company which could adversely impact its business and operations.\r\nAdditionally, these obligations may impact the company's Promoters ability to provide guarantees on future borrowings, affecting\r\nits potential to avail credit facilities in future."
+  },
+  {
+   "id": 95,
+   "desc": "The company's business is manpower intensive, and the success of its business depends on employees who are able to maintain\r\nquality and consistency in client service. The company's inability to attract or retain employees could adversely affect its business,\r\nfinancial condition and results of operations. If the company cannot attract and retain highly-skilled IT professionals, its ability\r\nto obtain, manage and staff new projects and to continue to expand existing projects may result in loss of revenue and\r\nan inability to expand the company's business."
+  },
+  {
+   "id": 96,
+   "desc": "The company's renewable energy project construction activities and in-house operations are subject to risks including cost\r\noverruns, delays, and unforeseen expenses, which may adversely affect its business, results of operations, financial\r\ncondition, and cash flows. Successful execution of contracted and awarded projects is essential to the company's business. Any\r\nfailures to complete projects as planned could impact its financial performance."
+  },
+  {
+   "id": 97,
+   "desc": "The portion of the issue proceeds proposed to be utilised towards Performance Bank Guarantees (\"PBGs\") is based on\r\nthe company's internal estimates, and its PBG requirement as a percentage of revenue from operations declined in the past\r\nfiscals. Any variation in the company actual PBG requirements could result in underutilisation of the issue proceeds or requires\r\nit to arrange additional funding."
+  },
+  {
+   "id": 98,
+   "desc": "Inability to successfully obtain or protect the company's intellectual property rights in future may adversely affect its business."
+  },
+  {
+   "id": 99,
+   "desc": "Failures to obtain or renew approvals, licenses, registration and permits to operates the company's business and/or undertake a\r\nproject in a timely manner may adversely affect its operations."
+  },
+  {
+   "id": 100,
+   "desc": "The company engages contractual workers for carrying out certain functions in relation to few of its Ongoing Projects. In the\r\nevent of non-availability of such contractual workers at reasonable cost, any adverse regulatory orders or any default\r\non payments to them by the independent contractors could lead to disruption of the company's business operations."
+  },
+  {
+   "id": 101,
+   "desc": "The company funding requirements and proposed deployment of the Net Proceeds are based on management estimates and may\r\nbe subject to change based on various factors, some of which are beyond its control."
+  },
+  {
+   "id": 102,
+   "desc": "An inability to effectively manage the company's growth and expansion may have a material adverse effect on its business\r\nprospects and future financial performance."
+  },
+  {
+   "id": 103,
+   "desc": "The company enters into certain related party transactions in the ordinary course of its business, and the company cannot assure you that\r\nsuch transactions will not have an adverse effect on its results of operation and financial condition."
+  },
+  {
+   "id": 104,
+   "desc": "The company may seek to expand its service portfolio by tapping into niche categories of IT Infrastructure, IT managed services\r\nand Renewable Energy Space. If such services does not witness demand that the company expect them to, its business and results\r\nof operations may be adversely affected."
+  },
+  {
+   "id": 105,
+   "desc": "The company Experience Zones are presently situated in Ahmedabad, Gujarat. However, the company plan to expand into new\r\ngeographies and may be exposed to significant liability and could lose some or all of its investment in such regions,\r\nas a result of which the company's business, financial condition and results of operations could be adversely affected."
+  },
+  {
+   "id": 106,
+   "desc": "Competition from online retailers who are able to offer products at competitive prices and are also able to offer wide\r\nrange of products may adversely affect the company's business and its financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 107,
+   "desc": "The company's business revenues from the Experience Zones are currently dependent upon a single brand. The loss of any of its\r\nmajor brands or a decrease in the supply or volume from such brands, will materially and adversely affect the company's revenue\r\nand profitability."
+  },
+  {
+   "id": 108,
+   "desc": "While the company has entered into long-term leasehold arrangements or have entered into rental agreements at certain\r\nlocations, the company is yet to purchase real estate or entered into long-term leasehold arrangements or enters into rental\r\nagreements at certain locations suitable for new Experience Zones for its expansion in relation to setting up and\r\noperation of the company proposed new Experience Zones. In case the company is unable to open the Experience Zones in a timely\r\nmanner, its may fall short of the revenue targets of the Company and this would have an adverse effect on its business,\r\nfinancial condition, results of operations and growth prospects."
+  },
+  {
+   "id": 109,
+   "desc": "The company's inability to promptly identify and respond to changing customer preferences or evolving trends in IT Infrastructure\r\nand IT Managed Services segments may decrease the demand for its merchandise among the company's customers, which may\r\nadversely affect its business."
+  },
+  {
+   "id": 110,
+   "desc": "The company may in the future faces potential liabilities from lawsuits or claims from third parties, should they perceive any\r\ndeficiency in the products the company sell or the services its may provide. The company may also faces the risk of legal proceedings initiated\r\nagainst the Company which may result in loss of business and reputation."
+  },
+  {
+   "id": 111,
+   "desc": "Any failures to maintain quality of customer service, products and deal with customer complaints and to further attract\r\nand retain customers and maintain consistency in customer service could materially and adversely affect the company's business\r\nand operating results."
+  },
+  {
+   "id": 112,
+   "desc": "The Company's business relies on the reliable performance of its information technology systems and any interruption\r\nor abnormality in the same may have an adverse impact on the company's business operations and profitability."
+  },
+  {
+   "id": 113,
+   "desc": "There is a time gap between making significant upfront investments in the company renewable energy projects and receiving\r\nrevenue which could have an adverse effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 114,
+   "desc": "The company's inability to continue to implement its marketing and advertising initiatives and brand building exercises could\r\nadversely affect the company's business and financial condition."
+  },
+  {
+   "id": 115,
+   "desc": "The company's purchase inventory basis the projects awarded to it, and if the company fails to manage its inventory effectively during that\r\nperiod, the company's business and results of operations could be adversely affected."
+  },
+  {
+   "id": 116,
+   "desc": "The company does not have in-transit insurance for all the products that are delivered to its customers by the transport agent. The\r\nCompany is liable for any damages that are caused to the products in such a process. Such losses can adversely affect\r\nits profitability and the Company's reputation."
+  },
+  {
+   "id": 117,
+   "desc": "The company's ability to attract customers is dependent on the location of its Experience Zones and any adverse development\r\nimpairing the success and viability of the company Experience Zones could adversely affect its business, financial condition\r\nand results of operations."
+  },
+  {
+   "id": 118,
+   "desc": "The company's inability to manage losses due to fraud, employee negligence, theft or similar incidents may have an adverse impact\r\non its profitability and the company's reputation."
+  },
+  {
+   "id": 119,
+   "desc": "The company may be subject to employee unrest, slowdowns and increased wage costs, which may have an adverse effect on its\r\nbusiness, operations, the company's cash flow and financial condition."
+  },
+  {
+   "id": 120,
+   "desc": "The company has to invest a substantial amount of resources to procure new projects which, if the company is unable to procure, could\r\nhave an adverse effect on its business, financial condition and results of operations."
+  },
+  {
+   "id": 121,
+   "desc": "The Company, Directors, Promoters, Subsidiary, Key Managerial Personnel and Senior Management Personnel are\r\nor may be involved in certain legal and regulatory proceedings. Any adverse decision in such proceedings may have a\r\nmaterial adverse effect on the company's business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 122,
+   "desc": "Non-compliance with, and changes in, safety, health, labour and other laws could adversely affect the company's business, results\r\nof operations and cash flows."
+  },
+  {
+   "id": 123,
+   "desc": "As of March 31, 2026, the company had contingent liabilities which have not been provided for in its financial statements and\r\ncould adversely affect the company's financial condition."
+  },
+  {
+   "id": 124,
+   "desc": "The company's branch offices and warehouses are located on premises held by the company on a leasehold basis. Its cannot assure you that\r\nthe lease deeds governing these premises will be renewed upon termination or that the company will be able to obtain other\r\npremises on same or similar commercial terms."
+  },
+  {
+   "id": 125,
+   "desc": "The company's Registered and Corporate Office is located on leased premises to certain related parties to the Company and there\r\ncan be no assurance that the lease agreement will be renewed upon termination or that its will be able to obtain other\r\npremises on lease on same or similar commercial terms. Any termination, non-renewal, upward revision of rent or\r\ndispute in respect of such related-party leases could disrupt the company operations and adversely affect its business, results of\r\noperations and financial condition."
+  },
+  {
+   "id": 126,
+   "desc": "The company is dependent on its Promoters, the company's Senior Managerial Personnel, and Key Managerial Personnel, and the loss\r\nof its Senior Managerial Personnel or Key Managerial Personnel may adversely affect the company's growth and performance."
+  },
+  {
+   "id": 127,
+   "desc": "The Company and its Subsidiary have availed unsecured loans that are repayable on demand. Any demand for\r\nrepayment of such unsecured loans, may adversely affect the company's cash flows."
+  },
+  {
+   "id": 128,
+   "desc": "The company relies on financing from banks or financial institutions to carry on its business operations, and inability to obtain\r\nadditional financing on terms favorable to the company or at all could have an adverse impact on its financial condition. Further,\r\ncertain of the company's financing agreements involve variable interest rates and an increase in interest rates may adversely affect\r\nits results of operations and financial condition. If the company is unable to raise additional capital, its business and future\r\nfinancial performance could be adversely affected."
+  },
+  {
+   "id": 129,
+   "desc": "Demand for the company's business is dependent on industry, Government spending and general economic conditions, there can\r\nbe no assurance that future fluctuations in economic or business cycles, or other events that could influence GDP\r\ngrowth, will not have an adverse effect on the company's business and as a result its results of operations."
+  },
+  {
+   "id": 130,
+   "desc": "The company's insurance policies may not be adequate to cover all losses incurred in its business. An inability to maintain\r\nadequate insurance cover to protect the company from material adverse incidents in connection with its business may adversely\r\naffect the company operations and profitability."
+  },
+  {
+   "id": 131,
+   "desc": "The company's Promoter-Directors are interested in its performance in addition to their remuneration and\r\nreimbursement of expenses."
+  },
+  {
+   "id": 132,
+   "desc": "Industry information included in this Red Herring Prospectus has been derived from an industry report prepared by\r\nDun & Bradstreet Information Services India Private Limited exclusively commissioned and paid for by the company for such\r\npurpose."
+  },
+  {
+   "id": 133,
+   "desc": "The average cost of acquisition of Equity Shares by the Promoters may be less than the Issue Price."
+  },
+  {
+   "id": 134,
+   "desc": "The company's Promoters and Promoter Group will continue to exercise significant influence over the company after completion of the\r\nIssue."
+  },
+  {
+   "id": 135,
+   "desc": "The Company may not be able to pay dividends in the future. The company's ability to pay dividends in the future will depends\r\nupon its future earnings, financial condition, cash flows, working capital requirements and capital expenditures and\r\nthe terms of the company's financing arrangements."
+  },
+  {
+   "id": 136,
+   "desc": "None of the Promoters of the Company has experience of being a promoter of a public listed company."
+  },
+  {
+   "id": 137,
+   "desc": "The company has in this Red Herring Prospectus included certain non-GAAP financial measures and certain other industry\r\nmeasures related to its operations and financial performance. These non-GAAP measures and industry measures may\r\nvary from any standard methodology that is applicable across the Indian information technology distribution industry,\r\nand therefore may not be comparable with financial or industry related statistical information of similar nomenclature\r\ncomputed and presented by other companies."
+  },
+  {
+   "id": 138,
+   "desc": "The company supplies and maintains IT hardware and consumer electronics. Non-compliance with E-Waste\r\nManagement Rules, 2022 or improper disposal practices may attract penalties, tender disqualification, and reputational\r\nharm."
+  },
+  {
+   "id": 139,
+   "desc": "The company's Experience Zones expose it to obligations under consumer protection laws, including warranty claims,\r\nrefunds, and product liability. Failures to comply with BIS certification norms or address consumer grievances could\r\nadversely affect its brand and financial performance."
+  },
+  {
+   "id": 140,
+   "desc": "The company's Renewable Energy PPA revenues depends on timely payments from DISCOMs and other off-takers.\r\nDelays, curtailment, or insolvency of counterparties could materially impact cash flows and project IRRs."
+  },
+  {
+   "id": 141,
+   "desc": "Installation, warehousing, and site operations involve physical risks. Inadequate safety measures or contractor noncompliance\r\ncould lead to accidents, regulatory penalties, and reputational harm."
+  },
+  {
+   "id": 142,
+   "desc": "The company's working capital and PBG requirements are sensitive to interest rate fluctuations. Rising rates may\r\nincrease borrowing costs and margin requirements, reducing competitiveness in bids and impacting profitability."
+  },
+  {
+   "id": 143,
+   "desc": "Renewable Energy projects may faces delays due to land acquisition challenges, local opposition, or environmental\r\nclearance requirements. These factors could increase costs and affect project timelines."
+  },
+  {
+   "id": 144,
+   "desc": "Changes in renewable energy regulations, such as time-of-day tariffs, scheduling penalties, or open access norms, may\r\nadversely impact project economics and revenue predictability."
+  },
+  {
+   "id": 145,
+   "desc": "Recent global economic conditions have been challenging and continue to affect the Indian market, which may adversely\r\naffect the company's business, financial condition, results of operations and prospects."
+  },
+  {
+   "id": 146,
+   "desc": "Natural or man-made disasters, fires, epidemics, pandemics, acts of war, terrorist attacks, civil unrest and other events\r\ncould materially and adversely affect the company's business."
+  },
+  {
+   "id": 147,
+   "desc": "Any downgrading of India's sovereign debt rating by an international rating agency could have a negative impact on\r\nthe company's business and results of operations."
+  },
+  {
+   "id": 148,
+   "desc": "Changing laws, rules or regulations and legal uncertainties including taxation laws, or their interpretation, such\r\nchanges may significantly affect the company's financial statements."
+  },
+  {
+   "id": 149,
+   "desc": "Financial instability in other countries may cause increased volatility in Indian financial markets."
+  },
+  {
+   "id": 150,
+   "desc": "If inflation were to rise in India, the company might not be able to increase the prices of its services at a proportional\r\nrate thereby reducing the company's margins."
+  },
+  {
+   "id": 151,
+   "desc": "The company may be affected by competition laws, the adverse application or interpretation of which could adversely affect its\r\nbusiness."
+  },
+  {
+   "id": 152,
+   "desc": "The trading volume and market price of the Equity Shares may be volatile following the Issue."
+  },
+  {
+   "id": 153,
+   "desc": "Fluctuation in the exchange rate between the Indian Rupee and foreign currencies may have an adverse effect on the\r\nvalue of the company's Equity Shares, independent of its operating results."
+  },
+  {
+   "id": 154,
+   "desc": "Pursuant to listing of the Equity Shares, its may be subject to pre-emptive surveillance measures like Additional\r\nSurveillance Measure (\"ASM\") and Graded Surveillance Measures (\"GSM\") by the Stock Exchanges in order to\r\nenhance market integrity and safeguard the interest of investors."
+  },
+  {
+   "id": 155,
+   "desc": "Investors may be subject to Indian taxes arising out of capital gains on the sale of the Equity Shares."
+  },
+  {
+   "id": 156,
+   "desc": "The company's Equity Shares have never been publicly traded and the Issue may not result in an active or liquid market for its\r\nEquity Shares."
+  },
+  {
+   "id": 157,
+   "desc": "There is no guarantee that the company's Equity Shares will be listed on the BSE and NSE in a timely manner or at all. Investors\r\nwill not be able to sell immediately on an Indian stock exchange any of the Equity Shares they purchase in the Issue."
+  },
+  {
+   "id": 158,
+   "desc": "Any future issuance of Equity Shares, or convertible securities or other equity linked instruments by the company may dilute your\r\nshareholding and sale of Equity Shares by shareholders with significant shareholding may adversely affect the trading\r\nprice of the Equity Shares."
+  },
+  {
+   "id": 159,
+   "desc": "Under Indian law, foreign investors are subject to investment restrictions that limit the company's ability to attract foreign\r\ninvestors, which may adversely affect the trading price of the Equity Shares."
+  },
+  {
+   "id": 160,
+   "desc": "Significant differences exist between Ind AS and other accounting principles, which investors may be more familiar\r\nwith and may consider material to their assessment of the company's financial condition."
+  },
+  {
+   "id": 161,
+   "desc": "The determination of the Price Band is based on various factors and assumptions and the Issue Price of the Equity\r\nShares may not be indicative of the market price of the Equity Shares after the Issue. Further, the current market price\r\nof some securities listed pursuant to certain previous issues managed by the BRLMs is below their respective issue\r\nprices."
+  },
+  {
+   "id": 162,
+   "desc": "QIBs and Non-Institutional Bidders are not permitted to withdraw or lower their Bids (in terms of quantity of Equity\r\nShares or the Bid Amount) at any stage after submitting a Bid, and Retail Individual Bidders are not permitted to\r\nwithdraw their Bids after Bid/Issue Closing Date."
+  },
+  {
+   "id": 163,
+   "desc": "Holders of Equity Shares may be restricted in their ability to exercise pre-emptive rights under Indian law and thereby\r\nmay suffer future dilution of their ownership position."
+  },
+  {
+   "id": 164,
+   "desc": "The requirements of being a publicly listed company may strain its resources."
+  },
+  {
+   "id": 165,
+   "desc": "A third-party could be prevented from acquiring control of the company post this Issue, because of anti-takeover provisions\r\nunder Indian law."
+  },
+  {
+   "id": 166,
+   "desc": "Rights of shareholders of companies under Indian law may be more limited than under the laws of other jurisdictions."
+  }
+ ],
+ "about": "We are an IT infrastructure and IT managed services Company, which has ventured into the retail sales space through Experience Zones engaged in the sale of IT, consumer electronics, and gaming and merchandise products, and engaged in the Renewable Energy Space, including engineering, procurement and construction (\"EPC\") of solar power projects and development of solar power projects under power purchase agreements (\"PPAs\") and Battery Energy Storage System (\"BESS\"). We are headquartered in Ahmedabad, Gujarat. We service both Government/public sector undertakings (PSUs) and private sector clients including wherein the end users are Government / PSUs which operate across a wide variety of industries. A majority of our revenues are currently derived from servicing Government/PSU projects.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 40,
+   "amt": 15000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 520,
+   "amt": 195000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 560,
+   "amt": 210000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 66,
+   "shares": 2640,
+   "amt": 990000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 67,
+   "shares": 2680,
+   "amt": 1005000
+  }
+ ],
+ "slug": "armee-infotech-ltd"
+}

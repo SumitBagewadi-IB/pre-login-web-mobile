@@ -1,0 +1,526 @@
+{
+ "compDetails": {
+  "ipoId": 92942,
+  "compName": "C K K Retail Mart Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0SMX01019",
+  "slug": "c-k-k-retail-mart-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-01-30",
+  "endDt": "2026-02-03",
+  "listedDt": "2026-02-06",
+  "allotDt": "2026-02-04",
+  "creditOfShares": "2026-02-05",
+  "initiationOfRefunds": "2026-02-05",
+  "compCategory": "SME",
+  "lowLt": 155,
+  "uppLt": 163,
+  "lotSize": 800,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 88.02
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 126.92,
+    "totalProfit": 10.53,
+    "totalRevenue": 270.19
+   },
+   {
+    "year": 2025,
+    "totalAssets": 68.42,
+    "totalProfit": 15.5,
+    "totalRevenue": 300.93
+   },
+   {
+    "year": 2024,
+    "totalAssets": 53.45,
+    "totalProfit": 12.67,
+    "totalRevenue": 233.02
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-01-30",
+   "qib": 1.55664794007491,
+   "nii": 2.13014119091467,
+   "employee": 0,
+   "retail": 2.1482075976458,
+   "total": 1.59816666666667
+  }
+ ],
+ "strength": [
+  {
+   "id": 8,
+   "desc": "Experienced promoters and management team."
+  },
+  {
+   "id": 9,
+   "desc": "Well established relationships with our suppliers and wide channel of sales and distribution network."
+  },
+  {
+   "id": 10,
+   "desc": "Leveraging our market skills and relationships"
+  },
+  {
+   "id": 11,
+   "desc": "Diversified products portfolio."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "We derive the majority of our revenue from distribution and trading of sugar, and therefore vulnerable\r\nto a range of risks associated with the sugar industry."
+  },
+  {
+   "id": 2,
+   "desc": "Our revenue from operations has significantly increased from Rs. 10,327.13 Lakhs in FY 2022-23 to\r\nRs. 23,302.48 Lakhs in FY 2023-24 resulting in growth of over 100% (YOY). Similarly, our revenue\r\nfrom operations has further increased from Rs. 23,302.48 Lakhs Lakhs in FY 2023-24 to Rs. 30,118.67\r\nLakhs in FY 2024-25 leading to growth of 29.25% (YOY). If we are unable to sustain or manage our\r\ngrowth rate our business operations and results of operations may be adversely affected, and this rate\r\nof growth may not be achievable in the future."
+  },
+  {
+   "id": 3,
+   "desc": "Our Profit After Tax has significantly increased in recent financial years. If we are unable to sustain\r\nor improve our profitability, our business, financial condition and results of operations may be\r\nadversely affected."
+  },
+  {
+   "id": 4,
+   "desc": "We are dependent upon a limited number of suppliers for our agro-commodities. Any failure of our\r\nsuppliers to deliver these agro-commodities in the necessary quantities or to adhere to delivery\r\nschedules, credit terms or specified quality standards and technical specifications may adversely affect\r\nour business and our ability to deliver orders on time at the desired level of quality."
+  },
+  {
+   "id": 5,
+   "desc": "Non-payment and procedural non-compliance in relation to stamp duty on certain instruments\r\nexecuted by the Company may subject us to penalties or other regulatory actions."
+  },
+  {
+   "id": 6,
+   "desc": "We are dependent on third party manufacturers for manufacturing the beverages, and any disruption\r\nin these arrangements could materially and adversely affect our business operations, results of\r\noperations, and financial condition."
+  },
+  {
+   "id": 7,
+   "desc": "We derive 89.58%, 88.92% and 99.67% of our revenue from our top 10 key customers Financial Years\r\nended on March 31, 2025, 2024 and 2023 respectively."
+  },
+  {
+   "id": 8,
+   "desc": "Failure to timely obtain registration under the Employees' Provident Funds and Miscellaneous\r\nProvisions Act, 1952 (\"EPF Act\") and non-compliance with the Payment of Bonus Act, 1965 (\"Bonus\r\nAct\") may expose us to penalties and regulatory actions."
+  },
+  {
+   "id": 9,
+   "desc": "Instances of delays in payment of employee-related statutory dues in the past may expose us to\r\nregulatory action, including imposition of penalties."
+  },
+  {
+   "id": 10,
+   "desc": "We have had negative cash flows in the past. Sustained negative cash flow could adversely impact our\r\nbusiness, financial condition, and results of operations."
+  },
+  {
+   "id": 11,
+   "desc": "Our Company requires significant amounts of working capital for a continued growth. Our inability\r\nto meet our working capital requirements may have an adverse effect on our results of operations."
+  },
+  {
+   "id": 12,
+   "desc": "We have not entered into formal agreements with our super stockists and distributors, which may\r\naffect our ability to enforce terms and ensure continued business relationships."
+  },
+  {
+   "id": 13,
+   "desc": "Our proposed acquisition of leasehold plots together with warehouses constructed thereon, which is\r\none of the Objects of the Offer, is subject to fulfilment of certain conditions, and failure to consummate\r\nthe acquisition may adversely affect our ability to utilise the Offer Proceeds as intended."
+  },
+  {
+   "id": 14,
+   "desc": "An inability to expand or effectively manage our growing super stockist and distributor network, or\r\nany disruptions in our distribution chain may have an adverse effect on our business prospects and\r\nfinancial performance."
+  },
+  {
+   "id": 15,
+   "desc": "We do not own any premises, including our registered office and warehouses and rely exclusively on\r\nleave and license agreements for these locations. In the event we lose such rights or are required to\r\nnegotiate it, our cash flows, business, financial conditions and results of operations could be adversely\r\naffected."
+  },
+  {
+   "id": 16,
+   "desc": "Since Company is engaged in business of trading of agro commodities, our Company is dependent on\r\ncontinuous availability, quality of agro commodities and fluctuations in agro commodities pricing\r\nincluding the taxes and levies on the agro commodities, could have adverse impact on our Company's\r\nbusiness, financial condition and profitability."
+  },
+  {
+   "id": 17,
+   "desc": "Our Company has made incorrect disclosures in past statutory filings, including showing members of\r\nthe Promoter Group as Promoters, which may expose us to regulatory scrutiny."
+  },
+  {
+   "id": 18,
+   "desc": "Certain entities have not been disclosed in the Income Tax Returns of our Promoter and members of\r\nour Promoter Group, which may lead to potential scrutiny and could adversely affect investor\r\nperception."
+  },
+  {
+   "id": 19,
+   "desc": "There are discrepancies in the records relating to our Promoter and Directors across different\r\ndocuments, which may result in regulatory challenges."
+  },
+  {
+   "id": 20,
+   "desc": "Mr. Kuntal Jitendra Dave has been a director in certain companies that have been struck off by the\r\nRegistrar of Companies, and we have not disclosed all such entities due to lack of documentary\r\nrecords. Any adverse findings in this regard may affect the accuracy of our disclosures and expose us\r\nto regulatory or reputational risks."
+  },
+  {
+   "id": 21,
+   "desc": "Acceptance of our recently launched products among consumers may not be as high as we anticipate\r\nwhich may limit our ability to strengthen our brands and have an adverse effect on our business,\r\nfinancial condition and results of operations."
+  },
+  {
+   "id": 22,
+   "desc": "Non-availability of death certificate of a member of the Promoter Group may affect regulatory\r\ncompliance and create potential legal uncertainties."
+  },
+  {
+   "id": 23,
+   "desc": "Our products are semi-perishable in nature and the shelf life of our products ranges from 4-24 months.\r\nInaccurate demand forecasting for our semi-perishable product can result in excess inventory and\r\nwaste which, in turn, could have an adverse effect on our business, financial condition, results of\r\noperations and cash flows."
+  },
+  {
+   "id": 24,
+   "desc": "Our Company and our Group Company, Sakuma Exports Limited, share the same main objects,\r\nwhich may lead to potential conflicts of interest and could adversely impact our business operations."
+  },
+  {
+   "id": 25,
+   "desc": "Our operating results could be significantly impacted if we are unable to accurately forecast consumer\r\ndemand for our products or effectively manage our inventory."
+  },
+  {
+   "id": 26,
+   "desc": "Our Company benefits from certain export benefit schemes which are subject to the policies and\r\ndecisions of the Government. Any reduction in or termination of incentives/ subsidies/ schemes we\r\nenjoy or change in other favourable government policies resulting in reduction or termination of\r\nincentives/ subsidies/ schemes may affect our business, results of operations, cash flows and financial\r\ncondition."
+  },
+  {
+   "id": 27,
+   "desc": "We may be unable to sufficiently obtain, maintain, protect, or enforce our intellectual property and\r\nother proprietary rights."
+  },
+  {
+   "id": 28,
+   "desc": "Certain of our corporate records and those of our Corporate Promoter are not traceable. We cannot\r\nassure you that legal proceedings or regulatory actions will not be initiated against us in the future, or that we will not be subject to any penalty imposed by the competent regulatory authority in relation\r\nto such discrepancies."
+  },
+  {
+   "id": 29,
+   "desc": "Any claim of intellectual property infringement from third parties, regardless of merit or resolution\r\nof such claims, could force us to incur significant costs in responding to, defending and resolving such claims, and may divert the efforts and attention of our management and technical personnel away\r\nfrom our business. Our inability to obtain or maintain our trademarks in our business, could adversely\r\naffect our reputation, goodwill, business prospectus, and results of operations."
+  },
+  {
+   "id": 30,
+   "desc": "We rely on third-party transportation providers for and distribution of our products. Any failure by\r\nany of our transportation providers to deliver our products on time, or in good condition, or at all,\r\nmay adversely affect our business, financial condition and results of operations."
+  },
+  {
+   "id": 31,
+   "desc": "Our Company has delayed filing certain statutory forms with the Registrar of Companies (RoC) in\r\nthe past, and any future delays or regulatory actions for such non-compliances could adversely affect\r\nour business operations and financial position."
+  },
+  {
+   "id": 33,
+   "desc": "The Company, its Promoter Saurabh Malhotra and Group Company, Sakuma Exports Limited are\r\nparty to certain litigations. These legal proceedings are pending at different levels of adjudication\r\nbefore various forums and regulatory authorities, which, if determined adversely, may impact our\r\nreputation and business operations."
+  },
+  {
+   "id": 34,
+   "desc": "We could be adversely affected by a change in consumer preferences, perception and spending habits.\r\nFurther, if our product development efforts to cater to changing consumer preferences are not\r\nsuccessful, our business may be restricted."
+  },
+  {
+   "id": 35,
+   "desc": "Any contamination or deterioration of our products could result in legal liability, damage our\r\nreputation and adversely affect our business prospects and financial performance."
+  },
+  {
+   "id": 36,
+   "desc": "We have certain contingent liabilities and commitments which if materialized, could adversely affect\r\nour financial condition."
+  },
+  {
+   "id": 37,
+   "desc": "Our Group Company, Kuma Infra and Realty Private Limited has incurred losses in the past, which\r\ncould not be perceived positively by external parties."
+  },
+  {
+   "id": 38,
+   "desc": "We operate in a competitive market and any increase in competition may adversely affect our business\r\nand financial condition."
+  },
+  {
+   "id": 39,
+   "desc": "Our e-commerce business faces distinct risks, and our failure to successfully manage those risks could\r\nhave a negative impact on our profitability."
+  },
+  {
+   "id": 40,
+   "desc": "In case of our inability to obtain, renew or maintain the statutory and regulatory licenses, permits and\r\napprovals required to operate our business, it may have a material adverse effect on our business."
+  },
+  {
+   "id": 41,
+   "desc": "We will continue to be controlled by our Promoter and Promoter Group after the completion of the\r\nOffer, which will allow them to influence the outcome of matters submitted for approval of our\r\nshareholders."
+  },
+  {
+   "id": 42,
+   "desc": "We are dependent on our Promoters, Key Managerial Personnel and Senior Management. The loss of\r\nor our inability to attract or retain such persons could adversely affect our business, results of\r\noperations, financial condition and cash flows."
+  },
+  {
+   "id": 43,
+   "desc": "We have in the past entered into related party transactions and may continue to do so in the future,\r\nwhich may potentially involve conflicts of interest with the equity shareholders."
+  },
+  {
+   "id": 44,
+   "desc": "If we are unable to manage our growth effectively and further expand into new markets, and secure\r\nadditional capital resources, our business, financial performance, and results of operations could be\r\nmaterially and adversely affected."
+  },
+  {
+   "id": 45,
+   "desc": "Our ability to pay dividends in the future will depend on our future cash flows, working capital\r\nrequirements, capital expenditures, and financial condition."
+  },
+  {
+   "id": 46,
+   "desc": "Our insurance coverage may not be adequate to protect us against all potential losses to which we may\r\nbe subject, and this may have a material effect on our business and financial condition."
+  },
+  {
+   "id": 47,
+   "desc": "We have not independently verified certain data in this Draft Red Herring Prospectus."
+  },
+  {
+   "id": 48,
+   "desc": "Inability to protect, strengthen and enhance our existing reputation could adversely affect our business\r\nprospects and financial performance."
+  },
+  {
+   "id": 49,
+   "desc": "The company may be subject to unionization, strikes, work stoppages or increased labour costs, which could\r\nadversely affect its business and results of operations."
+  },
+  {
+   "id": 50,
+   "desc": "There are certain restrictive covenants in the agreement that the Company has entered into with\r\nICICI Bank."
+  },
+  {
+   "id": 51,
+   "desc": "The Company has not made provisions for any potential decline in the value of investments."
+  },
+  {
+   "id": 52,
+   "desc": "The schedule of the company's estimated deployment of Net Proceeds is subject to inherent uncertainties."
+  },
+  {
+   "id": 53,
+   "desc": "The company derives the majority of its revenue from distribution and trading of sugar, and therefore vulnerable to a range of risks associated with the sugar industry."
+  },
+  {
+   "id": 54,
+   "desc": "The company's revenue from operations has significantly increased from Rs. 10,327.13 Lakhs in FY 2022-23 to Rs. 23,302.48 Lakhs in FY 2023-24 resulting in growth of over 100% (YOY). Similarly, the company's revenue from operations has further increased from Rs. 23,302.48 Lakhs in FY 2023-24 to Rs. 30,118.67 Lakhs in FY 2024-25 leading to growth of 29.25% (YOY). If the company is unable to sustain or manage its growth rate the company's business operations and results of operations may be adversely affected, and this rate of growth may not be achievable in the future."
+  },
+  {
+   "id": 55,
+   "desc": "The company's Profit After Tax has significantly increased in recent financial years. If the company is unable to sustain or improve its profitability, the company's business, financial condition and results of operations may be adversely affected."
+  },
+  {
+   "id": 56,
+   "desc": "Any inability to successfully operate and scale the Company's distributor-led sales model could adversely affect its business and financial performance."
+  },
+  {
+   "id": 57,
+   "desc": "Any delay in payment or procedural non-compliance in relation to stamp duty on certain instruments executed by the Company may subject the company to penalties or other regulatory actions."
+  },
+  {
+   "id": 58,
+   "desc": "The company is dependents upon a limited number of suppliers for its agro-commodities. Any failures of its suppliers to deliver these agro-commodities in the necessary quantities or to adhere to delivery schedules, credit terms or specified quality standards and technical specifications may adversely affect the company's business and the company's ability to deliver orders on time at the desired level of quality."
+  },
+  {
+   "id": 59,
+   "desc": "The Company, its Promoter Saurabh Malhotra and Group Company, Sakuma Exports Limited are party to certain litigations. These legal proceedings are pending at different levels of adjudication before various forums and regulatory authorities, which, if determined adversely, may impact its reputation and business operations."
+  },
+  {
+   "id": 60,
+   "desc": "The company operates in a competitive market and any increase in competition may adversely affect its business and financial condition."
+  },
+  {
+   "id": 61,
+   "desc": "The company may be unable to sufficiently obtain, maintain, protect, or enforce its intellectual property and other proprietary rights."
+  },
+  {
+   "id": 62,
+   "desc": "The company is dependents on third party manufacturers for manufacturing the beverages, and any disruption in these arrangements could materially and adversely affect its business operations, results of operations, and financial condition."
+  },
+  {
+   "id": 63,
+   "desc": "The company derives 90.62%, 89.58%, 88.92% and 99.67% of its revenue from the company's top 10 key customers for the period ended September 30, 2025 and Financial Years ended March 31, 2025, 2024 and 2023 respectively."
+  },
+  {
+   "id": 64,
+   "desc": "Failures to timely obtain registration under the Employees' Provident Funds and Miscellaneous Provisions Act, 1952 (\"EPF Act\") and non-compliance with the Payment of Bonus Act, 1965 (\"Bonus Act\") may expose the company to penalties and regulatory actions."
+  },
+  {
+   "id": 65,
+   "desc": "Instances of delays in payment of employee-related statutory dues in the past may expose the company to regulatory action, including imposition of penalties."
+  },
+  {
+   "id": 66,
+   "desc": "The company has had negative cash flows in the past. Sustained negative cash flow could adversely impact its business, financial condition, and results of operations."
+  },
+  {
+   "id": 67,
+   "desc": "The Company requires significant amounts of working capital for a continued growth.The company's inability to meet the company's working capital requirements may have an adverse effect on its results of operations."
+  },
+  {
+   "id": 68,
+   "desc": "The company has not entered into formal agreements with the company's super stockists and distributors, which may affect its ability to enforce terms and ensure continued business relationships."
+  },
+  {
+   "id": 69,
+   "desc": "The company's proposed acquisition of leasehold plots together with warehouses constructed thereon, which is one of the Objects of the Offer, is subject to fulfilment of certain conditions, and failures to consummate the acquisition may adversely affect its ability to utilise the Offer Proceeds as intended."
+  },
+  {
+   "id": 70,
+   "desc": "An inability to expand or effectively manage its growing super stockist and distributor network, or any disruptions in the company's distribution chain may have an adverse effect on its business prospects and financial performance."
+  },
+  {
+   "id": 71,
+   "desc": "The company does not own any premises, including its registered office and warehouses and rely exclusively on leave and license agreements for these locations. In the event the company loses such rights or are required to negotiate it, the company's cash flows, business, financial conditions and results of operations could be adversely affected."
+  },
+  {
+   "id": 72,
+   "desc": "Since Company is engaged in business of trading of agro commodities, the Company is dependent on continuous availability, quality of agro commodities and fluctuations in agro commodities pricing including the taxes and levies on the agro commodities, could have adverse impact on the Company's business, financial condition and profitability."
+  },
+  {
+   "id": 73,
+   "desc": "Certain entities have not been disclosed in the Income Tax Returns of its Promoter and members of the company's Promoter Group, which may lead to potential scrutiny and could adversely affect investor perception."
+  },
+  {
+   "id": 74,
+   "desc": "The Company has made incorrect disclosures in past statutory filings, including showing members of the Promoter Group as Promoters, which may expose the company to regulatory scrutiny."
+  },
+  {
+   "id": 75,
+   "desc": "There are discrepancies in the records relating to its Promoter and Directors across different documents, which may result in regulatory challenges."
+  },
+  {
+   "id": 76,
+   "desc": " Kuntal Jitendra Dave has been a director in certain companies that have been struck off by the Registrar of Companies, and the company has not disclosed all such entities due to lack of documentary records. Any adverse findings in this regard may affect the accuracy of its disclosures and expose the company to regulatory or reputational risks."
+  },
+  {
+   "id": 77,
+   "desc": "Acceptance of its recently launched products among consumers may not be as high as the company anticipates which may limit the company's ability to strengthen its brands and have an adverse effect on the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 78,
+   "desc": "Non-availability of death certificate of a member of the Promoter Group may affect regulatory compliance and create potential legal uncertainties."
+  },
+  {
+   "id": 79,
+   "desc": "The company's products are semi-perishable in nature and the shelf life of its products ranges from 4-24 months. Inaccurate demand forecasting for the company's semi-perishable product can result in excess inventory and waste which, in turn, could have an adverse effect on its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 80,
+   "desc": "The company's operating results could be significantly impacted if the company is unable to accurately forecast consumer demand for its products or effectively manage the company's inventory."
+  },
+  {
+   "id": 81,
+   "desc": "The Company benefits from certain export benefit schemes which are subject to the policies and decisions of the Government. Any reduction in or termination of incentives/ subsidies/ schemes the company enjoy or change in other favourable government policies resulting in reduction or termination of incentives/ subsidies/ schemes may affect its business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 82,
+   "desc": "Certain of its corporate records and those of the company's Corporate Promoter are not traceable. The company cannot assure you that legal proceedings or regulatory actions will not be initiated against the company in the future, or that the company will not be subject to any penalty imposed by the competent regulatory authority in relation to such discrepancies."
+  },
+  {
+   "id": 83,
+   "desc": "Any claim of intellectual property infringement from third parties, regardless of merit or resolution of such claims, could force the company to incur significant costs in responding to, defending and resolving such claims, and may divert the efforts and attention of its management and technical personnel away from its business.The company's inability to obtain or maintain its trademarks in the company's business, could adversely affect its reputation, goodwill, business prospectus, and results of operations."
+  },
+  {
+   "id": 84,
+   "desc": "The company relies on third-party transportation providers for and distribution of its products. Any failures by any of its transportation providers to deliver the company's products on time, or in good condition, or at all, may adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 85,
+   "desc": "The Company has delayed filing certain statutory forms with the Registrar of Companies (RoC) in the past, and any future delays or regulatory actions for such non-compliances could adversely affect its business operations and financial position."
+  },
+  {
+   "id": 86,
+   "desc": "The company could be adversely affected by a change in consumer preferences, perception and spending habits. Further, if the company's product development efforts to cater to changing consumer preferences are not successful, the company's business may be restricted."
+  },
+  {
+   "id": 87,
+   "desc": "Any contamination or deterioration of its products could result in legal liability, damage the company's reputation and adversely affect its business prospects and financial performance."
+  },
+  {
+   "id": 88,
+   "desc": "The company has certain contingent liabilities and commitments which if materialized, could adversely affect its financial condition."
+  },
+  {
+   "id": 89,
+   "desc": "The company's Group Company, Kuma Infra and Realty Private Limited has incurred losses in the past, which could not be perceived positively by external parties."
+  },
+  {
+   "id": 90,
+   "desc": "The company's e-commerce business faces distinct risks, and its failures to successfully manage those risks could have a negative impact on its profitability."
+  },
+  {
+   "id": 91,
+   "desc": "In case of its inability to obtain, renew or maintain the statutory and regulatory licenses, permits and approvals required to operate the company's business, it may have a material adverse effect on its business."
+  },
+  {
+   "id": 92,
+   "desc": "The company will continue to be controlled by its Promoter and Promoter Group after the completion of the Offer, which will allow them to influence the outcome of matters submitted for approval of the company's shareholders."
+  },
+  {
+   "id": 93,
+   "desc": "The company is dependents on its Promoters, Key Managerial Personnel and Senior Management. The loss of or the company's inability to attract or retain such persons could adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 94,
+   "desc": "The company has in the past entered into related party transactions and may continue to does so in the future, which may potentially involve conflicts of interest with the equity shareholders."
+  },
+  {
+   "id": 95,
+   "desc": "If the company is unable to manage its growth effectively and further expand into new markets, and secure additional capital resources, the company's business, financial performance, and results of operations could be materially and adversely affected."
+  },
+  {
+   "id": 96,
+   "desc": "The company's ability to pay dividends in the future will depends on its future cash flows, working capital requirements, capital expenditures, and financial condition."
+  },
+  {
+   "id": 97,
+   "desc": "The company's insurance coverage may not be adequate to protect the company against all potential losses to which the company may be subject, and this may have a material effect on its business and financial condition."
+  },
+  {
+   "id": 98,
+   "desc": "The company has not independently verified certain data in this Red Herring Prospectus."
+  },
+  {
+   "id": 99,
+   "desc": "Inability to protect, strengthen and enhance its existing reputation could adversely affect the company's business prospects and financial performance."
+  },
+  {
+   "id": 100,
+   "desc": "The company may be subject to unionization, strikes, work stoppages or increased labour costs, which could adversely affect its business and results of operations."
+  },
+  {
+   "id": 101,
+   "desc": "There are certain restrictive covenants in the agreement that the Company has entered into with ICICI Bank."
+  },
+  {
+   "id": 102,
+   "desc": "The Company has not made provisions for any potential decline in the value of investments."
+  },
+  {
+   "id": 103,
+   "desc": "The schedule of its estimated deployment of Net Proceeds is subject to inherent uncertainties."
+  },
+  {
+   "id": 104,
+   "desc": "The company's Promoter  Vanitha Malhotra, does not have prior experience in the Company's line of business, which may affect her ability to contribute to its business strategy and operations."
+  }
+ ],
+ "about": "The Company is engaged in the distribution of packaged products catering to both retail and wholesale businesses. The Company commenced its business operations in the Financial Year 2020-21 and since year 2023, the Company has focused on the distribution and trading of packaged agro-commodities such as sugar, pulses and ghee across regions including Maharashtra, Bihar, West Bengal, and the north-eastern states. In April 2025, the Company expanded the product portfolio with the launch of \"FruitzzzUp\", a fruit pulp-based juice brand, reinforcing its commitment to offering a diverse and evolving product range that caters to changing consumer preferences. At present, its business primarily involves the distribution of packaged agro-commodities such as sugar, rice, and pulses along with packaged products such as milk powder and soft drinks (carbonated as well as fruit based). In addition to its core business operation, we also occasionally undertakes consultancy assignments.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 1600,
+   "amt": 260800
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 1600,
+   "amt": 260800
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 2400,
+   "amt": 391200
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 5600,
+   "amt": 912800
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 6400,
+   "amt": 1043200
+  }
+ ],
+ "slug": "c-k-k-retail-mart-ltd"
+}

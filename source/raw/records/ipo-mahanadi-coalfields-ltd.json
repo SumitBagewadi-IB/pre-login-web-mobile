@@ -1,0 +1,386 @@
+{
+ "compDetails": {
+  "ipoId": 5575,
+  "compName": "Mahanadi Coalfields Ltd",
+  "ind": null,
+  "logoUrl": "http://complogosapi.cmots.com/complogodata/MahanadiCoalfieldsLtd_38226590_5575.png",
+  "isin": "INE03K401026",
+  "slug": "mahanadi-coalfields-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-11-19",
+  "endDt": "2026-11-23",
+  "listedDt": "2026-11-27",
+  "allotDt": "2026-11-25",
+  "creditOfShares": "2026-11-26",
+  "initiationOfRefunds": "2026-11-26",
+  "compCategory": "Mainboard",
+  "lowLt": 129,
+  "uppLt": 136,
+  "lotSize": 110,
+  "exchange": [
+   "NSE",
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 8997.52
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 55796.88,
+    "totalProfit": 10677.74,
+    "totalRevenue": 30549.59
+   },
+   {
+    "year": 2025,
+    "totalAssets": 53788.63,
+    "totalProfit": 10823.58,
+    "totalRevenue": 31353.02
+   },
+   {
+    "year": 2024,
+    "totalAssets": 50789.79,
+    "totalProfit": 11841.55,
+    "totalRevenue": 27182.32
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 55620.06,
+    "totalProfit": 10649.01,
+    "totalRevenue": 30526.3
+   },
+   {
+    "year": 2025,
+    "totalAssets": 53665.41,
+    "totalProfit": 10823.26,
+    "totalRevenue": 31328.86
+   },
+   {
+    "year": 2024,
+    "totalAssets": 50695.41,
+    "totalProfit": 11845.4,
+    "totalRevenue": 27161.39
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-11-19",
+   "qib": 4.94890139485443,
+   "nii": 0.660868467339397,
+   "employee": 0.219731979040739,
+   "retail": 0.46445453774398,
+   "total": 1.52
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "The largest coal producer in India, accounting for 21.00% of domestic coal production in Fiscal 2026, with coal reserves sufficient to sustain around 45 years of production at current levels."
+  },
+  {
+   "id": 2,
+   "desc": "We benefit significantly from the strategic support and vast resources of Coal India Limited, the largest coal producing company in the world."
+  },
+  {
+   "id": 3,
+   "desc": "Low-cost, mechanised mining operations in strategically located coalfields, supported by integrated coal evacuation infrastructure."
+  },
+  {
+   "id": 4,
+   "desc": "Favourable rail-led evacuation network that reduces our dependence on road transportation, lowers customer logistics costs, and improves the reliability and speed of our coal evacuation, complemented by port connectivity."
+  },
+  {
+   "id": 5,
+   "desc": "Well-positioned to capitalize on India's robust, long-term thermal coal demand, backed by vast coal resources, well-developed infrastructure, geographic diversification of our customer base and long-standing relationships."
+  },
+  {
+   "id": 6,
+   "desc": "Strong financial performance, with the highest EBITDA, Operating EBITDA and PAT Margin among coal producers in India for Fiscal 2026."
+  },
+  {
+   "id": 7,
+   "desc": "Experienced Board and management team supported by a large pool of employees, including technically qualified professionals."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "Our revenues are primarily derived from the sale of raw non-coking coal, which accounted for 97.38%, 97.13%, 97.41%, 97.10% and 99.94% of our sale of products for the six months periods ended September 30, 2026 and September 30, 2025 and Fiscals 2026, 2025 and 2024, respectively. Any decline in demand for raw non-coking coal could have a material adverse effect on our business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 2,
+   "desc": "Our business is primarily dependent on the sale of coal to the thermal power sector, with our revenue from sale of products to the thermal power sector (including State, Central GENCO and IPPs) representing 69.64%, 70.35%, 68.62%, 70.60% and 69.41% of our sale of products in the six months periods ended September 30, 2026 and September 30, 2025 and Fiscals 2026, 2025 and 2024, respectively. Any adverse changes in the conditions affecting the thermal power sector could adversely affect our business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 3,
+   "desc": "Our revenue from government-owned and controlled power generation companies and utilities contributed 41.68%, 47.64%, 44.81%, 47.53% and 41.89% of our revenue from operations in the six months periods ended September 30, 2026 and September 30, 2025 and Fiscals 2026, 2025 and 2024, respectively, which exposes us to additional regulatory scrutiny and delayed collection of receivables."
+  },
+  {
+   "id": 4,
+   "desc": "The company's total contingent liabilities represented 55.86%, 38.09%, 39.80%, 55.18% and 61.56% of its Net Worth as at September 30, 2026, September 30, 2025, March 31, 2026, 2025 and 2024, respectively. These contingent liabilities have not been provided for in the company's financial statements, and if they materialise, they may have a material adverse effect on its financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 5,
+   "desc": "The Company is currently wholly owned by Coal India Limited and controlled by the GoI, and the company relies on the support and resources provided by Coal India Limited. Any misalignment in strategic priorities or changes in Coal India Limited's overall strategy could affect its long-term planning and operational stability and may have an adverse effect on the company's business, financial condition, results of operations and cash flows. In addition, its executive employees are seconded from Coal India Limited and the terms of their secondment may be altered at any time, which may have an adverse effect on the company's business, financial condition, results of operations and cash flows. Further, some of Coal India Limited's other subsidiaries are also involved in coal mining and Coal India Limited and conflicts of interest may also arise between the Company and other subsidiaries of Coal India Limited."
+  },
+  {
+   "id": 6,
+   "desc": "The company's business largely depends upon its top 10 customers, which accounted for 51.95%, 58.04%, 55.94%, 55.71% and 53.30% of the company's revenue from operations in the six months periods ended September 30, 2026 and September 30, 2025 and Fiscals 2026, 2025 and 2024, respectively. The loss of any of these customers could have an adverse effect on its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 7,
+   "desc": "The company is reliant on third-party contractors to conduct a substantial amount of operating activities, which exposes it to fluctuations in contractual costs and risks relating to the quality of their services. In addition, the company depends on a limited number of third-party contractors, with its top 10 contractors representing 63.61%, 56.38%, 60.02%, 47.83% and 42.62% of the company's contractual expenses in the six months periods ended September 30, 2026 and September 30, 2025 and Fiscals 2026, 2025 and 2024, respectively, and any disruptions in the supply of services from its top contractors could adversely affect the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 8,
+   "desc": "The company mining operations involve activities that are inherently hazardous in nature and are subject to extensive governmental regulation relating to employee safety and health, which may impose significant compliance-related costs on the company. A violation of health and safety requirements or the occurrence of accidents could disrupt its operations, increase the company operating costs and may result in a suspension of operations and/or the imposition of civil or criminal liabilities, which could adversely affect its business, financial condition, results of operations, and cash flows."
+  },
+  {
+   "id": 9,
+   "desc": "The company does not maintain insurance coverage in accordance with applicable industry standards and its insurance coverage may not be adequate or the company may incur uninsured losses or losses in excess of its insurance coverage which could have an adverse effect on the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 10,
+   "desc": "Information relating to the company's resources and reserves base included in this Red Herring Prospectus are estimates, and its actual resources and reserves may differ materially from these estimates. Additionally, certain resources and reserves information provided in this Red Herring Prospectus has been prepared and classified in accordance with Indian Standard Procedure guidelines (the \"ISP Guidelines\"), which has not been audited by DMT and differs from international standards."
+  },
+  {
+   "id": 11,
+   "desc": "The company operations are significantly dependent on Central Mine Planning & Design Institute Limited, a subsidiary of Coal India Limited. Central Mine Planning & Design Institute Limited provides essential technical expertise, planning, and design services that are critical to its mining operations. Any disruption in Central Mine Planning & Design Institute Limited's services could adversely affect the company's ability to maintain efficient and safe mining operations."
+  },
+  {
+   "id": 12,
+   "desc": "The Company, Corporate Promoter and its Subsidiaries, are involved in certain legal and regulatory proceedings. Any adverse decision in such proceedings may have an adverse effect on the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 13,
+   "desc": "The company's ability to negotiate coal distribution and allocation is significantly influenced by the regulatory framework established by the Government of India (\"GoI\") under the New Coal Distribution Policy."
+  },
+  {
+   "id": 14,
+   "desc": "The company operations are subject to various operating risks, which could result in materially increased operating expenses and decreased production levels, thereby adversely affecting its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 15,
+   "desc": "Land acquisition and resettlement and rehabilitation (\"R&R\") framework bottlenecks could delay the opening of greenfield coal projects and increase the costs of opening greenfield coal projects."
+  },
+  {
+   "id": 16,
+   "desc": "The company trade receivables increased by 73.30% from as at March 31, 2024 to as at March 31, 2026. While its revenue from operations decreased by 3.43% from Fiscal 2024 to Fiscal 2026, the company trade receivables increased by a further 0.64% as at September 30, 2026 compared to March 31, 2026. If the company is unable to collect trade receivables in time or at all, it could have an adverse effect on the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 17,
+   "desc": "The company's financing arrangements consist of certain restrictive covenants. Such restrictive covenants may restrict its ability to raise funds."
+  },
+  {
+   "id": 18,
+   "desc": "The pricing of non-coking coal in India is predominantly governed through a notified pricing mechanism administered by Coal India Limited. Coal sold in accordance with this pricing method is sold pursuant to long term fuel supply agreements (\"FSAs\"). Coal sold other than pursuant to this pricing method is subject to variations in pricing based on market conditions. If the market price of coal sold pursuant to any method other than pursuant to FSAs declines, it may have an adverse effect on the company's business, financial condition, results of operations and cash flows. The company's revenue from sale of products other than pursuant to FSAs (e-auctions and others) was 17.87%, 14.67%, 17.88%, 19.82% and 22.54% of its revenue from sale of products for the six months periods ended September 30, 2026 and September 30, 2025 and Fiscals 2026, 2025 and 2024, respectively."
+  },
+  {
+   "id": 19,
+   "desc": "The company operations are regulated by the GoI, State Governments and various statutory and regulatory authorities. Compliance costs incurred to satisfy existing statutory and regulatory requirements, or the company failures to obtain or renew approvals, licenses, registrations and permits to operates its business in a timely manner, or at all, including on account of the pollution classification of the industrial clusters in which the company mines are located, may adversely affect its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 20,
+   "desc": "The company mines are concentrated in the Talcher coalfield and Ib Valley coalfield and the eventual exhaustion of coal reserves in these coalfields or if the company is unable to exploit existing reserves may adversely affect its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 21,
+   "desc": "The company may be unable to obtain, in a timely manner or at all, the environmental clearances, forest clearances and other approvals required for its expansion projects and for the blocks of mines that the company propose to operates in the future, which may adversely affect its planned production growth, business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 22,
+   "desc": "If the company is unable to attract, hire, train and retain personnel it could have an adverse effect on the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 23,
+   "desc": "The Company may not be in compliance with certain provisions of the SEBI Listing Regulations and the Companies Act, as may be applicable in relation to the composition of the company's Board of Directors and committees of its Board of Directors and terms of reference of the Audit Committee and the Nomination and Remuneration Committee as the company is controlled by the GoI."
+  },
+  {
+   "id": 24,
+   "desc": "A material increase in employee benefits expense could have an adverse effect on the company's financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 25,
+   "desc": "The company is subject to trade union activity, and labour disputes could lead to lost production and/or increased costs which may have an adverse effect on the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 26,
+   "desc": "The company coal has a relatively low average Gross Calorific Value (\"GCV\"), which results in lower average prices for its coal compared to other coal mining companies that produce coal with a higher average GCV."
+  },
+  {
+   "id": 27,
+   "desc": "The company is dependent upon the pricing and continued supply of materials, including explosives, oil and lubricants, and HEMM Spares. Any material increase in the cost of materials could adversely affect its business, financial condition, results of operations and cash flows. In addition, the company depends on a limited number of vendors for materials and any disruptions in their supply of materials could adversely affect its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 28,
+   "desc": "Certain of the company's statutory registers were not updated in the past and certain statutory registers are not applicable to the company."
+  },
+  {
+   "id": 29,
+   "desc": "The company is exposed to risks arising from evolving environmental, social and climate related requirements and policies in relation to coal and mining activities, which may lead to reduced demand of coal, and may have an adverse effect on the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 30,
+   "desc": "The company is dependent upon its equipment and machinery infrastructure, which is subject to disruption, damage, failures and risks associated with maintenance, upgrade and integration. Any failures to effectively maintain or upgrade its equipment and machinery infrastructure may have an adverse effect on the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 31,
+   "desc": "The company net cash flow generated from operating activities was Rs.124,775.30 million in Fiscal 2026, which included an income tax refund of Rs.4,005.50 million, comprising income tax refund received of Rs.43,724.60 million net of income tax payable of Rs.39,719.10 million. The income tax refund received of Rs.43,724.60 million is a non-recurring collection of prior-year tax refunds. Therefore, the company net cash flow generated from operating activities for Fiscal 2026 may not be indicative of net cash flow generated from operating activities in future Fiscal Years."
+  },
+  {
+   "id": 32,
+   "desc": "The reversal of stripping activity provision as a percentage of profit before tax was 1.09%, 3.75%, 3.41%, 4.01% and 2.56% for the six months periods ended September 30, 2026 and September 30, 2025 and Fiscals 2026, 2025 and 2024, respectively. The Company's policy for the systematic reversal for stripping activity provisions is not as per the requirements of Ind AS 37 \"Provisions, Contingent Liabilities and Contingent Assets\". The accounting policy with respect to the stripping activity provision was revised during Fiscal 2024. If Ind AS 37 had been applied, then the total stripping activity provision as at March 31, 2023 would have been reversed in Fiscal 2023 and there would not have been any reversal of stripping activity provision for the six months periods ended September 30, 2026 and September 30, 2025 and Fiscals 2026, 2025 and 2024."
+  },
+  {
+   "id": 33,
+   "desc": "The company profit before tax for Fiscal 2026 of Rs.143,614.10 million included income tax and other indirect tax refund of Rs.11,639.20 million and liabilities written back of Rs.6,953.80 million, which are both non-recurring sources of income, and its profit before tax for Fiscal 2025 of Rs.141,615.60 million included liabilities written back of Rs.1,541.60 million, which is a non-recurring source of income. Excluding these non-recurring sources of income, the company's profit before tax for Fiscal 2026 decreased by 10.62% to Rs.125,021.10 million from Rs.139,881.50 million for Fiscal 2025."
+  },
+  {
+   "id": 34,
+   "desc": "Losses before tax at the company's three underground mines represented (4.95%), (5.45%), (4.08%), (4.93%) and (4.30%) of its profit before tax for the six months periods ended September 30, 2026 and September 30, 2025 and Fiscals 2026, 2025 and 2024, respectively. The company intends to continue to operates these mines, which its expect will continue to operates at a loss and adversely affect the company's profit before tax."
+  },
+  {
+   "id": 35,
+   "desc": "The company operations are sensitive to seasonal changes and seasonal variations such as monsoon or extreme temperatures can disrupt its mining activities, which may have an adverse effect on the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 36,
+   "desc": "If the assumptions underlying the company's reclamation and mine closure obligations are materially inaccurate, its costs could be significantly greater than anticipated."
+  },
+  {
+   "id": 37,
+   "desc": "Under utilisation of the company's existing washery capacity or delays or partial commissioning of its planned washery expansion projects may adversely affect the company's profitability or its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 38,
+   "desc": "Pursuing diversification into coal gasification, renewable energy, other mineral mining, rare earths and other value-added coal utilization initiatives, which is subject to significant regulatory and market risks, and may not generates expected returns and any failures in these initiatives may affect the business of the Company to some extent in the long run."
+  },
+  {
+   "id": 39,
+   "desc": "The company operates in a competitive environment, which could have an adverse effect on its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 40,
+   "desc": "Four out of the company's six Directors does not currently possess experience of being on the board of any listed company in India."
+  },
+  {
+   "id": 41,
+   "desc": "The company's business is dependent upon adequate working capital arrangements. Any failures to secure adequate working-capital arrangements in the future may adversely affect the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 42,
+   "desc": "If the GoI demarcates certain coal-bearing forest areas in India into various categories, which includes a category in which mining activities are prohibited, the company's business, financial condition, results of operations and cash flows may be adversely affected."
+  },
+  {
+   "id": 43,
+   "desc": "Any failures of the company's information technology systems and tools could adversely affect its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 44,
+   "desc": "Any shortage in the availability or the reliability of transportation infrastructure and capacities for the offtake of the company's coal may adversely affect its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 45,
+   "desc": "The Company is currently wholly owned by Coal India Limited and controlled by the GoI, which makes the company susceptible to changes to the policies of the GoI and allows the GoI to exercise significant influence over the company. Further, the GoI could requires it to take actions aimed at serving the public interest, which may not necessarily be profitable."
+  },
+  {
+   "id": 46,
+   "desc": "The company's Promoter, Coal India Limited, has interests in and its Directors may have interests in entities that are in the same line of business as the company and this may result in conflict of interest with it."
+  },
+  {
+   "id": 47,
+   "desc": "The average cost of acquisition of Equity Shares by the company's Corporate Promoter (also the Promoter Selling Shareholder) will be less than the Offer Price."
+  },
+  {
+   "id": 48,
+   "desc": "The Company has made applications for trademarking its logo with the Trademarks Registry, the status of which are pending. Pending the registrations, the company's logo shall have limited legal protection. Accordingly, its ability to use the company's logo may be impaired. If the company is unable to protect its intellectual property rights, the company's business, financial condition, results of operations and cash flows may be adversely affected."
+  },
+  {
+   "id": 49,
+   "desc": "Illegal mining and pilferage of coal may adversely affect coal mining operations."
+  },
+  {
+   "id": 50,
+   "desc": "The Company's audited consolidated financial statements are subject to a supplementary audit by the office of the Comptroller and Auditor General of India, and any qualifications in their report on the company audited consolidated financial statements could adversely affect the trading price of its Equity Shares."
+  },
+  {
+   "id": 51,
+   "desc": "The company's Statutory Auditors have included certain emphasis of matters and other matters in their audit reports on the audited consolidated financial statements for the six months periods ended September 30, 2026 and September 30, 2025 and Fiscals 2026 and 2025. The company previous auditor, Shiv and Associates, Chartered Accountants, has included certain emphasis of matters and other matters in their audit report on the audited consolidated financial statements for Fiscal 2024."
+  },
+  {
+   "id": 52,
+   "desc": "Any delay in payment of statutory dues by the company in future, may result in the imposition of penalties and in turn may have an adverse effect on its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 53,
+   "desc": "Any negative publicity relating to Coal India Limited's brand could adversely affect the company's business prospects and financial performance."
+  },
+  {
+   "id": 54,
+   "desc": "The company has entered into related party transactions (RPTs) in the past and may continue to do so in the future. Such future related party transactions may potentially involve conflicts of interest."
+  },
+  {
+   "id": 55,
+   "desc": "The company will not receive any proceeds from the Offer for Sale."
+  },
+  {
+   "id": 56,
+   "desc": "Fraud or misconduct by the company's employees or representatives could adversely affect its reputation and the company's results of operations."
+  },
+  {
+   "id": 57,
+   "desc": "Failures in internal control systems could cause operational errors which may have an adverse effect on the company's reputation, business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 58,
+   "desc": "The company's ability to pay dividends in the future will depends upon its financial condition, results of operations, cash flows, working capital requirements and capital expenditures and the terms of the company's financing arrangements."
+  },
+  {
+   "id": 59,
+   "desc": "This Red Herring Prospectus discloses information from the CRISIL Report, which was commissioned and paid for by the Company in connection with the Offer. Any reliance on such information for making an investment decision in the Offer is subject to inherent risks."
+  },
+  {
+   "id": 60,
+   "desc": "The company has included in this Red Herring Prospectus certain non-GAAP financial measures and certain other industry measures related to its operations and financial performance. These non-GAAP measures and industry measures may vary from any standard methodology that is applicable across the industry, and therefore may not be comparable with financial or industry related statistical information of similar nomenclature computed and presented by other companies."
+  }
+ ],
+ "about": "$2c",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 110,
+   "amt": 14960
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 1430,
+   "amt": 194480
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 1540,
+   "amt": 209440
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 66,
+   "shares": 7260,
+   "amt": 987360
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 67,
+   "shares": 7370,
+   "amt": 1002320
+  }
+ ],
+ "slug": "mahanadi-coalfields-ltd"
+}

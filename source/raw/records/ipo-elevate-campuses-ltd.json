@@ -1,0 +1,386 @@
+{
+ "compDetails": {
+  "ipoId": 96157,
+  "compName": "Elevate Campuses Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE147X01013",
+  "slug": "elevate-campuses-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-09-23",
+  "endDt": "2026-09-25",
+  "listedDt": "2026-09-30",
+  "allotDt": "2026-09-28",
+  "creditOfShares": "2026-09-29",
+  "initiationOfRefunds": "2026-09-29",
+  "compCategory": "Mainboard",
+  "lowLt": 343,
+  "uppLt": 362,
+  "lotSize": 41,
+  "exchange": [
+   "NSE",
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 2100
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 6161.8,
+    "totalProfit": 173.76,
+    "totalRevenue": 568.63
+   },
+   {
+    "year": 2025,
+    "totalAssets": 2679.8,
+    "totalProfit": 49.74,
+    "totalRevenue": 369.81
+   },
+   {
+    "year": 2024,
+    "totalAssets": 2347.93,
+    "totalProfit": 39.69,
+    "totalRevenue": 347
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 2928.94,
+    "totalProfit": 89.2,
+    "totalRevenue": 125.39
+   },
+   {
+    "year": 2025,
+    "totalAssets": 1473.35,
+    "totalProfit": 48.33,
+    "totalRevenue": 156.9
+   },
+   {
+    "year": 2024,
+    "totalAssets": 1338.18,
+    "totalProfit": 37.67,
+    "totalRevenue": 144.39
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-09-23",
+   "qib": 2.52167893381663,
+   "nii": 0.844815794290585,
+   "employee": 0,
+   "retail": 1.01457864566592,
+   "total": 1.79
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "We are an institutionalized and independent platform engaged in owning, operating, and\r\nmanaging on-campus student accommodation across HEIs in India and owning K-12\r\nassets in India and Dubai trusted by leading education groups"
+  },
+  {
+   "id": 2,
+   "desc": "Strong operational capabilities and superior asset management expertise."
+  },
+  {
+   "id": 3,
+   "desc": "Commitment to superior student experience and well being."
+  },
+  {
+   "id": 4,
+   "desc": "Strategically located, quality modern portfolio."
+  },
+  {
+   "id": 5,
+   "desc": "Derisked business model with clear cash flow visibility and consistent growth and profitability."
+  },
+  {
+   "id": 6,
+   "desc": "Highly experienced senior management team."
+  }
+ ],
+ "risks": [
+  {
+   "id": 58,
+   "desc": "The Pre-Acquisition Group derived 65.74%, 99.24% and 99.72% of its revenue from operations in the\r\nFinancial Years 2026, 2025 and 2024, respectively, from the student accommodation business in the company's\r\nOwned Portfolio. Any inability to maintain occupancy rates may adversely affect its business, results\r\nof operations, financial condition, and cash flows."
+  },
+  {
+   "id": 59,
+   "desc": "The Pre-Acquisition Group derived 61.46%, 89.00% and 88.60% of its revenue from operations for\r\nthe Financial Years 2026, 2025 and 2024, respectively, from three of its largest HEIs. Any adverse\r\ndevelopments affecting such HEIs may adversely affect the company's business, results of operations, financial\r\ncondition, and cash flows."
+  },
+  {
+   "id": 60,
+   "desc": "The Company proposes to utilize approximately 52.38% of the Gross Proceeds of the Issue towards\r\nacquisition of the K-12 Entities and Campuses from the fellow subsidiaries of its Promoters. The company may\r\nnot be able to achieve anticipated benefits following the acquisition of K-12 Assets, which may\r\nadversely affect its business, results of operations, financial condition, and cash flows."
+  },
+  {
+   "id": 61,
+   "desc": "The Pre-Acquisition Group derived 70.13%, 100.00% and 100.00% of its revenue from operations in\r\nthe Financial Years 2026, 2025 and 2024, respectively, from HEIs and other student accommodation\r\nassets (Woodstock and County) located in the northern and southern regions of India. Any adverse\r\ndevelopments affecting such regions may adversely affect the company's business, results of operations, financial\r\ncondition and cash flows."
+  },
+  {
+   "id": 62,
+   "desc": "Delays in payment of lease rentals by the operators of K-12 Assets or monthly management fees by\r\nHEIs in the company's Managed Portfolio for student accommodation may adversely affect its business, results\r\nof operations, and cash flows."
+  },
+  {
+   "id": 63,
+   "desc": "The company agreements with HEIs and K-12 Operators are subject to risks of early termination, non-renewal,\r\nand renegotiation, which could adversely affect its business, results of operations, financial condition\r\nand cash flows."
+  },
+  {
+   "id": 64,
+   "desc": "The sale of the company's student accommodation business at T.A. Pai Management Institute may affect its\r\nbusiness, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 65,
+   "desc": "The Post-Acquisition Group will relies on HEIs and K-12 Operators they engages with for the quality of\r\neducation provided to students. Any adverse effect on the reputation of the HEIs and K-12 Assets\r\noperated by K-12 Operators, or the brands under which they operates, may adversely affect the\r\nbusiness, results of operations, financial condition, and cash flows of the Post-Acquisition Group."
+  },
+  {
+   "id": 66,
+   "desc": "The company expansion into greenfield development projects exposes it to regulatory, execution, financing\r\nand reputational risks, which may adversely affect the company's business, results of operations, financial\r\ncondition and cash flows."
+  },
+  {
+   "id": 67,
+   "desc": "The Post-Acquisition Group will have a limited operating history in relation to the K-12 Assets\r\nbusiness, which may make it difficult to evaluate its future prospects and could adversely affect the company's\r\nbusiness, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 68,
+   "desc": "As there is no central title registry for land parcels in India and property records are generally updated\r\nmanually through physical records, the company is subject to the risk of inaccuracies, errors, or contradictions\r\nin such property records. Accordingly, its may not be able to identify or correct defects or irregularities\r\nin title to the land which the company own, lease, or intends to acquire."
+  },
+  {
+   "id": 69,
+   "desc": "If the company is unable to successfully integrate and realize the anticipated benefits from the businesses that its acquired or intends to acquire, the company's business, results of operations, financial condition, and cash\r\nflows could be adversely affected."
+  },
+  {
+   "id": 70,
+   "desc": "Growth of online and education technology alternatives businesses may adversely affect the demand\r\nfor the traditional in-person education delivery, and in turn affect the company's business, results of operations,\r\nfinancial condition, and cash flows."
+  },
+  {
+   "id": 71,
+   "desc": "The Equity Shares held by one of the company's Promoters, Genius Bidco Holdings Pte. Ltd., may be encumbered\r\nin favour of external lenders, post-listing, which may adversely affect its business, results of\r\noperations, financial condition and cash flows."
+  },
+  {
+   "id": 72,
+   "desc": "Certain of its Group Companies and Subsidiaries have incurred losses in the past and may continue\r\nto incur losses in the future, which may adversely affect the company's consolidated financial performance,\r\nresults of operations, financial condition and cash flows."
+  },
+  {
+   "id": 73,
+   "desc": "The Company has experienced a period of non-compliance with the minimum shareholder\r\nrequirement under the Companies Act, 2013. While the Company has filed an adjudication\r\napplication for such violation, consequently, the Company may be subject to regulatory actions and\r\npenalties, which could adversely affect the Company's business, results of operations, financial\r\ncondition and cash flows."
+  },
+  {
+   "id": 74,
+   "desc": "The valuation report obtained for the Proposed Acquisitions is based on various assumptions and may\r\nnot be indicative of the true value of the K-12 Entities and Campuses."
+  },
+  {
+   "id": 75,
+   "desc": "The Unaudited Pro Forma Financial Information included in this Red Herring Prospectus is\r\npresented for illustrative purposes only and may not accurately reflect the company's future financial condition\r\nand results of operations."
+  },
+  {
+   "id": 76,
+   "desc": "The company is dependent on the growth and stability of the education sector and any adverse developments\r\nin this sector may adversely affect its business, results of operations, financial condition, and cash\r\nflows."
+  },
+  {
+   "id": 77,
+   "desc": "The education infrastructure industry is competitive and the company's inability to compete effectively may\r\nadversely affect its business, results of operations, financial condition, and cash flows."
+  },
+  {
+   "id": 78,
+   "desc": "Any delay in payment of statutory dues by the Company and Subsidiaries in future, may result in the\r\nimposition of penalties and in turn may adversely affect its business, results of operations, financial\r\ncondition, and cash flows."
+  },
+  {
+   "id": 79,
+   "desc": "The company has in the past entered into related party transactions and may continue to do so in the future.\r\nThe terms of these related party transactions, while at arm's length, may be unfavorable to the company which\r\nmay adversely affect its business, results of operations, financial condition, and cash flows."
+  },
+  {
+   "id": 80,
+   "desc": "The Post-Acquisition Group may not be able to maintain or increase the fees per student for student\r\naccommodation in the company's Owned Portfolio, management fees charged to HEIs for student\r\naccommodation business in its Managed Portfolio and lease rentals charged to K-12 Operators,\r\nwhich may adversely affect the business, results of operations, financial condition and cash flows of\r\nthe Post-Acquisition Group."
+  },
+  {
+   "id": 81,
+   "desc": "The company relies on a large workforce, including contract labor, and faces risks of service disruptions,\r\ncompliance failures, and related liabilities that may adversely affect its business, results of\r\noperations, financial condition and cash flows."
+  },
+  {
+   "id": 82,
+   "desc": "The company may be unable to protect its intellectual property rights and may be exposed to misappropriation\r\nand infringement claims by third parties, which may adversely affect the company's reputation, business, results\r\nof operations, financial condition, and cash flows."
+  },
+  {
+   "id": 83,
+   "desc": "The occupancy level at the company recently refurbished Woodstock asset remains below its originally\r\nprojected levels, and any failures to achieve or sustain projected occupancy levels at the company's Woodstock\r\nasset could adversely affect its business, results of operations, financial condition, and cash flows."
+  },
+  {
+   "id": 84,
+   "desc": "The company relies on third-party vendors for delivering value-added services in its student accommodations\r\nand K-12 Assets. Any deficiencies, disruptions, or failures by such parties may adversely affect the company's\r\nbusiness, results of operations, financial condition, and cash flows."
+  },
+  {
+   "id": 85,
+   "desc": "Cash flows from student accommodation in the company's Owned Portfolio is linked to the academic cycle, and\r\nis therefore subject to seasonality, which may contribute to fluctuations in its results of operations\r\nand financial condition."
+  },
+  {
+   "id": 86,
+   "desc": "The company is exposed to risks associated with the development and renovation of student accommodation\r\nand K-12 Assets. Delays or cost overruns in the construction of new buildings or in the renovation of\r\nits existing infrastructure may adversely affect the company's business, results of operations, financial\r\ncondition, and cash flows."
+  },
+  {
+   "id": 87,
+   "desc": "The company's ability to realize benefits from its pipeline projects is subject to uncertainties, and any delay,\r\nmodification or cancellation of such projects could adversely affect the company's business, results of operations,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 88,
+   "desc": "The company's inability to effectively manage its expansion and execute the company's growth strategy may adversely\r\naffect its business, results of operations, financial condition, and cash flows."
+  },
+  {
+   "id": 89,
+   "desc": "The company's employee attrition rate was 56.43%, 21.43% and 18.35% for the Financial Years 2026, 2025, and\r\n2024, respectively. The company's business depends substantially on the efforts of its employees, particularly,\r\nthe company's Key Managerial Personnel, Senior Management, and failures to attract or retain such persons may\r\nadversely affect its business, results of operations, financial condition, and cash flows."
+  },
+  {
+   "id": 90,
+   "desc": "The company is unable to trace some of its historical records including forms filed with the RoC, and certain\r\nof the company's forms are undated and / or unstamped and / or have factual discrepancy. Further, the company has\r\ndelayed in making certain regulatory filings to be made with RBI under applicable law. There is no\r\nassurance that regulatory proceedings or actions will not be initiated against the company in the future and that\r\nits will not be subject to any penalty imposed by the competent regulatory authority in this regard."
+  },
+  {
+   "id": 91,
+   "desc": "The company does not have any listed peer in India whose business portfolio is comparable with its and,\r\naccordingly, industry comparisons may not be relevant."
+  },
+  {
+   "id": 92,
+   "desc": "The company may be required to sell, surrender, or transfer ownership or leasehold rights in hostel buildings\r\nback to HEIs pursuant to contractual provisions, including underperformance, which may adversely\r\naffect the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 93,
+   "desc": "The Company, K-12 Entities and Campuses, Directors, Promoters, Key Managerial Personnel, Senior\r\nManagement, Subsidiaries and Group Companies are involved in certain legal proceedings. An\r\nadverse outcome in any of these proceedings may adversely affect the company's reputation, business, results of\r\noperations, financial condition, and cash flows."
+  },
+  {
+   "id": 94,
+   "desc": "Any imposition or increase in goods and services tax or a change in the tax treatment of the company's services\r\nmay adversely affect the cost and affordability of student accommodation, thereby affecting occupancy\r\nand the company's business, results of operations, financial condition, and cash flows."
+  },
+  {
+   "id": 95,
+   "desc": "The company has incurred significant one-time incentive payments to certain employees during the Financial\r\nYear 2025, and its may be required to incur similar or additional payments in the future, which may\r\nadversely affect the company's results of operations, financial condition and cash flows and may create\r\nexpectations among other employees."
+  },
+  {
+   "id": 96,
+   "desc": "The company's inability to meet its obligations, including financial and restrictive covenants, under the company's\r\nfinancing arrangements may adversely affect its business, results of operations, financial condition,\r\nand cash flows."
+  },
+  {
+   "id": 97,
+   "desc": "Audit reports issued by statutory auditors for the Company and its Subsidiaries for the past three\r\nFinancial Years included certain observations specified under the \"Report on Other Legal and\r\nRegulatory Requirements\" and other modifications which did not requires corrective adjustment in the\r\nRestated Consolidated Summary Statement included in the annexure to the reports issued under\r\nCompanies (Auditor's Report) Order, 2020 ."
+  },
+  {
+   "id": 98,
+   "desc": "A majority of the company's borrowings are subject to floating interest rates, and any increase in interest rates\r\nmay adversely affect its results of operations and cash flows."
+  },
+  {
+   "id": 99,
+   "desc": "The company limited operating history makes it difficult to evaluate the company's business, results of operations,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 100,
+   "desc": "The company basic and diluted earnings per share, return on net worth, return on adjusted capital employed,\r\nand net debt to EBITDA have fluctuated in recent Financial Years and may continue to fluctuate in\r\nthe future, which may adversely affect investor confidence in the company's financial performance and the\r\nvaluation of its Equity Shares."
+  },
+  {
+   "id": 101,
+   "desc": "Incidents of accidents, injuries, health hazards or criminal activities, particularly affecting the\r\nstudents using the company student accommodations or K-12 Assets, may adversely affect its business, results\r\nof operations, financial condition, and cash flows."
+  },
+  {
+   "id": 102,
+   "desc": "The company is subject to several risks relating to owning real estate assets, such as the Government of India's\r\nright to uses or acquire properties and real estate market conditions."
+  },
+  {
+   "id": 103,
+   "desc": "Failures to obtain, maintain or renew the statutory and regulatory licenses, permits, and approvals\r\nrequired for the company's business and operations may adversely affect its business, results of operations,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 104,
+   "desc": "Any adverse effect on the company's brand and reputation may adversely affect its business, results of\r\noperations, financial condition, and cash flows."
+  },
+  {
+   "id": 105,
+   "desc": "Increasing focus on sustainability requirements, such as green buildings, may increase costs or\r\nrequires redesigns, affecting the company's business, results of operations, financial condition, and cash flows."
+  },
+  {
+   "id": 106,
+   "desc": "The company's technology infrastructure is susceptible to disruptions, failures, security breaches and cyberattacks.\r\nAny such events could potentially result in damage to its business and reputation adversely\r\naffecting the company's business, results of operations, financial condition, and cash flows."
+  },
+  {
+   "id": 107,
+   "desc": "The company's international operations are subject to a number of risks that could affect its business, results of\r\noperations, financial condition, and cash flows."
+  },
+  {
+   "id": 108,
+   "desc": "The company's Promoters, certain of its Directors, Key Managerial Personnel and Senior Management have\r\ninterests in the company other than reimbursement of expenses incurred and normal remuneration or benefits."
+  },
+  {
+   "id": 109,
+   "desc": "The Company does not own the premises on which its Registered and Corporate office is situated. If\r\nthe company is unable to renew its current leases or if the company renew them on terms which are detrimental to it,\r\nthe company may suffer a disruption in its operations or increased relocating costs, or both, which could\r\nadversely affect the company's business, results of operations, financial condition cash flows."
+  },
+  {
+   "id": 110,
+   "desc": "The Pre-Acquisition Group has recorded exceptional items in its Restated Consolidated Summary\r\nStatement which may not be recurring and may affect the comparability of the company's results of operations,\r\nand any similar items in the future may have an adverse effect on its business, results of operations,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 111,
+   "desc": "The company's insurance coverage may not be adequate to protect it against all potential losses, which adversely\r\naffect the company's business, results of operations, and cash flows."
+  },
+  {
+   "id": 112,
+   "desc": "This Red Herring Prospectus contains information from third parties including an industry report\r\nprepared by an independent third-party research agency, CBRE, which we have exclusively\r\ncommissioned and paid for to confirm our understanding of our industry exclusively in connection\r\nwith the Issue and reliance on such information for making an investment decision in the Issue is\r\nsubject to inherent risks."
+  },
+  {
+   "id": 113,
+   "desc": "Certain non-generally accepted accounting principle financial measures and other statistical\r\ninformation relating to the company operations and financial performance have been included in this Red\r\nHerring Prospectus. These non-GAAP financial measures are not measures of operating performance\r\nor liquidity defined by Ind AS and may not be comparable with those presented by other companies."
+  },
+  {
+   "id": 114,
+   "desc": "The company's ability to pay dividends in the future will depends on its earnings, financial condition, working\r\ncapital requirements, capital expenditures, and restrictive covenants of the company's financing arrangements."
+  },
+  {
+   "id": 115,
+   "desc": "Disruptions or lack of basic infrastructure such as water supply may adversely affect the company operations."
+  },
+  {
+   "id": 116,
+   "desc": "A downgrade in the company's credit rating may adversely affect its ability to raise capital in the future."
+  },
+  {
+   "id": 117,
+   "desc": "Any variation or delay in the proposed utilization of Net Proceeds may be subject to additional\r\nregulatory and shareholder approvals and could adversely affect the company's business plans and results of\r\noperations."
+  },
+  {
+   "id": 118,
+   "desc": "The company's Promoters and members of the Promoter Group will continue to retain significant shareholding\r\nin the Company after the Issue, which will allow them to exercise significant influence over the company."
+  }
+ ],
+ "about": "We own, operate and manage on-campus student accommodation across HEIs and own K-12 Assets. As of March\r\n31, 2026, our current capacity in the Pre-Acquisition Group enables us to cater to 80,255 students and we are present across 15 cities in India and one city in United Arab Emirates. We enable HEIs and K-12 school operators (\"K-12 Operators\") to offer quality learning environments that support student development and foster all-round growth. We operate our student accommodation business under the \"Good Host Spaces\" and \"ScholarZ\" brands. Our mission is to build inclusive educational communities by delivering modern student accommodation and K-12 Assets that nurture student wellbeing and holistic development.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 41,
+   "amt": 14842
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 533,
+   "amt": 192946
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 574,
+   "amt": 207788
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 67,
+   "shares": 2747,
+   "amt": 994414
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 68,
+   "shares": 2788,
+   "amt": 1009256
+  }
+ ],
+ "slug": "elevate-campuses-ltd"
+}

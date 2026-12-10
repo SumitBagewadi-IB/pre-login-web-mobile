@@ -1,0 +1,391 @@
+{
+ "compDetails": {
+  "ipoId": 96755,
+  "compName": "Gujarat Victory Forgings Ltd",
+  "ind": null,
+  "logoUrl": "http://complogosapi.cmots.com/complogodata/GujaratVictoryforgingsLtd_96325523_96755.png",
+  "isin": "INE2CH301028",
+  "slug": "gujarat-victory-forgings-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-12-07",
+  "endDt": "2026-12-09",
+  "listedDt": "2026-12-14",
+  "allotDt": "2026-12-10",
+  "creditOfShares": "2026-12-11",
+  "initiationOfRefunds": "2026-12-11",
+  "compCategory": "Mainboard",
+  "lowLt": 142,
+  "uppLt": 152,
+  "lotSize": 98,
+  "exchange": [],
+  "discount": null,
+  "issueSize": 281.2
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 323.54,
+    "totalProfit": 49.83,
+    "totalRevenue": 816.99
+   },
+   {
+    "year": 2025,
+    "totalAssets": 251.79,
+    "totalProfit": 22.59,
+    "totalRevenue": 607.65
+   },
+   {
+    "year": 2024,
+    "totalAssets": 181.78,
+    "totalProfit": 10.12,
+    "totalRevenue": 511.15
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 323.55,
+    "totalProfit": 45.19,
+    "totalRevenue": 816.99
+   },
+   {
+    "year": 2025,
+    "totalAssets": 235.09,
+    "totalProfit": 25.92,
+    "totalRevenue": 607.65
+   },
+   {
+    "year": 2024,
+    "totalAssets": 159.55,
+    "totalProfit": 9.68,
+    "totalRevenue": 510.94
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-12-07",
+   "qib": 0.722392432432433,
+   "nii": 0.934513873873874,
+   "employee": 0,
+   "retail": 0.462332972972973,
+   "total": 0.64
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Proven track record of sustained profitability and consistent financial results in a high entry barrier\r\nindustry."
+  },
+  {
+   "id": 2,
+   "desc": "De-risked business model with diverse industry applications / customer base / suppliers / location / product\r\nportfolio and operational flexibility."
+  },
+  {
+   "id": 3,
+   "desc": "Strong customer base along with robust raw materials sourcing capabilities."
+  },
+  {
+   "id": 4,
+   "desc": "Renewable energy infrastructure enabling sustainable and cost-efficient manufacturing."
+  },
+  {
+   "id": 5,
+   "desc": "Experienced promoters and management team, having domain knowledge."
+  }
+ ],
+ "risks": [
+  {
+   "id": 53,
+   "desc": "Our ability to source adequate quality of copper scrap and other raw materials, including through imports,\r\nis critical to our operations, and any disruption in procurement, quality or import of such raw materials\r\nmay adversely affect our business, financial condition and results of operations."
+  },
+  {
+   "id": 54,
+   "desc": "Our operations and financial performance are concentrated and significantly dependent on the sale of\r\ncopper cathodes, which contributed to 59.46%, 51.58%, 49.34% and 56.30% of our revenue from\r\noperations during the three months period ended June 30, 2026, and for the Fiscals ended March 31,\r\n2026, March 31, 2025 and March 31, 2024. Any adverse conditions affecting the market of the said product\r\ncan negatively impact our business, financial condition and results of operations."
+  },
+  {
+   "id": 55,
+   "desc": "A considerable portion of our revenue during the three months period ended June 30, 2026, and as at\r\nFinancial Year ended March 31, 2026, March 31, 2025, and March 31, 2024, is derived from our repeat\r\nand top 10 customers. Any decrease in revenues or loss of business from such customers may adversely\r\naffect our business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 56,
+   "desc": "While we have longstanding relationships with several of our suppliers, we do not have formal agreements\r\nfor the procurement of raw materials, and any failure to maintain such relationships could adversely\r\naffect our business, financial condition and results of operations."
+  },
+  {
+   "id": 57,
+   "desc": "While our revenues are generated through both domestic and export sales; however, our revenue\r\nconcentration remains in domestic sales and, within domestic sales, is concentrated in western India. Any\r\nslowdown in demand of our products in these states/union territories may impact our business, financial\r\ncondition and results of operations."
+  },
+  {
+   "id": 58,
+   "desc": "Our dependence on imported copper scrap, which is subject to stringent environmental and hazardous\r\nwaste regulations, exposes us to regulatory risks that may adversely affect our raw material procurement\r\nand operations."
+  },
+  {
+   "id": 59,
+   "desc": "We are dependent on a single copper extrusion machine for the manufacture of 5 out of our 9 products\r\nand have not entered into any maintenance agreement for such machinery; any disruption, malfunction\r\nor breakdown may adversely affect our business, cash flows and results of operations."
+  },
+  {
+   "id": 60,
+   "desc": "In past, there have been disciplinary action imposed by SEBI against some of our promoter group\r\nmembers namely Ramesh Kumar Agarwal, Asha Devi Mittal, Ramesh Kumar & Sons HUF and Mittal\r\nPigments Private Limited. We cannot assure you in the future there will no such action or regulatory\r\nproceeding initiated against us or against our promoters or promoter group members."
+  },
+  {
+   "id": 61,
+   "desc": "There have been certain instances of delays in payment of statutory dues by our Company. Inability to\r\nmake timely payment of our statutory dues could require us to pay interest on the delay in payment of\r\nstatutory dues which could adversely affect our business, our results of operations and financial condition."
+  },
+  {
+   "id": 62,
+   "desc": "Our operations are largely dependent on confirmed customer orders, and any fluctuations in demand or\r\ninaccuracies in forecasting may adversely affect our inventory levels, operations, financial condition and\r\ncash flows."
+  },
+  {
+   "id": 63,
+   "desc": "Our manufacturing operations are concentrated in the State of Gujarat. Any disruption including\r\noccurrence of any internal or external factors in the State of Gujarat may restrict our operations and\r\nadversely affect our business, results of operations and financial conditions."
+  },
+  {
+   "id": 64,
+   "desc": "Certain of our corporate records and filings made by us are either untraceable or incorrect. We cannot\r\nassure you that legal proceedings or regulatory actions will not be initiated against us in the future, or\r\nthat we will not be subject to any penalty imposed by the competent regulatory authority in relation to such\r\ndiscrepancies."
+  },
+  {
+   "id": 66,
+   "desc": "Despite our quality check and control processes, if there are any defects of our products, we could be liable\r\nfor order rejections/replacement which may reduce demand for our products and damage to our\r\nreputation."
+  },
+  {
+   "id": 67,
+   "desc": "We maintain inventory of raw materials, work-in-progress and finished goods, goods in transit, and any\r\ninability to effectively manage such inventory levels may adversely affect our business, financial condition\r\nand results of operations."
+  },
+  {
+   "id": 68,
+   "desc": "Our Company has in the stub period and last three Fiscals entered into related party transactions with our\r\nPromoters, Directors and Group Companies, Promoter Group members/ entities and may continue to do\r\nso in the future. There can be no assurance that such transactions, individually or in the aggregate, will\r\nnot have an adverse effect on our financial condition and results of operations."
+  },
+  {
+   "id": 69,
+   "desc": "We face competition in our product line (from both organized and unorganized players), including from\r\ncompetitors that may have greater financial and marketing resources. Failure to compete effectively may\r\nhave an adverse impact on our business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 70,
+   "desc": "We have experienced negative cash flows in the past and may continue to do so in the future and the same\r\nmay adversely affect our cash flow requirements, which in turn may adversely affect our ability to operate\r\nour business and implement our growth plans, thereby affecting our financial condition."
+  },
+  {
+   "id": 71,
+   "desc": "Our operations involve melting of copper scrap in the furnaces which can be extremely dangerous and\r\nany accident, could cause serious injury to people or property which may adversely affect our production\r\nschedules, costs, sales and ability to meet customer demand."
+  },
+  {
+   "id": 72,
+   "desc": "Our promoters were director in the companies which has been struck off now."
+  },
+  {
+   "id": 73,
+   "desc": "The Offer Price of our Equity Shares and price-to-earnings(P/E), may not reflect the trading price of our\r\nEquity Shares upon listing on the Stock Exchanges subsequent to the Offer and, as a result, you may lose\r\na significant part or all of your investment."
+  },
+  {
+   "id": 74,
+   "desc": "We are yet to place orders for purchase of equipment proposed to be funded through this Offer. Any delay\r\nin order placement, inability of vendors to deliver equipment in a timely manner, or revisions to such\r\nquotations may result in time and cost over-runs and adversely affect our business, results of operations,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 75,
+   "desc": "We depend on our Senior Management Personnel, Key Managerial Personnel and other personnel with\r\ntechnical expertise, and if we are unable to recruit and retain qualified and skilled personnel, our business\r\nand our ability to operate or grow our business may be adversely affected."
+  },
+  {
+   "id": 76,
+   "desc": "Our insurance coverage may not be adequate to protect us against all potential losses, which may have a\r\nmaterial adverse effect on our business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 77,
+   "desc": "Our Promoter Director, Vijendrakumar Bishamber Gupta and Manjuben Vijendrakumar Gupta have\r\nextended personal guarantees with respect to loan facilities availed by our Company. Revocation of any\r\nor all of these personal guarantees may adversely affect our business operations and financial condition."
+  },
+  {
+   "id": 78,
+   "desc": "There have been certain instances of non-compliances and delay in filings with respect to certain\r\nregulatory filings under the Companies Act, 2013 by our Company in the past. Further, we may be subject\r\nto regulatory actions and penalties for any such past or future non-compliance or delays, and our business,\r\nfinancial condition and reputation may be adversely affected."
+  },
+  {
+   "id": 79,
+   "desc": "Fluctuation in the exchange rate of the Rupee and other currencies and volatility in the prices of raw\r\nmaterials could have an adverse effect on our business, financial condition, results of operations and the\r\nvalue of our Equity shares."
+  },
+  {
+   "id": 80,
+   "desc": "We have extended a long-term loan to our Associate, Buntingwa Resources Limited, which exposes us to\r\nrisks relating to delayed repayment or default that may adversely affect our financial condition and\r\nprofitability."
+  },
+  {
+   "id": 81,
+   "desc": "Certain agreements, deeds or licenses, statutory approvals and certificates may be in the previous name\r\nof the company or have expired, we have to update the name of our company in all the statutory approvals\r\nand certificates due to the conversion of our Company and obtain the renewed licenses for the approvals\r\nthat have expired."
+  },
+  {
+   "id": 82,
+   "desc": "Majority of our Directors do not have any prior experience of being a director in any other listed company\r\nin India and this may present certain potential challenges for our Company and in the event of\r\nany material non-compliance where our Directors are held liable and responsible, we may have to appoint\r\nnew directors."
+  },
+  {
+   "id": 83,
+   "desc": "As on August 31, 2026 we have secured outstanding borrowings from banks of ? 423.84 million, and an\r\ninability to comply with repayment and other covenants in our financing agreements could adversely\r\naffect our business and financial condition."
+  },
+  {
+   "id": 84,
+   "desc": "We have unsecured loans that may be recalled by the lenders at any time and we may not have adequate\r\nfunds to make timely payments or at all. Any failure to service such unsecured loans or discharging any\r\nobligations thereunder could have a material adverse effect on our cash flows and financial condition."
+  },
+  {
+   "id": 85,
+   "desc": "The educational qualification proofs of certain Directors and Individual Promoters are not traceable. We\r\nhave relied on declarations and undertakings furnished by such individuals for details of their\r\nprofile included in this Red Herring Prospectus."
+  },
+  {
+   "id": 86,
+   "desc": "Any adverse revision to our credit rating by rating agencies may adversely affect our ability to raise\r\nadditional financing and the interest rates and other commercial terms at which such funding is available."
+  },
+  {
+   "id": 87,
+   "desc": "We have issued Equity Shares in the last 12 months at a price which could be lower than the Offer Price."
+  },
+  {
+   "id": 88,
+   "desc": "We adhere to stringent quality standards, including those prescribed by internationally recognised\r\nexchanges such as the London Metal Exchange (\"LME\"), and any failure to maintain such standards\r\nmay adversely affect our product pricing, reputation, customer relationships and results of operations."
+  },
+  {
+   "id": 89,
+   "desc": "There are outstanding litigations involving our Company, if determined adversely, may adversely affect\r\nour business and financial condition."
+  },
+  {
+   "id": 90,
+   "desc": "Our contingent liabilities as stated in the Restated Consolidated Financial Information could adversely\r\naffect our financial condition, cash flows, and results of operations."
+  },
+  {
+   "id": 91,
+   "desc": "Conflict of interest may arise out of common business objects shared by our Company and one of our\r\nGroup Company, Vedanta Copper Extrusion Private Limited."
+  },
+  {
+   "id": 92,
+   "desc": "Dependence on Third-Party Job Work arrangements may expose us to operational, quality and\r\ncontractual risks."
+  },
+  {
+   "id": 93,
+   "desc": "Our proposed capacity expansion plans are subject to the risk of unanticipated delays in implementation\r\nand cost overruns and we have not identified any alternate source of funding."
+  },
+  {
+   "id": 94,
+   "desc": "Our Company has applied for registration of trademark in its name. Until such registrations are granted,\r\nour Company may not be able to prevent unauthorised use of such trademarks by third parties, which may\r\nlead to the dilution of our goodwill."
+  },
+  {
+   "id": 95,
+   "desc": "We are dependent on third parties for the transportation and timely delivery of our products to customers.\r\nAny failure by or loss of a third-party transport service provider could result in delays and increased costs,\r\nwhich may adversely affect our business."
+  },
+  {
+   "id": 96,
+   "desc": "Under-utilisation of our manufacturing capacities and any inability to effectively utilise our expanded\r\nmanufacturing capacities could have an adverse effect on our business, future prospects and financial\r\nperformance."
+  },
+  {
+   "id": 97,
+   "desc": "Majority portion of the Net Proceeds may be utilized for repayment or pre-payment of working capital\r\nloans, and we will be subject to pay prepayment penalty for early repayment/prepayment of these loans.\r\nAny variation in the utilisation of the Net Proceeds would be subject to certain compliances requirements\r\nas per Companies Act, 2013 and other applicable laws, including prior shareholders' approval."
+  },
+  {
+   "id": 98,
+   "desc": "Our Company may not be able to obtain, renew or maintain our statutory and regulatory permits and\r\napprovals required to operate our businesses on time. Any failure to renew the approvals that have expired\r\nor apply for and obtain the required approvals, licenses, registrations or permits, or any suspension or\r\nrevocation of any of the approvals, licenses, registrations and permits that have been or may be issued to\r\nus, may adversely affect our operations."
+  },
+  {
+   "id": 99,
+   "desc": "Any variation in the utilization of the Net Proceeds shall be subject to certain compliance requirements,\r\nincluding prior approval of the shareholders of our Company."
+  },
+  {
+   "id": 100,
+   "desc": "We may not be successful in implementing our strategies, which could adversely affect our business, cash\r\nflows, results of operations and future prospects."
+  },
+  {
+   "id": 101,
+   "desc": "Information relating to the annual installed capacity, actual production and capacity utilization of our\r\noperational recycling and refining facilities included in this Red Herring Prospectus is based on various\r\nassumptions and estimates and production and capacity may vary."
+  },
+  {
+   "id": 102,
+   "desc": "Any disruption or shortage of essential utilities including fuel, water and electricity could disrupt our\r\noperations and increase our production costs, which could adversely affect our results of operations."
+  },
+  {
+   "id": 103,
+   "desc": "We may be subject to industrial unrest, fraud, theft and increased employee costs, which could adversely\r\naffect our business, financial condition and results of operations."
+  },
+  {
+   "id": 104,
+   "desc": "Our Chief Financial Officer and Compliance Officer were appointed recently and our limited operating\r\nhistory with such key managerial personnel may affect the effectiveness of our financial reporting,\r\ncompliance framework and corporate governance processes."
+  },
+  {
+   "id": 105,
+   "desc": "Advances in alternative materials and changes in application design may reduce demand for copper-based\r\nproducts, including copper cathodes, master alloys of copper and other copper and brass products, which\r\ncould adversely affect our business and results of operations."
+  },
+  {
+   "id": 106,
+   "desc": "Our business is dependent on the performance of the sectors we cater to, including electric vehicles\r\n(\"EV\"), infrastructure, electronics and export markets, and any slowdown or delay in these sectors could\r\nadversely affect our order flows, business and results of operations."
+  },
+  {
+   "id": 107,
+   "desc": "We do not have a formal hedging policy for copper price risk or foreign exchange risk, and are subject to\r\nchanges in customs duty rates and import policies, which exposes us to volatility and may adversely affect\r\nour financial condition and results of operations."
+  },
+  {
+   "id": 108,
+   "desc": "Any fluctuation in Working Capital Turnover Ratio may adversely impact our revenue from operations\r\nand financial performance."
+  },
+  {
+   "id": 109,
+   "desc": "If we are unable to establish and maintain effective internal controls and compliance system, our business\r\nand reputation could be adversely affected."
+  },
+  {
+   "id": 110,
+   "desc": "Our proposed expansion project is subject to obtaining and maintaining various statutory and regulatory\r\napprovals, licenses, permissions and consents, and any delay, failure or inability to obtain such approvals\r\nmay adversely affect implementation of the project and our ability to utilize the Net Proceeds towards the\r\nstated Objects of the Offer."
+  },
+  {
+   "id": 111,
+   "desc": "Our financial and operating metrics are lower than certain peer companies across various parameters,\r\nwhich may adversely affect investor perception, our competitive positioning and our ability to achieve\r\nsustained growth."
+  },
+  {
+   "id": 112,
+   "desc": "The industry related disclosure in this Red Herring Prospectus has been derived from the CareEdge\r\nReport which the company has commissioned and purchased and any reliance on such information for making an\r\ninvestment decision in the Offer is subject to inherent risks."
+  },
+  {
+   "id": 113,
+   "desc": "The Offer Price, market capitalisation to revenue multiple and price to earnings ratio based on the Offer\r\nPrice of the Company, may not be indicative of the market price of the Equity Shares on listing."
+  },
+  {
+   "id": 114,
+   "desc": "The company's Promoters and members of the Promoter Group will continue jointly to retain majority control over\r\nthe Company after the Offer, which will allow them to determine the outcome of matters submitted to\r\nshareholders for approval."
+  },
+  {
+   "id": 115,
+   "desc": "Estimates and Forward-Looking statements may prove to be inaccurate."
+  },
+  {
+   "id": 116,
+   "desc": "The company operates with limited information technology systems and any inadequacy, disruption, failures or\r\ninability to strengthen its technology infrastructure may adversely affect the company's business, operations and\r\nfinancial performance."
+  },
+  {
+   "id": 117,
+   "desc": "The company has in this Red Herring Prospectus included certain non-GAAP financial measures and certain other\r\nindustry measures related to its operations and financial performance. These non-GAAP measures and\r\nindustry measures may vary from any standard methodology that is applicable across the industry and\r\ntherefore may not be comparable with financial or industry related statistical information of similar\r\nnomenclature computed and presented by other companies."
+  }
+ ],
+ "about": "$2c",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 98,
+   "amt": 14896
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 1274,
+   "amt": 193648
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 1372,
+   "amt": 208544
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 67,
+   "shares": 6566,
+   "amt": 998032
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 68,
+   "shares": 6664,
+   "amt": 1012928
+  }
+ ],
+ "slug": "gujarat-victory-forgings-ltd"
+}

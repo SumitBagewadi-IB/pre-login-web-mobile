@@ -1,0 +1,318 @@
+{
+ "compDetails": {
+  "ipoId": 95957,
+  "compName": "Mopshop Distribution Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE2F5H01015",
+  "slug": "mopshop-distribution-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-08-19",
+  "endDt": "2026-08-21",
+  "listedDt": "2026-08-26",
+  "allotDt": "2026-08-24",
+  "creditOfShares": "2026-08-25",
+  "initiationOfRefunds": "2026-08-25",
+  "compCategory": "SME",
+  "lowLt": 138,
+  "uppLt": 138,
+  "lotSize": 1000,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 27.26
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 37.8,
+    "totalProfit": 5.18,
+    "totalRevenue": 44.6
+   },
+   {
+    "year": 2025,
+    "totalAssets": 23.64,
+    "totalProfit": 3.48,
+    "totalRevenue": 41.99
+   },
+   {
+    "year": 2024,
+    "totalAssets": 18.12,
+    "totalProfit": 1.42,
+    "totalRevenue": 37.85
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-08-19",
+   "qib": 0,
+   "nii": 0,
+   "employee": 0,
+   "retail": 0,
+   "total": 0
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Presence at Multiple Geographical Locations."
+  },
+  {
+   "id": 2,
+   "desc": "Online Order Management Platform."
+  },
+  {
+   "id": 3,
+   "desc": "Experienced Promoters."
+  },
+  {
+   "id": 4,
+   "desc": "Logistical Support."
+  }
+ ],
+ "risks": [
+  {
+   "id": 51,
+   "desc": "The company's business could be adversely affected if the company's customers fails to renew their accounts with it or reduce their order frequency through its B2B online order management platform."
+  },
+  {
+   "id": 52,
+   "desc": "The Company generates majority of its revenue by supplying products under single category namely cleaning tools and hygiene consumables and any underperformance in supplying products under this category could adversely affect its overall financial results."
+  },
+  {
+   "id": 53,
+   "desc": "A significant portion of the company's revenue is derived from regions surrounding its warehouse locations, and transportation costs create geographic concentration risks that could adversely affect the company's business."
+  },
+  {
+   "id": 54,
+   "desc": "There are outstanding legal proceedings involving the Company, its Directors, the company's Promoters and KMP/SMP. Any adverse decisions could impact its cash flows and profit or loss to the extent of demand amount, interest and penalty, divert management time and attention and have an adverse effect on the company's business, prospects, results of operations and financial condition."
+  },
+  {
+   "id": 55,
+   "desc": "The company serves a concentrated client base in the facility management sector, and the loss of any major customers would have a material adverse effect on its business operations and profitability."
+  },
+  {
+   "id": 56,
+   "desc": "The company faces risks from evolving customer purchasing behaviors and preferences."
+  },
+  {
+   "id": 57,
+   "desc": "The company is dependent on third party service providers, transportation providers and suppliers for delivery of products to it. The company has not entered into any formal contracts with these third party service providers, transportation providers and suppliers and any failures on part of such third parties to meet their obligations could adversely affect its business, financial condition and results of operation."
+  },
+  {
+   "id": 58,
+   "desc": "The company operates in highly competitive markets with intense pricing pressure from both organized and unorganized competitors."
+  },
+  {
+   "id": 59,
+   "desc": "The company operates in a fragmented industry with low barriers to entry, which may limit its ability to maintain market position and pricing power."
+  },
+  {
+   "id": 60,
+   "desc": "The company has established relationships with key suppliers and OEM partners, and any disruption in these relationships could affect its product availability and competitive position."
+  },
+  {
+   "id": 61,
+   "desc": "The company's business model depends on maintaining adequate inventory levels, and any inventory management challenges could affect its operations."
+  },
+  {
+   "id": 62,
+   "desc": "The restated financial statements have been provided by peer reviewed chartered accountants who is not statutory auditor of the Company."
+  },
+  {
+   "id": 63,
+   "desc": "The company's business faces negative cash flow risks due to the working capital-intensive nature of its distribution operations."
+  },
+  {
+   "id": 64,
+   "desc": "The company's business is working capital intensive and requires substantial ongoing investment in inventory management and financing."
+  },
+  {
+   "id": 65,
+   "desc": "Foreign exchange rate fluctuations may adversely affect the company's profitability and working capital requirements."
+  },
+  {
+   "id": 66,
+   "desc": "The company may engage in related party transactions that could present conflicts of interest or affect its business operations."
+  },
+  {
+   "id": 67,
+   "desc": "The company may be exposed to risks related to personal guarantees provided by its promoters in connection with the company's debt facilities."
+  },
+  {
+   "id": 68,
+   "desc": "The company's financial arrangements include debt facilities that contain various covenants and conditions that could restrict its operational flexibility."
+  },
+  {
+   "id": 69,
+   "desc": "The company's financing arrangements may include personal guarantees from promoters, creating dependencies and potential complications for its financial structure."
+  },
+  {
+   "id": 70,
+   "desc": "The company may faces risks related to the adequacy of the company's insurance coverage for operations across multiple locations."
+  },
+  {
+   "id": 71,
+   "desc": "The company's success depends heavily on its key management personnel and founders, whose loss could significantly impact the company's business operations and growth prospects."
+  },
+  {
+   "id": 72,
+   "desc": "The company's ability to attract and retain qualified personnel for key technical and management roles may affect its operational capabilities and growth plans."
+  },
+  {
+   "id": 73,
+   "desc": "The company's dependence on technology systems and digital platform functionality creates operational risks that could affect its business operations."
+  },
+  {
+   "id": 74,
+   "desc": "The company may faces challenges in maintaining consistent service quality and customer satisfaction as its expands the company's operations."
+  },
+  {
+   "id": 75,
+   "desc": "The company may faces challenges in protecting its intellectual property rights and brand recognition in the marketplace. Failures to protect the company's intellectual property rights may adversely affect its competitive business position, financial condition and profitability."
+  },
+  {
+   "id": 76,
+   "desc": "The concentration of shareholding among the company's promoters may limit the influence of minority shareholders and create potential conflicts of interest."
+  },
+  {
+   "id": 77,
+   "desc": "The Indian inflation and cost escalation environment may adversely affect its profitability if the company is unable to pass increased costs to customers."
+  },
+  {
+   "id": 78,
+   "desc": "Improper handling of goods at the company's facilities could damage its reputation and have an adverse effect on the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 79,
+   "desc": "There have been instances of delays in payment of statutory dues, i.e., ESIC and EPF by the Company. In case of any delay in payment of statutory due in future by the Company, the Regulatory Authorities may impose monetary penalties on it or take certain punitive actions against the Company in relation to the same which may have adverse impact on its business, financial condition and results of operations."
+  },
+  {
+   "id": 80,
+   "desc": "There are certain discrepancies noticed in some of the company's corporate records relating to forms filed with the Registrar of Companies."
+  },
+  {
+   "id": 81,
+   "desc": "The company has applied for certain licenses which are currently pending. Failures to obtain these licenses may impact its operations in certain geographies and may subject it to penalties."
+  },
+  {
+   "id": 82,
+   "desc": "The company's business operations may be affected by various regulatory requirements and compliance obligations."
+  },
+  {
+   "id": 83,
+   "desc": "The company's business may faces risks related to evolving vehicle emission standards and transportation regulations."
+  },
+  {
+   "id": 84,
+   "desc": "Environmental regulations and sustainability requirements present both challenges and opportunities."
+  },
+  {
+   "id": 85,
+   "desc": "Any material deviation in the utilization of Net Proceeds would requires shareholder approval and could delay the company's strategic initiatives."
+  },
+  {
+   "id": 86,
+   "desc": "Industry information included in this prospectus has been derived from industry reports. There can be no assurance that such third-party statistical, financial and other industry information is either complete or accurate."
+  },
+  {
+   "id": 87,
+   "desc": "The Equity Shares have never been publicly traded, and after the Offer, the Equity Shares may experience price and volume fluctuations, and an active trading market may not develop."
+  },
+  {
+   "id": 88,
+   "desc": "The Company will not receive any proceeds from the Offer for Sale."
+  },
+  {
+   "id": 89,
+   "desc": "The Offer Price may not be indicative of the market price of the company's Equity Shares after the Offer, and the market price may decline below the Offer Price."
+  },
+  {
+   "id": 90,
+   "desc": "Future issuances of Equity Shares or convertible securities may dilute shareholdings and adversely affect the trading price of the company's Equity Shares."
+  },
+  {
+   "id": 91,
+   "desc": "In the event there is any delay in the completion of the Offer, there would be a corresponding delay in the completion of the objects of this Offer which would in turn affect the company's revenue and results of operations."
+  },
+  {
+   "id": 92,
+   "desc": "There is no guarantee that the company's Equity Shares will be listed on the SME Platform of BSE Limited in a timely manner or at all."
+  },
+  {
+   "id": 93,
+   "desc": "There are restrictions on daily movements in the price of the Equity Shares, which may adversely affect a shareholder's ability to sell, or the price at which it can sell, Equity Shares at a particular point in time."
+  },
+  {
+   "id": 94,
+   "desc": "After this Offer, the price of the company's Equity Shares may be volatile, or an active trading market for its Equity Shares may not be sustained."
+  },
+  {
+   "id": 95,
+   "desc": "The investors will not be able to sell immediately on an Indian stock exchange any of the Equity Shares they purchase in the Offer."
+  },
+  {
+   "id": 96,
+   "desc": "You may be subject to Indian taxes arising out of capital gains on sale of Equity Shares."
+  },
+  {
+   "id": 97,
+   "desc": "Applicants to this Offer are not allowed to withdraw their Applications after the Offer Closing Date."
+  },
+  {
+   "id": 98,
+   "desc": "The company's ability to pay dividends in the future will depends on its earnings, financial condition, working capital requirements, capital expenditures and restrictive covenants of the company's financing arrangements."
+  },
+  {
+   "id": 99,
+   "desc": "Rights of shareholders under Indian law may be more limited than under the laws of other jurisdictions."
+  },
+  {
+   "id": 100,
+   "desc": "The company's Equity Shares are quoted in Indian Rupees in India, and therefore investors may be subject to potential losses arising out of exchange rate risk on the Indian Rupee and risks associated with the conversion of Indian Rupee proceeds into foreign currency."
+  },
+  {
+   "id": 101,
+   "desc": "The investors may be restricted in their ability to exercise pre-emptive rights under Indian law and may be adversely affected by future dilution of their ownership position."
+  }
+ ],
+ "about": "Our Company is engaged in the business of providing Facility Management Supplies (FMS). Headquartered in Vasai, Maharashtra, and established in 2018, the company has built a strong presence through its business-to-business (B2B) model. With a focus on cleaning tools and hygiene consumables, our Company serves an extensive and diversified client base, spanning across various industries like Banking, Financials and Insurance (BFSI), construction and real estate, healthcare and also caters to the needs and requirements of various facility management companies with an operational footprint across multiple geographical locations and a growing roster of over 300 clients across India.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 276000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 276000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3000,
+   "amt": 414000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 7000,
+   "amt": 966000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 8000,
+   "amt": 1104000
+  }
+ ],
+ "slug": "mopshop-distribution-ltd"
+}

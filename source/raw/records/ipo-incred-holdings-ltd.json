@@ -1,0 +1,635 @@
+{
+ "compDetails": {
+  "ipoId": 88068,
+  "compName": "Incred Holdings Ltd",
+  "ind": null,
+  "logoUrl": "http://complogosapi.cmots.com/complogodata/IncredHoldingsLtd_28296571_88068.png",
+  "isin": "INE732W01014",
+  "slug": "incred-holdings-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-12-09",
+  "endDt": "2026-12-11",
+  "listedDt": "2026-12-16",
+  "allotDt": "2026-12-14",
+  "creditOfShares": "2026-12-15",
+  "initiationOfRefunds": "2026-12-15",
+  "compCategory": "Mainboard",
+  "lowLt": 123,
+  "uppLt": 130,
+  "lotSize": 115,
+  "exchange": [],
+  "discount": null,
+  "issueSize": 1494.05
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 2020.81,
+    "totalProfit": 415.73,
+    "totalRevenue": 2576.78
+   },
+   {
+    "year": 2025,
+    "totalAssets": 2039.6,
+    "totalProfit": 373.15,
+    "totalRevenue": 1879.27
+   },
+   {
+    "year": 2024,
+    "totalAssets": 1516.32,
+    "totalProfit": 310.27,
+    "totalRevenue": 1292.33
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 3148.87,
+    "totalProfit": -17.94,
+    "totalRevenue": 18
+   },
+   {
+    "year": 2025,
+    "totalAssets": 3043.85,
+    "totalProfit": 0.63,
+    "totalRevenue": 11.75
+   },
+   {
+    "year": 2024,
+    "totalAssets": 3009.05,
+    "totalProfit": -5.39,
+    "totalRevenue": 4.32
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-12-09",
+   "qib": null,
+   "nii": null,
+   "employee": null,
+   "retail": null,
+   "total": null
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Retail-Focused Lending Business with a Diversified Product Portfolio and Strong Growth in a Large Addressable\r\nMarket."
+  },
+  {
+   "id": 2,
+   "desc": "Risk First Approach Resulting in Healthy Asset Quality."
+  },
+  {
+   "id": 3,
+   "desc": "In-House Developed Technological Platform Across Entire Customer Value Chain."
+  },
+  {
+   "id": 4,
+   "desc": "Multi-Channel Distribution Network Driving Accessibility and Customer Engagement."
+  },
+  {
+   "id": 5,
+   "desc": "Highly Experienced Professional Management Team with Extensive Domain Experience Backed by Marquee\r\nInvestor Base."
+  },
+  {
+   "id": 6,
+   "desc": "Robust and Diversified Funding and Liability Management."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "Our Material Subsidiary, InCred Financial Services Limited (\"IFSL\") significantly contributes towards our\r\nbusiness and financial performance contributing 99.85%, 99.92%, 99.91%, 99.72% and 99.78%, respectively of\r\nour total revenue from operations for the nine month period ended December 31, 2025 and December 31, 2024,\r\nand years ended March 31, 2025, March 31, 2024 and March 31, 2023. Any significant reduction in its contribution\r\nto our consolidated revenue from operations could have a material adverse impact on our business, results of\r\noperations, cash flows and financial condition."
+  },
+  {
+   "id": 2,
+   "desc": "55.56%, 48.98%, 49.05%, 43.33% and 40.98% of our total assets under management (\"AUM\") as at December 31,\r\n2025, December 31, 2024, March 31, 2025, March 31, 2024 and March 31, 2023, respectively were generated from\r\nour personal loans product portfolio. Any adverse impact in the demand of our personal loans portfolio could have\r\na material adverse impact on our business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 3,
+   "desc": "As at December 31, 2025, December 31, 2024, March 31, 2025, March 31, 2024 and March 31, 2023, our Gross\r\nNPA Ratio were 2.28%, 2.05%, 2.08%, 2.14% and 2.11%, respectively while our Net NPA Ratio were 0.87%, 0.79%,\r\n0.73%, 0.85% and 0.93%, respectively. If our borrowers do not repay their loans on time, our non-performing\r\nloans may rise, which could negatively affect our business, results of operations, cash flows, and financial\r\ncondition."
+  },
+  {
+   "id": 4,
+   "desc": "Our collection efficiency for the nine month period ended December 31, 2025 and December 31, 2024, and years\r\nended March 31, 2025, March 31, 2024 and March 31, 2023, were 98.30%, 97.70%, 97.88%, 97.18% and 98.18%,\r\nrespectively. Our collection efficiency may decline due to borrower delinquencies, fraud risks, or limitations in our\r\nrecovery mechanisms, which may adversely affect our business, profitability, results of operations, cash flows, and\r\nfinancial position."
+  },
+  {
+   "id": 5,
+   "desc": "76.43%, 75.13%, 74.28%, 67.48% and 64.80% of our total gross loans as at December 31, 2025, December 31,\r\n2024, March 31, 2025, March 31, 2024 and March 31, 2023, respectively is comprised of unsecured loans, which\r\nexposes us to heightened credit risks and may increase our levels of non-performing loans and overall delinquency\r\nwhich may adversely affect our business, prospects, results of operations and financial condition."
+  },
+  {
+   "id": 6,
+   "desc": "35.04%, 70.75%, 69.68%, 82.33% and 69.66% of our disbursements for the nine month period ended December\r\n31, 2025 and December 31, 2024, and years ended March 31, 2025 March 31, 2024 and March 31, 2023,\r\nrespectively of our student loan portfolio is concentrated in the United States of America (\"U.S.\"). Any regulatory\r\nannouncements or policy actions in the U.S. may adversely affect demand for student loans and, consequently,\r\nour business, results of operations, cash flows, and financial condition."
+  },
+  {
+   "id": 7,
+   "desc": "Our Company, Subsidiaries, Directors, Promoter, KMPs and SMPs are or may be involved in certain legal and\r\nregulatory proceedings. Any adverse decision in such proceedings may have a material adverse effect on our\r\nbusiness, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 8,
+   "desc": "We have witnessed negative net cash (used in) operating activities during the nine month period ended December\r\n31, 2025 and December 31, 2024, or years ended March 31, 2025, 2024 and 2023. We may continue to witness\r\nnegative cash flows (used in) operating activities going forward, which may impact our liquidity, ability to fund\r\noperations and growth, and could adversely affect our business, financial condition and results of operations."
+  },
+  {
+   "id": 9,
+   "desc": "Our Statutory Auditors and our Previous Statutory Auditors have included certain observations / modifications to\r\nthe annexure to their auditors report on the audited consolidated financial statements of our Company for the year\r\nended March 31, 2025, March 31, 2024 and March 31, 2023. There can be no assurance that such\r\nobservations/modifications will not be included in our financial statements going forward which may have negative\r\nimpact our reputation and financial condition."
+  },
+  {
+   "id": 10,
+   "desc": "We may enter into related party transactions in the ordinary course of our business, and we cannot assure you that\r\nsuch transactions will not have an adverse effect on our results of operations and financial condition."
+  },
+  {
+   "id": 11,
+   "desc": "Our Material Subsidiary, InCred Financial Services Limited is subject to periodic inspections by the Reserve Bank\r\nof India. Non-compliance with the RBI's observations made during their inspections could expose us to penalties\r\nand restrictions as well as cancellation of our license, which could have an adverse effect on our business, financial\r\ncondition, results of operations and cash flows."
+  },
+  {
+   "id": 12,
+   "desc": "We have loans from banks, which may be recalled on demand. Failure to repay such loans in a timely manner\r\nmay have a material adverse effect on our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 13,
+   "desc": "Our collections bank account has been blocked or had restrictions placed on it in the past. Any such future blocks\r\nmay adversely affect our business, cash flows and operations."
+  },
+  {
+   "id": 14,
+   "desc": "Certain Promoter Group Entities and Group Companies have faced regulatory actions in the past."
+  },
+  {
+   "id": 15,
+   "desc": "We may experience difficulties in expanding our branch network into new regions and markets in India which\r\nmay have an adverse effect on our business, financial condition and results of operations."
+  },
+  {
+   "id": 16,
+   "desc": "One of our Directors has not been able to trace documents pertaining to his educational qualifications."
+  },
+  {
+   "id": 17,
+   "desc": "We may face asset-liability mismatches, which could affect our liquidity and consequently, may adversely affect\r\nour operations and profitability."
+  },
+  {
+   "id": 18,
+   "desc": "36.80%, 33.99%, 34.32%, 30.56% and 28.39% of our total assets under management (\"AUM\") as at December 31,\r\n2025, December 31, 2024, March 31, 2025, March 31, 2024 and March 31, 2023, respectively, were sourced\r\nthrough our top 10 channel partners, including direct selling agents, connectors, education counsellors, and other\r\npartners (collectively \"Channel Partners\"). Any adverse developments affecting these channel partners may have\r\nan adverse impact on our business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 19,
+   "desc": "7.06%, 8.73%, 8.30%, 9.75% and 10.64% of our personal loans AUM as at December 31, 2025, December 31,\r\n2024, March 31, 2025, March 31, 2024 and March 31, 2023, respectively were from new-to-credit customers, which\r\nexposes us to elevated credit risk and may adversely affect our business, results of operations, cash flows, and\r\nfinancial condition."
+  },
+  {
+   "id": 20,
+   "desc": "Our business is particularly vulnerable to interest rate risk, and volatility in interest rates could have an adverse\r\neffect on our net interest income, net interest margin, results of operations and cash flows."
+  },
+  {
+   "id": 21,
+   "desc": "We may not be successful in implementing our growth strategies or sustain our historical growth, which could\r\nadversely affect our business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 22,
+   "desc": "We operate in a highly competitive industry and our inability to compete effectively may adversely affect our\r\nbusiness, reputation, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 23,
+   "desc": "We are dependent on our Promoter, Bhupinder Singh, and other Senior Management and Key Managerial\r\nPersonnel to grow our business. For the nine month period ended December 31, 2025 and December 31, 2024 and\r\nyears ended March 31, 2025, 2024 and 2023, our overall attrition rate was 23.79%, 17.82%, 21.66%, 24.01% and\r\n25.21%, respectively. The loss of, or our inability to hire, retain, train, and motivate qualified personnel could\r\nadversely affect our business, results of operations, and financial condition."
+  },
+  {
+   "id": 24,
+   "desc": "Our Group Companies (i) InCred Capital Wealth Portfolio Managers Private Limited, is involved in ventures\r\nwhich are engaged in the same line of activity or business as that of our Company, i.e., merchant banking services\r\nand (ii) InCred Prime Finance Private Limited, is involved in ventures which are engaged in the same line of\r\nactivity or business as that of our Material Subsidiary, IFSL, i.e., NBFC, although InCred Prime and IFSL target\r\ndifferent segments of the NBFC lending market and have entered into a non-conflict agreement dated October\r\n29, 2025 to avoid and/or resolve any conflict which may arise between them."
+  },
+  {
+   "id": 25,
+   "desc": "An inability to recover outstanding amounts due under defaulted loans within our secured loan portfolio, from\r\nrealisation of security due to factors such as declining asset value, legal or documentation risks, adverse market\r\nconditions or regulatory limitations could adversely affect our business, financial condition, results of operations\r\nand cash flows."
+  },
+  {
+   "id": 26,
+   "desc": "Our student loan business is subject to significant seasonality, which may lead to fluctuations in our operating\r\nperformance, cash flows, and financial condition."
+  },
+  {
+   "id": 27,
+   "desc": "We depend on our internal credit evaluation policy, data algorithms, and technology platform for credit decisions.\r\nAny inaccuracy or gaps in these processes could materially affect our business, prospects, results of operations,\r\ncash flows and financial condition."
+  },
+  {
+   "id": 28,
+   "desc": "We have a limited history of operating as a public company, which may affect investor assessment of our business\r\nand future prospects."
+  },
+  {
+   "id": 29,
+   "desc": "Our contingent liabilities and commitments amounted toRs.2,418.46 million as at December 31, 2025, representing\r\n5.75% of our net worth, which may affect the future cash outflows and liquidity."
+  },
+  {
+   "id": 30,
+   "desc": "We may not successfully scale our loans against property (\"LAP\") portfolio, which could adversely affect our\r\nbusiness, financial condition, results of operations, and cash flows."
+  },
+  {
+   "id": 31,
+   "desc": "Non-compliance with financial covenants or other conditions in our financing arrangements may result in\r\nacceleration or recall of our borrowings. Furthermore, we assign or securitise some portion of our loan assets to\r\nbanks and other institutions. An inability to comply with repayment and other covenants in our financing\r\nagreements or any deterioration in the performance of any pool of receivables assigned or securitised to banks and\r\nother institutions may adversely impact our Company as well, given that IFSL is our Material Subsidiary and\r\ncontributes significantly to our consolidated financial performance and operations."
+  },
+  {
+   "id": 32,
+   "desc": "We may be required to increase or maintain our minimum ratios including capital ratio and liquidity coverage\r\nratio that could have an adverse impact on our business, prospects, results of operations, cash flows and financial\r\ncondition."
+  },
+  {
+   "id": 33,
+   "desc": "Integration or discontinuation of products or businesses involves risks and may adversely affect our business,\r\nresults of operations, cash flows and financial condition."
+  },
+  {
+   "id": 34,
+   "desc": "Our business requires funds regularly (we had a total borrowing of Rs. 101,637.64 million as at December 31, 2025),\r\nand any disruption in our funding sources on acceptable terms and at competitive rates would have an adverse\r\neffect on our business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 35,
+   "desc": "Any decline in value of our investments may have an adverse effect on our business, results of operations, cash\r\nflows and financial condition."
+  },
+  {
+   "id": 36,
+   "desc": "Our Company (on a standalone basis) and certain direct and step-down Subsidiaries, have incurred losses in the\r\npast and may incur additional losses in the future which could adversely affect our financial conditions, cash flows\r\nand results of operations."
+  },
+  {
+   "id": 37,
+   "desc": "Any downgrade to our credit ratings could increase our finance costs and adversely affect our ability to borrow on\r\na competitive basis thereby affecting our profitability and affect our business, results of operations, cash flows and\r\nfinancial condition."
+  },
+  {
+   "id": 38,
+   "desc": "If customers transfer their loans from us to other banks or financial institutions, our total gross loans and assets\r\nunder management may decrease or fail to increase, which could adversely affect our business, financial\r\ncondition, results of operations, cash flows and prospects."
+  },
+  {
+   "id": 39,
+   "desc": "We may face employee-related disruptions, misconduct, or integrity lapses that could adversely affect our business,\r\nresults of operations, cash flows and financial condition."
+  },
+  {
+   "id": 40,
+   "desc": "Risk arising from compliance with Reserve Bank of India (Non-Banking Financial Companies - Credit\r\nFacilities) Directions, 2025 and the Reserve Bank of India (Non-Banking Financial Companies - Responsible\r\nBusiness Conduct) Directions, 2025 may adversely affect our business operations, product design, prospects, cash\r\nflows and financial position."
+  },
+  {
+   "id": 41,
+   "desc": "Our Registered and Corporate Office and all of our branches are operated on leased premises and our inability to\r\nrenew such lease agreement may adversely affect our business, results of operations and financial condition."
+  },
+  {
+   "id": 42,
+   "desc": "We are unable to trace certain of our historical corporate records and secretarial documents. We cannot assure\r\nyou that no legal proceedings or regulatory actions will be initiated against our Company in the future in relation\r\nto such matters, which may adversely impact our financial condition and reputation."
+  },
+  {
+   "id": 43,
+   "desc": "There may be discrepancies between certain corporate filings made by us and our corporate records from time to\r\ntime. We cannot assure you that regulatory proceedings or actions will not be initiated against us in the future and\r\nthat we will not be subject to any penalty imposed by the competent regulatory authority in this regard."
+  },
+  {
+   "id": 44,
+   "desc": "Failure to appropriately stamp or register our key agreements, including rental agreements and loan or security\r\ndocumentation, may adversely affect our rights and ability to enforce such agreements."
+  },
+  {
+   "id": 45,
+   "desc": "We rely primarily on third-party insurance policies to insure our operations-related risks. If our insurance\r\ncoverage is inadequate, it may have an adverse effect on our business, financial condition and results of operations."
+  },
+  {
+   "id": 46,
+   "desc": "We have issued Equity Shares during the last 12 months, the price of which may be lower than the Offer Price."
+  },
+  {
+   "id": 78,
+   "desc": "The company's Material Subsidiary, InCred Financial Services Limited (\"IFSL\") significantly contributes towards its\r\nbusiness and financial performance contributing 99.65%, 99.81%, 99.85%, 99.91% and 99.72%, respectively of\r\nthe company's total revenue from operations for the six month period ended September 30, 2026 and September 30, 2025,\r\nand years ended March 31, 2026, March 31, 2025 and March 31, 2024. Any significant reduction in its contribution\r\nto the company's consolidated revenue from operations could have a material adverse impact on its business, results of\r\noperations, cash flows and financial condition."
+  },
+  {
+   "id": 79,
+   "desc": "57.55%, 53.48%, 56.09%, 49.05% and 43.33% of the company's total assets under management (\"AUM\") as at September\r\n30, 2026, September 30, 2025, March 31, 2026, March 31, 2025 and March 31, 2024, respectively were generated\r\nfrom the company's personal loans product portfolio. Any adverse impact in the demand of its personal loans portfolio could\r\nhave a material adverse impact on the company's business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 80,
+   "desc": "As at September 30, 2026, September 30, 2025, March 31, 2026, March 31, 2025 and March 31, 2024, the company's Gross\r\nNPA Ratio were 1.93%, 2.17%, 2.10%, 2.08% and 2.14%, respectively while its Net NPA Ratio were0.64%, 0.82%,\r\n0.77%, 0.73%and 0.85%, respectively. If the company's borrowers does not repay their loans on time, its non-performing loans\r\nmay rise, which could negatively affect the company's business, results of operations, cash flows, and financial condition."
+  },
+  {
+   "id": 81,
+   "desc": "The company's collection efficiency for the six month period ended September 30, 2026 and September 30, 2025, and years\r\nended March 31, 2026, March 31, 2025 and March 31, 2024, were 98.66%, 98.21%, 98.46%, 97.88% and 97.18%,\r\nrespectively. The company's collection efficiency may decline due to borrower delinquencies, fraud risks, or limitations in its\r\nrecovery mechanisms, which may adversely affect the company's business, profitability, results of operations, cash flows, and\r\nfinancial position."
+  },
+  {
+   "id": 82,
+   "desc": "77.25%, 77.10%, 75.87%, 74.28% and 67.48% of the company's total gross loans as at September 30, 2026, September 30,\r\n2025, March 31, 2026, March 31, 2025 and March 31, 2024, respectively is comprised of unsecured loans, which\r\nexposes it to heightened credit risks and may increase the company's levels of non-performing loans and overall delinquency\r\nwhich may adversely affect its business, prospects, results of operations and financial condition."
+  },
+  {
+   "id": 83,
+   "desc": "12.48%, 36.67%, 36.41%, 69.68% and 82.33% of the company's disbursements for the six month period ended September 30,\r\n2026 and September 30, 2025, and years ended March 31, 2026 March 31, 2025 and March 31, 2024, respectively\r\nof its student loan portfolio is concentrated in the United States of America (\"U.S.\"). Any regulatory\r\nannouncements or policy actions in the U.S. may adversely affect demand for student loans and, consequently,\r\nthe company's business, results of operations, cash flows, and financial condition."
+  },
+  {
+   "id": 84,
+   "desc": "The Company, Subsidiaries, Directors, Promoter, KMPs and SMPs are or may be involved in certain legal and\r\nregulatory proceedings. Any adverse decision in such proceedings may have a material adverse effect on the company's\r\nbusiness, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 85,
+   "desc": "The company has witnessed negative net cash (used in) operating activities during the six month period ended September\r\n30, 2026 and September 30, 2025, or years ended March 31, 2026, 2025 and 2024. The company may continue to witness\r\nnegative cash flows (used in) operating activities going forward, which may impact its liquidity, ability to fund\r\noperations and growth, and could adversely affect the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 86,
+   "desc": "The company's Statutory Auditors and its Previous Statutory Auditors have included certain observations / modifications to\r\nthe annexure to their auditors report on the audited consolidated financial statements of the Company for the year\r\nended March 31, 2026, March 31, 2025 and March 31, 2024. There can be no assurance that such\r\nobservations/modifications will not be included in the company's financial statements going forward which may have negative\r\nimpact on the company's reputation and financial condition."
+  },
+  {
+   "id": 87,
+   "desc": "The company may enters into related party transactions in the ordinary course of its business, and the company cannot assure you that\r\nsuch transactions will not have an adverse effect on its results of operations and financial condition."
+  },
+  {
+   "id": 88,
+   "desc": "The company's Material Subsidiary, InCred Financial Services Limited is subject to periodic inspections by the Reserve Bank\r\nof India. Non-compliance with the RBI's observations made during their inspections could expose it to penalties\r\nand restrictions as well as cancellation of the company's license, which could have an adverse effect on its business, financial\r\ncondition, results of operations and cash flows."
+  },
+  {
+   "id": 89,
+   "desc": "The company has loans from banks, which may be recalled on demand. Failures to repay such loans in a timely manner\r\nmay have a material adverse effect on the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 90,
+   "desc": "The company's collections bank account has been blocked or had restrictions placed on it in the past. Any such future blocks\r\nmay adversely affect the company's business, cash flows and operations."
+  },
+  {
+   "id": 91,
+   "desc": "Certain Promoter Group Entities and Group Companies have faced regulatory actions in the past."
+  },
+  {
+   "id": 92,
+   "desc": "The company may experience difficulties in expanding its branch network into new regions and markets in India which\r\nmay have an adverse effect on the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 93,
+   "desc": "One of the company's Directors has not been able to trace documents pertaining to his educational qualifications."
+  },
+  {
+   "id": 94,
+   "desc": "The company may faces asset-liability mismatches, which could affect its liquidity and consequently, may adversely affect\r\nthe company operations and profitability."
+  },
+  {
+   "id": 95,
+   "desc": "38.25%, 36.43%, 36.59%, 34.32% and 30.56% of the company's total assets under management (\"AUM\") as at September\r\n30, 2026, September 30, 2025, March 31, 2026, March 31, 2025 and March 31, 2024, respectively, were sourced\r\nthrough its top 10 channel partners, including direct selling agents, connectors, education counsellors, and other\r\npartners (collectively \"Channel Partners\"). Any adverse developments affecting these channel partners may have\r\nan adverse impact on the company's business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 96,
+   "desc": "5.82%, 7.47%, 6.74%, 8.30% and 9.75% of the company's personal loans AUM as at September 30, 2026, September 30, 2025,\r\nMarch 31, 2026, March 31, 2025 and March 31, 2024, respectively were from new-to-credit customers, which\r\nexposes the company to elevated."
+  },
+  {
+   "id": 97,
+   "desc": "The company's business is particularly vulnerable to interest rate risk, and volatility in interest rates could have an adverse\r\neffect on its net interest income, net interest margin, results of operations and cash flows."
+  },
+  {
+   "id": 98,
+   "desc": "The company may not be successful in implementing its growth strategies or sustain the company's historical growth, which could\r\nadversely affect its business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 99,
+   "desc": "The company operates in a highly competitive industry and its inability to compete effectively may adversely affect the company's\r\nbusiness, reputation, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 100,
+   "desc": "The company is dependent on its Promoter, Bhupinder Singh, and other Senior Management and Key Managerial\r\nPersonnel to grow the company's business. For the six month period ended September 30, 2026 and September 30, 2025 and\r\nyears ended March 31, 2026, 2025 and 2024, its overall attrition rate was 16.46%, 18.56%, 28.04%, 21.66% and\r\n24.01%, respectively. The loss of, or the company's inability to hire, retain, train, and motivate qualified personnel could\r\nadversely affect its business, results of operations, and financial condition."
+  },
+  {
+   "id": 101,
+   "desc": "Its Group Companies (i) InCred Capital Financial Services Limited, is involved in ventures which are engaged\r\nin the same line of activity or business as that of the Company, i.e., merchant banking services and (ii) InCred\r\nPrime Finance Private Limited, is involved in ventures which are engaged in the same line of activity or business\r\nas that of the company's Material Subsidiary, IFSL, i.e., NBFC, although InCred Prime and IFSL target different segments\r\nof the NBFC lending market and have entered into a non-conflict agreement dated October 29, 2025 to avoid\r\nand/or resolve any conflict which may arise between them."
+  },
+  {
+   "id": 102,
+   "desc": "An inability to recover outstanding amounts due under defaulted loans within the company's secured loan portfolio, from\r\nrealisation of security due to factors such as declining asset value, legal or documentation risks, adverse market\r\nconditions or regulatory limitations could adversely affect the company's business, financial condition, results of operations\r\nand cash flows."
+  },
+  {
+   "id": 103,
+   "desc": "Post the filing of the UDRHP-I, certain allegations have been made against the Company and its Material\r\nSubsidiary by certain persons, including anonymous persons/ person using pseudonyms and persons acting\r\nthrough legal counsel, through representations submitted to, inter alia, SEBI, the Stock Exchanges, the BRLMs\r\nand certain statutory/governmental authorities. Such allegations may adversely affect the company's reputation and business."
+  },
+  {
+   "id": 104,
+   "desc": "The company's student loan business is subject to significant seasonality, which may lead to fluctuations in its operating\r\nperformance, cash flows, and financial condition."
+  },
+  {
+   "id": 105,
+   "desc": "The company depends on its internal credit evaluation policy, data algorithms, and technology platform for credit decisions.\r\nAny inaccuracy or gaps in these processes could materially affect the company's business, prospects, results of operations,\r\ncash flows and financial condition."
+  },
+  {
+   "id": 106,
+   "desc": "The company has a limited history of operating as a public company, which may affect investor assessment of its business\r\nand future prospects."
+  },
+  {
+   "id": 107,
+   "desc": "The company's contingent liabilities and commitments amounted to Rs.1,716.36 million as at September 30, 2026, representing\r\n3.65% of its net worth, which may affect the future cash outflows and liquidity."
+  },
+  {
+   "id": 108,
+   "desc": "The company may not successfully scale its loans against property (\"LAP\") portfolio, which could adversely affect the company's\r\nbusiness, financial condition, results of operations, and cash flows."
+  },
+  {
+   "id": 109,
+   "desc": "Non-compliance with financial covenants or other conditions in the company's financing arrangements may result in\r\nacceleration or recall of its borrowings. Furthermore, the company assign or securitise some portion of its loan assets to\r\nbanks and other institutions. An inability to comply with repayment and other covenants in the company's financing\r\nagreements or any deterioration in the performance of any pool of receivables assigned or securitised to banks and\r\nother institutions may adversely impact the Company as well, given that IFSL is its Material Subsidiary and\r\ncontributes significantly to the company's consolidated financial performance and operations."
+  },
+  {
+   "id": 110,
+   "desc": "The company may be required to increase or maintain its minimum ratios including capital ratio and liquidity coverage\r\nratio that could have an adverse impact on the company's business, prospects, results of operations, cash flows and financial\r\ncondition."
+  },
+  {
+   "id": 111,
+   "desc": "Integration or discontinuation of products or businesses involves risks and may adversely affect the company's business,\r\nresults of operations, cash flows and financial condition."
+  },
+  {
+   "id": 112,
+   "desc": "The company's business requires funds regularly (its had a total borrowing of Rs.141,149.31 million as at September 30, 2026),\r\nand any disruption in the company funding sources on acceptable terms and at competitive rates would have an adverse\r\neffect on its business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 113,
+   "desc": "Any decline in value of the company's investments may have an adverse effect on its business, results of operations, cash\r\nflows and financial condition."
+  },
+  {
+   "id": 114,
+   "desc": "The Company (on a standalone basis) and certain direct and step-down Subsidiaries, have incurred losses in the\r\npast and may incur additional losses in the future which could adversely affect its financial conditions, cash flows\r\nand results of operations."
+  },
+  {
+   "id": 115,
+   "desc": "Any downgrade to the company's credit ratings could increase its finance costs and adversely affect the company's ability to borrow on\r\na competitive basis thereby affecting its profitability and affect the company's business, results of operations, cash flows and\r\nfinancial condition."
+  },
+  {
+   "id": 116,
+   "desc": "If customers transfer their loans from the company to other banks or financial institutions, its total gross loans and assets\r\nunder management may decrease or fails to increase, which could adversely affect the company's business, financial\r\ncondition, results of operations, cash flows and prospects."
+  },
+  {
+   "id": 117,
+   "desc": "The company may faces employee-related disruptions, misconduct, or integrity lapses that could adversely affect its business,\r\nresults of operations, cash flows and financial condition."
+  },
+  {
+   "id": 118,
+   "desc": "Risk arising from compliance with Reserve Bank of India (Non-Banking Financial Companies - Credit\r\nFacilities) Directions, 2025 and the Reserve Bank of India (Non-Banking Financial Companies - Responsible\r\nBusiness Conduct) Directions, 2025 may adversely affect the company's business operations, product design, prospects, cash\r\nflows and financial position."
+  },
+  {
+   "id": 119,
+   "desc": "The company's Registered and Corporate Office and all of its branches are operated on leased premises and the company's inability to\r\nrenew such lease agreement may adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 120,
+   "desc": "The company is unable to trace certain of its historical corporate records and secretarial documents. The company cannot assure\r\nyou that no legal proceedings or regulatory actions will be initiated against the Company in the future in relation\r\nto such matters, which may adversely impact its financial condition and reputation."
+  },
+  {
+   "id": 121,
+   "desc": "There may be discrepancies between certain corporate filings made by the company and its corporate records from time to\r\ntime. The company cannot assure you that regulatory proceedings or actions will not be initiated against it in the future and\r\nthat the company will not be subject to any penalty imposed by the competent regulatory authority in this regard."
+  },
+  {
+   "id": 122,
+   "desc": "Failures to appropriately stamp or register the company's key agreements, including rental agreements and loan or security\r\ndocumentation, may adversely affect its rights and ability to enforce such agreements."
+  },
+  {
+   "id": 123,
+   "desc": "The company relies primarily on third-party insurance policies to insure its operations-related risks. If the company's insurance\r\ncoverage is inadequate, it may have an adverse effect on the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 124,
+   "desc": "The company has issued Equity Shares during the last 12 months, the price of which may be lower than the Offer Price."
+  },
+  {
+   "id": 125,
+   "desc": "Grants of stock options under the company's employee stock option schemes may result in a charge to its profit and loss\r\naccount and, to that extent, affect the company's financial condition."
+  },
+  {
+   "id": 126,
+   "desc": "Exposure to NBFCs may result in credit risk during market downturns or sectoral distress which could impact the company's\r\nasset quality, profitability, and overall financial position."
+  },
+  {
+   "id": 127,
+   "desc": "As a public limited company with a large and dispersed shareholder base, its may be unable to restrict the transfer\r\nof the company's Equity Shares and may be subject to regulatory scrutiny regarding the build-up of its equity capital since\r\nincorporation on account of the company's large shareholder base while being an unlisted company. Any adverse findings\r\nor compliance gaps could materially affect the Company's business, financial condition, and reputation."
+  },
+  {
+   "id": 128,
+   "desc": "Any actual or perceived breach of privacy or data security, or failures to comply with evolving data protection laws,\r\ncould adversely impact the company's business, reputation, and financial performance."
+  },
+  {
+   "id": 129,
+   "desc": "The company's Statutory Auditors have included an emphasis of matter in their auditors report describing the purpose and\r\nbasis of preparation of its special purpose consolidated interim financial statements and audited financial\r\nstatements for the six month period ended September 30, 2026. There can be no assurance that going forward such\r\nemphasis or any similar observations will not be included by the company's statutory auditors in their audit reports, which\r\ncould have an adverse impact on its reputation."
+  },
+  {
+   "id": 130,
+   "desc": "The company carry goodwill and other intangible assets on its balance sheet, which are subject to impairment testing. Any\r\nrequirement to record an impairment loss could adversely affect the company's financial condition, results of operations and\r\nnet worth."
+  },
+  {
+   "id": 131,
+   "desc": "The company's business is subject to statutory and regulatory licensing requirements, and any inability to obtain, maintain,\r\nor renew such approvals may negatively impact its revenue from operations, reputation, business, financial\r\ncondition, results of operations and cash flows."
+  },
+  {
+   "id": 132,
+   "desc": "The company relies on a brand license agreement with its Promoter Group company, InCred Finserv Private Limited\r\n(formerly known as InCred Management and Technology Services Limited), to use the InCred logo. Any\r\ntermination of the company's rights to use the InCred logo or any reputational harm to the InCred brand could materially\r\nand adversely affect its brand recognition, business, financial condition and results of operations."
+  },
+  {
+   "id": 133,
+   "desc": "Adverse publicity including negative developments involving its Group Companies or Promoter Group\r\nCompanies sharing the \"InCred\" name could damage the company's reputation and negatively affect its business\r\noperations, financial results and cash flows."
+  },
+  {
+   "id": 134,
+   "desc": "Internal or external fraud or misconduct by the company's employees could adversely affect its reputation, results of\r\noperations and cash flows."
+  },
+  {
+   "id": 135,
+   "desc": "The company faces the risk of its products being inappropriately marketed or misrepresented by employees, partners, agents,\r\nthird parties, or through the company's technology platform, which may lead to regulatory actions, loss of reputation,\r\ncustomer grievances, and adverse financial impact."
+  },
+  {
+   "id": 136,
+   "desc": "If the company fails to maintain an effective system of internal controls, its may not be able to successfully manage, or\r\naccurately report, the company's financial risks. Despite its internal control systems, the company may be exposed to operational\r\nrisks, including fraud, petty theft and embezzlement, which may adversely affect the company's reputation, business,\r\nfinancial condition, results of operations and cash flows."
+  },
+  {
+   "id": 137,
+   "desc": "Any variation in the utilisation of the Net Proceeds would be subject to certain compliance requirements, including\r\nprior Shareholders approval. Further, the company funding requirements and deployment of the Net Proceeds of the Offer\r\nare based on management estimates and have not been independently appraised. The company's management will have broad\r\ndiscretion over the use of the Net Proceeds."
+  },
+  {
+   "id": 138,
+   "desc": "The company's inability to comply with mandatory anti-money laundering, combating-terrorism financing and know-your customer\r\nlaws could expose it to liability which could have a material adverse impact on the company's business, results of\r\noperations, cash flows and financial condition."
+  },
+  {
+   "id": 139,
+   "desc": "The company relies on third-party vendors and service providers for undertaking activities related to its business including\r\nfor legal, technical information technology related services and collections. Any lapse by such third-party vendors\r\nor service providers engaged by the company may adversely affect its business, reputation, financial condition, results of\r\noperations and cash flows."
+  },
+  {
+   "id": 140,
+   "desc": "The Insolvency and Bankruptcy Code, 2016 in India may affect the company's rights to recover loans from its customers\r\nwhich could adversely affect the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 141,
+   "desc": "The company may not be able to identify, monitor and manage risks or effectively implement its risk management policies\r\nwhich could have a material adverse impact on the company's business, results of operations, cash flows and financial\r\ncondition."
+  },
+  {
+   "id": 142,
+   "desc": "Concerns regarding product suitability and financial terms of product portfolio may expose it to regulatory,\r\nreputational, and business risks which could have a material adverse impact on the company's business, results of operations,\r\ncash flows and financial condition."
+  },
+  {
+   "id": 143,
+   "desc": "Fraudulent impersonation of the Company's website and mobile application, misuse of its brand name and\r\ncommission of fraud in the name of the company's employees could result in significant losses to its customers and could\r\nadversely affect the company's reputation, business and investor confidence."
+  },
+  {
+   "id": 144,
+   "desc": "Industry information included in this Red Herring Prospectus has been derived from the CRISIL Report, and any\r\nreliance on information from the CRISIL Report for making an investment decision in the Offer is subject to\r\ninherent risks."
+  },
+  {
+   "id": 145,
+   "desc": "Some of the company's listed peers are significantly larger in terms of revenue and therefore may not be directly comparable,\r\nand may also have better operating metrics."
+  },
+  {
+   "id": 146,
+   "desc": "The company has not declared dividends during the six month period ended September 30, 2026 and September 30, 2025\r\nand years ended March 31, 2026, 2025 and 2024. The company's ability to pay dividends in the future will depends on its\r\nearnings, financial condition, working capital requirements, capital expenditures and restrictive covenants of the company's\r\nfinancing arrangements."
+  },
+  {
+   "id": 147,
+   "desc": "Any downturn in the macroeconomic environment in India could adversely affect the company's business, results of\r\noperations, cash flows and financial condition."
+  },
+  {
+   "id": 148,
+   "desc": "The company's Non-Executive Directors, Key Managerial Personnel and Senior Management have interests in the Company\r\nin addition to their remuneration and benefits and reimbursement of expenses."
+  },
+  {
+   "id": 149,
+   "desc": "Some of the company's Directors may have interest in entities in same line of business, which may result in conflict of interest\r\nwith the company."
+  },
+  {
+   "id": 150,
+   "desc": "Debt securities of the company's Material Subsidiary, IFSL are currently listed on BSE and previously have also been listed\r\non NSE Limited, and are subject to strict regulatory requirements with respect to such listed debt securities.\r\nInability to comply with or any delay in compliance with such laws and regulations may have an adverse effect on\r\nthe company's business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 151,
+   "desc": "The company's track certain operational metrics and non-generally accepted accounting principles measures with internal\r\nsystems and tools. Certain of its operational metrics are subject to inherent challenges in measurement and any\r\nreal or perceived inaccuracies in such metrics may adversely affect the company's business and reputation."
+  },
+  {
+   "id": 152,
+   "desc": "Some of the company's Directors does not have prior experience of holding a directorship in a company whose equity shares\r\nare listed on the Stock Exchanges which may subject it to adverse regulatory actions if the company is not able to comply\r\nwith applicable laws, resulting in an impact on the price of its Equity Shares."
+  },
+  {
+   "id": 153,
+   "desc": "The weighted average cost of acquisition of Equity Shares for the company's Promoters and the Selling Shareholders may be\r\nlower than the Offer Price."
+  },
+  {
+   "id": 154,
+   "desc": "Significant differences exist between Ind AS and other accounting principles, such as U.S. GAAP and IFRS, which\r\nmay be material to investors assessments of the company's financial condition."
+  },
+  {
+   "id": 155,
+   "desc": "The company may not be able to generates enough taxable profit to offset the outstanding Deferred Tax Asset (\"DTA\") in its\r\naccounts."
+  }
+ ],
+ "about": "Our Company is registered as a merchant banker with the Securities and Exchange Board of India (\"SEBI\"), and also\r\nacts as an investment manager to a SEBI-registered alternative investment fund. Our Company is engaged in fee-based businesses, including syndication for third parties, debt arrangement, debt advisory, corporate consultancy, fund raising through debt, and referral services. Our Company's primary focus is on the syndication of rated, unrated, listed and/or unlisted bond issuances in the wholesale debt market, offered to participants and investors on a private placement basis.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 115,
+   "amt": 14950
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 1495,
+   "amt": 194350
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 1610,
+   "amt": 209300
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 66,
+   "shares": 7590,
+   "amt": 986700
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 67,
+   "shares": 7705,
+   "amt": 1001650
+  }
+ ],
+ "slug": "incred-holdings-ltd"
+}

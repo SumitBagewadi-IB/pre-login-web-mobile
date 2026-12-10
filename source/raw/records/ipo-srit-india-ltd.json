@@ -1,0 +1,402 @@
+{
+ "compDetails": {
+  "ipoId": 39853,
+  "compName": "SRIT India Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE307K01028",
+  "slug": "srit-india-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-09-28",
+  "endDt": "2026-09-30",
+  "listedDt": "2026-10-06",
+  "allotDt": "2026-10-01",
+  "creditOfShares": "2026-10-05",
+  "initiationOfRefunds": "2026-10-05",
+  "compCategory": "Mainboard",
+  "lowLt": 123,
+  "uppLt": 130,
+  "lotSize": 115,
+  "exchange": [
+   "NSE",
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 218.4
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 617.09,
+    "totalProfit": 43.3,
+    "totalRevenue": 450
+   },
+   {
+    "year": 2025,
+    "totalAssets": 499.6,
+    "totalProfit": 33.65,
+    "totalRevenue": 389.35
+   },
+   {
+    "year": 2024,
+    "totalAssets": 447.97,
+    "totalProfit": 19.12,
+    "totalRevenue": 249.97
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 605.07,
+    "totalProfit": 40.85,
+    "totalRevenue": 439.53
+   },
+   {
+    "year": 2025,
+    "totalAssets": 490.63,
+    "totalProfit": 34.76,
+    "totalRevenue": 380.09
+   },
+   {
+    "year": 2024,
+    "totalAssets": 433.2,
+    "totalProfit": 20.61,
+    "totalRevenue": 244.98
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-09-28",
+   "qib": 91.8366041666667,
+   "nii": 312.990160714286,
+   "employee": 0,
+   "retail": 63.7040153061224,
+   "total": 125.16
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Established track record with end-to-end product solution and integration capabilities."
+  },
+  {
+   "id": 2,
+   "desc": "Diverse Order Book across offerings for multiple clients & geographies."
+  },
+  {
+   "id": 3,
+   "desc": "Extensive geographic footprint with scalable operations across key markets."
+  },
+  {
+   "id": 4,
+   "desc": "Strong financial performance and healthy balance sheet."
+  },
+  {
+   "id": 5,
+   "desc": "Experienced Promoters and Senior Management team, having domain knowledge."
+  }
+ ],
+ "risks": [
+  {
+   "id": 67,
+   "desc": "Majority of the company's projects have been awarded through competitive bidding process, which is heavily dependent on\r\ntenders from Government entities, accounting for approximately 89.41%, 91.34%, and 81.84% of its revenue\r\nfrom operations for Fiscals 2026, 2025, and 2024, respectively. Failures to qualify for, complete or win new contracts could negatively impact the company's business, potentially affecting its financial condition, operational results,\r\ngrowth prospects, and cash flow stability."
+  },
+  {
+   "id": 68,
+   "desc": "A significant portion of the company's revenue from operations is attributable to its top ten customers accounting for\r\napproximately 89.36%, 92.68%, and 84.54% of the company's total revenue from operations, for the Fiscals 2026, 2025,\r\nand 2024, respectively, and its business and profitability is dependent on the company's ability to win projects from such\r\ncustomers. Loss of one or more of its customers or reduction in their demand for the company offerings could adversely\r\naffect its business, results of operations and financial conditions."
+  },
+  {
+   "id": 69,
+   "desc": "The majority of the company Order Book and revenue from operations are from the projects undertaken for the electronic\r\ngovernance sector with such projects accounting for approximately 58.40%, 63.86%, and 65.33% of its total\r\nOrder Book value, and approximately 68.39%, 61.29%, and 50.13% of the company's revenue from operations, for the\r\nFiscal 2026, Fiscal 2025, and Fiscal 2024, respectively. Any reduction in the activity and expenditure levels in\r\nthis sector may adversely affect its business and prospects, and may reduce the number of projects the company undertake\r\nand impede its growth. Further, any significant social, political, or economic changes in this sector could\r\nadversely affect the company's business, results of operations, financial condition, and cash flows."
+  },
+  {
+   "id": 70,
+   "desc": "The company relies on third parties, including contractors and sub-contractors, to complete specific projects or specific\r\nportions of its projects. Sub-contractor costs were 78.92%, 80.87%, and 75.42%, as a percentage of total\r\nexpenses in the Fiscals 2026, 2025, and 2024, respectively. The company would be liable for any delay or default by such\r\nsub-contractor. Further, sub-contracting of maintenance activities requires prior approval from the authorities\r\nand failures to obtain such approvals would result in a breach of the terms of the project contracts."
+  },
+  {
+   "id": 71,
+   "desc": "Trade receivables and contract assets form a substantial part of the company's Current Assets and Net Worth. Failures to\r\nmanage the same could have an adverse effect on its profitability, cash flow and liquidity."
+  },
+  {
+   "id": 72,
+   "desc": "The company's growth, in part, depends on its ability to maintain successful relationship with the company's business collaboration\r\nand consortium partners and any breakdown of such relationships could adversely affect its business, financial\r\ncondition, results of operations and cash flows."
+  },
+  {
+   "id": 73,
+   "desc": "There have been instances of non-compliances and delay in filings with respect to regulatory filings under the\r\nCompanies Act, 2013 and under the Foreign Exchange Management Act, 1999 (\"FEMA\") by the Company in\r\nthe past. Further, its may be subject to regulatory actions and penalties for any such past or future noncompliance\r\nor delays under the relevant laws, which can be substantially high once adjudicated, having an\r\nimpact on the company's business, financial condition and its reputation may be adversely affected. The company has also filed\r\ncompounding applications which have been compounded. There can be no assurance that its will not experience\r\nsimilar or other instances of non-compliance in the future."
+  },
+  {
+   "id": 74,
+   "desc": "The company's business and operations may be impacted by litigations to which the company is not first and direct parties to."
+  },
+  {
+   "id": 75,
+   "desc": "Any online security breach or cyberattack resulting in unauthorized access to the company network, systems, or data may\r\nadversely impact its business operations, financial results, and reputation."
+  },
+  {
+   "id": 76,
+   "desc": "The company Order Book may not be indicative of its future operating performance or financial results, as projects in\r\nthe company Order Book is subject to cancellations, modifications, delays, premature terminations and other\r\nuncertainties beyond its control."
+  },
+  {
+   "id": 77,
+   "desc": "The company is required to furnish bank guarantees/surety bonds/EMDs in the ordinary course of its business, and any\r\ninability to arrange such guarantees or invocation thereof could adversely affect the company's cash flows, financial\r\ncondition, and business operations."
+  },
+  {
+   "id": 78,
+   "desc": "The company may not be able to successfully manage the growth of its business if the company is not able to effectively implement\r\nits growth strategies."
+  },
+  {
+   "id": 79,
+   "desc": "For its business, the company relies heavily on its Promoters namely,  Nambiar Raghavan Madhusoodan, Prasaktha\r\nVakkiyl Nambiar and Martin Poovakkulam Chacko, who are the Managing Director, Chief Executive Officer\r\nand Whole-Time Directors, respectively as well as its Key Managerial and Senior Management. The company's business\r\nperformance may have an adverse effect by their departure or by the company failures to recruit or keep them."
+  },
+  {
+   "id": 80,
+   "desc": "During Fiscals 2026, 2025, and 2024, the attrition rate of the employees of the Company was 33.63%, 19.10%,\r\nand 24.05%, respectively. If the company is unable to hire, integrate, train and retain qualified personnel, or if its\r\nexperience high attrition levels, which are largely out of the company's control, its business, financial condition, results\r\nof operations and cash flows could suffer."
+  },
+  {
+   "id": 81,
+   "desc": "The company's Registered and Corporate Office, from where its operates, as well as the branch offices of the Company is\r\nlocated on land not owned by it and have been leased to the company by third parties. In the event its lose or are unable to renew such leasehold rights, the company's business, financial condition, cash flows and results of operations may be\r\nadversely affected."
+  },
+  {
+   "id": 82,
+   "desc": "Certain reservations, qualifications and matters of emphasis have been reported by the company's Statutory Auditors in\r\ntheir examination report on the Restated Consolidated Financial Information, which may adversely affect\r\ninvestor confidence and the trading price of its Equity Shares."
+  },
+  {
+   "id": 83,
+   "desc": "The company's business requires significant working capital, and any variation in key assumptions could result in increased\r\nfinancing needs. Any inability to meet its working capital requirements or repay financial obligations could\r\nadversely affect the company's business, financial condition, results of operations, and cash flows."
+  },
+  {
+   "id": 84,
+   "desc": "Significant investment in research and development and client-specific consultations for customised solutions\r\nmay not yield the intended benefits and could adversely affect the company margins and profitability."
+  },
+  {
+   "id": 85,
+   "desc": "The company's actual project costs and timelines may differ significantly from bid assumptions. Any inability to recover\r\nadditional expenses or manage time overruns could adversely affect its financial condition, results of\r\noperations, and cash flows."
+  },
+  {
+   "id": 86,
+   "desc": "If the company fails to protect or incur significant costs in defending its intellectual property or if the company infringe the\r\nintellectual property rights of others, its business, results of operation, financial condition and cash flows could\r\nbe adversely affected."
+  },
+  {
+   "id": 87,
+   "desc": "As on the date of this RHP, the company has neither identified any specific target entities/ businesses, nor signed any\r\ndefinitive agreements with any such targets/ entities whose acquisition will be funded from the Net Proceeds."
+  },
+  {
+   "id": 88,
+   "desc": "The company has experienced negative net cash flow from investing and financing activities in the past years and may\r\ncontinue to do so in future, which could have a material adverse effect on its business, prospects, financial\r\ncondition, cash flows and results of operations."
+  },
+  {
+   "id": 89,
+   "desc": "The company's past performance may not be indicative of its future growth. An inability to effectively manage the company's growth,\r\nimplement its strategies and expansion plan may have an adverse effect on the company's business prospects and future\r\nfinancial performance."
+  },
+  {
+   "id": 90,
+   "desc": "Any delay in payment of statutory dues by the Company in future, may result in the imposition of penalties and\r\nin turn may have an adverse effect on the Company's business, financial condition, results of operation and\r\ncash flows."
+  },
+  {
+   "id": 91,
+   "desc": "Dependence on third-party OEMs for hardware and server infrastructure exposes it to risks of cost escalation\r\nand procurement delays, which could adversely impact project timelines and business operations."
+  },
+  {
+   "id": 92,
+   "desc": "For the Fiscals 2026, 2025, and 2024, the cost of supplies from the company's top ten suppliers represented 60.03%, 78.63%,\r\nand 79.41%, of its total expenses, respectively. The company relies on its suppliers for various critical aspects of the company's\r\ninformation technology infrastructure. If any of its top 10 suppliers ceased supplying products/services to the company\r\nand its were unable to find a supplier to replace it, it could have an adverse effect on the company's business, financial\r\ncondition, results of operations, and cash flows."
+  },
+  {
+   "id": 93,
+   "desc": "The company's international business exposes it to complex management, legal, tax and economic risks, which could\r\nadversely affect the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 94,
+   "desc": "The company may enters into necessary or desirable strategic acquisitions, or make acquisitions, or investments to grow its\r\nbusiness. Any failures to achieve the anticipated benefits from these strategic acquisitions, or investments with\r\nits existing business, could adversely affect the company."
+  },
+  {
+   "id": 95,
+   "desc": "The company's ability to invest in foreign subsidiaries or joint ventures is constrained by applicable restrictions under\r\nIndian overseas investment laws as well as laws of the relevant international jurisdictions, which could adversely\r\naffect the company's business prospects and international growth strategy."
+  },
+  {
+   "id": 96,
+   "desc": "There are certain outstanding legal proceeding involving the Company, Directors, Subsidiary, RICT India\r\nPrivate Limited and one of its KMPs. Any adverse outcome in such proceeding may have an adverse impact on\r\nthe company's reputation, business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 97,
+   "desc": "The company's business will suffer if its fails to anticipate and develop new services and enhance existing services in order\r\nto keep pace with rapid changes in technology and in the industries on which the company focus."
+  },
+  {
+   "id": 98,
+   "desc": "The company relies on proprietary and third-party software solutions, and any failures or defect in these systems could\r\nadversely affect its operations and financial condition."
+  },
+  {
+   "id": 99,
+   "desc": "The company faces certain competitive pressures from the existing competitors and new entrants in both public and private\r\nsector. Increased competition and aggressive bidding by such competitors are expected to make the company's ability to\r\nprocure business in future more uncertain which may adversely affect its business, financial condition and\r\nresults of operations."
+  },
+  {
+   "id": 100,
+   "desc": "The company's ability to implement AI solutions depends in part on its ability to operates with third-party services and any\r\nfailures to do so could adversely impact the company operations."
+  },
+  {
+   "id": 101,
+   "desc": "The company incur employee benefits expense, as part of its operations. An increase in employee costs, including on\r\naccount of changes in regulations, may prevent the company from maintaining its competitive advantage and may reduce\r\nthe company profitability."
+  },
+  {
+   "id": 102,
+   "desc": "In addition to undertaking projects on a principal basis, the company also execute certain projects as a sub-contractor,\r\nwhich may involve additional conditions and requirements. Failures to comply with these conditions could result\r\nin early termination or penalties imposed by the primary contractor, potentially adversely affecting the company's cash\r\nflows, business operations, and financial performance."
+  },
+  {
+   "id": 103,
+   "desc": "The company's marketing and advertising campaigns, may not be successful in increasing the popularity of its products\r\nand offerings which may adversely affect the company's business and results of operations."
+  },
+  {
+   "id": 104,
+   "desc": "The company's Subsidiaries are involved in the same or similar line of activity or business as that of the Company."
+  },
+  {
+   "id": 105,
+   "desc": "Any failures to obtain, renew and maintain requisite statutory and regulatory permits, licenses and approvals for\r\nthe company operations from time to time may adversely affect its business."
+  },
+  {
+   "id": 106,
+   "desc": "Certain of the company's Promoters, namely  Nambiar Raghavan Madhusoodan, Prasaktha Vakkiyl Nambiar and\r\nMartin Poovakkulam Chacko have provided personal guarantees as security for certain facilities availed by the\r\nCompany. If these guarantees are revoked, its may be unable to procure alternative guarantees satisfactory to\r\nthe company's lenders, which may adversely affect its business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 107,
+   "desc": "The Company has availed unsecured borrowings from its Promoters which is repayable on demand."
+  },
+  {
+   "id": 108,
+   "desc": "The company's business and growth strategy depends on the quality and successful implementation of its AI solutions.\r\nDelays or failures in meeting contractual timelines or the expectation of the company's clients may result in cost overrun,\r\nloss of business and disputes which in turn could adversely impact its business, financial condition and results\r\nof operations."
+  },
+  {
+   "id": 109,
+   "desc": "The emergence of new and advanced technologies could render the company's existing solutions obsolete or irrelevant\r\nwhich could adversely impact its results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 110,
+   "desc": "The company uses of open-source software may expose it to increased costs, legal risks, or operational challenges if license\r\nterms change or additional compliance obligations arise."
+  },
+  {
+   "id": 111,
+   "desc": "The company does not retain full ownership of certain software developed for Government clients, which may restrict its\r\nability to independently commercialize or monetize such solutions."
+  },
+  {
+   "id": 112,
+   "desc": "The company enters into related party transactions in the ordinary course of its business and the company cannot assure you that\r\nsuch transactions will not have an adverse effect on its results of operation and financial condition."
+  },
+  {
+   "id": 113,
+   "desc": "The company's financing agreements contain covenants that limit its flexibility in operating the company's business. Further, the\r\nCompany has availed unsecured loans from banks and other financial institutions, which may be recalled on\r\ndemand. If the company is not in compliance with certain of these covenants and are unable to obtain waivers from the\r\nrespective lenders, its lenders may accelerate the repayment schedules, and enforce their respective security\r\ninterests, leading to a material adverse effect on the company's business and financial condition."
+  },
+  {
+   "id": 114,
+   "desc": "The company does not have any direct hedging policy in place and are exposed to foreign currency fluctuation risks.\r\nExchange rate fluctuations may adversely affect its results of operations as a certain portion of the company's revenue\r\nand is denominated in foreign currencies."
+  },
+  {
+   "id": 115,
+   "desc": "An inability to maintain adequate insurance cover in connection with the company's business may adversely affect its\r\noperations and profitability."
+  },
+  {
+   "id": 116,
+   "desc": "Certain unsecured loans have been availed by the company's Subsidiary, RICT India Private Limited, which may be recalled\r\nby lenders at any time."
+  },
+  {
+   "id": 117,
+   "desc": "The company's contingent liabilities could materially and adversely affect its business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 118,
+   "desc": "Failures to comply with laws and regulations applicable to the company's business could subject it to fines and penalties\r\nand could also cause the company to lose customers or otherwise harm its business."
+  },
+  {
+   "id": 119,
+   "desc": "Non-compliance with applicable government IT, cybersecurity, accessibility, and public procurement guidelines\r\nmay adversely affect the company's business operations, eligibility in government tenders, and reputation."
+  },
+  {
+   "id": 120,
+   "desc": "Except for R Thiyagarajan and Karthick Varadarajan, the Independent Directors of the Company, none of its\r\nDirectors have prior experience as directors in any other listed company in India. This may pose certain potential\r\nchallenges for the Company, and in the event of any material non-compliance for which its Directors are held\r\nliable, it may become necessary for the company to appoint new directors."
+  },
+  {
+   "id": 121,
+   "desc": "This Red Herring Prospectus contains information from industry sources including the industry report\r\ncommissioned by the Company from Dun & Bradstreet, and reliance on such information for making an\r\ninvestment decision in the Issue is subject to certain inherent risks."
+  },
+  {
+   "id": 122,
+   "desc": "The company faces industry-specific operational and adoption challenges in its key sectors, which could adversely impact\r\nthe scalability and effectiveness of the company's solutions."
+  },
+  {
+   "id": 123,
+   "desc": "Any variation in the utilization of the Net Proceeds would be subject to certain compliance requirements,\r\nincluding prior shareholders approval."
+  },
+  {
+   "id": 124,
+   "desc": "The company has not yet placed orders or entered into definitive agreements for the equipment and skilled personnel that\r\nthe company proposes to finance from the Net Proceeds. In the event of any delay in placing such orders, or in the event\r\nthe vendors are not able to provide the equipment in a timely manner, or at all, it may result in time and cost\r\noverruns and the company's business, prospects and results of operations may be adversely affected."
+  },
+  {
+   "id": 125,
+   "desc": "The company funding requirements and proposed deployment of the Net Proceeds have not been appraised by a bank or\r\na financial institution, and the proposed utilization of Net Proceeds is based on, amongst others, the company's current\r\nbusiness plan and management estimates, and if there are any delays or cost overruns, its business, cash flows,\r\nfinancial condition and results of operations may be adversely affected."
+  },
+  {
+   "id": 126,
+   "desc": "The company's Promoter, Managing Director and Chief Executive Officer,  Nambiar Raghavan Madhusoodan has\r\nsignificant control over the Company and has the ability to direct its business and affairs; their interests may\r\nconflict with your interests as a shareholder."
+  },
+  {
+   "id": 127,
+   "desc": "The Company has not paid dividends during the last three Fiscals and during the current Fiscal. There can be\r\nno assurance that the Company will be in a position to pay dividends in the future. The company's ability to pay dividends\r\nin the future may be affected by any material adverse effect on its future earnings, financial condition or cash\r\nflows."
+  },
+  {
+   "id": 128,
+   "desc": "Its Promoters and Directors have interests in the Company other than reimbursement of expenses incurred or\r\nnormal remuneration or benefits. Any real or potential conflicts of interest that may arise in this regard may\r\nmaterially adversely impact the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 129,
+   "desc": "The company has in this Red Herring Prospectus included certain non-GAAP financial measures and certain other\r\nindustry measures related to its operations and financial performance. These non-GAAP measures and industry\r\nmeasures may vary from any standard methodology that is applicable across the Indian IT industry, and\r\ntherefore may not be comparable with financial or industry related statistical information of similar\r\nnomenclature computed and presented by other companies."
+  },
+  {
+   "id": 130,
+   "desc": "Significant differences exist between Ind AS and other accounting principles, such as US GAAP and\r\nInternational Financial Reporting Standards (\"IFRS\"), which may affect investor's assessment of the company's financial\r\ncondition."
+  },
+  {
+   "id": 131,
+   "desc": "The determination of the Price Band is based on various factors and assumptions and the Issue Price of the Equity\r\nShares may not be indicative of the market price of the Equity Shares upon listing on the Stock Exchanges."
+  },
+  {
+   "id": 132,
+   "desc": "Pursuant to listing of the Equity Shares, the company may be subject to pre-emptive surveillance measures like Additional\r\nSurveillance Measure (ASM) and Graded Surveillance Measures (GSM) by the Stock Exchanges in order to\r\nenhance market integrity and safeguard the interest of investors."
+  }
+ ],
+ "about": "We are a Bengaluru-headquartered Information Technology and Information Technology enabled Services (\"IT/ITeS\")\r\nsolutions company offering digital solutions and automations of systems through custom application development and\r\nintegration services. We have a track record of twenty-six years in designing, implementing and operating digital platforms for Government entities and Enterprises in India and select overseas markets. The Company has successfully\r\nimplemented large-scale, mission-critical projects for both central and state government bodies across India.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 115,
+   "amt": 14950
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 1495,
+   "amt": 194350
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 1610,
+   "amt": 209300
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 66,
+   "shares": 7590,
+   "amt": 986700
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 67,
+   "shares": 7705,
+   "amt": 1001650
+  }
+ ],
+ "slug": "srit-india-ltd"
+}

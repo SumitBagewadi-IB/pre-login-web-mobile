@@ -1,0 +1,330 @@
+{
+ "compDetails": {
+  "ipoId": 95930,
+  "compName": "Roopa Screen Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE2BTZ01011",
+  "slug": "roopa-screen-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-09-24",
+  "endDt": "2026-09-28",
+  "listedDt": "2026-10-01",
+  "allotDt": "2026-09-29",
+  "creditOfShares": "2026-09-30",
+  "initiationOfRefunds": "2026-09-30",
+  "compCategory": "SME",
+  "lowLt": 60,
+  "uppLt": 64,
+  "lotSize": 2000,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 19.2
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 30,
+    "totalProfit": 6.48,
+    "totalRevenue": 50.73
+   },
+   {
+    "year": 2025,
+    "totalAssets": 22.47,
+    "totalProfit": 4.69,
+    "totalRevenue": 45.34
+   },
+   {
+    "year": 2024,
+    "totalAssets": 19.66,
+    "totalProfit": 1.5,
+    "totalRevenue": 35.71
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-09-24",
+   "qib": 111.627240143369,
+   "nii": 281.625396825397,
+   "employee": 0,
+   "retail": 529.820408163265,
+   "total": 350.06
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "In-house manufacturing facility with integrated testing capabilities."
+  },
+  {
+   "id": 2,
+   "desc": "High-quality Nickel Rotary Screens that offer superior durability, precision."
+  },
+  {
+   "id": 3,
+   "desc": "Well Diversified customer base spread across various industries & geography."
+  },
+  {
+   "id": 4,
+   "desc": "Experienced Promoters and management team having domain knowledge."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company has discontinued manufacturing operations at its Narol unit due to non-availability of certain statutory approvals.\r\nAny regulatory action in relation to past operations or operational constraints pending commencement of the company proposed\r\nmanufacturing facility may adversely affect its business."
+  },
+  {
+   "id": 2,
+   "desc": "The company's business is dependent on the performance of the textile Industry, and any slowdown or adverse developments in this\r\nsector may adversely affect its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 3,
+   "desc": "The company derives a significant portion of its revenue from the sale of the company's key product variant, Penta Screen, and any decline in\r\ndemand for this product could adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 4,
+   "desc": "The company requires certain approvals, licenses, registrations and permits to operates its business and failures to obtain or renew them\r\nin a timely manner or maintain the statutory and regulatory permits and approvals required to operates the company's business may\r\nadversely affect its operations and financial conditions."
+  },
+  {
+   "id": 5,
+   "desc": "Certain portion of the company's revenue has been dependent upon few customers, with which the company does not have firm commitments. The\r\nloss of any one or more of its major customers could have a material adverse effect on the company's business, cash flows, results of\r\noperations and financial condition."
+  },
+  {
+   "id": 6,
+   "desc": "The Company does not have long-term agreements with suppliers for its input materials and a significant increase in the\r\ncost of, or a shortfall in the availability, or deterioration in the quality, of such input materials could have an adverse effect on\r\nthe company's business and results of operations."
+  },
+  {
+   "id": 7,
+   "desc": "The company does not own the existing manufacturing facility, godown, sales depot and registered office from where its carry out the company's\r\nbusiness activities. In case of non-renewal of lease agreements or dispute in relation to uses of the said premise, the company's business\r\nand results of operations can be adversely affected."
+  },
+  {
+   "id": 8,
+   "desc": "Setting up of a new manufacturing facility requires substantial capital outlay before the company realize any benefits or returns on\r\ninvestments and is subject to the risk of unanticipated delays."
+  },
+  {
+   "id": 9,
+   "desc": "Any disruptions or shutdown of the company's manufacturing operations at its existing facilities could have an adverse effect on the company's\r\nbusiness, financial condition and results of operations."
+  },
+  {
+   "id": 10,
+   "desc": "The company's business operations are majorly concentrated in certain geographical regions and any adverse developments affecting\r\nits operations in these regions could have a significant impact on the company's revenue and results of operations."
+  },
+  {
+   "id": 11,
+   "desc": "There have been instances of delays in payment of certain statutory dues, including ESIC, GST and professional tax. Any\r\ncognizance being taken by respective authorities or future delays or non-compliance in payment of statutory obligations may\r\nresult in penalties, interest liabilities, or regulatory actions, which could adversely impact the company's business, financial condition,\r\nresults of operations and cash flows."
+  },
+  {
+   "id": 12,
+   "desc": "The company is subject to strict quality requirements and any failures to comply with quality standards may lead to cancellation of\r\nexisting and future orders, product recalls, product liability, warranty claims and other disputes and claims."
+  },
+  {
+   "id": 13,
+   "desc": "The company derives a certain portion of its revenue from trading of nickel cathodes, which is a low-margin and competitive business\r\nand may expose it to risks that could adversely affect the company's financial performance."
+  },
+  {
+   "id": 14,
+   "desc": "The company intends to utilize a significant portion of the Net Proceeds towards funding its capital expenditure requirements. While\r\ncivil construction work at the company proposed manufacturing facility has commenced, the company is yet to place orders or enters into definitive\r\nagreements for the proposed plant and machinery and electrical works, which may result in cost or time overruns."
+  },
+  {
+   "id": 15,
+   "desc": "The Company uses a trademark, which is not registered under the Trademarks Act, 1999 as on date of Red Herring\r\nProspectus. Thus, its may be subject to claims alleging breach of third party intellectual property rights."
+  },
+  {
+   "id": 16,
+   "desc": "There are certain discrepancies and inaccuracy in relation to regulatory filings made with Roc. Any penalty or action taken\r\nby any regulatory authorities in future, for non-compliance with provisions of corporate and other law could impact the\r\nreputation and financial position of the Company to that extent."
+  },
+  {
+   "id": 17,
+   "desc": "There are outstanding legal proceedings involving the Company, its Directors and the company's Promoters. Any adverse decisions\r\ncould impact its cash flows and profit or loss to the extent of demand amount, interest and penalty, divert management time\r\nand attention and have an adverse effect on the company's business, prospects, results of operations and financial condition."
+  },
+  {
+   "id": 18,
+   "desc": "The company's Promoter group entity is engaged in the similar line of business activities as those undertaken by the Company, which\r\nmay result in conflict of interest."
+  },
+  {
+   "id": 19,
+   "desc": "Inventories and trade receivables form a major part of the company's current assets, and ineffective management of the same could\r\nadversely affect its business, cash flows, profitability and liquidity."
+  },
+  {
+   "id": 20,
+   "desc": "The Company has unsecured loans which are repayable on demand."
+  },
+  {
+   "id": 21,
+   "desc": "The company operates in a competitive industry and increased competition may lead to a reduction in its revenues, reduced profit\r\nmargins or a loss of market share."
+  },
+  {
+   "id": 22,
+   "desc": "The company is dependent upon the experience and skill of its Promoters, Key Managerial Personnel and Senior Management\r\nPersonnel for conducting the company's business and undertaking its day to day operations. The loss of or the company's inability to retain, such\r\npersons could materially and adversely affect its business performance. In addition, excess rate of attrition amongst the\r\npersonnel engaged by the Company may have an adverse impact on its business operations."
+  },
+  {
+   "id": 23,
+   "desc": "If the company is unable to manage its growth effectively and further expand into new markets the company's business, future financial\r\nperformance and results of operations could be materially and adversely affected."
+  },
+  {
+   "id": 24,
+   "desc": "Changes in technology may render the company's current technologies obsolete or requires it to make substantial investments."
+  },
+  {
+   "id": 25,
+   "desc": "Any negative publicity regarding the Company, brand or products, whether substantiated or not, could adversely affect its\r\nreputation, consumer confidence and business prospects."
+  },
+  {
+   "id": 26,
+   "desc": "The company operations and workforce are exposed to a variety of occupational and operational hazards, including risks associated\r\nwith the uses of boilers, which may adversely affect the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 27,
+   "desc": "The company's insurance coverage may not be adequate to protect it against certain operating hazards and this may have a material\r\nadverse effect on the company's business."
+  },
+  {
+   "id": 28,
+   "desc": "The company is dependent on third party transportation providers for the delivery of its raw material and products. Accordingly,\r\ncontinuing increases in transportation costs or unavailability of transportation services may have an adverse effect on the company's\r\nbusiness, financial condition, results of operations and prospects."
+  },
+  {
+   "id": 29,
+   "desc": "The company operations are subject to high working capital requirements. The company's inability to maintain an optimal level of working\r\ncapital required for its business may impact the company operations adversely."
+  },
+  {
+   "id": 30,
+   "desc": "The company has in the past entered into related party transactions and may continue to do so in the future."
+  },
+  {
+   "id": 31,
+   "desc": "The company's Promoters or directors (except for an Independent Director) does not possess experience in managing publicly listed\r\ncompanies."
+  },
+  {
+   "id": 32,
+   "desc": "The Promoters (including Promoter Group) and Directors hold almost 87.40% of the Equity Shares of the Company and\r\nare therefore interested in its performance in addition to their remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 33,
+   "desc": "Under-utilization of the company's manufacturing capacities may have an adverse effect on its business, future prospects and future\r\nfinancial performance. Moreover, information relating to capacity utilization of the company's production facility included in this Red\r\nHerring Prospectus is based on certain assumptions and has been subjected to rounding off and future production and capacity\r\nutilization may vary."
+  },
+  {
+   "id": 34,
+   "desc": "The company has not obtained no-objection certificates from certain secured and unsecured lenders in relation to the proposed Issue,\r\nas the relevant financing arrangements does not contain restrictive covenants requiring such consent. Any differing interpretation\r\nof such financing terms by the lenders may, however, result in disputes or additional compliance requirements."
+  },
+  {
+   "id": 35,
+   "desc": "Certain industry, market and statistical information included in this Red Herring Prospectus has not been independently\r\nverified and may be incomplete or unreliable."
+  },
+  {
+   "id": 36,
+   "desc": "Its industry is labour intensive, and the company's business operations may be adversely affected by shortage of labour, strikes, work\r\nstoppages or increased wage demands by its employees or those of the company's suppliers."
+  },
+  {
+   "id": 37,
+   "desc": "The Objects of the Issue for which funds are being raised, are based on the company's management estimates and have not been\r\nappraised by any bank or financial institution or any independent agency."
+  },
+  {
+   "id": 38,
+   "desc": "Any variation in the utilization of the Net Proceeds as disclosed in this Red Herring Prospectus shall be subject to certain\r\ncompliance requirements, including prior approval of the shareholders of the Company."
+  },
+  {
+   "id": 39,
+   "desc": "The company cannot guarantee the accuracy or completeness of facts and other statistics with respect to India, the Indian economy\r\nand industry in which the company operates contained in the Red Herring Prospectus."
+  },
+  {
+   "id": 40,
+   "desc": "The company could be harmed by employee misconduct or errors that are difficult to detect and any such incidences could adversely\r\naffect its financial condition, results of operations and reputation."
+  },
+  {
+   "id": 41,
+   "desc": "The company has not identified any alternate source of funding and hence any failures or delay on its part to mobilize the required\r\nresources or any shortfall in the Issue proceeds may delay the implementation schedule."
+  },
+  {
+   "id": 42,
+   "desc": "The company's ability to pay any dividends will depends upon future earnings, financial condition, cash flows and working capital\r\nrequirements."
+  },
+  {
+   "id": 43,
+   "desc": "Information relating to the company's production capacities and the historical capacity utilization of its production facilities included\r\nin this Red Herring Prospectus is based on certain assumptions and has been subjected to rounding off and future production\r\nand capacity utilization may vary."
+  },
+  {
+   "id": 44,
+   "desc": "The company has incurred significant indebtedness which exposes it to various risks which may have an adverse-effect on the company's\r\nbusiness and results of operations."
+  },
+  {
+   "id": 45,
+   "desc": "Loans availed by the Company has been secured on personal guarantees of its Promoters. The company's business, financial\r\ncondition, results of operations, cash flows and prospects may be adversely affected in case of invocation of any personal\r\nguarantees provided by its Promoters."
+  },
+  {
+   "id": 46,
+   "desc": "Fraud, theft, employee negligence or similar incidents may adversely affect the company's results of operations and financial condition."
+  },
+  {
+   "id": 47,
+   "desc": "There is no monitoring agency appointed by the Company to monitor the utilization of the Issue proceeds."
+  },
+  {
+   "id": 48,
+   "desc": "The average cost of acquisition of Equity Shares by the company's Promoters could be lower than the Issue Price."
+  },
+  {
+   "id": 49,
+   "desc": "The company's Promoters and the Promoter Group will jointly continue to retain majority shareholding in the Company after the issue,\r\nwhich will allow them to determine the outcome of the matters requiring the approval of shareholders."
+  },
+  {
+   "id": 50,
+   "desc": "Limited availability of comparable listed peer companies may affect the assessment of the company's business, financial performance\r\nand operating metrics."
+  },
+  {
+   "id": 51,
+   "desc": "Certain sections of this Red Herring Prospectus disclose information from industry report commissioned and paid for by the company\r\nand any reliance on such information for making an investment decision in the Issue is subject to inherent risks."
+  },
+  {
+   "id": 52,
+   "desc": "Certain key performance indicators for certain listed industry peers included in this Red Herring Prospectus have been\r\nsourced from public sources and there is no assurance that such financial and other industry information is complete."
+  },
+  {
+   "id": 53,
+   "desc": "The company is subject to the restrictive covenants of banks in respect of the Loans/ Credit Limits and other banking facilities availed\r\nfrom them."
+  },
+  {
+   "id": 54,
+   "desc": "The Issue price of the company's Equity Shares may not be indicative of the market price of its Equity Shares after the Issue and the\r\nmarket price of the company's Equity Shares may decline below the issue price and you may not be able to sell your Equity Shares at or\r\nabove the Issue Price."
+  }
+ ],
+ "about": "Incorporated in 2013, our Company is engaged in the manufacturing of rotary nickel screens, which are used in rotary screen-printing machines, primarily by the textile manufacturers for continuous printing on fabrics. Rotary\r\nnickel screens are cylindrical, perforated metal screens that act as stencils in rotary screen-printing machines, through which printing paste is applied to imprint patterns and designs on fabrics. These screens are manufactured in various mesh counts, thicknesses, and repeat sizes to suit varied printing requirements, ranging from fine detailing to background coverage, and represent a recurring consumable for textile manufacturers, as they are replaced periodically depending on usage and production intensity.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 4000,
+   "amt": 256000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 4000,
+   "amt": 256000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 6000,
+   "amt": 384000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 14000,
+   "amt": 896000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 16000,
+   "amt": 1024000
+  }
+ ],
+ "slug": "roopa-screen-ltd"
+}

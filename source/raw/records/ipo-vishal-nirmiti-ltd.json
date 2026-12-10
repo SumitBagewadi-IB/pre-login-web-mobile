@@ -1,0 +1,395 @@
+{
+ "compDetails": {
+  "ipoId": 34843,
+  "compName": "Vishal Nirmiti Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1O5L01025",
+  "slug": "vishal-nirmiti-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-09-30",
+  "endDt": "2026-10-05",
+  "listedDt": "2026-10-08",
+  "allotDt": "2026-10-06",
+  "creditOfShares": "2026-10-07",
+  "initiationOfRefunds": "2026-10-07",
+  "compCategory": "Mainboard",
+  "lowLt": 208,
+  "uppLt": 220,
+  "lotSize": 68,
+  "exchange": [
+   "NSE",
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 178
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 335.66,
+    "totalProfit": 24.98,
+    "totalRevenue": 338.68
+   },
+   {
+    "year": 2025,
+    "totalAssets": 297.42,
+    "totalProfit": 23.64,
+    "totalRevenue": 318.52
+   },
+   {
+    "year": 2024,
+    "totalAssets": 242.65,
+    "totalProfit": 3.45,
+    "totalRevenue": 242.88
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-09-30",
+   "qib": 1.26752449533703,
+   "nii": 1.80975521394102,
+   "employee": 0,
+   "retail": 1.66843918049286,
+   "total": 1.71
+  }
+ ],
+ "strength": [
+  {
+   "id": 5,
+   "desc": "Integrated manufacturing operations enabling us to provide comprehensive solutions to our customers in the PSC sleeper & Mild Steel Pipes (MS Pipes) manufacturing sector."
+  },
+  {
+   "id": 6,
+   "desc": "Technical capabilities enhanced by relationships with reputed global prestress concrete sleeper & MS Pipes manufacturer & technology players."
+  },
+  {
+   "id": 7,
+   "desc": "Effective Order Book providing revenue visibility and long-standing relationships with railway department & other customers."
+  },
+  {
+   "id": 8,
+   "desc": "Experienced and dedicated promoters and professional management team with extensive domain knowledge."
+  }
+ ],
+ "risks": [
+  {
+   "id": 63,
+   "desc": "The company's business and revenues in the manufacturing segment for Pre-Stressed Concrete (\"PSC\") sleepers are substantially dependent on railroad infrastructure projects undertaken or awarded by government authorities such as the Ministry of Railways and operations of Indian Railways and other government owned public sector undertakings such as Indian Railways, DFCCIL (Dedicated Freight Corridor Corporation of India Ltd.) and are thereby dependent on governmental policies and budgetary allocation, accordingly, Rs. 14,421.16 lakhs, Rs. 15,294.65 lakhs and Rs. 14,695.18 lakhs corresponding to 42.61%, 47.30% and 58.09% of the company's Revenue from Operations during Fiscal 2026, Fiscal 2025 and Fiscal 2024 was generated from government authorities and entities related to the government in the manufacturing segment for PSC sleepers. Any adverse changes in the central or state government policies may lead to change in the volume of the company's business and/or a change in the terms of its contracts."
+  },
+  {
+   "id": 64,
+   "desc": "The company depends significantly on a certain number of customers for its business and revenue. A substantial decrease in the orders placed on the company by these customers or a decrease in the demand of these products may adversely impact its revenues and profitability."
+  },
+  {
+   "id": 65,
+   "desc": "The company relies on suppliers for its raw materials under the company's manufacturing segment. Though there are availability of substantial suppliers for the raw materials for its business, any loss or reduction in the number of suppliers may have an adverse effect on the company's business, results of operations and financial conditions."
+  },
+  {
+   "id": 66,
+   "desc": "A substantial increase in the company profitability in the recent past has been contributed by the increase in the revenue and the higher margins in the services segment. There can be no assurance that its will continue to enjoy higher revenue and profitability from such segment on a regular basis in the future. Any reduction of revenue or profit margins from such segment will affect the company profitability and may have an adverse effect on its financial condition and results of operation."
+  },
+  {
+   "id": 67,
+   "desc": "The company's business is based on periodic purchase orders raised by its customers based on their requirements from time to time. If its customers reduce their purchases from the company or choose not to source their requirements from the company, there may be an adverse effect on its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 68,
+   "desc": "Most of its projects are awarded to the company through a competitive bidding process involving governmental authorities. Therefore, the company's business is dependent on securing tenders for projects, which involves cost estimations and other factors for the bidding process. The company cannot assure you that its would bid where the company has been pre-qualified to submit a bid, or that its bids, when submitted or if already submitted, would necessarily result in projects being awarded to the company."
+  },
+  {
+   "id": 69,
+   "desc": "The company operations and revenue are, in general concentrated in certain specific states such as Maharashtra, Madhya Pradesh and Gujarat accounting for Rs.12,030.66 lakhs, Rs.11,502.83 lakhs and Rs.6,063.73 lakhs, representing 35.52%, 33.96% and 17.90% of the company's Revenue from Operations in Fiscal 2026 and consequently the company is exposed to certain risks emanating therefrom. Its may not be able to successfully manage some or all of such risks, which may have a material adverse effect on the company's revenue, profits, financial condition and cash flows."
+  },
+  {
+   "id": 70,
+   "desc": "A significant portion of the company's revenue is derived from its manufacturing vertical, amounting to 75.01%, 76.54% and 88.26% of the company's revenue for Fiscals 2026, 2025 and 2024. Any substantial decrease in the revenue generated from the company's manufacturing vertical may adversely impact its revenues and profitability."
+  },
+  {
+   "id": 71,
+   "desc": "Working capital projections made by the Company is based on its management's assumptions and estimated working capital requirements. A substantial amount of Offer Proceeds out of the Fresh Offer is intended to be used for working capital. The company may requires alternate funding in Fiscal 2027 post the utilization of Net Proceeds and if the Company is unable to raise sufficient working capital in a timely manner or at all, the operations of the Company will be adversely affected."
+  },
+  {
+   "id": 72,
+   "desc": "The Company had negative cash flow during certain Fiscals. Sustained negative cash flow could adversely impact its business, financial condition and results of operations."
+  },
+  {
+   "id": 73,
+   "desc": "The company's sleeper manufacturing facility in Mohol, Maharashtra is located on parcels of land owned by one of its Promoters, Brij B Tapadiya. The Company has entered into an Agreement for Sale for this property with the said Promoter and is in the process of entering into a definitive sale deed. Any failures to enters into a definitive sale deed with the company's Promoter will not give it a freehold right on the property and the company cannot assure that its will be able to continue on the property without any hindrance or being asked to vacate at any point of time by the company's Promoter in the absence of such sale deed."
+  },
+  {
+   "id": 74,
+   "desc": "The Company has significant borrowings and other financial obligations and a high debt to equity ratio, which may adversely affect its financial flexibility and which may further affect the company's results of operations and business strategies."
+  },
+  {
+   "id": 75,
+   "desc": "The company operations involve extending credit, to its customers in respect of the company's services. Consequently, its faces the risk of the uncertainty regarding the receipt of these outstanding amounts in a timely manner, or at all. Accordingly, the company had and may continue to have high levels of outstanding receivables."
+  },
+  {
+   "id": 76,
+   "desc": "The demand for the company's railway products such as PSC sleepers, precast and pre-stressed products such as noise barriers and cable ducts will depends on the implementation schedule of metro and railway projects and growth of passenger traffic in railways and metro rail transit system."
+  },
+  {
+   "id": 77,
+   "desc": "The Company and one of its Promoter, Director and employee were cited in a First Investigation Report (\"FIR\") regarding a suspected offence under the Prevention of Corruption Act, 1988. While the Company, its Promoters, Directors and employees have not been included as a part of any chargesheet or outstanding litigation in connection with the FIR, there can be no assurance that further action or proceedings in the matter will not be reinitiated, the findings of which may adversely affect the company's business, and results of operations."
+  },
+  {
+   "id": 78,
+   "desc": "The company's revenue under the services segment is primarily dependent on work orders from clients, and any delay, reduction of work orders from such clients may adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 79,
+   "desc": "The level of the company order book may not necessarily indicate what its future revenue will be and the company's actual revenue may fall short of the estimated revenue value attributed to the company order book. Its current order book may not necessarily translate into future income in the company entirety or could be delayed. Some of its current orders may be delayed or not fully paid for by the company's customers, which could have an adverse effect on its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 80,
+   "desc": "The company is dependent on third-party contract labourers for several aspects relating to its construction and manufacturing activities. Any disruption in the supply of contract labour or the company's inability to control the composition of its contract labour could adversely affect the company's business, results of operations, financial conditions and cash flows."
+  },
+  {
+   "id": 81,
+   "desc": "The company has long-standing relationships with its customers and suppliers. However, the company has not entered into any long - term contracts with its customers and instead relies on standard purchase orders and tender awards, nor have the company entered into any long - term contracts with its suppliers for the supply of the company's raw materials. Any cessation of its relationship with the company's customers and suppliers such as cancellation, modification and/or postponement of its contracts and orders due to non-existence of long-term contracts, increase in the cost of, or a shortfall in the availability of such raw materials or the company's inability to leverage existing or new relationship with its suppliers could have an adverse effect on the company's business and results of operations."
+  },
+  {
+   "id": 82,
+   "desc": "The company is subject to strict quality requirements, regular inspections and audits, and the success and wide acceptability of its products is largely dependent upon the company's quality controls and standards. Any inability to maintain quality standards may adversely affect its business prospects and financial performance, including cancellation of existing and future orders which may expose the company to warranty claims."
+  },
+  {
+   "id": 83,
+   "desc": "The company's business is dependent on and will continue to depends on its Manufacturing Facilities, and the company is subject to certain risks in its manufacturing process due to the usage of heavy machinery in the company's manufacturing operations. Any mishap, failures, slowdown or disruption in its manufacturing operations could have an adverse effect on the company's business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 84,
+   "desc": "The company is required to furnish bank guarantees as part of its business. The company's inability to arrange for such guarantees within prescribed timelines or the invocation of such guarantees may adversely affect its cash flows and financial condition."
+  },
+  {
+   "id": 85,
+   "desc": "There have been certain instances of non-compliances and delay in filings with respect to certain regulatory filings under the Companies Act, 2013 by the Company in the past. Further, its may be subject to regulatory actions and penalties for any such past or future non-compliance or delays and the company's business, financial condition and reputation may be adversely affected."
+  },
+  {
+   "id": 86,
+   "desc": "The company's business is dependent on its empanelment and continued approval as a vendor with the Research Designs and Standards Organisation (\"RDSO\") and Indian Railways, and any failures to obtain, maintain or renew such approvals, or any adverse observations in quality audits, may adversely affect the company's ability to participate in tenders, execute orders and consequently affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 87,
+   "desc": "The company's business relating to the supply of Penstock Pipes on a sub-contracting basis for Pumped Storage Projects (\"PSP\") is dependent on evolving policy and regulatory frameworks governing contractors to such PSPs in India, and any changes in such frameworks, including in relation to tendering mechanisms, technical specifications, compliance requirements and project implementation to contractors, may in turn adversely affect demand for the company's penstock products as sub-contractors, and consequently its business, results of operations and financial condition."
+  },
+  {
+   "id": 88,
+   "desc": "The company's insurance coverage may not fully cover all of its assets and may not adequately protect the company against all types of losses. Failures to insure against potential risks and liabilities may material adversely affect the company's business, results of operations, and financial condition."
+  },
+  {
+   "id": 89,
+   "desc": "$2c"
+  },
+  {
+   "id": 90,
+   "desc": "The Company and certain of its Promoters are involved in certain legal proceedings and potential litigation. Any adverse decision in such proceedings may render the company/them liable to liabilities/penalties and may adversely affect its business and results of operations."
+  },
+  {
+   "id": 91,
+   "desc": "The agreements Governing the Company's indebtedness contain conditions and restrictions on its operations, additional financing and capital structure. Such conditions and restrictions expose the company to various risks which may have an effect on its business and results of operations."
+  },
+  {
+   "id": 92,
+   "desc": "The company's Director and Promoter Ajay Bhagwandas Tapadiya is unable to trace his educational degrees/certificates and the company has relied on undertakings furnished by him for the inclusion of such details in his profile detailed in the chapter \"Its Management\" on Page 294. Accordingly, the BRLM has relied on the representation and undertakings submitted for incorporating the relevant information in this Red Herring Prospectus and have not been able to independently verify such information due to the non-availability of records."
+  },
+  {
+   "id": 93,
+   "desc": "The land on which the company's Corporate Office and some of its Manufacturing Units are located, are either on a leave and license agreement or on a lease agreement. If the company is unable to renew such agreements or relocate its operations at commercially reasonable terms, there may be an adverse effect on the company's business, financial condition, operations and cash flows."
+  },
+  {
+   "id": 94,
+   "desc": "The company's business depends on its Promoters and Senior Management and the company's ability to attract and retain Key Managerial Personnel. Any attrition of its Senior Management and/ or Key Managerial Personnel or an inability to attract, hire and retain such personnel may affect the company's business growth."
+  },
+  {
+   "id": 95,
+   "desc": "If the company fails to comply with the product specifications, delivery schedules and production standards prescribed by its customers, the company may be faced with liabilities and adverse consequences, including monetary penalties, warranty claims and loss of its customers, which could have an adverse effect on the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 96,
+   "desc": "Under-utilization of the company's Manufacturing Facilities and an inability to effectively utilize its manufacturing capacities could have an adverse effect on the company's financial performance in the event no additional order is received."
+  },
+  {
+   "id": 97,
+   "desc": "The company has contingent liabilities which could materially and adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 98,
+   "desc": "The company's business requires it to maintain an information and reporting system. The company may not be successful in improving inadequacies in its information and reporting systems and any disruptions in such systems, could materially adversely affect the company's business, results of operations, financial condition and prospects."
+  },
+  {
+   "id": 99,
+   "desc": "The company's Promoters have interest in entities, which are allowed to be engaged in lines of business similar to that of the Company including its Group Companies which have objects similar to that of the Company. Any conflict of interest which may occur between its business and the activities undertaken by such entities could adversely affect the company's business and prospects."
+  },
+  {
+   "id": 100,
+   "desc": "The company's success is also dependent on its ability to attract, hire, train and retain experienced and skilled personnel. The company's inability to hire and retain its key employee force may have an adverse effect on the company's business."
+  },
+  {
+   "id": 101,
+   "desc": "Certain of the company's corporate records and statutory filings are not traceable. Its cannot assure you that no legal proceedings or regulatory actions will be initiated against the company in the future in relation to any such discrepancies."
+  },
+  {
+   "id": 102,
+   "desc": "The company may be unable to adequately protect its intellectual property and may be subject to risks of infringement claims."
+  },
+  {
+   "id": 103,
+   "desc": "The company's business requires working capital. Any failures in arranging adequate working capital for its operations may adversely affect the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 104,
+   "desc": "If the company fails to obtain, renew or maintain its statutory and regulatory permits and approvals in a timely manner or at all, the company may be unable to fully or partially operates its businesses and the company's results of operations may be adversely affected."
+  },
+  {
+   "id": 105,
+   "desc": "The company has availed unsecured loans that may be recalled at any time and if recalled at any time may affect its financial condition and results of operations."
+  },
+  {
+   "id": 106,
+   "desc": "Shortage or non-availability of electricity and water could affect the company's manufacturing operations and have an adverse effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 107,
+   "desc": "There have been certain instances of delay in payment of statutory contributions/ amounts by the Company. Its may be subject to regulatory actions and penalties for such delays which may have an adverse effect on the company's business & financial condition."
+  },
+  {
+   "id": 108,
+   "desc": "The company's business operations in the power generation segment through wind energy are subject to various risks including climatic dependency, regulatory changes, and technological limitations including uncertainty in the regulatory framework governing banking and wheeling of renewable energy in Maharashtra, India where the company's windmills are situated. Any reduction, withdrawal, or adverse modification of these regulatory frameworks, climatic conditions or technological limitations could render its wind generation projects financially unviable and may affect the company's revenue."
+  },
+  {
+   "id": 109,
+   "desc": "The company's actual cost incurred in completing a project may vary substantially from the assumptions underlying its bid. The company may be unable to recover all or some of the additional expenses incurred, which could adversely affect its financial condition, results of operation and cash flows."
+  },
+  {
+   "id": 110,
+   "desc": "The company operations are subject to physical hazards and similar risks that could expose it to material liabilities, loss in revenues and increased expenses."
+  },
+  {
+   "id": 111,
+   "desc": "The company is dependent on the recognition of its brand and reputation. Any loss of brand value and reputation of the company's brand may have an adverse effect on its business and results of operation."
+  },
+  {
+   "id": 112,
+   "desc": "The company has in the past entered into related party transactions and may continue to do so in the future."
+  },
+  {
+   "id": 113,
+   "desc": "The Company as a part of its business requirement have availed loans and debt financing in the past and may avail such loans in the future. Any failures in payment of interest towards such loans or repayment of the loans in a timely manner may affect the reputation and financial condition of the Company."
+  },
+  {
+   "id": 114,
+   "desc": "The growth of the company's business is largely dependent on understanding the market and implementing and executing the correct business strategy accordingly. Any failures on its part to implement and execute the required business strategy in the correct manner may have an adverse effect on the company's business and results of operations."
+  },
+  {
+   "id": 115,
+   "desc": "The company faces intense competition from other service providers in the similar area of business. If the company is unable to compete effectively, its business, results of operations and cash flows may be materially and adversely affected."
+  },
+  {
+   "id": 116,
+   "desc": "The Company will not receive any proceeds from the Offer for Sale forming part of the proposed Initial Public Offer."
+  },
+  {
+   "id": 117,
+   "desc": "The Objects of the Offer have not been appraised by any bank or financial institution. The company funding requirements and proposed deployment of the Net Proceeds are based on management estimates and may be subject to change based on various factors, some of which may be beyond the company's control. Any variation in the utilization of the Net Proceeds or in the terms of the conditions as disclosed in this Red Herring Prospectus would be subject to certain compliance requirements, including prior shareholders approval."
+  },
+  {
+   "id": 118,
+   "desc": "The company's credit rating has been assigned by recognised credit rating agencies and is based on its current financial position, business performance and projected cash flows. Though, the Company has not experienced any instances of any downgrade or adverse revision in its credit rating, however the company cannot assure you that its may not experience the same in the future. Any downgrade or adverse revision in the company's credit rating could increase its cost of borrowing, reduce the company access to debt markets, restrict its ability to raise funds when required, and force the company to accept less favourable terms of financing. Such an event could materially affect its cost of capital, financial condition, results of operations and the market price of the Equity Shares."
+  },
+  {
+   "id": 119,
+   "desc": "The company's management will have broad discretion over the uses of the Net Proceeds."
+  },
+  {
+   "id": 120,
+   "desc": "If the company is not successful in managing its growth, the company's business may be disrupted and its profitability may be reduced."
+  },
+  {
+   "id": 121,
+   "desc": "If the company is unable to adapt to technological changes, its business could suffer."
+  },
+  {
+   "id": 122,
+   "desc": "The company's business operations in the power generation segment through wind energy is subject to various risks including climatic dependency, regulatory changes, and technological limitations."
+  },
+  {
+   "id": 123,
+   "desc": "The company's business requires it to have an effective system of internal controls. If the company fails to maintain an effective system of internal controls, its may not be able to successfully manage, or accurately report, the company's financial risks, which may adversely affect the results of its operations."
+  },
+  {
+   "id": 124,
+   "desc": "Any forward-looking statements, estimates and assumptions contained in this Red Herring Prospectus are based on research study, market trends and assumptions based on various factors and are subject to uncertainties and may not be accurate, which could cause actual results to differ materially."
+  },
+  {
+   "id": 125,
+   "desc": "Certain sections of this Red Herring Prospectus disclose information from an industry report commissioned by the company from Dun & Bradstreet Information Services India Private Limited (\"D&B\"), which is an independent third-party entity and is not related to the Company, its Promoters or Directors in manner whatsoever. Any reliance on such information for making an investment decision in the Offer is subject to inherent risks."
+  },
+  {
+   "id": 126,
+   "desc": "The company's Promoters and certain of its directors hold Equity Shares in the Company and are therefore interested in its  performance in addition to their remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 127,
+   "desc": "The company's Promoters and members of its Promoter Group will continue to retain control over the Company after completion of the Offer, which will allow them to influence the outcome of matters submitted for approval of its shareholders."
+  },
+  {
+   "id": 128,
+   "desc": "The company cannot assure payment of dividends on the Equity Shares in the future. The company's ability to pay dividends in the future will depends on its earnings, profitability, financial condition, cash flows and capital requirements."
+  },
+  {
+   "id": 129,
+   "desc": "The company's Directors does not have any prior experience of being a director in any other listed company in India and this may present certain potential challenges for the Company."
+  },
+  {
+   "id": 130,
+   "desc": "The company is dependent on third party transportation providers for procurement of raw materials and for supply of its products and disruptions of transportation services could adversely affect the company's business, results of operations, financial condition and cash flows. In addition, increases in the costs of transportation could adversely affect its results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 131,
+   "desc": "The Company has undertaken an issuance of bonus Equity Shares in the past. However, its cannot assure you that the Company will be able to undertake an issuance of bonus Equity Shares in the future."
+  },
+  {
+   "id": 132,
+   "desc": "The company has issued equity shares during the last one year at a price that may be below the Offer Price."
+  }
+ ],
+ "about": "We are a civil engineering, manufacturing and construction company, primary engaged in the business of manufacturing and dealing of Pre-Stressed Concrete (PSC) sleepers for railways, pre cast and prestressed concrete products for various applications and also into fabrication and erection of Mild Steel Pipes (MS Pipes), MS Liner, and Penstock pipes for Pumped Storage Project (PSP). We provide engineering, procurement, infrastructure and construction services for railway infrastructure and various civil engineering, irrigation and infrastructure development projects across sectors such as railways, renewable power and industrial sectors. Our business is divided into two segments, namely, (a) Manufacturing segment and (b) Services segment.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 68,
+   "amt": 14960
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 884,
+   "amt": 194480
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 952,
+   "amt": 209440
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 66,
+   "shares": 4488,
+   "amt": 987360
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 67,
+   "shares": 4556,
+   "amt": 1002320
+  }
+ ],
+ "slug": "vishal-nirmiti-ltd"
+}

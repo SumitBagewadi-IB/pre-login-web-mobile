@@ -1,0 +1,387 @@
+{
+ "compDetails": {
+  "ipoId": 95906,
+  "compName": "Acetech E-Commerce Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1J6M01010",
+  "slug": "acetech-e-commerce-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-02-27",
+  "endDt": "2026-03-04",
+  "listedDt": "2026-03-09",
+  "allotDt": "2026-03-05",
+  "creditOfShares": "2026-03-06",
+  "initiationOfRefunds": "2026-03-06",
+  "compCategory": "SME",
+  "lowLt": 106,
+  "uppLt": 112,
+  "lotSize": 1200,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 48.95
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 75.34,
+    "totalProfit": 10.28,
+    "totalRevenue": 82.76
+   },
+   {
+    "year": 2025,
+    "totalAssets": 19.7,
+    "totalProfit": 7.05,
+    "totalRevenue": 70.28
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 73.45,
+    "totalProfit": 10.01,
+    "totalRevenue": 79.59
+   },
+   {
+    "year": 2025,
+    "totalAssets": 17.81,
+    "totalProfit": 5.72,
+    "totalRevenue": 52.73
+   },
+   {
+    "year": 2024,
+    "totalAssets": 15.36,
+    "totalProfit": 4.02,
+    "totalRevenue": 60.25
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-02-27",
+   "qib": 0.999132697311362,
+   "nii": 1.42480587020019,
+   "employee": 0,
+   "retail": 1.15640358485111,
+   "total": 1.1334431630972
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Strong Design Capability and Exclusive Catalogue."
+  },
+  {
+   "id": 2,
+   "desc": "Product Sense and Customer Experience."
+  },
+  {
+   "id": 3,
+   "desc": "Wide and Diversified Geographic Reach."
+  },
+  {
+   "id": 4,
+   "desc": "Exclusive Focus on the Trending Category."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "We are dependent on the procurement of imported products sourced from the People's Republic of China through domestic dealers. Any disruption in the supply of such products from China may impair our ability to meet increasing customer demand and could adversely affect our business operations, financial condition and profitability:"
+  },
+  {
+   "id": 2,
+   "desc": "Our Company does not own a registered office or any warehousing facilities and instead operate from leased premises in Bhiwandi, Bangalore, and Delhi. Our dependence on leased facilities exposes us to risks of non-renewal, termination, or escalation of rental costs, which could disrupt our operations and increase expenses."
+  },
+  {
+   "id": 3,
+   "desc": "Our Company has a negative cash flow in its operating activities for the six months period ended September 30, 2025, financial year ended March 31, 2025 and March 31, 2024, investing activities for the financial year ended March 31, 2023 and Financing activities for the financial years ended March 31, 2025 details of which are given below. Sustained negative cash flow could impact on our growth and business."
+  },
+  {
+   "id": 4,
+   "desc": "The company's business model is built on identifying and rapidly commercializing trending products, which inherently have short life cycles and uncertain demand trajectories. While this approach allows the company to capture early momentum, it also creates unpredictability in revenues, risk of obsolescence, and exposure to working capital pressures."
+  },
+  {
+   "id": 5,
+   "desc": "We have Certain litigations involving our Company, for which case papers are not currently available, could adversely affect our business, financial condition and results of operations."
+  },
+  {
+   "id": 6,
+   "desc": "We generate a significant percentage of our revenue from few clients. The loss of any one or more of our major clients would have a material adverse effect on our business operations and profitability."
+  },
+  {
+   "id": 7,
+   "desc": "We rely on a limited number of key vendors and marketplace partners for sourcing certain products. Our Company has not entered into long-term supply arrangements with these vendors. Any disruption in our ability to procure products at competitive prices, or within required timelines, could adversely impact our product availability, business operations, results of operations and financial condition."
+  },
+  {
+   "id": 8,
+   "desc": "There are certain discrepancies / errors noticed in some of its corporate records relating to forms filed with the Registrar of Companies and other provisions of Companies Act, 1956 / 2013. Any penalty or action taken by any regulatory authorizes in future for non-compliance with provisions of corporate and other law could impact the financial position of the Company to that extent."
+  },
+  {
+   "id": 9,
+   "desc": "A significant portion of our revenues is generated through aggregator platforms where product visibility and sales depend on search algorithms, sponsored placements, and evolving platform policies. Any unfavourable changes in these mechanisms, or decline in consumer usage of these platforms, could materially reduce our sales volumes and profitability."
+  },
+  {
+   "id": 10,
+   "desc": "Our hybrid fulfilment model, which integrates warehousing, self-shipping and third party dropshippers involves significant operational complexity and multiple potential points of failure. Any disruption in warehouse or fulfilment operations could materially and adversely impact our ability to deliver products"
+  },
+  {
+   "id": 11,
+   "desc": "Our warehousing and fulfilment operations are labour intensive, and we face high attrition rates among operational staff compared to traditional industries. Frequent turnover increases recruitment and training costs and raises the risk of operational errors, delays, and reduced service quality."
+  },
+  {
+   "id": 12,
+   "desc": "Our requirement of maintaining high levels of inventory for our e-commerce business may result in substantial working capital needs, which, if not managed properly, could adversely affect our financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 13,
+   "desc": "Our Company may be exposed to risks arising from Goods and Services Tax (\"GST\") filings and compliances pursuant to the conversion from LLP to a Company."
+  },
+  {
+   "id": 14,
+   "desc": "Through its U.S. subsidiary, the company engages in cross-border e-commerce and international sourcing, which exposes the company to regulatory, operational, and currency risks. Changes in customs procedures, tariffs, or trade policies could increase costs and delay fulfilment."
+  },
+  {
+   "id": 15,
+   "desc": "Our Company is significantly dependent on the experience, expertise, and continued support of our Promoter for the growth and development of our business, and any loss of his involvement could adversely affect our operations and future prospects."
+  },
+  {
+   "id": 16,
+   "desc": "Our business depends on third-party e-commerce platforms for order processing and payment collection, and any service issues or customer dissatisfaction on such platforms could adversely affect our reputation."
+  },
+  {
+   "id": 17,
+   "desc": "Our technology platforms may be subject to disruptions, failures, or security breaches"
+  },
+  {
+   "id": 18,
+   "desc": "Our business operations depend on the availability and performance of third-party payment gateway aggregators. Any disruption, delay, or inability to secure requisite agreements with such service providers may adversely impact our business and operations."
+  },
+  {
+   "id": 19,
+   "desc": "Our actual or perceived failure to protect personal information of the customers and other data could damage our reputation and brands."
+  },
+  {
+   "id": 20,
+   "desc": "Our growth depends on our ability to attract and retain customers through digital marketing, social media campaigns, and search engine visibility. Rising customer acquisition costs, algorithm changes on advertising platforms, or reduced efficiency of targeting tools may materially increase marketing expenses."
+  },
+  {
+   "id": 21,
+   "desc": "Our investments in marketing may not effectively increase user engagement on our websites and applications and may not lead to a corresponding growth in transactions on our platform."
+  },
+  {
+   "id": 22,
+   "desc": "We market products across categories such as personal care, ayurvedic formulations, eco-friendly homecare, car care, and spiritual goods, many of which are subject to evolving regulations. Any failure by us or our suppliers to comply with applicable safety, labelling, or marketing standards may result in fines, product recalls, or delisting from platforms."
+  },
+  {
+   "id": 23,
+   "desc": "We are building Niche Brands through our subsidiary under Trademarks licensed from Parent Company. Protecting issues like counterfeiting, unauthorized sellers or intellectual property disputes is very important as it may impact brand value and affect overall success"
+  },
+  {
+   "id": 24,
+   "desc": "We have\r\ncertain\r\noutstanding litigation against our Company, an adverse outcome of which may adversely affect our business, reputation and results of operations."
+  },
+  {
+   "id": 25,
+   "desc": "The company operates in a highly competitive e-commerce industry characterised by low entry barriers, aggressive pricing, and rapid product substitution. Larger, well-capitalised competitors may outspend the company on customer acquisition, warehousing, and fulfilment, while smaller agile players may capture niche trends faster than the company cans."
+  },
+  {
+   "id": 26,
+   "desc": "Although we maintain insurance coverage for warehousing, logistics, and certain operational exposures, our policies may not cover all risks or may be subject to exclusions and limits."
+  },
+  {
+   "id": 27,
+   "desc": "There were some instances in past for delay in depositing the statutory dues with the concerned offices of the departments on a few instances. While no show-cause notice has been issued against our Company till date, in the event of any cognizance being taken by the concerned authorities in respect of above delays in filings, actions may be taken against our Company and its directors, which could impact our business and financial performance."
+  },
+  {
+   "id": 28,
+   "desc": "Any issue of Equity Shares or securities convertible into Equity Shares by our Company in the last 12 months at a price lower than the Issue Price may adversely affect investors."
+  },
+  {
+   "id": 29,
+   "desc": "If we fail to maintain an effective system of internal controls, we may not be able to successfully manage, or accurately report, our financial risks."
+  },
+  {
+   "id": 30,
+   "desc": "Growing our business through acquisitions or incorporation of new companies may expose us to additional risks that could adversely impact our business, financial condition, cash flows, operational results, and future prospects."
+  },
+  {
+   "id": 31,
+   "desc": "Major fraud lapses of internal control, system failures, theft, employee negligence or similar incidents could adversely impact the company's business."
+  },
+  {
+   "id": 32,
+   "desc": "We have certain contingent liabilities as on date of this Red Herring Prospectus that have been provided for in our Company's financials which if materialized, could adversely affect our financial condition."
+  },
+  {
+   "id": 33,
+   "desc": "We are dependent on third party transportation providers for delivery of goods and materials to our clients. Any failure on part of such service providers to meet their obligations could have a material adverse effect on our business, financial condition and results of operation."
+  },
+  {
+   "id": 34,
+   "desc": "We do not have regular or long-term customers, and our business is highly dependent on our ability to attract new customers and retain existing ones in a competitive market."
+  },
+  {
+   "id": 35,
+   "desc": "We could be exposed to risks arising from misconduct, fraud and trading errors by our employees and Business Associates."
+  },
+  {
+   "id": 36,
+   "desc": "Absence of material agreements with B2B clients may adversely affect the Company's revenue stability and business operations."
+  },
+  {
+   "id": 37,
+   "desc": "Non-compliance with the Digital Personal Data Protection Act, 2023 may expose the Company to monetary penalties, regulatory actions and reputational risks, and ensuring compliance may increase its operational and compliance cost"
+  },
+  {
+   "id": 38,
+   "desc": "Exposure to Consumer Protection (E-Commerce) Rules, 2020 and Proposed Amendments may increase the Company's legal, operational and financial exposure, and any non-compliance may result in penalties, enforcement actions or reputational risks"
+  },
+  {
+   "id": 39,
+   "desc": "The Company may be exposed to Financial Risks associated with Invesments in Unidentified Acquisitions"
+  },
+  {
+   "id": 40,
+   "desc": "The deployment of funds raised through this Offer shall not be subject to any Monitoring Agency and shall be purely dependent on the discretion of the management of the Company."
+  },
+  {
+   "id": 41,
+   "desc": "One of the logos of the company's product category is not registered with Registrar of Trademark; any infringement of the company's brand name or failures to get it registered may adversely affect its business. Further, any kind of negative publicity or misuse of the company's\r\nbrand\r\nname could hamper its brand building efforts and the company's future growth strategy could be adversely affected."
+  },
+  {
+   "id": 42,
+   "desc": "The objects of the Offer have not been appraised by any bank or financial institution, and the company cannot assure you that the objects of the Offer will be achieved within the expected time frame, or at all, and any variation in the utilization of the Net Proceeds would be subject to certain compliance requirements, including prior shareholders' approval."
+  },
+  {
+   "id": 43,
+   "desc": "The company's business is subject to risks relating to delayed collections or defaults by customers, which may result in increased working capital requirements and impact its profitability."
+  },
+  {
+   "id": 44,
+   "desc": "There are no alternate arrangements for meeting the company's requirements for the Objects of the Issue. Any shortfall in raising / meeting the same could adversely affect its growth plans, operations and financial performance."
+  },
+  {
+   "id": 45,
+   "desc": "The company's business is operating under various laws which require us to obtain approvals from the concerned statutory/regulatory authorities in the ordinary course of business and the company's inability to obtain, maintain or renew requisite statutory and regulatory permits and approvals for the company's business operations could materially and adversely affect its business, prospects, results of operations and financial condition."
+  },
+  {
+   "id": 46,
+   "desc": "The company may not be successful in implementing its business strategies."
+  },
+  {
+   "id": 47,
+   "desc": "The company's future funds requirements, in the form of fresh issue of capital or securities and/or loans taken by the company, may be prejudicial to the interest of the shareholders and lenders depending upon the terms on which they are eventually raised."
+  },
+  {
+   "id": 48,
+   "desc": "The objects of the Fresh Issue and deployment of funds are based on management estimates and have not been appraised by any external independent agency."
+  },
+  {
+   "id": 49,
+   "desc": "The average cost of acquisition of Equity Shares by the Promoters is less than the Offer Price."
+  },
+  {
+   "id": 50,
+   "desc": "The company has entered related party transactions in the past and may continue to do so in the future."
+  },
+  {
+   "id": 51,
+   "desc": "The company's Key Managerial Personnel do not have prior experience in managing the affairs of a listed company, which may impact the company's ability to comply with regulatory requirements."
+  },
+  {
+   "id": 52,
+   "desc": "The company's Key Managerial Personnel (\"KMP\") have been associated with the Company for less than a year, which may pose challenges in terms of understanding its business operations and industry."
+  },
+  {
+   "id": 53,
+   "desc": "The company may be subject to claims of intellectual property infringement, misappropriation, or violation of third-party rights in connection with products, brands, or content on the company's platforms."
+  },
+  {
+   "id": 54,
+   "desc": "The company's business model relies on sustained consumer appetite for trending products, and customer fatigue or trend saturation could materially reduce demand and undermine its growth strategy."
+  },
+  {
+   "id": 55,
+   "desc": "The company's reliance on algorithms, analytics, and digital platforms for product discovery and visibility exposes us to risks of systemic change, reduced competitiveness, and loss of sales momentum."
+  },
+  {
+   "id": 56,
+   "desc": "The company's reputation and customer trust could be materially harmed if products sold through its platforms are found to be unsafe, defective, or of poor quality."
+  },
+  {
+   "id": 57,
+   "desc": "The company's success is significantly dependent on the judgment and involvement of the company's promoters and key personnel, and any loss of their services may materially affect its business."
+  },
+  {
+   "id": 58,
+   "desc": "There is no guarantee that the Equity Shares issued pursuant to the Issue will be listed on exchange in a timely manner or at all."
+  },
+  {
+   "id": 59,
+   "desc": "Industry information included in this Red Herring Prospectus has been derived from publicly available industry reports and/or websites. There can be no assurance that such third-party statistical financial and other industry information is either complete or accurate."
+  },
+  {
+   "id": 60,
+   "desc": "The Equity Shares have never been publicly traded, and, after the Issue, the Equity Shares may experience price and volume fluctuations, and an active trading market for the Equity Shares may not develop. Further, the price of the Equity Shares may be volatile, and you may be unable to resell the Equity Shares at or above the Issue Price, or at all."
+  },
+  {
+   "id": 61,
+   "desc": "There are restrictions on daily weekly monthly movement in the price of the equity shares, which may adversely affect the shareholder's ability to sell for the price at which it can sell, equity shares at a particular point in time."
+  },
+  {
+   "id": 62,
+   "desc": "You may be subject to Indian taxes arising out of capital gains on the sale of the Equity Shares."
+  },
+  {
+   "id": 63,
+   "desc": "Changing\r\nregulations in India could lead to new compliance requirements that are uncertain. The regulatory environment in which the company operates is evolving and is subject to change."
+  },
+  {
+   "id": 64,
+   "desc": "QIBs and Non-Institutional Investors are not permitted to withdraw or lower their Bids (in terms of quantity of Equity Shares or the Bid Amount) at any stage after submitting a Bid, and Individual Bidders, who applies for minimum application size, are not permitted to withdraw their Bids after Bid/Offer Closing Date."
+  },
+  {
+   "id": 65,
+   "desc": "In the event there is any delay in the completion of the Issue, or delay in schedule of implementation, there would be a corresponding delay in the completion of the objects of this Offer which would in turn affect the company's revenues and results of operations."
+  }
+ ],
+ "about": "Our Company is engaged in the purchasing, selling, distributing, trading, acting as an agent, franchising, collaborating, exporting, merchandising, designing, packaging and dealing with all kinds of products, goods, commodities, merchandise accessories and equipment, wellness products and equipments and any other human centric products on the Company's online portals or websites as well as through ecommerce, e-commerce internet, intranet, stores, stalls or kiosks set up across India or abroad or in any other manner.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 268800
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 268800
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3600,
+   "amt": 403200
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 8400,
+   "amt": 940800
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 9600,
+   "amt": 1075200
+  }
+ ],
+ "slug": "acetech-e-commerce-ltd"
+}

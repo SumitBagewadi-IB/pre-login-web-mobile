@@ -1,0 +1,321 @@
+{
+ "compDetails": {
+  "ipoId": 77754,
+  "compName": "Luxury Time Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1CJB01013",
+  "slug": "luxury-time-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2025-12-04",
+  "endDt": "2025-12-08",
+  "listedDt": "2025-12-11",
+  "allotDt": "2025-12-09",
+  "creditOfShares": "2025-12-10",
+  "initiationOfRefunds": "2025-12-10",
+  "compCategory": "SME",
+  "lowLt": 78,
+  "uppLt": 82,
+  "lotSize": 1600,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 18.74
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 48.01,
+    "totalProfit": 5.53,
+    "totalRevenue": 59.99
+   },
+   {
+    "year": 2025,
+    "totalAssets": 29.81,
+    "totalProfit": 3.69,
+    "totalRevenue": 60.24
+   },
+   {
+    "year": 2024,
+    "totalAssets": 25.41,
+    "totalProfit": 1.89,
+    "totalRevenue": 50.18
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 43.18,
+    "totalProfit": 5.62,
+    "totalRevenue": 53.91
+   },
+   {
+    "year": 2025,
+    "totalAssets": 25.28,
+    "totalProfit": 3.35,
+    "totalRevenue": 53.75
+   },
+   {
+    "year": 2024,
+    "totalAssets": 23.31,
+    "totalProfit": 2.01,
+    "totalRevenue": 43.4
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2025-12-04",
+   "qib": 205.575875486381,
+   "nii": 402.472727272727,
+   "employee": 0,
+   "retail": 860.531868131868,
+   "total": 553.93
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Established Presence in the Indian Luxury Watch Market."
+  },
+  {
+   "id": 2,
+   "desc": "Long-Term Collaborations with Global Luxury Brands."
+  },
+  {
+   "id": 3,
+   "desc": "Wide and Growing Retail and Distribution Network."
+  },
+  {
+   "id": 4,
+   "desc": "Comprehensive After-Sales Service Ecosystem."
+  },
+  {
+   "id": 5,
+   "desc": "Distribution Rights for Specialized Tools."
+  },
+  {
+   "id": 6,
+   "desc": "Experienced and Visionary Leadership Team."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "Its business is significantly dependent on a single Swiss company, and any deterioration in this relationship may adversely affect its operations, financial condition and results of operations."
+  },
+  {
+   "id": 2,
+   "desc": "If its cannot maintain and expand the company existing client base, its business, financial condition, cash flows and results of\r\noperations may be adversely affected."
+  },
+  {
+   "id": 3,
+   "desc": "Its business is heavily dependent on the company B2B watch distribution segment, and any adverse developments in this segment could materially affect its revenues and profitability."
+  },
+  {
+   "id": 4,
+   "desc": "The company has negative cash flows from Operating activities in the past in some of the recent years."
+  },
+  {
+   "id": 5,
+   "desc": "The Company has in the past not complied with the certain provisions of the Companies Act, 2013."
+  },
+  {
+   "id": 6,
+   "desc": "The company currently hold distribution rights in India for certain brands, but there can be no assurance that such will continue in the future."
+  },
+  {
+   "id": 7,
+   "desc": "The company currently operate the authorized e-commerce platform for TAG Heuer in India, and any loss of this right could adversely affect its business and financial condition."
+  },
+  {
+   "id": 8,
+   "desc": "Its business and sales are significantly concentrated in a few states and stores, and any adverse development affecting these locations may materially impact the company results of operations."
+  },
+  {
+   "id": 9,
+   "desc": "Its business depends on careful selection and management of the company retailer network, and any missteps in retailer selection\r\nmay adversely affect the company brand positioning, average selling price, and long-term growth."
+  },
+  {
+   "id": 10,
+   "desc": "The company business is dependent on the experience and leadership of its Directors, and any loss of their services could adversely affect the company operations, financial condition, and results of operations."
+  },
+  {
+   "id": 11,
+   "desc": "The Company is party to certain legal proceeding. Any adverse decision in such proceedings may has a material adverse effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 12,
+   "desc": "The company require certain approvals and licenses in the ordinary course of business and are required to comply with certain\r\nrules and regulations to operate its business, any failure to obtain, retain and renew such approvals and licences or comply with such rules and regulations may adversely affect the company operations."
+  },
+  {
+   "id": 13,
+   "desc": "The business depends on the continued services of skilled personnel, and any loss of key employees could adversely affect the company operations, brand image, and financial condition."
+  },
+  {
+   "id": 14,
+   "desc": "Any increase in import/customs duties or other regulatory levies may materially affect its cost structure, competitiveness, financial condition and results of operations."
+  },
+  {
+   "id": 15,
+   "desc": "Any inability to effectively manage the company inventory levels could adversely affect its operations, liquidity, and profitability."
+  },
+  {
+   "id": 16,
+   "desc": "Its business relies on information technology systems, and any failure, disruption, or security breach could adversely affect its operations and financial condition."
+  },
+  {
+   "id": 17,
+   "desc": "Any theft, loss, or damage to its inventory, despite security measures, could materially impact our business, financial condition, and results of operations."
+  },
+  {
+   "id": 18,
+   "desc": "The company has in the past entered into related party transactions and may continue to does so in the future."
+  },
+  {
+   "id": 19,
+   "desc": "The company contingent liabilities as stated in its Restated Financial Statements could affect the company financial condition."
+  },
+  {
+   "id": 20,
+   "desc": "If its unable to renew or continue the lease arrangements on commercially acceptable or favourable terms in the future, it may adversely impact its operations."
+  },
+  {
+   "id": 21,
+   "desc": "Its may be unable to sufficiently obtain, maintain, protect, or enforce the company intellectual property and other proprietary rights."
+  },
+  {
+   "id": 22,
+   "desc": "Its business depends on the continued success and reputation of the company third-party brands globally, and any negative impact on these brands, or a failure by it or owners of these brands to protect them, as well as other intellectual property rights and proprietary information, may adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 23,
+   "desc": "Any disruption in the operations or manufacturing capabilities of the company Swiss supplier may adversely affect its business, financial condition, and reputation."
+  },
+  {
+   "id": 24,
+   "desc": "The company face foreign exchange risks, particularly arising from  dependence on imports denominated in Swiss Francs, and adverse currency movements may affect its results of operations, cash flows, and financial condition."
+  },
+  {
+   "id": 25,
+   "desc": "Any variation in the utilization of the Net Proceeds from the Fresh Issue as disclosed in this Red Herring Prospectus shall be subject to certain compliance requirements, including prior shareholders' approval."
+  },
+  {
+   "id": 26,
+   "desc": "Delays in filing and compliance issues noticed in corporate records relating to forms filed with taxation and other public authorities."
+  },
+  {
+   "id": 27,
+   "desc": "If the company fail to maintain an effective system of internal controls, its may not be able to successfully manage, or accurately\r\nreport, its financial risks."
+  },
+  {
+   "id": 28,
+   "desc": "In addition to normal remuneration or benefits and reimbursement of expenses, some of its Promoters and/ or Directors are interested in the Company to the extent of their shareholding and dividend entitlement thereon in the Company."
+  },
+  {
+   "id": 29,
+   "desc": "The company could be harmed by employee misconduct or errors that are difficult to detect and any such incidences could adversely\r\naffect its financial condition, results of operations and reputation."
+  },
+  {
+   "id": 30,
+   "desc": "The company Directors are on the boards of its joint venture entities, which may give rise to potential conflicts of interest that could adversely affect its business."
+  },
+  {
+   "id": 31,
+   "desc": "The company insurance coverage may not be adequate to protect it against all potential losses to which Its may be subject and this\r\nmay have an adverse effect on the company business and financial condition."
+  },
+  {
+   "id": 32,
+   "desc": "The company has not executed the lease agreements for the identified premises for the company proposed new retail stores."
+  },
+  {
+   "id": 33,
+   "desc": "Its Promoters will continue to exercise significant influence over it and may cause it to take actions that are not in the best interest of the company other shareholders."
+  },
+  {
+   "id": 34,
+   "desc": "The company has not independently verified certain data in this Red Herring Prospect it."
+  },
+  {
+   "id": 35,
+   "desc": "The average cost of acquisition of Equity Shares by its Promoters could be lower than the Offer Price."
+  },
+  {
+   "id": 36,
+   "desc": "The company has issued Equity Shares in the last twelve months at price lower than the Offer Price."
+  },
+  {
+   "id": 37,
+   "desc": "The company Equity Shares has never been publicly traded and may experience price and volume fluctuations following the completion of the Issue, an active trading market for the Equity Shares may not develop, the price of its Equity Shares may be volatile and you may be unable to resell your Equity Shares at or above the Offer Price or at all."
+  },
+  {
+   "id": 38,
+   "desc": "The company cannot assure you that its Equity Shares will be listed on the BSE SME in a timely manner or at all, which may restrict\r\nyour ability to dispose of the equity shares."
+  },
+  {
+   "id": 39,
+   "desc": "Any future issuance of Equity Shares or convertible securities, including options under any stock option plan or other equity linked securities may dilute your shareholding, and significant sales of Equity Shares by its major shareholders, may adversely affect the trading price of the company Equity Shares."
+  },
+  {
+   "id": 40,
+   "desc": "There are restrictions on daily movements in the price of the Equity Shares, which may adversely affect a shareholder's ability to sell, or the price at which it can sell, Equity Shares at a particular point in time."
+  },
+  {
+   "id": 41,
+   "desc": "After This Offer, the price of the Equity Shares may be highly volatile, or an active trading market for the Equity Shares may not develop."
+  },
+  {
+   "id": 42,
+   "desc": "QIBs and Non-Institutional Investors are not permitted to withdraw or lower their Bids (in terms of quantity of Equity Shares or the Bid Amount) at any stage after submitting a Bid and Individual Investors who applies for minimum application size are not permitted to withdraw their Bids after Bid/Offer Closing Date."
+  },
+  {
+   "id": 43,
+   "desc": "Rights of shareholders under Indian laws may be more limited than under the laws of other jurisdictions."
+  },
+  {
+   "id": 44,
+   "desc": "The company has not identified any alternate source of funding and hence any failure or delay on the company part to mobilize the required resources or any shortfall in the Issue proceeds may delay the implementation schedule."
+  },
+  {
+   "id": 45,
+   "desc": "You may be subject to Indian taxes arising the company of capital gains on the sale of the Equity Shares."
+  }
+ ],
+ "about": "Our Company is engaged in the distribution, marketing, retailing, and after-sales servicing of Swiss luxury watches, as well as the\r\ndistribution of watch service-related tools and equipment in India. Headquartered in New Delhi, we are supported by a team of seasoned professionals with expertise in luxury watch distribution, retail management, after-sales servicing, precision tools &amp; machinery, and brand marketing.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 3200,
+   "amt": 262400
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 3200,
+   "amt": 262400
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 4800,
+   "amt": 393600
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 11200,
+   "amt": 918400
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 12800,
+   "amt": 1049600
+  }
+ ],
+ "slug": "luxury-time-ltd"
+}

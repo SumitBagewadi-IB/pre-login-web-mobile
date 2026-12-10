@@ -1,0 +1,596 @@
+{
+ "compDetails": {
+  "ipoId": 97526,
+  "compName": "Antala Industries Ltd",
+  "ind": null,
+  "logoUrl": "http://complogosapi.cmots.com/complogodata/AntalaIndustriesLtd_76186824_97526.png",
+  "isin": "INE15Z101013",
+  "slug": "antala-industries-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-10-29",
+  "endDt": "2026-11-05",
+  "listedDt": "2026-11-11",
+  "allotDt": "2026-11-06",
+  "creditOfShares": "2026-11-09",
+  "initiationOfRefunds": "2026-11-09",
+  "compCategory": "SME",
+  "lowLt": 62,
+  "uppLt": 66,
+  "lotSize": 2000,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 22.98
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 28.41,
+    "totalProfit": 4.24,
+    "totalRevenue": 47.4
+   },
+   {
+    "year": 2025,
+    "totalAssets": 15.94,
+    "totalProfit": 1.5,
+    "totalRevenue": 25.02
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-10-29",
+   "qib": 66.7222222222222,
+   "nii": 37.3848396501458,
+   "employee": 0,
+   "retail": 5.22463768115942,
+   "total": 12.2
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Niche Market Focus with Quality and Timely Delivery."
+  },
+  {
+   "id": 2,
+   "desc": "Quality Assurance Standards."
+  },
+  {
+   "id": 4,
+   "desc": "Experienced Promoters."
+  },
+  {
+   "id": 5,
+   "desc": "Continuous Product and Process Improvement."
+  },
+  {
+   "id": 6,
+   "desc": "Skilled and Experienced Workforce."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "A substantial portion of our revenue is generated from our Top 10 customers. Our reliance on a concentrated customer base, coupled with the nature of the commoditised and highly price-sensitive market in which we operate, subjects us to risks associated with customer concentration, demand cyclicality, pricing volatility, and fluctuations in purchasing patterns. The loss of any significant customer, a reduction in order volumes, inability to maintain existing customer relationships, or adverse changes in market conditions could have a material adverse effect on our business, financial condition, results of operations, and cash flows."
+  },
+  {
+   "id": 2,
+   "desc": "We operate in a business where raw material constitutes a pivot role while manufacturing our products, and any adverse movement in the prices or availability of our raw materials i.e. Polypropylene (PP) granules, LDPE granules, Granules Fillers, BOPP films and PP woven fabrics may materially affect our financial performance."
+  },
+  {
+   "id": 3,
+   "desc": "Our revenues are geographically concentrated in certain regions, and any adverse developments in such regions could materially and adversely affect our business, financial condition, and results of operations."
+  },
+  {
+   "id": 4,
+   "desc": "Our manufacturing operations are energy-intensive and depend on the uninterrupted availability of electricity and fuel. Any disruption in power supply, fuel shortages, or significant increases in energy costs may adversely affect our production processes, profitability, and financial condition."
+  },
+  {
+   "id": 5,
+   "desc": "Our Company may be subject to regulatory risks arising from delays in updating records of the erstwhile partnership firm."
+  },
+  {
+   "id": 6,
+   "desc": "Our manufacturing operations are highly dependent on the efficient functioning of our production machinery and equipment. Any breakdown, malfunction, or prolonged shutdown of such machinery may disrupt our operations and adversely affect our business, financial condition, and results of operations."
+  },
+  {
+   "id": 7,
+   "desc": "Our company has negative cashflow in its operating activities for the financial year ended on March 31, 2025 and 2023, from Investing activities for the financial year ended on March 31, 2025 and 2024, from Financing activities for the period ended on September 30, 2026 and financial year ended on March 31, 2024, details of which are given below. Sustained negative cashflow could impact our growth and business."
+  },
+  {
+   "id": 8,
+   "desc": "Our raw material procurement is substantially concentrated in the states of Gujarat, Madhya Pradesh and Maharashtra and any adverse developments in these regions may adversely affect our business, financial condition and results of operations."
+  },
+  {
+   "id": 9,
+   "desc": "The geographical concentration of our manufacturing facility in a single region increases our exposure to local economic, regulatory, infrastructural, environmental, and operational risks, any of which could adversely affect our business and financial performance."
+  },
+  {
+   "id": 10,
+   "desc": "Our Company primarily operates without long-term customer agreements, and the absence of binding purchase commitments, coupled with intense competition and price sensitivity, may result in customer attrition, reduced order volumes, increased pricing pressure, and revenue volatility, which could materially and adversely affect our profitability and financial performance."
+  },
+  {
+   "id": 11,
+   "desc": "We are dependent on our repeat customers for a significant portion of our revenue. The loss of any repeat customer could have a material adverse impact on our financial performance."
+  },
+  {
+   "id": 12,
+   "desc": "We rely significantly on the experience, industry knowledge and business relationships of our Promoters and Directors. Any inability to retain such individuals or successfully manage succession may adversely affect our business and financial performance."
+  },
+  {
+   "id": 13,
+   "desc": "Our business requires the maintenance of significant inventory levels, resulting in substantial working capital requirements. Any inability to effectively manage our inventory and working capital may adversely affect our liquidity, cash flows, and financial performance."
+  },
+  {
+   "id": 14,
+   "desc": "Our Company has not complied or delayed in compliances with some statutory provisions of the Companies Act 2013. Such non-compliance and delayed compliance may attract penalties against our company which could impact the financial position of us to that extent."
+  },
+  {
+   "id": 15,
+   "desc": "Our business is dependent on the continued demand and regulatory acceptability of BOPP products and PP woven products, and any adverse changes in environmental regulations, consumer preferences or market perception regarding plastic products could adversely affect our business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 16,
+   "desc": "Our insurance coverage may be inadequate to protect us against all potential losses, and any uninsured or underinsured loss, or any inability to obtain or maintain adequate insurance coverage on commercially acceptable terms, could materially and adversely affect our business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 17,
+   "desc": "We have not yet placed orders for purchase of machinery in relation to the capital expenditure to be incurred from the net proceeds of the offer. In the event of any delay in placing the orders, or in the event the vendors are not able to provide the plant and machineries in a timely manner, or at all, the same may result in time and cost over-runs."
+  },
+  {
+   "id": 18,
+   "desc": "Changes in packaging preferences, the growing adoption of alternative packaging products and substitute materials, and advancements in manufacturing technologies may diminish the demand for our products and adversely impact our business, profitability, financial condition, and future growth prospects."
+  },
+  {
+   "id": 19,
+   "desc": "Our business requires significant capital investment in manufacturing facilities, machinery, equipment, and technology. Any inability to fund such capital expenditure requirements on a timely basis may adversely affect our growth plans, operational efficiency, and financial performance."
+  },
+  {
+   "id": 20,
+   "desc": "Our lenders have created charges over our equipment & machinery and inventories, and any default in meeting our obligations under our financing arrangements could adversely affect our business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 21,
+   "desc": "Our Company's logo is not registered as a trademark, which may limit our ability to protect our brand and expose us to risks of unauthorised use, infringement, and reputational damage that could adversely affect our business and growth prospects."
+  },
+  {
+   "id": 22,
+   "desc": "Our registered office premise is taken on rent. Any non-renewal, termination or revision of these arrangements may result in higher rental or relocation costs and could impact our operations."
+  },
+  {
+   "id": 23,
+   "desc": "The Company has filed applications for adjudication in respect of certain filings made with the Registrar of Companies (\"RoC\"). Any adverse order passed by the adjudicating authority, including the imposition of penalties or other directions, may adversely affect our financial condition, reputation and regulatory compliance status."
+  },
+  {
+   "id": 24,
+   "desc": "We depend significantly on third-party logistics provider to provide transport facilities. A loss of, or a significant decrease in services provided by logistics provider could adversely affect our business and profitability."
+  },
+  {
+   "id": 25,
+   "desc": "Our inability to effectively manage our growth or to successfully implement our business plan and growth strategy could have an adverse effect on our business, results of operations and financial condition."
+  },
+  {
+   "id": 26,
+   "desc": "Our continued growth depends on our ability to maintain and enhance the reputation and recognition of our brand, and any deterioration thereof could adversely affect our business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 27,
+   "desc": "Our manufacturing operations are dependent on the availability of skilled, semi-skilled, and contract labour. Any labour shortages, industrial unrest, work stoppages, or increases in labour costs may adversely affect our business, operations, and profitability."
+  },
+  {
+   "id": 28,
+   "desc": "The average cost of acquisition of Equity Shares by our Promoters may be lower than the issue price."
+  },
+  {
+   "id": 29,
+   "desc": "Our Company has issued Equity Shares during the last one year at a price lower than the Offer Price."
+  },
+  {
+   "id": 30,
+   "desc": "Certain of our Key Managerial Personnel have been associated with our Company for less than one year, and their limited tenure may affect the continuity and effective execution of our business operations."
+  },
+  {
+   "id": 31,
+   "desc": "The directors of our Company do not have any experience in the Listed Company."
+  },
+  {
+   "id": 32,
+   "desc": "Our transactions with related parties expose us to concentration risks and any adverse change in such relationships may adversely affect our business, financial condition and results of operations"
+  },
+  {
+   "id": 33,
+   "desc": "There can be no assurance that we will declare or pay dividends in the future, as any such decision will depend on our future financial performance, cash flows, capital requirements and financing arrangements."
+  },
+  {
+   "id": 34,
+   "desc": "Our manufacturing operations are exposed to operational hazards that may result in accidents, production disruptions and damage to property, which could adversely affect our business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 35,
+   "desc": "Ineffective marketing campaigns may fail to drive product adoption or revenue growth."
+  },
+  {
+   "id": 36,
+   "desc": "Our Promoters and members of the Promoter Group will continue jointly to retain majority control over our Company even after the Issue which will allow them to determine the outcome of matters submitted to shareholders for approval."
+  },
+  {
+   "id": 37,
+   "desc": "There are no material outstanding legal proceedings and litigations against and by our Company, our Promoters, our Directors, our KMP and our SMP. Any future material proceedings, if arises may affect our profitability, reputation and our results of operations & financial condition."
+  },
+  {
+   "id": 38,
+   "desc": "We are awaiting the grant of the \"Consent to Operate\" from the relevant authority and any delay or failure in obtaining such approval may adversely affect our business and operations"
+  },
+  {
+   "id": 39,
+   "desc": "Certain information in this Red Herring Prospectus has been sourced from third parties, and we have taken steps to address any concerns regarding its use or publication"
+  },
+  {
+   "id": 40,
+   "desc": "We are dependent on third-party for the provision and management of labour, and any disruption in such arrangements may affect our operations."
+  },
+  {
+   "id": 41,
+   "desc": "We do not have any power backup mechanism installed at our premises and any interruption in the supply of electricity may adversely affect our business and operations"
+  },
+  {
+   "id": 42,
+   "desc": "We may not be able to accurately ascertain the MSME status of our trade creditors, which may expose us to risks associated with applicable provisions of the MSMED Act, 2006."
+  },
+  {
+   "id": 43,
+   "desc": "Customers may terminate, renegotiate, or reduce its order volumes, or delay renewals, adversely affecting revenue and profitability."
+  },
+  {
+   "id": 44,
+   "desc": "Our Company has in the past experienced delays, lapses and/or errors in certain income tax compliances, which may expose it to penalties, interest, fees or other liabilities and adversely affect its financial condition and results of operations."
+  },
+  {
+   "id": 45,
+   "desc": "The objects of the issue, for which we are raising funds, are based on our management's estimates and have not been appraised by any bank, financial institution, or independent agency. The deployment of funds in the project is entirely at our discretion, following the parameters outlined in the chapter titled \"Objects of the Issue.\""
+  },
+  {
+   "id": 46,
+   "desc": "Our directors have a financial interest in our Company through their shareholding, which may create interests aligned with the performance of our Company."
+  },
+  {
+   "id": 47,
+   "desc": "The suspension, cancellation, non-renewal, or loss of our quality certifications, accreditations, approvals, or registrations may adversely affect our business, financial condition, results of operations, and future prospects."
+  },
+  {
+   "id": 48,
+   "desc": "There is no monitoring agency appointed by Our Company to monitor the utilization of the Issue proceeds."
+  },
+  {
+   "id": 49,
+   "desc": "Our profitability depends on maintaining optimal capacity utilization, operational efficiency, and productivity levels. Any inability to do so could adversely affect our business, results of operations, cash flows, and financial condition."
+  },
+  {
+   "id": 50,
+   "desc": "QIBs and Non-Institutional Investors are not permitted to withdraw or lower their Bids (in terms of quantity of Equity Shares or the Bid Amount) at any stage after submitting a Bid."
+  },
+  {
+   "id": 51,
+   "desc": "Our Equity Shares have never been publicly traded and may experience price and volume fluctuations following the completion of the Issue. Further, our Equity Shares may not result in an active or liquid market, and the price of our Equity Shares may be volatile, and you may be unable to resell your Equity Shares at or above the Issue Price or at all."
+  },
+  {
+   "id": 52,
+   "desc": "Future issuances of Equity Shares may dilute investors' shareholding, and existing shareholders may have limited ability to exercise pre-emptive rights under Indian law."
+  },
+  {
+   "id": 53,
+   "desc": "Shareholders may have fewer or different rights under Indian law than shareholders of companies incorporated in certain other jurisdictions."
+  },
+  {
+   "id": 54,
+   "desc": "There can be no assurance that our Equity Shares will be listed on the Stock Exchange within the expected timeline or at all."
+  },
+  {
+   "id": 55,
+   "desc": "The requirements of being a listed company may strain our resources."
+  },
+  {
+   "id": 56,
+   "desc": "Future issuances of Equity Shares or other equity-linked securities may dilute investors' shareholding, and sales of Equity Shares by significant shareholders may adversely affect the market price of our Equity Shares."
+  },
+  {
+   "id": 57,
+   "desc": "Investors will not be able to trade the Equity Shares allotted in the Issue until the requisite listing and trading approvals are obtained from the Stock Exchange."
+  },
+  {
+   "id": 58,
+   "desc": "Any changes in the regulatory framework could adversely affect our operations and growth prospects."
+  },
+  {
+   "id": 59,
+   "desc": "Sales of Equity Shares by our Promoters or other significant shareholders, or the perception that such sales may occur, may adversely affect the market price of our Equity Shares."
+  },
+  {
+   "id": 60,
+   "desc": "Changes in applicable laws, regulations or government policies, or the manner in which they are interpreted or enforced, could adversely affect our business, financial condition and results of operations."
+  },
+  {
+   "id": 61,
+   "desc": "Changing regulations in India could lead to new compliance requirements that are uncertain. The regulatory environment in which we operate is evolving and is subject to change."
+  },
+  {
+   "id": 62,
+   "desc": "After this Issue, the price of the Equity Shares may be highly volatile, or an active trading market for the Equity Shares may not develop."
+  },
+  {
+   "id": 63,
+   "desc": "The Issue price of the company's Equity Shares may not be indicative of the market price of its Equity Shares after the Issue and the market price of the company's Equity Shares may decline below the issue price and you may not be able to sell your Equity Shares at or above the Issue Price."
+  },
+  {
+   "id": 64,
+   "desc": "Our manufacturing operations are highly dependent on the efficient functioning of our production machinery and equipment. Any breakdown, malfunction, or prolonged shutdown of such machinery may disrupt our operations and adversely affect our business, financial condition, and results of operations."
+  },
+  {
+   "id": 65,
+   "desc": "Our company has negative cashflow in its operating activities for the financial year ended on March 31, 2025 and 2023, from Investing activities for the financial year ended on March 31, 2025 and 2024, from Financing activities for the period ended on September 30, 2026 and financial year ended on March 31, 2024, details of which are given below. Sustained negative cashflow could impact our growth and business."
+  },
+  {
+   "id": 66,
+   "desc": "Our raw material procurement is substantially concentrated in the states of Gujarat, Madhya Pradesh and Maharashtra and any adverse developments in these regions may adversely affect our business, financial condition and results of operations."
+  },
+  {
+   "id": 67,
+   "desc": "The geographical concentration of our manufacturing facility in a single region increases our exposure to local economic, regulatory, infrastructural, environmental, and operational risks, any of which could adversely affect our business and financial performance."
+  },
+  {
+   "id": 68,
+   "desc": "Our Company primarily operates without long-term customer agreements, and the absence of binding purchase commitments, coupled with intense competition and price sensitivity, may result in customer attrition, reduced order volumes, increased pricing pressure, and revenue volatility, which could materially and adversely affect our profitability and financial performance."
+  },
+  {
+   "id": 69,
+   "desc": "We are dependent on our repeat customers for a significant portion of our revenue. The loss of any repeat customer could have a material adverse impact on our financial performance."
+  },
+  {
+   "id": 70,
+   "desc": "We rely significantly on the experience, industry knowledge and business relationships of our Promoters and Directors. Any inability to retain such individuals or successfully manage succession may adversely affect our business and financial performance."
+  },
+  {
+   "id": 71,
+   "desc": "Our business requires the maintenance of significant inventory levels, resulting in substantial working capital requirements. Any inability to effectively manage our inventory and working capital may adversely affect our liquidity, cash flows, and financial performance."
+  },
+  {
+   "id": 72,
+   "desc": "Our Company has not complied or delayed in compliances with some statutory provisions of the Companies Act 2013. Such non-compliance and delayed compliance may attract penalties against our company which could impact the financial position of us to that extent."
+  },
+  {
+   "id": 73,
+   "desc": "Our business is dependent on the continued demand and regulatory acceptability of BOPP products and PP woven products, and any adverse changes in environmental regulations, consumer preferences or market perception regarding plastic products could adversely affect our business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 74,
+   "desc": "Our insurance coverage may be inadequate to protect us against all potential losses, and any uninsured or underinsured loss, or any inability to obtain or maintain adequate insurance coverage on commercially acceptable terms, could materially and adversely affect our business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 75,
+   "desc": "We have not yet placed orders for purchase of machinery in relation to the capital expenditure to be incurred from the net proceeds of the offer. In the event of any delay in placing the orders, or in the event the vendors are not able to provide the plant and machineries in a timely manner, or at all, the same may result in time and cost over-runs."
+  },
+  {
+   "id": 76,
+   "desc": "Changes in packaging preferences, the growing adoption of alternative packaging products and substitute materials, and advancements in manufacturing technologies may diminish the demand for our products and adversely impact our business, profitability, financial condition, and future growth prospects."
+  },
+  {
+   "id": 77,
+   "desc": "Our business requires significant capital investment in manufacturing facilities, machinery, equipment, and technology. Any inability to fund such capital expenditure requirements on a timely basis may adversely affect our growth plans, operational efficiency, and financial performance."
+  },
+  {
+   "id": 78,
+   "desc": "Our lenders have created charges over our equipment & machinery and inventories, and any default in meeting our obligations under our financing arrangements could adversely affect our business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 79,
+   "desc": "Our Company's logo is not registered as a trademark, which may limit our ability to protect our brand and expose us to risks of unauthorised use, infringement, and reputational damage that could adversely affect our business and growth prospects."
+  },
+  {
+   "id": 80,
+   "desc": "Our registered office premise is taken on rent. Any non-renewal, termination or revision of these arrangements may result in higher rental or relocation costs and could impact our operations."
+  },
+  {
+   "id": 81,
+   "desc": "The Company has filed applications for adjudication in respect of certain filings made with the Registrar of Companies (\"RoC\"). Any adverse order passed by the adjudicating authority, including the imposition of penalties or other directions, may adversely affect our financial condition, reputation and regulatory compliance status."
+  },
+  {
+   "id": 82,
+   "desc": "We depend significantly on third-party logistics provider to provide transport facilities. A loss of, or a significant decrease in services provided by logistics provider could adversely affect our business and profitability."
+  },
+  {
+   "id": 83,
+   "desc": "Our inability to effectively manage our growth or to successfully implement our business plan and growth strategy could have an adverse effect on our business, results of operations and financial condition."
+  },
+  {
+   "id": 84,
+   "desc": "Our continued growth depends on our ability to maintain and enhance the reputation and recognition of our brand, and any deterioration thereof could adversely affect our business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 85,
+   "desc": "Our manufacturing operations are dependent on the availability of skilled, semi-skilled, and contract labour. Any labour shortages, industrial unrest, work stoppages, or increases in labour costs may adversely affect our business, operations, and profitability."
+  },
+  {
+   "id": 86,
+   "desc": "The average cost of acquisition of Equity Shares by our Promoters may be lower than the issue price."
+  },
+  {
+   "id": 87,
+   "desc": "Our Company has issued Equity Shares during the last one year at a price lower than the Offer Price."
+  },
+  {
+   "id": 88,
+   "desc": "Certain of our Key Managerial Personnel have been associated with our Company for less than one year, and their limited tenure may affect the continuity and effective execution of our business operations."
+  },
+  {
+   "id": 89,
+   "desc": "The directors of our Company do not have any experience in the Listed Company."
+  },
+  {
+   "id": 90,
+   "desc": "Our transactions with related parties expose us to concentration risks and any adverse change in such relationships may adversely affect our business, financial condition and results of operations."
+  },
+  {
+   "id": 91,
+   "desc": "There can be no assurance that we will declare or pay dividends in the future, as any such decision will depend on our future financial performance, cash flows, capital requirements and financing arrangements."
+  },
+  {
+   "id": 92,
+   "desc": "Our manufacturing operations are exposed to operational hazards that may result in accidents, production disruptions and damage to property, which could adversely affect our business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 93,
+   "desc": "Ineffective marketing campaigns may fail to drive product adoption or revenue growth."
+  },
+  {
+   "id": 94,
+   "desc": "Our Promoters and members of the Promoter Group will continue jointly to retain majority control over our Company even after the Issue which will allow them to determine the outcome of matters submitted to shareholders for approval."
+  },
+  {
+   "id": 95,
+   "desc": "There are no material outstanding legal proceedings and litigations against and by our Company, our Promoters, our Directors, our KMP and our SMP. Any future material proceedings, if arises may affect our profitability, reputation and our results of operations & financial condition."
+  },
+  {
+   "id": 96,
+   "desc": "We are awaiting the grant of the \"Consent to Operate\" from the relevant authority and any delay or failure in obtaining such approval may adversely affect our business and operations."
+  },
+  {
+   "id": 97,
+   "desc": "Certain information in this Red Herring Prospectus has been sourced from third parties, and we have taken steps to address any concerns regarding its use or publication"
+  },
+  {
+   "id": 98,
+   "desc": "We are dependent on third-party for the provision and management of labour, and any disruption in such arrangements may affect our operations."
+  },
+  {
+   "id": 99,
+   "desc": "We do not have any power backup mechanism installed at our premises and any interruption in the supply of electricity may adversely affect our business and operations"
+  },
+  {
+   "id": 100,
+   "desc": "We may not be able to accurately ascertain the MSME status of our trade creditors, which may expose us to risks associated with applicable provisions of the MSMED Act, 2006."
+  },
+  {
+   "id": 101,
+   "desc": "Customers may terminate, renegotiate, or reduce its order volumes, or delay renewals, adversely affecting revenue and profitability."
+  },
+  {
+   "id": 102,
+   "desc": "Our Company has in the past experienced delays, lapses and/or errors in certain income tax compliances, which may expose it to penalties, interest, fees or other liabilities and adversely affect its financial condition and results of operations."
+  },
+  {
+   "id": 103,
+   "desc": "The objects of the issue, for which we are raising funds, are based on our management's estimates and have not been appraised by any bank, financial institution, or independent agency. The deployment of funds in the project is entirely at our discretion, following the parameters outlined in the chapter titled \"Objects of the Issue.\""
+  },
+  {
+   "id": 104,
+   "desc": "Our directors have a financial interest in our Company through their shareholding, which may create interests aligned with the performance of our Company."
+  },
+  {
+   "id": 105,
+   "desc": "The suspension, cancellation, non-renewal, or loss of our quality certifications, accreditations, approvals, or registrations may adversely affect our business, financial condition, results of operations, and future prospects."
+  },
+  {
+   "id": 106,
+   "desc": "There is no monitoring agency appointed by Our Company to monitor the utilization of the Issue proceeds."
+  },
+  {
+   "id": 107,
+   "desc": "Our profitability depends on maintaining optimal capacity utilization, operational efficiency, and productivity levels. Any inability to do so could adversely affect our business, results of operations, cash flows, and financial condition."
+  },
+  {
+   "id": 108,
+   "desc": "QIBs and Non-Institutional Investors are not permitted to withdraw or lower their Bids (in terms of quantity of Equity Shares or the Bid Amount) at any stage after submitting a Bid."
+  },
+  {
+   "id": 109,
+   "desc": "Our Equity Shares have never been publicly traded and may experience price and volume fluctuations following the completion of the Issue. Further, our Equity Shares may not result in an active or liquid market, and the price of our Equity Shares may be volatile, and you may be unable to resell your Equity Shares at or above the Issue Price or at all."
+  },
+  {
+   "id": 110,
+   "desc": "Future issuances of Equity Shares may dilute investors' shareholding, and existing shareholders may have limited ability to exercise pre-emptive rights under Indian law."
+  },
+  {
+   "id": 111,
+   "desc": "Shareholders may have fewer or different rights under Indian law than shareholders of companies incorporated in certain other jurisdictions."
+  },
+  {
+   "id": 112,
+   "desc": "There can be no assurance that our Equity Shares will be listed on the Stock Exchange within the expected timeline or at all."
+  },
+  {
+   "id": 113,
+   "desc": "The requirements of being a listed company may strain our resources."
+  },
+  {
+   "id": 114,
+   "desc": "Future issuances of Equity Shares or other equity-linked securities may dilute investors' shareholding, and sales of Equity Shares by significant shareholders may adversely affect the market price of our Equity Shares."
+  },
+  {
+   "id": 115,
+   "desc": "Investors will not be able to trade the Equity Shares allotted in the Issue until the requisite listing and trading approvals are obtained from the Stock Exchange."
+  },
+  {
+   "id": 116,
+   "desc": "Any changes in the regulatory framework could adversely affect our operations and growth prospects."
+  },
+  {
+   "id": 117,
+   "desc": "Sales of Equity Shares by our Promoters or other significant shareholders, or the perception that such sales may occur, may adversely affect the market price of our Equity Shares."
+  },
+  {
+   "id": 118,
+   "desc": "Changes in applicable laws, regulations or government policies, or the manner in which they are interpreted or enforced, could adversely affect our business, financial condition and results of operations."
+  },
+  {
+   "id": 119,
+   "desc": "Changing regulations in India could lead to new compliance requirements that are uncertain. The regulatory environment in which we operate is evolving and is subject to change."
+  },
+  {
+   "id": 120,
+   "desc": "After this Issue, the price of the Equity Shares may be highly volatile, or an active trading market for the Equity Shares may not develop."
+  },
+  {
+   "id": 121,
+   "desc": "The Issue price of our Equity Shares may not be indicative of the market price of our Equity Shares after the Issue and the market price of our Equity Shares may decline below the issue price and you may not be able to sell your Equity Shares at or above the Issue Price."
+  }
+ ],
+ "about": "Antala Industries Limited is engaged in the business of manufacturing, processing, printing, laminating and supplying a comprehensive range of industrial and commercial packaging products. The Company specializes in the manufacture of BOPP bags, BOPP Printing Roll, BOPP lamination Roll, PP woven bags, PP Woven Fabrics Roll.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 4000,
+   "amt": 264000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 4000,
+   "amt": 264000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 6000,
+   "amt": 396000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 14000,
+   "amt": 924000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 16000,
+   "amt": 1056000
+  }
+ ],
+ "slug": "antala-industries-ltd"
+}

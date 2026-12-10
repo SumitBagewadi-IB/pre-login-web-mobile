@@ -1,0 +1,494 @@
+{
+ "compDetails": {
+  "ipoId": 94533,
+  "compName": "Marc Technocrats Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0TD401015",
+  "slug": "marc-technocrats-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2025-12-17",
+  "endDt": "2025-12-19",
+  "listedDt": "2025-12-24",
+  "allotDt": "2025-12-22",
+  "creditOfShares": "2025-12-23",
+  "initiationOfRefunds": "2025-12-23",
+  "compCategory": "SME",
+  "lowLt": 88,
+  "uppLt": 93,
+  "lotSize": 1200,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 42.59
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 84.58,
+    "totalProfit": 10.56,
+    "totalRevenue": 81.49
+   },
+   {
+    "year": 2025,
+    "totalAssets": 37.69,
+    "totalProfit": 7.58,
+    "totalRevenue": 56.52
+   },
+   {
+    "year": 2024,
+    "totalAssets": 26.45,
+    "totalProfit": 3.45,
+    "totalRevenue": 26.04
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2025-12-17",
+   "qib": 9.51282051282051,
+   "nii": 8.19174635128334,
+   "employee": 0,
+   "retail": 10.7586592178771,
+   "total": 9.40932914046122
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Design and execution capabilities."
+  },
+  {
+   "id": 2,
+   "desc": "Experienced management team and a motivated and efficient work force."
+  },
+  {
+   "id": 3,
+   "desc": "Cordial relations with its customers."
+  },
+  {
+   "id": 4,
+   "desc": "Quality assurance and control."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": " The company's revenue depends heavily on government-tendered projects and a few key clients. Any unfavourable changes\r\nin government policies or the loss of any major client could significantly impact the company business and financial\r\nperformance."
+  },
+  {
+   "id": 2,
+   "desc": "The company has primarily focused on government contracts, resulting in limited experience with private sector\r\nprojects. This lack of experience could create challenges in adjusting to the changing and competitive nature of\r\nthe private sector, potentially impacting its ability to meet client expectations and win future contracts."
+  },
+  {
+   "id": 3,
+   "desc": " The company's majority of revenue dependents on the services provided by it under Supervision and quality control (SQC) segment, any decline in the demand for these services can affect its revenue and result of operations."
+  },
+  {
+   "id": 4,
+   "desc": "The Contracts in its order book may be adjusted, cancelled, or suspended by the company clients at their discretion, and therefore its order book is not necessarily indicative of future revenues or earnings."
+  },
+  {
+   "id": 5,
+   "desc": "The company Restated Financial Statements are prepared and signed by the Peer Review Auditor who is not Statutory Auditor of the Company. This would lack of consistency or continuity in the financial review process, resulting oversight of material issues or misstatement in the financial statements."
+  },
+  {
+   "id": 6,
+   "desc": "There are outstanding legal proceedings involving its Promoters and Directors. Any adverse decision in such proceedings may have a material adverse effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 7,
+   "desc": "Its contingent liabilities as stated in the company Restated Financial Statements could adversely affect its financial conditions."
+  },
+  {
+   "id": 8,
+   "desc": "The Company is yet to place orders for all the plant & machineries for its proposed object, as specified in the Objects of the Issue. Any delay in placing orders, procurement of plant & machineries may delay its implementation schedule and may also lead to increase in price of these plant & machineries, further affecting its revenue and profitability."
+  },
+  {
+   "id": 9,
+   "desc": "Its business involves handling highly sensitive and confidential project data, and any failures to maintain the secrecy of this information could adversely impact the company operations and financial condition."
+  },
+  {
+   "id": 10,
+   "desc": "The Company has had negative cash flows from its investment and financing activities in the current and past years. Sustained negative cash flow could have an impact on its growth and business."
+  },
+  {
+   "id": 11,
+   "desc": "Its revenue and earnings are significantly dependent on the award of new contracts, which are determined through a bidding process over which the company has no direct control, and as a result, its financial performance may fluctuate based on factors outside the company control."
+  },
+  {
+   "id": 12,
+   "desc": "The property used by the company as its corporate office and branch offices for the purpose of its operations is not owned by it. Any termination of the relevant lease agreements could adversely affect its operations."
+  },
+  {
+   "id": 13,
+   "desc": "The company reliance on software, automated systems, and machinery is critical to its operations, and any failures or disruption in their performance could adversely affect its business and financial condition."
+  },
+  {
+   "id": 14,
+   "desc": "The company enter into joint ventures with third parties for infrastructure consultancy services, risks associated with these arrangements could affect its business operations."
+  },
+  {
+   "id": 15,
+   "desc": "As an integral aspect of its business operations, it is necessary for the company to provide bank guarantees. Failing to secure these guarantees or the activation of such guarantees has the potential to negatively impact its cash flows and financial standing."
+  },
+  {
+   "id": 16,
+   "desc": "The company operations requires substantial working capital, and any shortfall in cash flow, credit, or funding availability could adversely impact its operations."
+  },
+  {
+   "id": 17,
+   "desc": "The Company have made certain delayed filings with respect to provisions of the GST Act, Income Tax Act, and other applicable laws in the last 5 Years."
+  },
+  {
+   "id": 18,
+   "desc": "The Company has made certain delays in compliance with certain statutory provisions of the Companies Act, 2013. Such delayed filings may attract penalties and prosecution against the Company and its directors which could impact the financial position of the Company to that extent."
+  },
+  {
+   "id": 19,
+   "desc": "Its responsibility for the timely completion of projects and adherence to performance standards is crucial, and failures to meet these obligations may result in client loss, additional costs, or reduced revenue."
+  },
+  {
+   "id": 20,
+   "desc": "There is no monitoring agency appointed by the Company and the deployments of funds are at the discretion of its Management and the company Board of Directors, though it shall be monitored by the Audit Committee."
+  },
+  {
+   "id": 21,
+   "desc": "The average cost of acquisition of Equity Shares by our Promoter could be lower than the Issue Price."
+  },
+  {
+   "id": 22,
+   "desc": "Its insurance coverage in connection with the company business may not be adequate and may adversely affect its operations and profitability."
+  },
+  {
+   "id": 23,
+   "desc": "The Company operates under several statutory and regulatory permits, licenses and approvals. The company failures to obtain and/or renew any approvals or licenses in future may have an adverse impact on its business operations."
+  },
+  {
+   "id": 24,
+   "desc": "The Company has entered into certain related party transactions in the past and may continue to do so in the future."
+  },
+  {
+   "id": 25,
+   "desc": "The Logo of the Company has not been registered under the Trademarks Act, 1999."
+  },
+  {
+   "id": 26,
+   "desc": "Its business relies on skilled personnel, and the company inability to recruit and retain such personnel could adversely impact its operations and growth prospects."
+  },
+  {
+   "id": 27,
+   "desc": "The company ability to manage workforce levels in line with current and future project needs is crucial to its business, and failures to secure future contract awards or delays in project commencements may lead to additional employee-related costs."
+  },
+  {
+   "id": 28,
+   "desc": "The company is dependent on its Promoters, its senior management and other key personnel, and the loss of, or the company inability to attract or retain, such persons could affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 29,
+   "desc": "If the company fails to maintain an effective system of internal controls, its may not be able to successfully manage or accurately report the company financial risk."
+  },
+  {
+   "id": 30,
+   "desc": "The company could be harmed by employee misconduct or errors that are difficult to detect and any such incidences could adversely affect its financial condition, results of operations and reputation."
+  },
+  {
+   "id": 31,
+   "desc": "The company faces competition in its business from organized and unorganized players, which may adversely affect the company business operation and financial condition."
+  },
+  {
+   "id": 32,
+   "desc": "Its inability to manage growth could disrupt the company business and reduce profitability."
+  },
+  {
+   "id": 33,
+   "desc": "Its future funds requirements, in the form of fresh issue of capital or securities and/or loans taken by it, may be prejudicial to the interest of the shareholders depending upon the terms on which they are eventually raised."
+  },
+  {
+   "id": 34,
+   "desc": "In addition to normal remuneration or benefits and reimbursement of expenses, some of its Promoters and Directors are interested in the Company to the extent of their shareholding and dividend entitlement in the Company."
+  },
+  {
+   "id": 35,
+   "desc": "The company has allotted equity shares during the preceding one year from the date of the draft red herring prospectus, which could be lower than the issue price."
+  },
+  {
+   "id": 36,
+   "desc": "Its ability to pay dividends in the future will depends on the company earnings, financial condition, working capital requirements, capital expenditures and restrictive covenants of its financing arrangements."
+  },
+  {
+   "id": 37,
+   "desc": "Certain key performance indicators for certain listed industry peers included in this Draft Red Herring Prospectus have been sourced from public sources and there is no assurance that such financial and other industry information is complete."
+  },
+  {
+   "id": 38,
+   "desc": "Industry information included in this Draft Red Herring Prospectus has been derived from an industry report from various websites. The reliability on the forecasts of the reports could be incorrect and would significantly impact its operations."
+  },
+  {
+   "id": 39,
+   "desc": "The company will continue to be controlled by its Promoter and Promoter Group after the completion of the Issue, which will allow them to influence the outcome of matters submitted for approval of the company shareholders."
+  },
+  {
+   "id": 40,
+   "desc": "There are certain restrictions on daily movements in the price of Equity Shares, which may adversely affect a shareholder's ability to sell, or the price at which it can sell, Equity Shares at a particular point in time."
+  },
+  {
+   "id": 41,
+   "desc": "After this Issue, the price of the Equity Shares may be highly volatile, or an active trading market for the Equity Shares may not develop."
+  },
+  {
+   "id": 42,
+   "desc": "Market price of its share will be decided by market forces and issue price of equity share may not be indicative of the market price its share price after the issue."
+  },
+  {
+   "id": 43,
+   "desc": "Rights of shareholders under Indian law may be more limited than under the laws of other jurisdictions."
+  },
+  {
+   "id": 44,
+   "desc": "Rights of shareholders under Indian law may be more limited than under the laws of other jurisdictions."
+  },
+  {
+   "id": 45,
+   "desc": "QIB and Non-Institutional Investors are not permitted to withdraw or lower their Bids (in terms of quantity of Equity Shares or the Bid Amount) at any stage after submitting a Bid."
+  },
+  {
+   "id": 46,
+   "desc": "Failures to provide accurate and timely certification and verification of construction progress, quality, and safety,\r\nit could result in delays, penalties from regulatory bodies, and impact its operations."
+  },
+  {
+   "id": 47,
+   "desc": "Its Restated Financial Statements are prepared and signed by the Peer Review Auditor who is not Statutory\r\nAuditor of the Company. This would lack of consistency or continuity in the financial review process, resulting\r\noversight of material issues or misstatement in the financial statements."
+  },
+  {
+   "id": 48,
+   "desc": "The company reliance on software, automated systems, and machinery is critical to our operations, and any failures or\r\ndisruption in their performance could adversely affect its business and financial condition."
+  },
+  {
+   "id": 49,
+   "desc": "Its operations require substantial working capital, and any shortfall in cash flow, credit, or funding availability\r\ncould adversely impact the company operations."
+  },
+  {
+   "id": 50,
+   "desc": "The company responsibility for the timely completion of projects and adherence to performance standards is crucial, and\r\nfailures to meet these obligations may result in client loss, additional costs, or reduced revenue."
+  },
+  {
+   "id": 51,
+   "desc": "Majority of the company state-wise revenues from operations are deriveds from Haryana, Uttar Pradesh, Bihar and Maharashtra. Any adverse developments affecting its operations in these states could have an adverse impact\r\non the company revenue and results of operations."
+  },
+  {
+   "id": 52,
+   "desc": "Majority of the employees of the company have not been registered in the EPFO Portal."
+  },
+  {
+   "id": 53,
+   "desc": "There are outstanding legal proceedings involving its Promoters and Directors. Any adverse decision in such\r\nproceedings may have a material adverse effect on the company business, results of operations and financial condition."
+  },
+  {
+   "id": 54,
+   "desc": " The company's contingent liabilities as stated in the company Restated Financial Statements could adversely affect its financial\r\nconditions."
+  },
+  {
+   "id": 55,
+   "desc": "The company business relies on skilled personnel, and its inability to recruit and retain such personnel could adversely\r\nimpact the company operations and growth prospects."
+  },
+  {
+   "id": 56,
+   "desc": "The company is dependents on its Promoters, the company senior management and other key personnel, and the loss of, or its\r\ninability to attract or retain, such persons could affect the company business, results of operations, financial condition\r\nand cash flows."
+  },
+  {
+   "id": 57,
+   "desc": "The Company is yet to place orders for all the plant & machineries for its proposed object, as specified in the\r\nObjects of the Issue. Any delay in placing orders, procurement of plant & machineries may delay the company\r\nimplementation schedule and may also lead to increase in price of these plant & machineries, further affecting\r\nits revenue and profitability."
+  },
+  {
+   "id": 58,
+   "desc": "Its business involves handling highly sensitive and confidential project data, and any failures to maintain the\r\nsecrecy of this information could adversely impact the company operations and financial condition."
+  },
+  {
+   "id": 59,
+   "desc": "The Company has had negative cash flows from its investment and financing activities in the current and past\r\nyears. Sustained negative cash flow could have an impact on its growth and business."
+  },
+  {
+   "id": 60,
+   "desc": "Its revenue and earnings are significantly dependent on the award of new contracts, which are determined\r\nthrough a bidding process over which the company has no direct control, and as a result, its financial performance may\r\nfluctuate based on factors outside the company control."
+  },
+  {
+   "id": 61,
+   "desc": "The property used by the company as its corporate office and branch offices for the purpose of its operations is\r\nnot owned by it. Any termination of the relevant lease agreements could adversely affect the company operations."
+  },
+  {
+   "id": 62,
+   "desc": " The company's reliance on software, automated systems, and machinery is critical to the company operations, and any failures or\r\ndisruption in their performance could adversely affect its business and financial condition."
+  },
+  {
+   "id": 63,
+   "desc": "The company insurance coverage in connection with its business may not be adequate and may adversely affect the company\r\noperations and profitability"
+  },
+  {
+   "id": 64,
+   "desc": "Its enter into joint ventures with third parties for infrastructure consultancy services, risks associated with these\r\narrangements could affect the company business operations."
+  },
+  {
+   "id": 65,
+   "desc": "As an integral aspect of its business operations, it is necessary for it to provide bank guarantees. Failing to\r\nsecure these guarantees or the activation of such guarantees has the potential to negatively impact the company cash\r\nflows and financial standing."
+  },
+  {
+   "id": 66,
+   "desc": "The Company has made certain delays in compliance with certain statutory provisions of the Companies Act,\r\n2013. Such delayed filings may attract penalties and prosecution against the Company and its directors which\r\ncould impact the financial position of the Company to that extent."
+  },
+  {
+   "id": 67,
+   "desc": "The company faces the risk of equipment obsolescence, which could lead to increased costs, operational\r\ndisruptions, and reduced competitiveness."
+  },
+  {
+   "id": 68,
+   "desc": "The Company have made certain delayed filings with respect to provisions of the GST Act, Income Tax Act, and\r\nother applicable laws in the last 5 Years."
+  },
+  {
+   "id": 69,
+   "desc": "The company's Board of Directors does have any experience of listed companies."
+  },
+  {
+   "id": 70,
+   "desc": "Its responsibility for the timely completion of projects and adherence to performance standards is crucial,\r\nand failures to meet these obligations may result in client loss, additional costs, or reduced revenue."
+  },
+  {
+   "id": 71,
+   "desc": "There is no monitoring agency appointed by the Company and the deployments of funds are at the discretion\r\nof its Management and the company Board of Directors, though it shall be monitored by the Audit Committee."
+  },
+  {
+   "id": 72,
+   "desc": "The average cost of acquisition of Equity Shares by its Promoters could be lower than the Issue Price."
+  },
+  {
+   "id": 73,
+   "desc": "Its insurance coverage in connection with the company business may not be adequate and may adversely affect its\r\noperations and profitability."
+  },
+  {
+   "id": 74,
+   "desc": "The Company operates under several statutory and regulatory permits, licenses and approvals. Its failures to\r\nobtain and/or renew any approvals or licenses in future may have an adverse impact on the company business\r\noperations."
+  },
+  {
+   "id": 75,
+   "desc": "The Company has entered into certain related party transactions in the past and may continue to do so in the\r\nfuture."
+  },
+  {
+   "id": 76,
+   "desc": "The Logo of the Company has not been registered under the Trademarks Act, 1999.\r\n"
+  },
+  {
+   "id": 77,
+   "desc": "Its business relies on skilled personnel, and the company inability to recruit and retain such personnel could adversely\r\nimpact its operations and growth prospects."
+  },
+  {
+   "id": 78,
+   "desc": "Its ability to manage workforce levels in line with current and future project needs is crucial to the company business,\r\nand failures to secure future contract awards or delays in project commencements may lead to additional\r\nemployee-related costs."
+  },
+  {
+   "id": 79,
+   "desc": "The company is dependents on its Promoters, the company senior management and other key personnel, and the loss of, or its\r\ninability to attract or retain, such persons could affect the company business, results of operations, financial condition\r\nand cash flows."
+  },
+  {
+   "id": 80,
+   "desc": "If the company fails to maintain an effective system of internal controls, its may not be able to successfully manage or\r\naccurately report the company financial risk."
+  },
+  {
+   "id": 81,
+   "desc": "Its could be harmed by employee misconduct or errors that are difficult to detect and any such incidences\r\ncould adversely affect the company financial condition, results of operations and reputation."
+  },
+  {
+   "id": 82,
+   "desc": "We face competition in our business from organized and unorganized players, which may adversely affect our\r\nbusiness operation and financial condition."
+  },
+  {
+   "id": 83,
+   "desc": "Our inability to manage growth could disrupt our business and reduce profitability."
+  },
+  {
+   "id": 84,
+   "desc": "The company futures funds requirements, in the form of fresh issue of capital or securities and/or loans taken by it, may\r\nbe prejudicial to the interest of the shareholders depending upon the terms on which they are eventually raised."
+  },
+  {
+   "id": 85,
+   "desc": "In addition to normal remuneration or benefits and reimbursement of expenses, some of our Promoters and\r\nDirectors are interested in our Company to the extent of their shareholding and dividend entitlement in our\r\nCompany."
+  },
+  {
+   "id": 86,
+   "desc": "Its ability to pay dividends in the future will depends on its earnings, financial condition, working capital\r\nrequirements, capital expenditures and restrictive covenants of the company financing arrangements."
+  },
+  {
+   "id": 87,
+   "desc": "Certain key performance indicators for certain listed industry peers included in this Red Herring Prospectus\r\nhave been sourced from public sources and there is no assurance that such financial and other industry\r\ninformation is complete."
+  },
+  {
+   "id": 88,
+   "desc": "Industry information included in this Red Herring Prospectus has been derived from an industry report from\r\nvarious websites. The reliability on the forecasts of the reports could be incorrect and would significantly\r\nimpact our operations."
+  },
+  {
+   "id": 89,
+   "desc": "We will continue to be controlled by our Promoter and Promoter Group after the completion of the Issue, which\r\nwill allow them to influence the outcome of matters submitted for approval of our shareholders."
+  },
+  {
+   "id": 90,
+   "desc": "There are certain restrictions on daily movements in the prices of Equity Shares, which may adversely affect a\r\nshareholder's ability to sell, or the prices at which it can sell, Equity Shares at a particular point in time."
+  },
+  {
+   "id": 91,
+   "desc": "After this Issue, the price of the Equity Shares may be highly volatile, or an active trading markets for the Equity\r\nShares may not develop."
+  },
+  {
+   "id": 92,
+   "desc": "Market price of the company share will be decided by market forces and issue price of equity share may not be indicative\r\nof the market price its share price after the issue."
+  },
+  {
+   "id": 93,
+   "desc": "Rights of shareholders under Indian law may be more limited than under the laws of other jurisdictions."
+  },
+  {
+   "id": 94,
+   "desc": "Any variation in the utilization of the Net Proceeds as disclosed in this Red Herring Prospectus shall be subject\r\nto certain compliance requirements, including prior approval of the shareholders of the Company."
+  },
+  {
+   "id": 95,
+   "desc": "QIB and Non-Institutional Investors are not permitted to withdraw or lower their Bids (in terms of quantity of Equity Shares or the Bid Amount) at any stages after submitting a Bid."
+  }
+ ],
+ "about": "The Companies is engaged in the business of infrastructure consultancy services, comprising Supervision and Quality Control (SQC), preparation of Detailed Project Reports (DPRs), Third-Party Techno-Financial Auditor and Pre-Bid Advisory services.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 223200
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 223200
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3600,
+   "amt": 334800
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 8,
+   "shares": 9600,
+   "amt": 892800
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 9,
+   "shares": 10800,
+   "amt": 1004400
+  }
+ ],
+ "slug": "marc-technocrats-ltd"
+}

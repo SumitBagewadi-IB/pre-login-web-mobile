@@ -1,0 +1,359 @@
+{
+ "compDetails": {
+  "ipoId": 96393,
+  "compName": "FX Multitech Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1D0M01019",
+  "slug": "fx-multitech-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-09-21",
+  "endDt": "2026-09-23",
+  "listedDt": "2026-09-28",
+  "allotDt": "2026-09-24",
+  "creditOfShares": "2026-09-25",
+  "initiationOfRefunds": "2026-09-25",
+  "compCategory": "SME",
+  "lowLt": 110,
+  "uppLt": 116,
+  "lotSize": 1200,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 45.24
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 85.88,
+    "totalProfit": 11.8,
+    "totalRevenue": 126.14
+   },
+   {
+    "year": 2025,
+    "totalAssets": 69.27,
+    "totalProfit": 9.55,
+    "totalRevenue": 102.01
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 73.04,
+    "totalProfit": 11.54,
+    "totalRevenue": 111.57
+   },
+   {
+    "year": 2025,
+    "totalAssets": 61.09,
+    "totalProfit": 9.62,
+    "totalRevenue": 101.77
+   },
+   {
+    "year": 2024,
+    "totalAssets": 32.67,
+    "totalProfit": 4.18,
+    "totalRevenue": 68.52
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-09-21",
+   "qib": 20.9548387096774,
+   "nii": 19.4689984101749,
+   "employee": 0,
+   "retail": 12.3105360443623,
+   "total": 16.54
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Relationship with global supplier."
+  },
+  {
+   "id": 2,
+   "desc": "Wide and Established Distribution Network."
+  },
+  {
+   "id": 3,
+   "desc": "Diversified product portfolio across multiple Industries."
+  },
+  {
+   "id": 4,
+   "desc": "Customer relationships led by Technical Expertise."
+  },
+  {
+   "id": 5,
+   "desc": "Efficient Operations and Supply Chain Management."
+  },
+  {
+   "id": 6,
+   "desc": "Experienced management team."
+  }
+ ],
+ "risks": [
+  {
+   "id": 58,
+   "desc": "The Company is highly dependent on a single supplier for a significant portion of its purchases, and any\r\ndisruption in this relationship could adversely affect the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 59,
+   "desc": "The company's revenue from operations has varied in recent periods, and its may be unable to sustain or manage the company's\r\ngrowth, which could adversely affect its business and results of operations."
+  },
+  {
+   "id": 60,
+   "desc": "The company does not have any long-term agreements with any of its customers. If the company's customers choose not to source\r\ntheir requirements from the company, it would lead to financial instability and operational uncertainty and the company's business\r\nand financial conditions may be adversely affected."
+  },
+  {
+   "id": 61,
+   "desc": "The company's inability to collect receivables from its customers, or any default in payment by them, could adversely\r\naffect the company profitability, cash flows, and financial condition."
+  },
+  {
+   "id": 62,
+   "desc": "Any delays or cost escalations in the proposed purchase of plant and machinery for the company's subsidiary could affect\r\nthe implementation schedule and deployment of the Net Proceeds."
+  },
+  {
+   "id": 63,
+   "desc": "The company has contingent liabilities that have not been provided for in its financials which if\r\nmaterialized, could adversely affect the company's financial condition."
+  },
+  {
+   "id": 64,
+   "desc": "Certain procedural lapses occurred in relation to past allotments of equity shares by the Company, including\r\nreceipt of a portion of consideration in cash and discrepancies in regulatory filings. Any regulatory action in\r\nrelation to such matters may adversely affect the Company."
+  },
+  {
+   "id": 65,
+   "desc": "There are certain discrepancies and non-compliances noticed in some of the company's corporate records relating to forms\r\nfiled with the Registrar of Companies, taxation authorities and other public authorities. Any penalty or action\r\ntaken by any regulatory authorities in future for non- compliance with provisions of all applicable law could\r\nimpact on the financial position of the Company to that extent."
+  },
+  {
+   "id": 66,
+   "desc": "The company generates its major portion of revenue from the company operations in certain geographical regions. Any adverse\r\ndevelopments affecting its operations in these regions could have an adverse impact on the company's revenue and results\r\nof operations."
+  },
+  {
+   "id": 67,
+   "desc": "The company's Promoter does not have prior experience in the HVAC and Industrial Refrigeration industry, which\r\nmay adversely affect its business."
+  },
+  {
+   "id": 68,
+   "desc": "The company's business is subject to various statutory approvals, licenses, registrations and permits, certain of which are\r\npending, have expired or are yet to be obtained, and any delay, failures or non-compliance in relation thereto\r\nmay adversely affect the company operations."
+  },
+  {
+   "id": 69,
+   "desc": "The Company has reported certain negative cash flows from its Operating activity, investing activity and\r\nfinancing activity, details of which are given below. Sustained negative cash flows could impact the company's growth and\r\nbusiness."
+  },
+  {
+   "id": 70,
+   "desc": "The Company is reliant on the demand from the HVAC & Industrial Refrigeration industry for a significant\r\nportion of its revenue. Any downturn in the industry or an inability to increase or effectively manage its sales\r\ncould have an adverse impact on the Company's business and results of operations."
+  },
+  {
+   "id": 71,
+   "desc": "A substantial portion of the properties used by the Company for its operations are on leased premises that are\r\nnot registered. Any termination or non-renewal of the lease agreements for such properties could adversely\r\naffect the company operations."
+  },
+  {
+   "id": 72,
+   "desc": "There have been certain instances of delays in payment of statutory dues by the Company in the past. Any delay\r\nin payment of statutory dues by the Company in the future may result in the imposition of penalties and in turn\r\nmay have an adverse effect on the Company's business, financial condition, results of operation and cash flows."
+  },
+  {
+   "id": 73,
+   "desc": "The Company, Subsidiary and Group Company is involved in certain legal proceeding(s) and potential\r\nlitigations. Any adverse decision in such proceeding(s) may render them liable to liabilities/penalties."
+  },
+  {
+   "id": 74,
+   "desc": "The company does not own any registered intellectual property rights, and any inability to protect or enforce its intellectual\r\nproperty may adversely affect the company's business."
+  },
+  {
+   "id": 75,
+   "desc": "The company is dependent on third-party transportation and logistics service providers, and any disruption in logistics\r\noperations or increase in freight costs could adversely affect its business."
+  },
+  {
+   "id": 76,
+   "desc": "Its Group Company, Frascold India Private Limited, operates in the same industry, and any potential conflicts\r\nof interest may adversely affect the company's business."
+  },
+  {
+   "id": 77,
+   "desc": "Its business is primarily conducted on a purchase order basis and the company does not have contract /agreements with\r\nits customers, which may affect the predictability of the company's revenues."
+  },
+  {
+   "id": 78,
+   "desc": "The company's ability to attract, train and retain executives and other qualified employees is critical to its business, results\r\nof operations and future growth."
+  },
+  {
+   "id": 79,
+   "desc": "The company's working capital requirements, towards which its intends to deploy Rs. 1,483.00 Lakhs from the Net\r\nProceeds, are based on certain assumptions. Any change in working capital requirements on account of such\r\nassumptions may materially adversely affect the company's results of operations and profitability."
+  },
+  {
+   "id": 80,
+   "desc": "The company's inability to accurately forecast demand for its products or manage the company's inventory or working capital\r\nrequirements may have an adverse effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 81,
+   "desc": "The company's Promoters, members of Promoter Group and director have mortgaged their properties and provided\r\npersonal guarantees to certain loan facilities availed by the company, which if revoked may requires alternative guarantees,\r\nrepayment of amounts due or termination of the facilities."
+  },
+  {
+   "id": 82,
+   "desc": "The Company requires significant amounts of working capital for a continued growth. Its inability to meet\r\nthe company's working capital requirements may have an adverse effect on its results of operations."
+  },
+  {
+   "id": 83,
+   "desc": "The company is subject to the restrictive covenants of banks in respect of the Loans/ Credit Limits and other banking\r\nfacilities availed from them."
+  },
+  {
+   "id": 84,
+   "desc": "Increases in interest rates may materially impact the company's cash flows and results of operations."
+  },
+  {
+   "id": 85,
+   "desc": "The company relies on its information technology systems in managing the company's supply chain, logistics and other integral parts\r\nof its business. Any failures in the company's information technology systems could adversely affect its financial\r\ncondition, cash flows and results of operations."
+  },
+  {
+   "id": 86,
+   "desc": "The company's Executive Directors have no experience in managing listed Company, which may expose it to regulatory\r\nand functional risks."
+  },
+  {
+   "id": 87,
+   "desc": "The company's Promoters and some other Directors, Key Managerial Personnel and Senior Management Personnel of\r\nits, hold Equity Shares in the Company and is therefore interested in its performance in addition\r\nto their remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 88,
+   "desc": "The company will continue to be controlled by its Promoters after the completion of the Offer, which will allow them to\r\ninfluence the outcome of matters submitted for approval of the company's shareholders."
+  },
+  {
+   "id": 89,
+   "desc": "The company has not identified any alternate source of raising the funds required for the objects of the Offer and the\r\ndeployment of funds is entirely at its discretion and as per the details mentioned in the section titled \"Objects\r\nof the Offer."
+  },
+  {
+   "id": 90,
+   "desc": "The company's marketing and advertising campaigns may not be successful in increasing the popularity of its product\r\nand services. If the company's marketing initiatives are not effective, this may adversely affect its business and results of\r\noperations."
+  },
+  {
+   "id": 91,
+   "desc": "The company has experienced significant growth in its PAT Margins, there is no assurance that the company  will be able to\r\nsustain this rate of growth in the future."
+  },
+  {
+   "id": 92,
+   "desc": "The company has in the past entered into related party transactions and may continue to do so in the future."
+  },
+  {
+   "id": 93,
+   "desc": "If the company is unable to manage its growth effectively and further expand into new markets, and secure additional\r\ncapital resources, the company's business, financial performance, and results of operations could be materially and\r\nadversely affected."
+  },
+  {
+   "id": 94,
+   "desc": "In case of the company's inability to obtain, renew or maintain the statutory and regulatory licenses, permits and approvals\r\nrequired to operates its business it may have a material adverse effect on the company's business."
+  },
+  {
+   "id": 95,
+   "desc": "The company may be exposed to regulatory scrutiny or penalties in relation to its professional tax registration in the\r\nState of Telangana, for which the registration certificate could not be located."
+  },
+  {
+   "id": 96,
+   "desc": "The proceeds of the Offer for Sale will not be available to the Company."
+  },
+  {
+   "id": 97,
+   "desc": "The company is subject to environmental, health, safety and labour laws and regulations, and any non-compliance or\r\nchanges in such laws could adversely affect its business."
+  },
+  {
+   "id": 98,
+   "desc": "The company operates in a competitive industry and its failures to compete effectively could have a negative impact on the\r\nsuccess of the company's business and/or impact its margins."
+  },
+  {
+   "id": 99,
+   "desc": "The company could be harmed by employee misconduct or errors that are difficult to detect and any such incidences could\r\nadversely affect its financial condition, results of operations and reputation."
+  },
+  {
+   "id": 100,
+   "desc": "The schedule of the company's estimated deployment of the Net Proceeds is subject to inherent uncertainties and may vary\r\nfrom the planned timelines."
+  },
+  {
+   "id": 101,
+   "desc": "The company's ability to pay dividends in the future will depends on its future cash flows, working capital\r\nrequirements, capital expenditures, and financial condition."
+  },
+  {
+   "id": 102,
+   "desc": "Some of the details mentioned in the respective KYC Documents of persons forming part of Promoter group\r\nare not same in all KYC documents."
+  },
+  {
+   "id": 103,
+   "desc": "The company's insurance coverage may not adequately protect it against all material hazards, which may adversely affect\r\nthe company's business, results of operations and financial condition."
+  },
+  {
+   "id": 104,
+   "desc": "The company's Subsidiary namely Everestt Chillers Private Limited may not pay cash dividends on equity shares held by\r\nthe company. Consequently, its may not receive any return on investments in the company's Subsidiary."
+  },
+  {
+   "id": 105,
+   "desc": "The company's ability to grow its business depends on the company's relationships with its customers and any adverse changes in\r\nthese relationships, or the company's inability to enters new relationships and thereby expand its customer network, could\r\nnegatively affect the company's business and results of operations."
+  },
+  {
+   "id": 106,
+   "desc": "Any future issuance of Equity Shares may dilute your shareholdings, and sale of the Equity Shares by the company's\r\nmajor shareholders may adversely affect the trading price of its Equity Shares."
+  },
+  {
+   "id": 107,
+   "desc": "There is a risk relating to utilization of Offer proceeds despite appointment of Monitoring Agency."
+  },
+  {
+   "id": 108,
+   "desc": "The Company proposes to utilize the Net Proceeds of the Offer towards the objects described in the chapter\r\ntitled \"Objects of the Offer\". The deployment of such proceeds is subject to various risks, including risks relating\r\nto repayment of borrowings, investment in its subsidiary, funding of working capital requirements and\r\nutilization of funds for general corporate purposes. Any failures to effectively utilize the Net Proceeds or to derives\r\nthe intended benefits from such utilization may have an adverse effect on the company's business, financial condition,\r\ncash flows and results of operations."
+  },
+  {
+   "id": 109,
+   "desc": "The company funding requirements and the proposed deployment of Net Proceeds have not been appraised by any bank\r\nor financial institution or any other independent agency and the company's management will have broad discretion over\r\nthe use of the Net Proceeds."
+  },
+  {
+   "id": 110,
+   "desc": "The company has relied on industry data from a third-party agency, which has not been independently verified by the company."
+  },
+  {
+   "id": 111,
+   "desc": "Inability to protect, strengthen and enhance the company's existing reputation could adversely affect its business\r\nprospects and financial performance."
+  },
+  {
+   "id": 112,
+   "desc": "The company's business is dependent on the availability of skilled and unskilled manpower and any shortages, work\r\nstoppages, increased pay demands, regulatory compliance requirements or accidents at the company's worksites could\r\nadversely affect its business operations and financial condition."
+  },
+  {
+   "id": 113,
+   "desc": "Some of the KMPs is associated with the company for less than one year."
+  }
+ ],
+ "about": "We are Ahmedabad based Company engaged in the distribution and export of a comprehensive portfolio of engineering products, with a primary focus on the refrigeration and HVAC (Heating, Ventilation, and Air Conditioning) industries. Over the years we have established ourselves as a reliable partner for industrial and commercial customers by offering technologically advanced products that cater to diverse applications requirements across the refrigeration and HVAC value chain.\r\n\r\nOur product range includes, but is not limited to, the following broad categories:\r\n\r\nCompressors.\r\nRefrigeration &amp; Air-Conditioning Controls.\r\nIndustrial Refrigeration Controls.\r\nVariable Frequency Drives and Automation.\r\nSpecialized Components &amp; Tools.\r\nHeat Exchangers.\r\nCold Room Evaporators.\r\nRefrigerants and Ancillary Products.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 278400
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 278400
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3600,
+   "amt": 417600
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 8400,
+   "amt": 974400
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 9600,
+   "amt": 1113600
+  }
+ ],
+ "slug": "fx-multitech-ltd"
+}

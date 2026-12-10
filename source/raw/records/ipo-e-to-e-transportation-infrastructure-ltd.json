@@ -1,0 +1,429 @@
+{
+ "compDetails": {
+  "ipoId": 95992,
+  "compName": "E to E Transportation Infrastructure Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1CEJ01017",
+  "slug": "e-to-e-transportation-infrastructure-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2025-12-26",
+  "endDt": "2025-12-30",
+  "listedDt": "2026-01-02",
+  "allotDt": "2025-12-31",
+  "creditOfShares": "2026-01-01",
+  "initiationOfRefunds": "2026-01-01",
+  "compCategory": "SME",
+  "lowLt": 164,
+  "uppLt": 174,
+  "lotSize": 800,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 84.22
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 555.69,
+    "totalProfit": 16.8,
+    "totalRevenue": 379.99
+   },
+   {
+    "year": 2025,
+    "totalAssets": 295.43,
+    "totalProfit": 14.18,
+    "totalRevenue": 250.81
+   },
+   {
+    "year": 2024,
+    "totalAssets": 200.9,
+    "totalProfit": 9.71,
+    "totalRevenue": 170.18
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 541.91,
+    "totalProfit": 17.49,
+    "totalRevenue": 375.95
+   },
+   {
+    "year": 2025,
+    "totalAssets": 293.56,
+    "totalProfit": 13.65,
+    "totalRevenue": 246.45
+   },
+   {
+    "year": 2024,
+    "totalAssets": 200.11,
+    "totalProfit": 10.57,
+    "totalRevenue": 165.3
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2025-12-26",
+   "qib": 236.304612706701,
+   "nii": 644.760068551842,
+   "employee": 0,
+   "retail": 546.338966202783,
+   "total": 490.569085027726
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Capability across different stages of project execution."
+  },
+  {
+   "id": 2,
+   "desc": "Strong and diversified order book (unfulfilled portion of the original order)."
+  },
+  {
+   "id": 3,
+   "desc": "Experienced board and key managerial personnel and skillfully trained workforce."
+  },
+  {
+   "id": 4,
+   "desc": "Undertaken diverse categories of projects with an asset light model."
+  },
+  {
+   "id": 5,
+   "desc": "Established financial track record."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company derives a substantial portion of its revenues from a limited number of customers, particularly government clients including Indian Railways and its associated entities."
+  },
+  {
+   "id": 2,
+   "desc": "Any delays in project execution works may impact the timely execution which may lead to penalties, loss of reputation, or termination of contracts."
+  },
+  {
+   "id": 3,
+   "desc": "Its Order Book (unfulfilled portion of the original order) is subject to cancellation, modification or delay which may materially and adversely affect the company business, futures prospects, reputation, financial condition and results of operations."
+  },
+  {
+   "id": 4,
+   "desc": "The company's inability to collect receivables from its customers or default in payment by them could result in the reduction of the company profits and affect its cash flows."
+  },
+  {
+   "id": 5,
+   "desc": "The Company operations requires significant amount of working capital for a continuing growth and subject to delays in payments from government clients. Its inability to meet the company working capital requirements may adversely affect its results of operations."
+  },
+  {
+   "id": 6,
+   "desc": "The Company and Subsidiary are party to certain legal proceedings, any adverses decision in such proceedings may have a material adverses effect on the company business, results of operations and financial condition."
+  },
+  {
+   "id": 7,
+   "desc": "The company is required to furnish bank guarantees/ surety bonds as part of its business. The company's inability to arranges such guarantees or the invocation of such guarantees or its inability to fulfill any or all of the obligations under such bank guarantees / surety bonds may or may not adversely affect the company cash flows and financial condition."
+  },
+  {
+   "id": 8,
+   "desc": "The company Contingent Liability and Commitments could affect its financial position."
+  },
+  {
+   "id": 9,
+   "desc": "The company business is significantly dependent on its ability to successfully bid for and secures new contracts, which is inherently uncertain and subject to intenses competition."
+  },
+  {
+   "id": 10,
+   "desc": "A significant portion of the company revenues comprises unbilled revenues, which may not be realized in a timely manner or at all."
+  },
+  {
+   "id": 11,
+   "desc": "The company relies on third parties for equipment and civil work, to completes its projects and any failures arising from non-performances, delayed performances or inadequate quality in the performances of work by such third parties, or a failures by these third-party to comply with applicable laws, to obtain the necessary approvals, or provides services on agreed terms, could adversely affect the company business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 12,
+   "desc": "The company operations depends on the availability of skilled engineers and technicians with expertises in railway signalling and system integration. Inability to attract or retain such personnel may affect project execution and futures growth."
+  },
+  {
+   "id": 13,
+   "desc": "The company depends on technology and OEM suppliers for critical components and systems, and any disruption in these arrangements may impact project timelines and costs."
+  },
+  {
+   "id": 14,
+   "desc": "Its requires certain approvals and licenses in the ordinary courses of business and are required to comply with certain rules and regulations to operates the company business, and the failures to obtain, retain and renew such approvals and licenses in timely manner or comply with such rules and regulations or at all may adversely affect its operations."
+  },
+  {
+   "id": 15,
+   "desc": "Bidding for a tender involves various activities such as detailed project study and cost estimations. Inability to accurately estimates the cost may lead to a reduction in the expected rates of return and profitability estimates."
+  },
+  {
+   "id": 16,
+   "desc": "The company Corporates Promoter 1 and the Corporates Promoter 2 have acquired stake in its Company during the last 2 fiscal years and these Promoters are not the original promoters of the Company."
+  },
+  {
+   "id": 17,
+   "desc": "The Company and certain of its subsidiaries and joint ventures has incurred losses in the past. If the company or its subsidiaries or joint ventures continues to incur losses, the company may be required to continues providing financial support to them and its consolidated results of operations and financial condition could be adversely affected."
+  },
+  {
+   "id": 18,
+   "desc": "The company business is directly dependent on capital expenditures by the Ministry of Railways and other allied government agencies; any reduction or delay in such spending may materially impact its order book, revenues visibility, and growth prospects."
+  },
+  {
+   "id": 19,
+   "desc": "The company business is concentrated in the states of Telangana, Tamil Nadu, Andhra Pradesh, and Chhattisgarh. Any adverses impact in this region may adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 20,
+   "desc": "The company business involves complex integration of signalling hardwares, communication networks, and softwares platforms across diverses railway zones and legacy systems, which may pose engineering and coordination challenges."
+  },
+  {
+   "id": 21,
+   "desc": "Any unsecured loans, including the working capital loans taken by the Company may be recalled at any time."
+  },
+  {
+   "id": 22,
+   "desc": "The company is exposed to risks relating to changes in technology, and failures to adopt new signalling standards could adversely affect its competitiveness."
+  },
+  {
+   "id": 23,
+   "desc": "The company operates in a highly regulated industry, and any failures to comply with safety or technical regulations could lead to penalties, blacklisting, or cancellation of contracts."
+  },
+  {
+   "id": 24,
+   "desc": "One of the company Independent Director has entered into a settlement with SEBI with respect to certain past non compliances with respect to investigation in the matter of trading activity."
+  },
+  {
+   "id": 25,
+   "desc": "The company is exposed to cyber security and data protection risks dues to its reliances on digital systems and connected signalling technologies."
+  },
+  {
+   "id": 26,
+   "desc": "The company research and development activities and initiatives may require significant expenditures and capital outlay. Further, these initiatives may not yield expected benefits or its inability to realizes the benefits of such expenditures could adversely impact its results of operations."
+  },
+  {
+   "id": 27,
+   "desc": "The company business is subject to seasonal variations and cyclicality that could result in fluctuations in its results of operations."
+  },
+  {
+   "id": 28,
+   "desc": "The company has received investments and its company has made investments in countries outside India in foreign currency, which are subject to FEMA regulation and compliances. Any regulatory actions against the company, its subsidiaries or the company shareholders dues to any past non-compliance, may affect Company which may in turn adversely affect its reputation."
+  },
+  {
+   "id": 29,
+   "desc": "The company contracts with government agencies usually contain terms that favour the government clients, who may terminates its contracts prematurely and imposes restrictions on the Company which may has a material adverses impact on its financial condition and results of operations."
+  },
+  {
+   "id": 30,
+   "desc": "The company's inability to meet its obligations, including financial and other covenants under the company debt financing arrangements or any subsisting shareholder's agreement could adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 31,
+   "desc": "The company has in the past entered into related party transactions and may continues to does so in the futures."
+  },
+  {
+   "id": 32,
+   "desc": "Delays or non-availability of land acquisition, right of way, or regulatory approvals from third parties may adversely impact its project execution timelines."
+  },
+  {
+   "id": 33,
+   "desc": "Any inability to grow, sustain or manages the company revenues from operations, profitability or operations may adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 34,
+   "desc": "The company cannot assures that its projects will be free from any or all defects, which may adversely affect the company business, financial condition, results of operations and prospects."
+  },
+  {
+   "id": 35,
+   "desc": "The company has encountered challenges in meeting the designated timelines for filing statutory returns, which may subject its to penalty under the relevant laws."
+  },
+  {
+   "id": 36,
+   "desc": "The Company has a negatives cash flow from the company operating activities in the past three years, details of which is given below, sustained negatives cash flow could impact its growth and business."
+  },
+  {
+   "id": 37,
+   "desc": "A downgrades in the company credit ratings could materially adversely affect its business and financial condition and the company ability to raises capital in the futures."
+  },
+  {
+   "id": 38,
+   "desc": "The company  faces intenses competition from large domestic and multinational players, which may impact its margins and order inflow."
+  },
+  {
+   "id": 39,
+   "desc": "The company business may exposes its to potential warranty claims, liability for defects etc., which could adversely affect the company results operations, goodwill and ability to participates in futures tenders."
+  },
+  {
+   "id": 40,
+   "desc": "Its may not always be able to possess and maintain the company pre-qualification capability which may result in the Company losing out on tenders which may adversely impact its Order Book."
+  },
+  {
+   "id": 41,
+   "desc": "Projects undertaken through a joint ventures may be delayed on account of the performances of the joint ventures partner or, in some cases, losses from the joint ventures may has an adverses effect on the company business, results of operations and financial condition."
+  },
+  {
+   "id": 42,
+   "desc": "The company regularly work with hazardous materials and activities in certain operations which can be dangerous and could causes injuries to people or property."
+  },
+  {
+   "id": 43,
+   "desc": "If the company are unable to anticipates industry trends and adopt to such changes, its may not be able to maintain or increases its revenues and profits."
+  },
+  {
+   "id": 44,
+   "desc": "Any inability to independently verify litigation or regulatory history of certain directors/ promoters residing outside India."
+  },
+  {
+   "id": 45,
+   "desc": "The company Registered Offices, sites offices and project offices are located on leasehold lands. If its are unable to renew existing leases or relocates the company operations on commercially reasonable terms, there may be an adverses effect on its business, financial condition and operations."
+  },
+  {
+   "id": 46,
+   "desc": "The company incur significant employee benefits expenses. An increases in employee costs, including on account of changes in regulations, may prevents its from maintaining the company competitives advantages and may reduces its profitability."
+  },
+  {
+   "id": 47,
+   "desc": "Some of the vehicles appearing in the company books of accounts is not registered in the name of its Company."
+  },
+  {
+   "id": 48,
+   "desc": "The company management will has broad discretion in application of the Net Proceeds, including interim uses of the Net Proceeds, and there is no assurances that the objects of the issue will be deployed in the manner intended by the company which may result in increases in the values of your investment."
+  },
+  {
+   "id": 49,
+   "desc": "Any failures to protect or enforces the company rights to own or use trademarks, copyright or design could has an adverses effect on its business and competitives position."
+  },
+  {
+   "id": 50,
+   "desc": "There are certain discrepancies/ errors noticed in some of the company corporates records relating to forms filed with the Registrar of Companies and other provisions of Companies Act, 2013. Any penalty or action taken by any regulatory authorities in futures, for non-compliances with provisions of corporates and other law could impact the reputation and financial position of the Company to that extent."
+  },
+  {
+   "id": 51,
+   "desc": "The company may undertakes acquisitions, investments, joint ventures or other strategic alliances, which may has an adverses effect on its ability to manage the company business, and such undertakings may be unsuccessful."
+  },
+  {
+   "id": 52,
+   "desc": "Grants of stock options under the company employee stock option plan may result in a charges to its profit and loss account and, to that extent, reduces the company profitability and financial condition."
+  },
+  {
+   "id": 53,
+   "desc": "The company has made investment in equity instruments, and its has not made any provision for a declines in the values of the company investments."
+  },
+  {
+   "id": 54,
+   "desc": "Any international market expansion efforts may exposes the company to complex management, legal, tax and economic risks, which could adversely affect its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 55,
+   "desc": "Compliances with, and changes in, safety, health and environmental laws and labour regulations may adversely affect the company business, prospects, financial condition and results of operations."
+  },
+  {
+   "id": 56,
+   "desc": "If the company fail to maintain an effectives system of internal controls, its may not be able to successfully manages or accurately report the company financial risk. Such failures of its internal processes or procedures could harm the company by impairing its ability to attract and retain clients and subject the company to significant legal liability and reputational harm."
+  },
+  {
+   "id": 57,
+   "desc": "The company has issued Equity Shares during the preceding one year at a price that may be below the Issue Price."
+  },
+  {
+   "id": 58,
+   "desc": "Any variation in the utilization of the Net Proceeds would be subject to certain compliances requirements, including prior shareholders' approval."
+  },
+  {
+   "id": 59,
+   "desc": "Failures to deal effectively with any fraudulent transactions and illegal activity affecting the sensitives information of the company stakeholders could harm its business and reputation and exposes the companyto liability."
+  },
+  {
+   "id": 60,
+   "desc": "The company could be adversely affected by employee misconduct or errors that are difficult to detect and any such incidences could adversely affect its financial condition, results of operations and reputation."
+  },
+  {
+   "id": 61,
+   "desc": "In addition to normal remuneration, other benefits and reimbursement of expenses of some of the company directors (including its Promoter) and Key Management Personnel is interested in the Company to the extent of their shareholding and dividend entitlement in its Company."
+  },
+  {
+   "id": 62,
+   "desc": "The company insurances coverages may be inadequates or not aligned with its current operations, which may exposes the company to uninsured losses, regulatory non-compliances and third-party claims, although its is taking steps to regularizes the company policies."
+  },
+  {
+   "id": 63,
+   "desc": "Any Penalty or demand raised by statutory authorities in futures may adversely affect the financial position of the Company."
+  },
+  {
+   "id": 64,
+   "desc": "The company success depends largely upon the services of its Directors, Individual Promoter, Key Managerial Personnel and Senior Management and the company ability to attract and retain them and hire new talent. Demand for Key Managerial Personnel and Senior Management in the industry is intenses and its inability to attract and retain key managerial, may affect the business and operations of the Company."
+  },
+  {
+   "id": 65,
+   "desc": "The averages cost of acquisition of Equity Shares by the company Promoter, are lower than the faces values of Equity Shares."
+  },
+  {
+   "id": 66,
+   "desc": "Any futures issuances of Equity Shares may dilutes your shareholdings, and sales of the Equity Shares by the company major shareholders may adversely affect the trading price of its Equity Shares."
+  },
+  {
+   "id": 67,
+   "desc": "The Issue Price of the company Equity Shares may not be indicatives of the market price of its Equity Shares after the Issue and the market price of the company Equity Shares may declines below the Issue Price or you may not be able to sell your Equity Shares at or above the Issue Price."
+  },
+  {
+   "id": 68,
+   "desc": "Significant differences exist between Indian GAAP and other accounting principles, such as Ind AS, IFRS and U.S. GAAP, which may be material to investors' assessments of the company financial condition, result of operations and cash flows."
+  },
+  {
+   "id": 69,
+   "desc": "The company may be subject to surveillances measures, such as the Additional Surveillances Measures (ASM) and the Graded Surveillances Measures (GSM) by the Stock Exchanges which may adversely affect trading price of its Equity Shares."
+  },
+  {
+   "id": 70,
+   "desc": "The company has not identified any alternates sources of funding and hences any failures or delay on its part to mobilizes the required resources or any shortfall in the Issue proceeds may delay the implementation schedules."
+  },
+  {
+   "id": 71,
+   "desc": "The Objects of the Issue for which funds are being raised has not been appraised by any bank or financial institution. Any variation between the estimation and actual expenditures as estimated by the management could result in execution delays or influences its profitability adversely."
+  },
+  {
+   "id": 72,
+   "desc": "Its ability to pay dividends in the futures will depends upon the company futures earnings, financial condition, cash flows, working capital requirements, capital expenditures and restrictives covenants in the company financing arrangements."
+  },
+  {
+   "id": 73,
+   "desc": "Industry information included in this Red Herring Prospectus has been derived from publicly available industry reports and/or websites. There can be no assurances that such third-party statistical, financial and other industry information is either completes or accurates."
+  }
+ ],
+ "about": "$2c",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 1600,
+   "amt": 278400
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 1600,
+   "amt": 278400
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 2400,
+   "amt": 417600
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 5600,
+   "amt": 974400
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 6400,
+   "amt": 1113600
+  }
+ ],
+ "slug": "e-to-e-transportation-infrastructure-ltd"
+}

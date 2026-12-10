@@ -1,0 +1,615 @@
+{
+ "compDetails": {
+  "ipoId": 93508,
+  "compName": "Flywings Simulator Training Centre Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0SQZ01015",
+  "slug": "flywings-simulator-training-centre-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2025-12-05",
+  "endDt": "2025-12-09",
+  "listedDt": "2025-12-12",
+  "allotDt": "2025-12-10",
+  "creditOfShares": "2025-12-11",
+  "initiationOfRefunds": "2025-12-11",
+  "compCategory": "SME",
+  "lowLt": 181,
+  "uppLt": 191,
+  "lotSize": 600,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 57.05
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 110.7,
+    "totalProfit": 11.64,
+    "totalRevenue": 24.64
+   },
+   {
+    "year": 2025,
+    "totalAssets": 66.99,
+    "totalProfit": 10.32,
+    "totalRevenue": 20.27
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 107.78,
+    "totalProfit": 11.43,
+    "totalRevenue": 24.51
+   },
+   {
+    "year": 2025,
+    "totalAssets": 66.41,
+    "totalProfit": 10.78,
+    "totalRevenue": 20.21
+   },
+   {
+    "year": 2024,
+    "totalAssets": 44.18,
+    "totalProfit": 10.03,
+    "totalRevenue": 22.7
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2025-12-05",
+   "qib": 1.55846902093466,
+   "nii": 2.83612458913758,
+   "employee": 0,
+   "retail": 0.967888106818113,
+   "total": 1.62707104745858
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Simulator Infrastructure Aligned with Majority of Indian Fleet Types."
+  },
+  {
+   "id": 2,
+   "desc": "Recurring Revenue Streams Supported by High Switching Costs."
+  },
+  {
+   "id": 3,
+   "desc": "Regulatory Compliance Model That Enables Operational Flexibility."
+  },
+  {
+   "id": 4,
+   "desc": "Strategic Location with Significant Entry Barrier Advantages."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "A criminal proceeding has been initiated against its Group Company in which one of the company Promoters is a former direct; any adverse outcome may impact the Company's reputation and operations."
+  },
+  {
+   "id": 2,
+   "desc": "There are outstanding legal proceedings involving our Company, Promoter, Directors. Any adverse decision in such proceeding may have a material adverse effect on our business, results of operations and financial condition."
+  },
+  {
+   "id": 3,
+   "desc": "There is a criminal litigation against our Group company Big Charter Private Limited (BCPL) in which our company's promoter and managing director Ms. Rupal Sanjay Mandavia was a director. If this case is decided against our group company, it will cause loss of reputation of the Company and that may affect our business, operations and financial conditions."
+  },
+  {
+   "id": 4,
+   "desc": "We are heavily dependent on our equipment's for our operations. Any break-down of our equipment will have a significant impact on our business, financial results and growth prospects."
+  },
+  {
+   "id": 5,
+   "desc": "Our business is geographically located in one area, Gurgaon. Any loss or shutdown of operations at any of our facilities may have an adverse effect on our business and results of operations."
+  },
+  {
+   "id": 6,
+   "desc": "The foundation of our business lies in the contractual agreements we establish. Many of our client contracts can be terminated with or without cause by providing notice and without termination-related penalties."
+  },
+  {
+   "id": 7,
+   "desc": "We could become liable to customers, suffer adverse publicity and incur substantial costs as a result of defects in our services, which in turn could adversely affect the value of our brand, and our services could be diminished if we are associated with negative publicity."
+  },
+  {
+   "id": 8,
+   "desc": "One of the Object of the issue is to acquire the south African company Skyhawk Aviation (Pty) Limited. There may be inherent uncertainties and risk associated with this acquisition."
+  },
+  {
+   "id": 9,
+   "desc": "We may fail to realise targeted synergies or other anticipated benefits from the acquisition of Skyhawk Aviation (Pty) Limited."
+  },
+  {
+   "id": 10,
+   "desc": "We derive a majority portion of our revenue from operations from our top 10 customers, contributing 100% revenue from operations for the financial year ended on March 31, 2024. Loss of one or more of these customers or a reduction in the amount of business we obtain from them could have an adverse effect on our business, results of operations, financial condition and cash flows. Further, we do not have long-term agreements with any our customers."
+  },
+  {
+   "id": 11,
+   "desc": "We have significant power requirements for continuous running of our training facilities. Any disruption to our operations on account of interruption in power supply or any irregular or significant hike in power tariffs may have an effect on our business, results of operations and financial condition."
+  },
+  {
+   "id": 12,
+   "desc": "Our success depends in large part upon our qualified personnel, including our senior management, directors and key personnel and our ability to attract and retain them when necessary."
+  },
+  {
+   "id": 13,
+   "desc": "Our directors of the company had been disqualified from the appointment as a Director for non-compliance with the provisions of the Companies Act 2013."
+  },
+  {
+   "id": 14,
+   "desc": "The Restated Financial Statements have been provided by Peer Reviewed Chartered Accountants who is not Statutory Auditor of our Company."
+  },
+  {
+   "id": 15,
+   "desc": "There are certain discrepancies / errors noticed in some of our corporate records relating to forms filed with the Registrar of Companies and other provisions of Companies Act, 1956 / 2013. Any penalty or action taken by any regulatory authorizes in future for non-compliance with provisions of corporate and other law could impact the financial position of the Company to that extent."
+  },
+  {
+   "id": 16,
+   "desc": "Our company has been in non-compliance of certain provisions of Companies Act, 2013, for which an application for adjudication has been filed with the Registrar of Companies."
+  },
+  {
+   "id": 17,
+   "desc": "Our Company has a negative cash flow in its investing activities in the financial year ending on March 31, 2024 and March 31, 2023; in its Financing Activities in for the financial year ended on March 31, 2023 and March 31, 2022 details of which are given below. Sustained negative cash flow could impact our growth and business."
+  },
+  {
+   "id": 18,
+   "desc": "Our Promoter plays a key role in our functioning and we heavily rely on their knowledge and experience in operating our business and therefore, it is critical for our business that our promoter remain associated with us."
+  },
+  {
+   "id": 19,
+   "desc": "The Company is yet to place orders for 100% of the Equipment for our proposed object, as specified in the Objects of the Issue. Any delay in placing orders, procurement of plant & machineries may delay our implementation schedule and may also lead to increase in price of these plant & machineries, further affecting our revenue and profitability."
+  },
+  {
+   "id": 20,
+   "desc": "Our Company had not made any provision for gratuity in the past."
+  },
+  {
+   "id": 21,
+   "desc": "Our business is highly dependent on technology and any disruption or failure of our technology systems may affect our operations."
+  },
+  {
+   "id": 22,
+   "desc": "If we are not able to obtain, renew or maintain the statutory and regulatory permits and approvals required to operate our business it may have an adverse effect on our business."
+  },
+  {
+   "id": 23,
+   "desc": "Certain Agreements, deeds or licenses may be in the previous name of the company."
+  },
+  {
+   "id": 24,
+   "desc": "Our Company's logo \"FLY WINGS SIMULATORS\" is not registered but it is in the process of Registration with Registrar of Trademark; any infringement of our brand name or failure to get it registered may adversely affect our business."
+  },
+  {
+   "id": 25,
+   "desc": "Our company has made defaults in GST reporting in past."
+  },
+  {
+   "id": 26,
+   "desc": "General economic and market conditions in India and globally could have a material adverse effect on our business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 27,
+   "desc": "Any increase in interest rates would have an adverse effect on our results of operations and will expose our Company to interest rate risks."
+  },
+  {
+   "id": 28,
+   "desc": "Major fraud lapses of internal control or system failures could adversely impact the company's business."
+  },
+  {
+   "id": 29,
+   "desc": "We continue to explore the diversification of our business and the implementation of new services. These diversifications and our other strategic initiatives may not be successful, which may adversely affect our business and results of operations."
+  },
+  {
+   "id": 30,
+   "desc": "We depend on our relationships with our clients and other industry participants to source projects."
+  },
+  {
+   "id": 31,
+   "desc": "We face intense competition in our businesses, which may limit our growth and prospects. Our Company faces significant competition from other companies in Aviation Training field."
+  },
+  {
+   "id": 32,
+   "desc": "Further any defaults or delays in payment by a significant portion of our customers, may have an adverse effect on cash flows, results of operations and financial condition."
+  },
+  {
+   "id": 33,
+   "desc": "Our inability to manage growth could disrupt our business and reduce our profitability. We propose to expand our business activities in coming financial years."
+  },
+  {
+   "id": 34,
+   "desc": "If we are unable to source business opportunities effectively, we may not achieve our financial objectives."
+  },
+  {
+   "id": 35,
+   "desc": "Brand recognition is important to the success of our business, and our inability to build and maintain our brand name will harm our business, financial condition and results of operation."
+  },
+  {
+   "id": 36,
+   "desc": "Employee fraud or misconduct could harm us by impairing our ability to attract and retain clients and subject us to significant legal liability and reputational harm."
+  },
+  {
+   "id": 37,
+   "desc": "The average cost of acquisition of Equity Shares by our Promoter is lower than the issue price."
+  },
+  {
+   "id": 38,
+   "desc": "We have entered into related party transactions in the past and may continue to do so in the future."
+  },
+  {
+   "id": 39,
+   "desc": "Our Promoter will continue to retain majority control over the Company after the Issue, which will allow them to influence the outcome of matters submitted to shareholders for approval."
+  },
+  {
+   "id": 40,
+   "desc": "Our operating expenses include overheads that may remain fixed in the medium term. In case there is any decline in our operating performance, we may be unable to reduce such expenses."
+  },
+  {
+   "id": 41,
+   "desc": "Our insurance coverage may not adequately protect us against losses, and successful claims against us that exceed our insurance coverage could harm our results of operations and diminish our financial position."
+  },
+  {
+   "id": 42,
+   "desc": "Our ability to pay dividends in the future will depend upon our future earnings, financial condition, cash flows, working capital requirements, capital expenditure and restrictive covenants in our financing arrangements."
+  },
+  {
+   "id": 43,
+   "desc": "Any future acquisitions, joint ventures, partnerships, strategic alliances, tie-ups or investments could fail to achieve expected synergies and may disrupt our business and harm the results of operations and our financial condition."
+  },
+  {
+   "id": 44,
+   "desc": "Our future funds requirements, in the form of fresh issue of capital or securities and / or loans taken by us, may be prejudicial to the interest of the shareholders depending upon the terms on which they are eventually raised."
+  },
+  {
+   "id": 45,
+   "desc": "Our lenders have imposed certain restrictive conditions on us under our financing arrangements. Under our financing arrangements, we are required to obtain the prior, written lender consent for, among other matters, changes in our capital structure, and formulation of a scheme of amalgamation or reconstruction and entering into any other borrowing arrangement. Further, we are required to maintain certain financial ratios."
+  },
+  {
+   "id": 46,
+   "desc": "Some of the KMPs is associated with our company for less than one year."
+  },
+  {
+   "id": 47,
+   "desc": "Some of the KMPs is associated with our company for less than one year."
+  },
+  {
+   "id": 48,
+   "desc": "Excessive reliance on our information technology systems and their failure could harm our relationship with clients, expose us to lawsuits or administrative sanctions or otherwise adversely affect our provision of service to customers and our internal operation."
+  },
+  {
+   "id": 49,
+   "desc": "The deployment of funds raised through this Issue shall not be subject to any Monitoring Agency and shall be purely dependent on the discretion of the management of Our Company."
+  },
+  {
+   "id": 50,
+   "desc": "Negative publicity could adversely affect our revenue model and profitability."
+  },
+  {
+   "id": 51,
+   "desc": "Industry information included in this Draft Red Herring Prospectus has been derived from industry reports commissioned by us for such purpose. There can be no assurance that such third-party statistical, financial and other industry information is either complete or accurate."
+  },
+  {
+   "id": 52,
+   "desc": "The requirements of being a public listed company may strain our resources and impose additional requirements."
+  },
+  {
+   "id": 53,
+   "desc": "There are restrictions on daily / weekly / monthly movements in the price of the Equity Shares, which may adversely affect a shareholders' ability to sell, or the price at which it can sell, Equity Shares at a particular point in time."
+  },
+  {
+   "id": 54,
+   "desc": "After this Issue, the price of the Equity Shares may be highly volatile, or an active trading market for the Equity Shares may not develop."
+  },
+  {
+   "id": 55,
+   "desc": "You will not be able to sell immediately on Stock Exchange any of the Equity Shares you purchase in the Issue until the Issue receives appropriate trading permissions."
+  },
+  {
+   "id": 56,
+   "desc": "The Issue price of our Equity Shares may not be indicative of the market price of our Equity shares after the issue."
+  },
+  {
+   "id": 57,
+   "desc": "Sale of Equity Shares by our Promoter or other significant shareholder(s) may adversely affect the Trading price of the Equity Shares."
+  },
+  {
+   "id": 58,
+   "desc": "The company heavily reliant on its training facilities and equipments for cabin and cockpit crew training. Any malfunction or breakdown of such equipments may materially affect its operations, financial performance, and future growth prospects."
+  },
+  {
+   "id": 59,
+   "desc": "Its heavily reliant on training agreements with multiple Airlines. Many of the company client agreements may be terminated with or without cause by providing notice and without termination-related penalties."
+  },
+  {
+   "id": 60,
+   "desc": "The Company has a negative cash flow in its investing activities in financial year ending on March 31, 2025, 2024 and 2023 and in its Financing Activities in for the three months period ended June 30, 2025 and the financial year ended on March 31, 2023. Sustained negative cash flow could impact its growth and business."
+  },
+  {
+   "id": 61,
+   "desc": "The company's directors of the company has been disqualified from the appointment as a Director for non-compliance with the provisions of Section 164 of The Companies Act 2013."
+  },
+  {
+   "id": 62,
+   "desc": "The company's business operations are geographically concentrated in Gurgaon and Dwarka. Any disruption or adverse development in these regions may has a material adverse effect on its business, financial condition, and results of operations."
+  },
+  {
+   "id": 63,
+   "desc": "The company's derive a majority portion of the company revenue from operations from its top 10 customers, contributing 96.56% revenue from operations for the three months period ended on June 30, 2025 and 89.98%, 94.37% and 93.18% for the financial year ended March 31, 2025, 2024 and 2023 respectively. Loss of one or more of these customers or a reduction in the amount of business we obtain from them could has an adverse effect on its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 64,
+   "desc": "Any Potential Regulatory Changes or revision in the provisions governing Third-Party SEP Training Infrastructure changes may lead to reduced demand from airline clients, termination or non-renewal of training partnerships, or the need for additional investment to meet revised infrastructure norms."
+  },
+  {
+   "id": 65,
+   "desc": "The Company has, in the past, recognized certain amounts under the heads \"Bad debts,\" \"Balance written off,\" and \"Miscellaneous Expenses\" as part of Other Expenses in the Statement of Profit and Loss. Any significant increase in such expenses may adversely affect its financial performance, operating margins, and overall profitability."
+  },
+  {
+   "id": 66,
+   "desc": "The company success depends in large part upon its qualified personnel, including our senior management, directors and key personnel and its ability to attract and retain them when necessary."
+  },
+  {
+   "id": 67,
+   "desc": "There are certain discrepancies errors noticed in some of the company corporate records relating to forms filed with the Registrar of Companies and other provisions of Companies Act, 1956 2013. Any penalty or action taken by any regulatory authorizes in future for non-compliance with provisions of corporate and other law could impact the financial position of the Company to that extent."
+  },
+  {
+   "id": 68,
+   "desc": "The company's does not own the premises at which its registered office and the company training facility is located and the same are on lease arrangement. Any termination of such lease/license and/or non-renewal thereof and attachment by Property Owner may affect its operations."
+  },
+  {
+   "id": 69,
+   "desc": "The Restated Financial Statements has been provided by Peer Reviewed Chartered Accountants who is not Statutory Auditor of the Company."
+  },
+  {
+   "id": 70,
+   "desc": "The company has certain litigation's involving the Company, for which case papers are not currently available which could affect its ability to evaluate contingent liabilities and may result in unforeseen financial or legal obligations."
+  },
+  {
+   "id": 71,
+   "desc": "There are outstanding legal proceedings involving the Company, Promoter, Directors. Any adverse decision in such proceeding may have a material adverse effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 72,
+   "desc": "Dependence on uninterrupted operation of its training center is critical to the company business and revenue model, and any suspension, disruption, or termination of this facility may has a material adverse impact on its operations, reputation, and financial results."
+  },
+  {
+   "id": 73,
+   "desc": "The company business is indirectly dependent on approvals granted by DGCA to airline operators, and any adverse findings or delays in such approvals may materially affect its ability to provide training services and impact the company revenues."
+  },
+  {
+   "id": 74,
+   "desc": "The Company is yet to place orders of the Equipment for our proposed object, as specified in the Objects of the Issue. Any delay in placing orders, procurement of plant & machinery may delay its implementation schedule and may also lead to increase in price of these plant & machinery, further affecting its revenue and profitability."
+  },
+  {
+   "id": 75,
+   "desc": "The company's Promoter plays a key role in the company functioning and Its heavily relies on their knowledge and experience in operating its business and therefore, it is critical for the company business that its promoter remain associated with it."
+  },
+  {
+   "id": 76,
+   "desc": "Its business depends on the accuracy, confidentiality, and reliability of training records and operational systems, and any breach, error, or system failure may result in reputational harm, regulatory exposure, and adverse financial impact."
+  },
+  {
+   "id": 77,
+   "desc": "The company has not entered into any non-compete agreements with its Promoters, Directors, or Key Managerial Personnel, which may result in potential conflicts of interest in the future."
+  },
+  {
+   "id": 78,
+   "desc": "The company business is dependent on the aviation training sector, and any adverse developments in the aviation industry or regulatory environment could materially impact its operations and financial performance."
+  },
+  {
+   "id": 79,
+   "desc": "The company Peer Review Auditor has included an Emphasis of Matter paragraph in their examination report on the restated financial information."
+  },
+  {
+   "id": 80,
+   "desc": "The company business operations and future growth are significantly dependent on the availability of qualified and experienced personnel, particularly its trainers, technical staff, and support teams. The aviation training industry is highly specialized and requires skilled professionals with technical expertise and regulatory knowledge."
+  },
+  {
+   "id": 81,
+   "desc": "The Company is yet to place orders for the equipment's to be purchased from Net Proceeds. Any delay in placing orders or procurement of such equipment may delay the schedule of implementation and possibly increase the cost of commencing operations."
+  },
+  {
+   "id": 82,
+   "desc": "The Company has undertaken material acquisitions of Fly wings Drone Training Private Limited and Ambitions Flying Club Private Limited in the past, which may involve risks and uncertainties related to integration, financial reporting, and potential liabilities."
+  },
+  {
+   "id": 83,
+   "desc": "Frequent technological upgrades in aircraft systems may render its simulators outdated, requiring significant capital expenditure for up gradation or replacement, which may adversely impact the company financial position."
+  },
+  {
+   "id": 84,
+   "desc": "Any future outbreak of pandemic or similar public health emergency may adversely impact airline hiring and reduce demand for training, resulting in a decline in its revenues and profitability."
+  },
+  {
+   "id": 85,
+   "desc": "Entry of international training providers or expansion of existing global players into the Indian market could erode Its market share and put pressure on the company pricing and margins."
+  },
+  {
+   "id": 86,
+   "desc": "Its growth is closely linked to government initiatives in the aviation sector and expansion plans of airlines; any adverse policy changes or delays in airline hiring may negatively affect the company business prospects."
+  },
+  {
+   "id": 87,
+   "desc": "The company business is highly dependent on technology and any disruption or failure of its technology systems may affect the company operations."
+  },
+  {
+   "id": 88,
+   "desc": "Past instances of strike-off of certain Promoter Group companies by the MCA, though unrelated to its business, may be viewed unfavorably by regulators or stakeholders and could adversely affect the company reputation Certain group companies of its Promoter has in the past been compulsorily struck off by the Ministry of corporate Affairs (\"MCA\")."
+  },
+  {
+   "id": 89,
+   "desc": "The company has entered into related party transactions in the past and may continue to does so in the future."
+  },
+  {
+   "id": 90,
+   "desc": "Exchange rate fluctuations may adversely affect its business, financial conditions, cash flows and results of operations."
+  },
+  {
+   "id": 91,
+   "desc": "The company's business is operating under various laws which require it to obtain approvals from the concerned statutory/regulatory authorities in the ordinary course of business and its inability to obtain, maintain or renew requisite statutory and regulatory permits and approvals for the company business operations could materially and adversely affect its business, prospects, results of operations and financial condition."
+  },
+  {
+   "id": 92,
+   "desc": "The company has recorded higher growth in Revenue and High PAT Margins in past which may not recur or scale similarly in the future."
+  },
+  {
+   "id": 93,
+   "desc": "Lack of Qualified Chartered Engineers to Certify its Infrastructure May Lead to Operational and Financial Challenges."
+  },
+  {
+   "id": 94,
+   "desc": "Unsecured Loans availed by its associate and subsidiary, which are repayable on demand, may adversely impact the company financial stability."
+  },
+  {
+   "id": 95,
+   "desc": "The objects of the Offer has not been appraised by any bank or financial institution and its cannot assure you that the objects of the Offer will be achieved within the expected time frame, or at all, and any variation in the utilization of the Net Proceeds would be subject to certain compliance requirements, including prior shareholders' approval."
+  },
+  {
+   "id": 96,
+   "desc": "The Company's logo FLYWINGS SIMULATORS is not registered but it is in the process of Registration with Registrar of Trademark; any infringement of its brand name or failure to get it registered may adversely affect the company business."
+  },
+  {
+   "id": 97,
+   "desc": "The company has been some instances of delays in the filing of statutory and regulatory dues in the past with the various government authorities."
+  },
+  {
+   "id": 98,
+   "desc": "The company continue to explore the diversification of its business and the implementation of new services. These diversifications and the company other strategic initiatives may not be successful, which may adversely affect its business and results of operations."
+  },
+  {
+   "id": 99,
+   "desc": "Its depends on the company relationships with its clients and other industry participants to source projects."
+  },
+  {
+   "id": 100,
+   "desc": "Further any defaults or delays in payment by a significant portion of the customers, may has an adverse effect on cash flows, results of operations and financial condition."
+  },
+  {
+   "id": 101,
+   "desc": "The company's inability to manage growth could disrupt the company business and reduce its profitability. The company propose to expand its business activities in coming financial years."
+  },
+  {
+   "id": 102,
+   "desc": "Brand recognition is important to the success of its business, and the company inability to build and maintain the company's brand name will harm its business, financial condition and results of operation."
+  },
+  {
+   "id": 103,
+   "desc": "Employee fraud or misconduct could harm it by impairing its ability to attract and retain clients and subject it to significant legal liability and reputational harm."
+  },
+  {
+   "id": 104,
+   "desc": "The average cost of acquisition of Equity Shares by the company Promoter may be lower than the Offer Price."
+  },
+  {
+   "id": 105,
+   "desc": "The company Promoters will continue to retain majority control over the Company after the Issue, which will allow them to influence the outcome of matters submitted to shareholders for approval."
+  },
+  {
+   "id": 106,
+   "desc": "The Company will not receive any proceeds from the Offer for Sale."
+  },
+  {
+   "id": 107,
+   "desc": "The company operating expenses include overheads that may remain fixed in the medium term. In case there is any decline in the company operating performance, its may be unable to reduce such expenses."
+  },
+  {
+   "id": 108,
+   "desc": "The company insurance coverage may not adequately protect it against losses, and successful claims against the company that exceed the company insurance coverage could harm its results of operations and diminish the company financial position."
+  },
+  {
+   "id": 109,
+   "desc": "Its ability to pay dividends in the future will depends upon the company future earnings, financial condition, cash flows, working capital requirements, capital expenditure and restrictive covenants in its financing arrangements."
+  },
+  {
+   "id": 110,
+   "desc": "Any future acquisitions, joint ventures, partnerships, strategic alliances, tie-ups or investments could fail to achieve expected synergies and may disrupt our business and harm the results of operations and its financial condition."
+  },
+  {
+   "id": 111,
+   "desc": "Any increase in interest rates would has an adverse effect on its results of operations and will expose the Company to interest rate risks."
+  },
+  {
+   "id": 112,
+   "desc": "The company lenders has imposed certain restrictive conditions on it under the company financing arrangements. Under its financing arrangements, the company required to obtain the prior, written lender consent for, among other matters, changes in the company capital structure, and formulation of a scheme of amalgamation or reconstruction and entering into any other borrowing arrangement. Further, the company required to maintain certain financial ratios."
+  },
+  {
+   "id": 113,
+   "desc": "Some of the KMPs is associated with the company for less than one year."
+  },
+  {
+   "id": 114,
+   "desc": "The deployment of funds raised through this Issue may not be subject to any Monitoring Agency and shall be purely dependent on the discretion of the management of the Company."
+  },
+  {
+   "id": 115,
+   "desc": "Industry information included in this Red Herring Prospectus has been derived from industry reports commissioned by it for such purpose. There can be no assurance that such third-party statistical, financial and other industry information is either complete or accurate."
+  },
+  {
+   "id": 116,
+   "desc": "The requirements of being a public listed company may strain the company resources and impose additional requirements."
+  },
+  {
+   "id": 117,
+   "desc": "There is no guarantee that its Equity Shares will be listed on the Stock Exchanges in a timely manner or at all."
+  },
+  {
+   "id": 118,
+   "desc": "There are restrictions on daily / weekly / monthly movements in the price of the Equity Shares, which may adversely affect a shareholders' ability to sell, or the price at which it can sell, Equity Shares at a particular point in time."
+  },
+  {
+   "id": 119,
+   "desc": "After this Issue, the price of the Equity Shares may be highly volatile, or an active trading market for the Equity Shares may not develop."
+  },
+  {
+   "id": 120,
+   "desc": "You will not be able to sell immediately on Stock Exchange any of the Equity Shares you purchase in the Issue until the Issue receives appropriate trading permissions."
+  },
+  {
+   "id": 121,
+   "desc": "The Offer Price of the company Equity Shares may not be indicative of the market price of its Equity shares after the issue."
+  },
+  {
+   "id": 122,
+   "desc": "Sale of Equity Shares by its Promoter or other significant shareholder(s) may adversely affect the Trading price of the Equity Shares."
+  }
+ ],
+ "about": "We are engaged in providing infrastructure facilities for aviation training, with a core focus on safety and emergency procedure (SEP) training for cabin and cockpit crew. Headquartered in Gurgaon, we offer a comprehensive portfolio of training modules designed to align with industry standards and regulatory expectations for airline personnel.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 1200,
+   "amt": 229200
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 1200,
+   "amt": 229200
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 1800,
+   "amt": 343800
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 8,
+   "shares": 4800,
+   "amt": 916800
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 9,
+   "shares": 5400,
+   "amt": 1031400
+  }
+ ],
+ "slug": "flywings-simulator-training-centre-ltd"
+}

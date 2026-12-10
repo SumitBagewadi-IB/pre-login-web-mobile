@@ -1,0 +1,474 @@
+{
+ "compDetails": {
+  "ipoId": 94571,
+  "compName": "Vivekanand Cotspin Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1JJP01018",
+  "slug": "vivekanand-cotspin-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-09-21",
+  "endDt": "2026-09-23",
+  "listedDt": "2026-09-28",
+  "allotDt": "2026-09-24",
+  "creditOfShares": "2026-09-25",
+  "initiationOfRefunds": "2026-09-25",
+  "compCategory": "SME",
+  "lowLt": 35,
+  "uppLt": 37,
+  "lotSize": 3000,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 22.2
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 85.05,
+    "totalProfit": 3.69,
+    "totalRevenue": 408.01
+   },
+   {
+    "year": 2025,
+    "totalAssets": 87.71,
+    "totalProfit": 4.07,
+    "totalRevenue": 290.47
+   },
+   {
+    "year": 2024,
+    "totalAssets": 84.79,
+    "totalProfit": 3.59,
+    "totalRevenue": 357.46
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-09-21",
+   "qib": 1.25984251968504,
+   "nii": 2.04675324675325,
+   "employee": 0,
+   "retail": 1.82308845577211,
+   "total": 1.73
+  }
+ ],
+ "strength": [
+  {
+   "id": 6,
+   "desc": "Forward Integration."
+  },
+  {
+   "id": 7,
+   "desc": "Cost effective production and timely fulfillment of orders."
+  },
+  {
+   "id": 8,
+   "desc": "Scalable Business Model."
+  },
+  {
+   "id": 9,
+   "desc": "Quality Focus."
+  },
+  {
+   "id": 10,
+   "desc": "Experienced Promoter."
+  }
+ ],
+ "risks": [
+  {
+   "id": 66,
+   "desc": "Any fluctuations in cotton prices and availability may pose a significant risk to the Company's cost of production and\r\nprofitability."
+  },
+  {
+   "id": 67,
+   "desc": "Dependence on seasonal cotton production may disrupt raw material procurement, impacting manufacturing continuity,\r\nproduction schedules, and profitability."
+  },
+  {
+   "id": 68,
+   "desc": "There is intense competition in the cotton processing and yarn manufacturing industry, which may affect market position\r\nand profitability."
+  },
+  {
+   "id": 69,
+   "desc": "There is volatility in foreign exchange rates, which may affect export revenues and impact overall profitability."
+  },
+  {
+   "id": 70,
+   "desc": "In case of  the company inability to obtain, renew or maintain the statutory and regulatory licenses, permits and approvals required\r\nto operates its business it may have a material adverse effect on  the company's business."
+  },
+  {
+   "id": 71,
+   "desc": " The company's revenues are significantly dependent upon sales of its main products that are cotton bales and yarn."
+  },
+  {
+   "id": 72,
+   "desc": " The company has certain outstanding litigation against it, an adverse outcome of which may adversely affect  the company's business,\r\nreputation and results of operations."
+  },
+  {
+   "id": 73,
+   "desc": "Its Restated Financial Statements are reviewed and signed by a peer-reviewed auditor who is not the Statutory Auditor\r\nof the Company, which could give rise to differences in professional judgment or interpretation."
+  },
+  {
+   "id": 74,
+   "desc": " The company's operations are subject to high working capital requirements. Its inability to maintain sufficient cash flow, credit\r\nfacilities and other sources of funding, in a timely manner, or at all, to meet requirement of working capital or pay out\r\ndebts, could adversely affect  the company operations."
+  },
+  {
+   "id": 75,
+   "desc": "The Company has not entered into any fixed or long term contracts with its customers and its will operates on the basis of\r\norders received on hand. Inability to maintain regular order flow would adversely impact  the company's revenues and profitability."
+  },
+  {
+   "id": 76,
+   "desc": "Its does not maintain long-term contracts with  the company third-party suppliers, and  the company's business may be adversely affected by a\r\nshortfall in supply, or increase in price of materials."
+  },
+  {
+   "id": 77,
+   "desc": " The company has engaged in related party transactions and may continue to do so in the future. A significant portion of its sales\r\nand purchase transactions are with related parties."
+  },
+  {
+   "id": 78,
+   "desc": " The company's business, financial condition and results of operations are subject to seasonal fluctuations associated with cotton crop\r\ncycles, availability of raw cotton and demand patterns in the textile industry, which may adversely affect its revenues,\r\ncash flows and profitability."
+  },
+  {
+   "id": 79,
+   "desc": " The company is exposed to Risks from Labour Shortages, Strikes, and Wage Demands that Could Affect its Cash Flows and\r\nOperational Performance."
+  },
+  {
+   "id": 80,
+   "desc": "If  the company fails to acquire new consumers or fails to do so in a cost-effective manner, its may not be able to increase revenue or\r\nmaintain profitability."
+  },
+  {
+   "id": 81,
+   "desc": " The company's success is dependent on its Promoters, management team and skilled & unskilled manpower.  The company inability to attract\r\nand retain key personnel or the loss of services of its Promoters or Managing Director and Whole Time Director may\r\nhave an adverse effect on  the company's business prospects."
+  },
+  {
+   "id": 82,
+   "desc": "The company  Registered and other offices and all its existing manufacturing units from where the company operates, have been acquired on\r\nlease basis from the members of its Promoter Group, including the company's Promoters. There can be no assurance that the lease\r\nagreements will be renewed upon termination or that its will be able to obtain other premises on lease on same or similar\r\ncommercial terms."
+  },
+  {
+   "id": 83,
+   "desc": "The company is heavily dependent on a few key customers for a significant portion of its revenue. The loss of any major customer\r\ncould have a material adverse impact on the company's financial performance."
+  },
+  {
+   "id": 84,
+   "desc": "Certain members of the company's Promoter Group does not possess Permanent Account Numbers (\"PAN\") due to their foreign\r\nnationality and certain Indian Promoter Group members have not filed income tax returns, which may expose them to\r\nregulatory actions and may adversely affect the reputation of the Company and the Issue."
+  },
+  {
+   "id": 85,
+   "desc": "The unsecured loan availed by the Company from Promoters, Directors and promoter group members may be recalled at\r\nany given point of time."
+  },
+  {
+   "id": 86,
+   "desc": "The company's inability to effectively manage its growth or to successfully implement the company's business plan and growth strategy could\r\nhave an effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 87,
+   "desc": "The Company's logo is not registered as of the date of this Draft Red Herring Prospectus. Its may be\r\nunable to adequately protect the company's intellectual property. Furthermore, its may be subject to claims alleging\r\nbreach of third party intellectual property rights which could have a material adverse effect on the company's business, results of\r\noperations and financial condition. Its may not be able to prevent unauthorised use of trademarks obtained/ applied for\r\nby third parties, which may lead to the dilution of the company goodwill."
+  },
+  {
+   "id": 88,
+   "desc": "The debt facilities granted to the Company are secured against collateral properties leased by the Company, as well as\r\npersonal guarantees from its Directors and Promoters and corporate guarantee from promoter group entity. If any\r\npersonal guarantees provided by the company's Directors and Promoters are invoked, it could negatively impact its business,\r\nfinancial condition, operations, cash flows, and prospects."
+  },
+  {
+   "id": 89,
+   "desc": "Any increase in or occurrence of the company's contingent liabilities may adversely affect its financial condition."
+  },
+  {
+   "id": 90,
+   "desc": "The Company is yet to place orders for 100% of the Plant and Machineries for its proposed object, as specified in the\r\nObjects of the Issue. Any delay in placing orders, procurement may delay the company's implementation schedule and may also lead\r\nto increase in price of these plant & machinery, further affecting its revenue and profitability."
+  },
+  {
+   "id": 91,
+   "desc": "The company's top ten suppliers contribute majority of its purchases. Any loss of business with one or more of them may adversely\r\naffect the company's business operations and profitability."
+  },
+  {
+   "id": 92,
+   "desc": "The price, which the company is able to obtain for the yarn and cotton bales that its produce depend largely on prevailing market\r\nprices."
+  },
+  {
+   "id": 93,
+   "desc": "The Company has Export Obligation which are outstanding under the Advance Authorization Scheme."
+  },
+  {
+   "id": 94,
+   "desc": "Increased competition from synthetic and alternative fibers presents a potential risk to the demand for cotton yarn, which\r\ncould negatively affect the company sales and profitability."
+  },
+  {
+   "id": 95,
+   "desc": "The risks associated with cotton storage and inventory management could potentially impact the integrity of materials and\r\ndisrupt the company operations."
+  },
+  {
+   "id": 96,
+   "desc": "The company will be required to comply with the provision of the Companies act post conversion which were not applicable\r\non it prior to conversion."
+  },
+  {
+   "id": 97,
+   "desc": "There are certain discrepancies / errors noticed in some of the company's corporate records relating to forms filed with the Registrar\r\nof Companies and other provisions of Companies Act, 2013. Any penalty or action taken by any regulatory authorities in\r\nfuture for non-compliance with provisions of corporate and other law could impact the financial position of the Company\r\nto that extent."
+  },
+  {
+   "id": 98,
+   "desc": "The Chairman & Managing Director of the Company, Nirav Bharatbhai Patel has been director of the Company which\r\nwas voluntary Struck-Off."
+  },
+  {
+   "id": 99,
+   "desc": "Alterations in government regulations and trade policies could have a considerable impact on the company's operations and\r\nprofitability."
+  },
+  {
+   "id": 100,
+   "desc": "The average cost of acquisition of Equity Shares by the company's Promoters could be lower than the Issue price."
+  },
+  {
+   "id": 101,
+   "desc": "Interruptions in the supply chain and logistics could result in delays in production and order delivery."
+  },
+  {
+   "id": 102,
+   "desc": "Any failures in the company quality control processes may have an adverse effect on its business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 103,
+   "desc": "The company's inability to collect receivables and default in payment from its customers could result in the reduction of the company profits\r\nand affect its cash flows."
+  },
+  {
+   "id": 104,
+   "desc": "Under-utilization of the company's manufacturing capacities and an inability to effectively utilize its existing manufacturing\r\ncapacities could have an adverse effect on the company's business, future prospects and future financial performance."
+  },
+  {
+   "id": 105,
+   "desc": "There are significant risks to the company's operations, if industrial accidents or workplace safety issues occur, as they could disrupt\r\nproduction and impact employee well-being."
+  },
+  {
+   "id": 106,
+   "desc": "Industry Overview section of this Draft Red Herring Prospectus contain information from the Dun & Bradstreet Report\r\nwhich the company commissioned and purchased and any reliance on such information for making an investment decision in the\r\nIssue is subject to inherent risks."
+  },
+  {
+   "id": 107,
+   "desc": "If there is a change in policies related to tax, duties or other such levies applicable to the company, it may affect its results of\r\noperations."
+  },
+  {
+   "id": 108,
+   "desc": "The company has experienced negative cash flows in the past. Any such negative cash flows in the future could affect its business,\r\nresults of operations and prospects."
+  },
+  {
+   "id": 109,
+   "desc": "Its Promoters and Directors hold Equity Shares in the Company and are therefore interested in the Company's\r\nperformance in addition to their remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 110,
+   "desc": "The company is subject to the risk of failures of, or a material weakness in, its internal control systems."
+  },
+  {
+   "id": 111,
+   "desc": "There are certain delays in filing returns with Certain Government Authorities. Any penalty or action taken by any\r\nregulatory authorities in future for non-compliance with provisions of relevant act could impact the financial position of\r\nthe Company to that extent."
+  },
+  {
+   "id": 112,
+   "desc": "Major fraud, lapses of internal control or system failures could adversely impact the company's business."
+  },
+  {
+   "id": 113,
+   "desc": "The company's insurance may not be adequate to protect it against all potential losses to which the company may be subject."
+  },
+  {
+   "id": 114,
+   "desc": "The company's business is substantially affected by prevailing economic, political and other prevailing conditions in India."
+  },
+  {
+   "id": 115,
+   "desc": "Certain of its Directors were previously associated with companies that have been struck off from the register of\r\ncompanies. Any adverse perception arising from such associations may affect the reputation of the Company."
+  },
+  {
+   "id": 116,
+   "desc": "The future operating results are difficult to predict and may fluctuate or adversely vary from the past performance."
+  },
+  {
+   "id": 117,
+   "desc": " The company is susceptible to risks relating to unionization of its workers employed by the company."
+  },
+  {
+   "id": 118,
+   "desc": "The company has not identified any alternate source of raising the capital expenditure and working capital mentioned as its\r\n`Objects of the Issue'. Any shortfall in raising / meeting the same could adversely affect the company growth plans, operations and\r\nfinancial performance."
+  },
+  {
+   "id": 119,
+   "desc": "The Company's management will have flexibility in utilizing the Net Proceeds from the Issue. The deployment of the Net\r\nProceeds from the Issue is not subject to any monitoring by any independent agency."
+  },
+  {
+   "id": 120,
+   "desc": "There may be potential conflicts of interest if the company's promoter group entities and group companies get involved in any business\r\nactivities that compete with or are in the same line of activity as its business operations."
+  },
+  {
+   "id": 121,
+   "desc": "Portion of the company Issue Proceeds are proposed to be utilized for general corporate purposes which constitute [?] of the Issue\r\nProceed. As on date the company has not identified the use of such funds."
+  },
+  {
+   "id": 122,
+   "desc": "The company will continue to be controlled by its Promoters and Promoter Group after the completion of the Issue, which will allow\r\nthem to influence the outcome of matters submitted for approval of its shareholders."
+  },
+  {
+   "id": 123,
+   "desc": "The company's Equity Shares have never been publicly traded and may experience price and volume fluctuations following the\r\ncompletion of the Issue, an active trading market for the Equity Shares may not develop, the price of its Equity Shares\r\nmay be volatile and you may be unable to resell your Equity Shares at or above the Issue Price or at all."
+  },
+  {
+   "id": 124,
+   "desc": "Rights of shareholders under Indian laws may be more limited than under the laws of other jurisdictions."
+  },
+  {
+   "id": 125,
+   "desc": "The Issue Price of the company's Equity Shares may not be indicative of the market price of its Equity Shares after the Issue and\r\nthe market price of the company's Equity Shares may decline below the Issue Price and you may not be able to sell your Equity Shares\r\nat or above the Issue Price."
+  },
+  {
+   "id": 126,
+   "desc": "A third party could be prevented from acquiring control of the Company because of anti-takeover provisions under Indian\r\nlaw."
+  },
+  {
+   "id": 127,
+   "desc": "The requirements of being a listed company may strain its resources and distract management."
+  },
+  {
+   "id": 128,
+   "desc": "Its may requires further equity issuance, which will lead to dilution of equity and may affect the market price of the company's Equity\r\nShares or additional funds through incurring debt to satisfy its capital needs, which the company may not be able to procure and\r\nany future equity offerings by it."
+  },
+  {
+   "id": 129,
+   "desc": "Any failures to comply with financial and other restrictive covenants imposed on the company under its financing agreements may\r\naffect the company operational flexibility, business, results of operations and prospects."
+  },
+  {
+   "id": 130,
+   "desc": "Activities involving the company's manufacturing process can be dangerous and any industrial accident can cause injury to people or\r\nproperty in certain circumstances which could have an adverse effect on its production schedules, costs, revenue and\r\nability to meet customer demand."
+  },
+  {
+   "id": 131,
+   "desc": "The raw material and the finished product stored at the company's factory premises may be subject to distortion and color fading due\r\nto lapse of time."
+  },
+  {
+   "id": 132,
+   "desc": "Changes in technology may render the company's current technologies obsolete or requires it to make substantial capital investments.\r\nModernization and technology up gradation is essential to reduce costs and increase the output."
+  },
+  {
+   "id": 133,
+   "desc": "The company's operations are concentrated in the state of Gujarat and any adverse developments affecting Gujarat could have an\r\nadverse effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 134,
+   "desc": "The company's raw material and finished products both are highly flammable commodity. Any adverse situation at its factory or\r\ngodown can have an adverse effect on the company's operations and profitability."
+  },
+  {
+   "id": 135,
+   "desc": "Obsolescence, destruction, theft, breakdowns of the company major plants or machineries or failures to repair or maintain the same\r\nmay affect its business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 136,
+   "desc": "The company's business is dependent on the adequate and uninterrupted supply of electrical power at a reasonable cost. Failures on\r\naccount of unavailability of electrical power may restrict it in utilizing the company full capacity and, hence, may impact its\r\nbusiness and results of operation."
+  },
+  {
+   "id": 137,
+   "desc": "The company's inability to effectively implement its business and growth strategy may have an adverse effect on the company operation and\r\ngrowth."
+  },
+  {
+   "id": 138,
+   "desc": "The company's ability to pay any dividends will depends upon future earnings, financial condition, cash flows, working capital\r\nrequirements and capital expenditures."
+  },
+  {
+   "id": 139,
+   "desc": "There is no monitoring agency appointed by the Company to monitor the utilization of the Issue proceeds."
+  },
+  {
+   "id": 140,
+   "desc": "Non-Institutional Investors are not permitted to withdraw or lower their Bids (in terms of quantity of Equity Shares or the\r\nAmount) at any stage after submitting an application."
+  },
+  {
+   "id": 141,
+   "desc": "Certain key performance indicators for certain listed industry peers included in this Draft Red Herring Prospectus have\r\nbeen sourced from public sources and there is no assurance that such financial and other industry information is complete."
+  },
+  {
+   "id": 142,
+   "desc": "Certain data mentioned in this Prospectus has not been independently verified."
+  },
+  {
+   "id": 211,
+   "desc": "Activities involving the company's manufacturing process can be dangerous and any industrial accident can cause injury to people or\r\nproperty in certain circumstances which could have an adverse effect on its production schedules, costs, revenue and\r\nability to meet customer demand."
+  },
+  {
+   "id": 212,
+   "desc": "The raw material and the finished product stored at the company's factory premises may be subject to distortion and colour fading due\r\nto lapse of time."
+  },
+  {
+   "id": 213,
+   "desc": "Changes in technology may render the company's current technologies obsolete or requires it to make substantial capital investments.\r\nModernization and technology up gradation is essential to reduce costs and increase the output."
+  },
+  {
+   "id": 214,
+   "desc": "The company's raw material and finished products both are highly flammable commodity. Any adverse situation at its factory or\r\ngo down can have an adverse effect on the company operations and profitability."
+  },
+  {
+   "id": 215,
+   "desc": "Obsolescence, destruction, theft, breakdowns of the company's major plants or machineries or failures to repair or maintain the same\r\nmay affect its business, cash flows, financial condition and results of operations"
+  },
+  {
+   "id": 216,
+   "desc": "The company's business is dependent on the adequate and uninterrupted supply of electrical power at a reasonable cost. Failures on\r\naccount of unavailability of electrical power may restrict the company in utilizing its full capacity and, hence, may impact the company's\r\nbusiness and results of operation."
+  },
+  {
+   "id": 217,
+   "desc": "The company's inability to effectively implement its business and growth strategy may have an adverse effect on the company operation and\r\ngrowth."
+  },
+  {
+   "id": 218,
+   "desc": "The company's ability to pay any dividends will depends upon future earnings, financial condition, cash flows, working capital\r\nrequirements and capital expenditures."
+  },
+  {
+   "id": 219,
+   "desc": "There is no monitoring agency appointed by the Company to monitor the utilization of the Issue proceeds."
+  },
+  {
+   "id": 220,
+   "desc": "Non-Institutional Investors are not permitted to withdraw or lower their Bids (in terms of quantity of Equity Shares or the\r\nAmount) at any stage after submitting an application."
+  },
+  {
+   "id": 221,
+   "desc": "Certain key performance indicators for certain listed industry peers included in this Red Herring Prospectus have been\r\nsourced from public sources and there is no assurance that such financial and other industry information is complete."
+  },
+  {
+   "id": 222,
+   "desc": "Certain data mentioned in this Prospectus has not been independently verified."
+  }
+ ],
+ "about": "Our company is engaged in the business of cotton processing and yarn manufacturing sector by way of Ginning of cotton and spinning of cotton yarn along with its trading. The products manufactured at our Company include Cotton bales, Cotton Seeds and Cotton Yarn. The company operates in two primary areas: cotton ginning and spinning. In the ginning process, it separates cotton fibers from seeds, which is the first step in preparing raw cotton for textile production. Following this, the company focuses on spinning, where the clean cotton fibers are turned into yarn. This yarn, produced in various counts and quality grades, is used by textile mills for weaving and knitting fabrics.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 6000,
+   "amt": 222000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 6000,
+   "amt": 222000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 9000,
+   "amt": 333000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 9,
+   "shares": 27000,
+   "amt": 999000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 10,
+   "shares": 30000,
+   "amt": 1110000
+  }
+ ],
+ "slug": "vivekanand-cotspin-ltd"
+}

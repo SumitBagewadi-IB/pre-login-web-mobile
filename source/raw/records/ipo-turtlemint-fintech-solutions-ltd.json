@@ -1,0 +1,409 @@
+{
+ "compDetails": {
+  "ipoId": 96434,
+  "compName": "Turtlemint Fintech Solutions Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0OC301013",
+  "slug": "turtlemint-fintech-solutions-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-06-19",
+  "endDt": "2026-06-23",
+  "listedDt": "2026-06-29",
+  "allotDt": "2026-06-24",
+  "creditOfShares": "2026-06-25",
+  "initiationOfRefunds": "2026-06-25",
+  "compCategory": "Mainboard",
+  "lowLt": 144,
+  "uppLt": 152,
+  "lotSize": 98,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 882.67
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 452.02,
+    "totalProfit": -184.27,
+    "totalRevenue": 1098.28
+   },
+   {
+    "year": 2025,
+    "totalAssets": 556.17,
+    "totalProfit": -194.11,
+    "totalRevenue": 662.71
+   },
+   {
+    "year": 2024,
+    "totalAssets": 612.54,
+    "totalProfit": -193.35,
+    "totalRevenue": 78.64
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 353.28,
+    "totalProfit": -208.33,
+    "totalRevenue": 46.45
+   },
+   {
+    "year": 2025,
+    "totalAssets": 486.31,
+    "totalProfit": -154.2,
+    "totalRevenue": 30.67
+   },
+   {
+    "year": 2024,
+    "totalAssets": 618.7,
+    "totalProfit": -192.61,
+    "totalRevenue": 74.06
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-06-19",
+   "qib": 1.59345385828897,
+   "nii": 0.524737850962608,
+   "employee": 0,
+   "retail": 1.06709844092723,
+   "total": 1.2
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Strong positioning in the PoSP landscape driving scalable pan India distribution."
+  },
+  {
+   "id": 2,
+   "desc": "Diversified and granular Digital Partner network enabled by tech-driven training."
+  },
+  {
+   "id": 3,
+   "desc": "Long-term partnerships with multiple Insurer Partners;"
+  },
+  {
+   "id": 4,
+   "desc": "Consistently strong earnings and high Digital Partner retention drive favourable unit economics and\r\noperating leverage"
+  },
+  {
+   "id": 5,
+   "desc": "Self-reinforcing flywheels driving strong network and learning effects."
+  },
+  {
+   "id": 6,
+   "desc": "Promoter led company with an experienced management team backed by marquee investors."
+  }
+ ],
+ "risks": [
+  {
+   "id": 68,
+   "desc": "$2c"
+  },
+  {
+   "id": 69,
+   "desc": "The company derives majority of revenue from general insurance companies (contributing 93.27% and 87.20%\r\nof its revenue from operations in the nine months period ended December 31, 2025 and December\r\n31, 2024, respectively, and 88.21%, 79.35% and 71.07% of the company proforma revenue from operations in\r\nFiscals 2025, 2024 and 2023, respectively), primarily from the sale of motor insurance products. Any\r\nloss of relationships with general insurance companies, constraint on sale of general insurance\r\nproducts, particularly motor insurance, offered by them or any inability to diversify its portfolio mix,\r\ncould has a material adverse effect on the company business, prospects, financial condition, results of\r\noperations and cash flows."
+  },
+  {
+   "id": 70,
+   "desc": "The company derived almost all its revenues from commissions, rewards and fees received from Insurer\r\nPartners and other financial service providers in the nine months period ended December 31, 2025\r\nand December 31, 2024, and Fiscals 2025 and 2024 (income from distribution of financial products\r\naccounted for 98.91% and 96.96% of its revenue from operations in the nine months period ended\r\nDecember 31, 2025 and December 31, 2024, respectively, and proforma income from distribution of\r\nfinancial products accounted for 97.99%, 90.75% and 29.56% of the company proforma revenue from\r\noperations in Fiscals 2025, 2024 and 2023, respectively). Any reduction in these fee rates may has\r\nan adverse effect on the company business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 71,
+   "desc": "The Company acquired Turtlemint Insurance Broking Services Private Limited with effect from May\r\n8, 2024 from one of its Promoters, Dhirendra Nalin Mahyavanshi, and accordingly, the company does not has\r\na long consolidated operating history through which its overall performance may be evaluated.\r\nFurther, the Unaudited Proforma Financial Information prepared for this Red Herring Prospectus is\r\npresented for illustrative purposes only to illustrate the impact of the TIB Acquisition on the company results\r\nof operations as if the acquisition had been consummated on April 1, 2024, April 1, 2023 and April 1,\r\n2022 and may not accurately reflect its future results of operations."
+  },
+  {
+   "id": 72,
+   "desc": "The company depends heavily on its Digital Partners and incur significant costs in recruiting, activating,\r\nmanaging and retaining them. Cost of acquiring and retaining Digital Partners accounted for 77.45%\r\nand 67.50% of its total expenses in the nine months period ended December 31, 2025 and December\r\n31, 2024, respectively, and 69.98%, 66.61% and 69.59% of the company proforma total expenses in Fiscals\r\n2025, 2024 and 2023, respectively. Attracting, managing and retaining Digital Partners is critical to\r\nits business, and failures to does so in a cost-effective way may has an adverse effect on the company business,\r\nprospects, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 73,
+   "desc": "$2d"
+  },
+  {
+   "id": 74,
+   "desc": "The company earned nil/minimal income from marketing fees in the nine months period ended December 31,\r\n2025 and December 31, 2024 and Fiscal 2025, and income from marketing fees as a percentage of\r\nproforma revenue from operations declined from 66.41% in Fiscal 2023 to 7.13% in Fiscal 2024,\r\nwhich led to an adverse affect on its business, financial condition, results of operations and cash\r\nflows. Further, the company experienced a significant decrease in its revenue from operations by 81.27% from\r\nRs.4,199.17 million in Fiscal 2023 to Rs.786.42 million in Fiscal 2024 primarily dues to the decrease in\r\nincome from marketing fees."
+  },
+  {
+   "id": 75,
+   "desc": "The company has in the past entered into related party transactions and will continue to does so in the future and\r\nits cannot assure you that the company could not has achieved more favorable terms if such transactions had\r\nnot been entered into with related parties."
+  },
+  {
+   "id": 76,
+   "desc": "The company success depends significantly upon its Promoters, Key Managerial Personnel, Senior\r\nManagement and certain other employees and the company inability to attract, train and retain such persons\r\ncould harm its ability to maintain and grow the company business and given its employee benefits expense\r\naccounted for 24.70% and 39.83%, of the company revenue from operations in the nine months period ended\r\nDecember 31, 2025 and December 31, 2024, respectively, and proforma employee benefits expense\r\naccounted for 33.63%, 49.67%, and 48.99% of its proforma revenue from operations in Fiscals 2025,\r\n2024 and 2023, respectively, any significant increase in the company employee benefits expense could adverse\r\nits financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 77,
+   "desc": "The company growth depends on broader adoption of internet and mobile applications as an effective platform\r\nfor disseminating insurance products and content."
+  },
+  {
+   "id": 78,
+   "desc": "The company platform depends on its Insurer Partners' insurance products. The company generate majority of its\r\nrevenues from the company top Insurer Partners (its top 10 Insurer Partners in the nine months period ended\r\nDecember 31, 2025 contributed to 72.47% and 65.91%, of the company revenue from operations in the nine\r\nmonths period ended December 31, 2025 and December 31, 2024, respectively, and its top 10 Insurer\r\nPartners in Fiscal 2025 contributed to 68.98%, 58.57% and 60.21% of the company proforma revenue from\r\noperations in Fiscals 2025, 2024 and 2023, respectively). If its fail to sustain relationships with the company\r\nInsurer Partners, its business, prospects, financial condition, results of operations and cash flows\r\ncould be adversely affected."
+  },
+  {
+   "id": 79,
+   "desc": "The company relies on its Subsidiary, Turtlemint Insurance Broking Services Private Limited (\"TIB\"), for its \r\ninsurance broking business. TIB contributed 97.37% and 104.44%, of the company revenue from operations in\r\nthe nine months period ended December 31, 2025 and December 31, 2024, respectively, and 96.32%,\r\n89.52% and 29.10% of its proforma revenue from operations in Fiscals 2025, 2024 and 2023,\r\nrespectively. If TIB's operations does not generate the expected returns or faces adverse developments,\r\nthe company business, financial condition, results of operations and cash flows could be negatively impacted."
+  },
+  {
+   "id": 80,
+   "desc": "The company may be unable to successfully identify, complete, integrate and realize the benefits of acquisitions\r\nor strategic investments in the future or manage the associated risks, all of which could has a material\r\nadverse effect on its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 81,
+   "desc": "The company Subsidiaries, Turtlemint Insurance Broking Services Private Limited (\"TIB\") and Turtlemint\r\nMutual Funds Distributors Private Limited (\"TMF\") has incurred losses in the past. These losses\r\nmay continue in future, which could adversely affect its financial condition and results of operations."
+  },
+  {
+   "id": 82,
+   "desc": "The company has limited experience in offering financial products, which may affect its ability to successfully\r\nmarket, sell and manage these products. Failures to innovate and improve its platform could harm\r\nthe company competitiveness and negatively impact its business, prospects, financial condition, operations,\r\nand cash flows."
+  },
+  {
+   "id": 83,
+   "desc": "The company is subject to a stringent regulatory framework governed by various laws and regulations that\r\naffect the flexibility of its operations and business practices and increase compliance costs. Any\r\ntightening of regulatory limits or non-compliance may result in penalties or sanctions that could has\r\nan adverse effect on its business, prospects, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 84,
+   "desc": "The company business operations is heavily reliant on the seamless functioning of its online platform and\r\ntechnology infrastructure. Any failures to maintain the satisfactory performance of, or any disruption\r\nto, its online platform and technology infrastructure or inability to keep pace with technological\r\ndevelopments could materially and adversely affect the company business, reputation, financial condition,\r\nresults of operations and cash flows."
+  },
+  {
+   "id": 85,
+   "desc": "The company has incurred indebtedness and is required to comply with certain restrictive covenants under\r\nits financing agreements. Any non-compliance may lead to, amongst others, termination of facilities,\r\nenforcement of security and suspension of further drawdowns, which may adversely affect the company \r\nbusiness, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 86,
+   "desc": "The company does not own its Registered and Corporate Office and all the other premises from which the company operates."
+  },
+  {
+   "id": 87,
+   "desc": "The company is subject to customer complaints, which, if left unaddressed or inefficiently handled, may has\r\na material adverse impact on its business, prospects, financial condition, results of operations and\r\ncash flows."
+  },
+  {
+   "id": 88,
+   "desc": "The company inability to compete effectively in the highly competitive insurance distribution industry could\r\nreduce demand for its services, decrease operating margins, and result in loss of market share,\r\nemployee departures, and increased capital expenditures, adversely affecting the company business, financial\r\ncondition, results of operations and cash flows."
+  },
+  {
+   "id": 89,
+   "desc": "The company is subject to supervision and periodic regulatory inspections by the Insurance Regulatory and\r\nDevelopment Authority (\"IRDAI\") and Association of Mutual Funds in India (\"AMFI\"). Failures to\r\ncomply with the observations made by IRDAI during inspections and AMFI during due diligence\r\ncould adversely affect the company business, reputation, financial condition, results of operations and cash\r\nflows."
+  },
+  {
+   "id": 90,
+   "desc": "There has been certain instances of delays in payment of statutory dues by its in the past. Any delay\r\nin payment of statutory dues by the company in the future, may result in the imposition of penalties and in turn\r\nmay has an adverse effect on its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 91,
+   "desc": "The company success depends on retaining and expanding its customer base. If the company Digital Partners is\r\nunable to efficiently facilitate the sale and distribution of insurance and other financial products or if\r\nits Insurer Partners fail to offer products that meet the company customers' evolving needs, its may not be\r\nable to retain or attract new customers, which may adversely affect the company business, prospects, financial\r\ncondition, results of operations and cash flows."
+  },
+  {
+   "id": 92,
+   "desc": "The company business handles and processes significant volumes of data. Any failures to safeguard confidential\r\ninformation, prevent cybersecurity breaches, or misuse data and any inability to analyse the data\r\neffectively or accumulate or access sufficient data in the future could adversely affect its business,\r\nreputation, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 93,
+   "desc": "The company is dependent on the \"Turtlemint\" brand. Any damage to its brand, inability to maintain and\r\nenhance the company brand recognition or reputation, or failures to achieve this in a cost-effective manner may\r\naffect its ability to acquire new customers, Digital Partners and Insurer Partners, which could\r\nadversely affect the company business, prospects, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 94,
+   "desc": "The company generate a portion of its revenues from renewal premium from customers (renewal commission\r\nrevenue contributed to 19.70% and 22.23% of the company revenue from operations in the nine months period\r\nended December 31, 2025 and December 31, 2024, respectively, and 21.24%, 22.71% and 5.92% of\r\nthe company proforma revenue from operations in Fiscals 2025, 2024 and 2023, respectively). If customers\r\nchoose not to renew their policies through its platform, the company renewal commission revenues could\r\ndecline, which may adversely affect its business, prospects, financial condition, results of operations\r\nand cash flows."
+  },
+  {
+   "id": 95,
+   "desc": "There is outstanding litigation against the Company, Subsidiary, Directors Promoter and Key\r\nManagerial Personnel. An adverse outcome in any of these proceedings may affect its reputation and\r\nstanding and impact the company future business and could has a material adverse effect on its business,\r\nprospects, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 96,
+   "desc": "A significant portion of the company Platform Premium is attributable to the states of Maharashtra and Gujarat\r\n(collectively, accounting for 27.92%, 30.12%, 30.12%, 33.34% and 31.39% of its Platform Premium\r\n(excluding enterprise premium) in the nine months period ended December 31, 2025 and December\r\n31, 2024, and Fiscals 2025, 2024 and 2023, respectively). Any adverse development in these states or\r\nregions may adversely affect the company business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 97,
+   "desc": "Some aspects of the company platform include open-source software, and its use of open-source software\r\ncould adversely affect the company business, prospects, financial condition, results of operations and cash\r\nflows."
+  },
+  {
+   "id": 98,
+   "desc": "The company wholly owned Subsidiary, TIB's net working capital requirements increases to the extent of the\r\nunbilled revenues in the financial statements at the end of each reporting period and requires working\r\ncapital funding to meet this gap in the cash flows, which may adversely affect its business, financial\r\ncondition, liquidity, cash flows and results of operations."
+  },
+  {
+   "id": 99,
+   "desc": "The company technology systems is integrated with its Insurer Partners' platforms. Unauthorised data\r\nchanges or failures to maintain data integrity by third parties, or their inadequate performance or\r\ntermination of relationships, may severely impact the company customer service and adversely affect its\r\nbusiness, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 100,
+   "desc": "The company Statutory Auditor's examination report on Restated Consolidated Financial Information\r\ndiscloses modifications included in audit report and annexures to auditors report on its financial\r\nstatements as at and for the financial years ended March 31, 2025, March 31, 2024 and March 31,\r\n2023 which does not requires any corrective adjustments in the company Restated Consolidated Financial\r\nInformation. Further, the compilation report on its Unaudited Proforma Financial Information\r\ndiscloses certain emphasis on matters."
+  },
+  {
+   "id": 101,
+   "desc": "Adverse media coverage concerning its, the company Digital and Insurer Partners, and other industry\r\nparticipants in the insurance sector may detrimentally impact its brand and reputation. Any such\r\nnegative publicity could has a material adverse effect on the company business, reputation, financial\r\ncondition, results of operations and cash flows."
+  },
+  {
+   "id": 102,
+   "desc": "The company relies on its partnerships with financial institutions and other third parties for payment processing\r\ninfrastructure and for the provision of services through the company platform. Its business may be disrupted\r\nif these financial institutions and third parties become unwilling or unable to provide these services to\r\nthe company on acceptable terms or at all."
+  },
+  {
+   "id": 103,
+   "desc": "The company listed industry peer is not comparable with its in terms of size and selected KPIs under the section\r\n\"Basis for Offer Price\". Any reliance on such comparisons may has limited usefulness and could\r\nadversely influence investor perception and the market price of the company Equity Shares."
+  },
+  {
+   "id": 104,
+   "desc": "The company incur significant commission expense on distribution of financial products (commission expense\r\non distribution of financial products accounted for 66.17% and 51.99% of its total expenses in the\r\nnine months period ended December 31, 2025 and December 31, 2024, respectively, and proforma\r\ncommission expense on distribution of financial products accounted for 56.42%, 38.84% and 3.32%\r\nof the company proforma total expenses in the Fiscals 2025, 2024 and 2023, respectively). These expenses is\r\nvariable and subject to commercial and regulatory changes, and any increase or volatility in these\r\nexpenses could adversely affect its business, prospects, margins, financial condition, results of\r\noperations and cash flows."
+  },
+  {
+   "id": 105,
+   "desc": "The company operates in an emerging and dynamic industry, which makes it difficult to predict its future\r\nprospects and there can be no guarantee that the company current or future strategies will be successfully\r\nimplemented or that its will continue to grow or generate profits, which could adversely affect the company\r\nbusiness, reputation, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 106,
+   "desc": "The company is exposed to losses dues to fraud, misappropriation, unauthorized conduct, negligence, theft or\r\nsimilar incidents by its employees, customers or Digital Partners, which may has an adverse impact\r\non the company business, prospects, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 107,
+   "desc": "Any failures or disruption to the company training to its employees and Digital Partners could disincentivize\r\nDigital Partners and inability to provide support services to Digital Partners, customers and Insurer\r\nPartners, could adversely impact the company business, operations, financial condition, results of operations\r\nand cash flows."
+  },
+  {
+   "id": 108,
+   "desc": "The company may not be able to prevent others from unauthorised use of its intellectual property, which could\r\nharm the company business and competitive position and adversely affect its financial condition, results of\r\noperations and cash flows."
+  },
+  {
+   "id": 109,
+   "desc": "Non-availability of contract workers at reasonable cost or increased wages demands could lead to\r\ndisruption in the company operations and/or increased personnel costs, which could adversely impact its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 110,
+   "desc": "Failures to meet the strict contractual obligations, scopes of work and service levels required by the company\r\nenterprise clients for Turtlefin may result in delayed payments, penalties, or indemnity claims,\r\nadversely affecting its business, financial condition, results of operations, and reputation."
+  },
+  {
+   "id": 111,
+   "desc": "Data collection and storage in India is increasingly governed by strict laws and regulations, as\r\ngovernments work to protect the privacy and security of personal information. Non-compliance with\r\ndata protection regulations could lead to fines, license revocation, or criminal liabilities, adversely\r\naffecting its business, reputation, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 112,
+   "desc": "The company business model may be replicated by other technology companies as well as traditional insurance\r\ncompanies and other financial institutions aiming to engage in insurance distribution business, which\r\ncould adversely affect its business, prospects, financial condition, results of operations and cash\r\nflows."
+  },
+  {
+   "id": 113,
+   "desc": "The company may requires additional capital through financing to support the growth of its business and this\r\ncapital might not be available on acceptable terms, if at all, which could adversely affect the company business,\r\nfinancial condition, results of operations and cash flows."
+  },
+  {
+   "id": 114,
+   "desc": "The company business is subject to seasonal fluctuations, which makes its results of operations difficult to\r\npredict and may cause the company quarterly results of operations to fall short of expectations."
+  },
+  {
+   "id": 115,
+   "desc": "The company inability to effectively collect receivables and default in payment from its Insurer Partners and\r\nenterprise clients could result in the reduction of the company profits and adversely affect its business,\r\nfinancial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 116,
+   "desc": "The company is required to obtain, renew or maintain statutory and regulatory permits, licenses and approvals\r\nto operates its business, and any delay or inability in obtaining, renewing or maintaining such permits,\r\nlicenses and approvals could result in an adverse effect on the company business, prospects, financial condition,\r\nresults of operations and cash flows."
+  },
+  {
+   "id": 117,
+   "desc": "The company relies on third-party service providers for a number of services, but its cannot guarantee that such\r\ncontractors and service providers will comply with relevant regulatory requirements or their\r\ncontractual obligations."
+  },
+  {
+   "id": 118,
+   "desc": "If the company is unable to ensure the accuracy and completeness of insurance and other financial product\r\ninformation and the effectiveness of its recommendations on the company platform, it could result in a decline\r\nin reliance by Digital Partners and customers, which could materially and adversely affect its\r\nbusiness, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 119,
+   "desc": "The company insurance coverage may not be sufficient or may not adequately protect its against risks and\r\nunexpected events, which may adversely affect the company business, prospects, financial condition, results of\r\noperations and cash flows."
+  },
+  {
+   "id": 120,
+   "desc": "Any variation in the utilization of the Net Proceeds as disclosed in this Red Herring Prospectus shall\r\nbe subject to certain compliance requirements, including prior Shareholders' approval."
+  },
+  {
+   "id": 121,
+   "desc": "In the event that the company Net Proceeds to be utilised towards inorganic growth initiatives is insufficient\r\nfor the cost of its proposed inorganic acquisition, the company may has to seek alternative forms of funding."
+  },
+  {
+   "id": 122,
+   "desc": "The interests of the company shareholders may not be aligned with your or its interests, and the company cannot assure\r\nyou that they will not reduce their support for its in the future."
+  },
+  {
+   "id": 123,
+   "desc": "The company funding requirements and deployment of the Net Proceeds of the Offer are based on management\r\nestimates and has not been independently appraised."
+  },
+  {
+   "id": 124,
+   "desc": "An inability to establish and maintain effective internal control and risk management systems could\r\nlead to an adverse effect on the company business, prospects, financial condition, results of operations and cash\r\nflows."
+  },
+  {
+   "id": 125,
+   "desc": "Certain sections of this Red Herring Prospectus disclose information from the Redseer Report which\r\nhas been prepared exclusively for the Offer and commissioned and paid for by its exclusively in\r\nconnection with the Offer and any reliance on such information for making an investment decision\r\nin the Offer is subject to inherent risks."
+  },
+  {
+   "id": 126,
+   "desc": "The company has in this Red Herring Prospectus included certain operational and non-GAAP financial\r\nmeasures that may vary from any standard methodology that is applicable across the industry its \r\noperates. Some of the company operational measures faces inherent measurement challenges, and any\r\ninaccuracies in these metrics could impact its business and reputation."
+  },
+  {
+   "id": 127,
+   "desc": "If the company cannot maintain its corporate culture as its grow, the company business and operations could be harmed."
+  },
+  {
+   "id": 128,
+   "desc": "The company has a limited operating history as a public limited company under the Companies Act, 2013. Any\r\nfailures to comply with the requirements applicable to Indian public limited companies could result in\r\npenalties or other regulatory actions and adversely affect its business, financial condition, cash flows,\r\nresults of operations, reputation and the market price of the company Equity Shares."
+  },
+  {
+   "id": 129,
+   "desc": "The company has contingent liabilities, and its financial condition could be adversely affected if any of these\r\ncontingent liabilities materialise."
+  },
+  {
+   "id": 130,
+   "desc": "The company ability to pay dividends in the future will depends on its earnings, financial condition, working\r\ncapital requirements, capital expenditures and restrictive covenants of the company financing arrangements."
+  },
+  {
+   "id": 131,
+   "desc": "The company Directors, Key Managerial Personnel and members of Senior Management has interest in its \r\nCompany, in addition to their remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 132,
+   "desc": "The Company has issued Equity Shares during the preceding one year at a price that may be below\r\nthe Offer Price."
+  },
+  {
+   "id": 133,
+   "desc": "Some of the company Directors may has interest in entities in similar line of business, which may result in\r\nconflict of interest with its."
+  },
+  {
+   "id": 134,
+   "desc": "The Company will not receive any proceeds from the Offer for Sale portion."
+  }
+ ],
+ "about": "$2e",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 98,
+   "amt": 14896
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 1274,
+   "amt": 193648
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 1372,
+   "amt": 208544
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 67,
+   "shares": 6566,
+   "amt": 998032
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 68,
+   "shares": 6664,
+   "amt": 1012928
+  }
+ ],
+ "slug": "turtlemint-fintech-solutions-ltd"
+}

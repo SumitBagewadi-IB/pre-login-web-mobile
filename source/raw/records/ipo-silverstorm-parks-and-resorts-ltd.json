@@ -1,0 +1,357 @@
+{
+ "compDetails": {
+  "ipoId": 96384,
+  "compName": "Silverstorm Parks and Resorts Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1EJ401023",
+  "slug": "silverstorm-parks-and-resorts-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-07-24",
+  "endDt": "2026-07-28",
+  "listedDt": "2026-07-31",
+  "allotDt": "2026-07-29",
+  "creditOfShares": "2026-07-30",
+  "initiationOfRefunds": "2026-07-30",
+  "compCategory": "SME",
+  "lowLt": 123,
+  "uppLt": 133,
+  "lotSize": 1000,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 82.43
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 214.24,
+    "totalProfit": 19.01,
+    "totalRevenue": 43.58
+   },
+   {
+    "year": 2025,
+    "totalAssets": 151.83,
+    "totalProfit": 9.71,
+    "totalRevenue": 31
+   },
+   {
+    "year": 2024,
+    "totalAssets": 112.13,
+    "totalProfit": 0.97,
+    "totalRevenue": 18.86
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 213.34,
+    "totalProfit": 18.85,
+    "totalRevenue": 41.71
+   },
+   {
+    "year": 2025,
+    "totalAssets": 151.64,
+    "totalProfit": 9.43,
+    "totalRevenue": 31
+   },
+   {
+    "year": 2024,
+    "totalAssets": 112.06,
+    "totalProfit": 1.25,
+    "totalRevenue": 18.86
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-07-24",
+   "qib": 1.8147859922179,
+   "nii": 2.61968306922435,
+   "employee": 0,
+   "retail": 1.41222114451988,
+   "total": 1.84
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "India's first integrated fun destination offering amusement cum water park, snow park, cable car and resort at a strategic tourist location."
+  },
+  {
+   "id": 2,
+   "desc": "Established track record with over two and a half decades of market presence and brand recognition."
+  },
+  {
+   "id": 3,
+   "desc": "Experienced promoters and dedicated senior management team with industry knowledge"
+  },
+  {
+   "id": 4,
+   "desc": "Strong institutional marketing and regional sales network"
+  },
+  {
+   "id": 5,
+   "desc": "High safety and hygiene standards."
+  },
+  {
+   "id": 6,
+   "desc": "\r\nPrudent capital allocation and consistent financial performance."
+  }
+ ],
+ "risks": [
+  {
+   "id": 70,
+   "desc": "The company has not entered into annual maintenance contracts for the machinery, building, and other equipment used, except the Diesel Generator set used in its Athirappilly Theme Park and Athirappilly Snow Storm. Although the company has a comprehensive in-house team for maintenance and management of its amusement park and snow parks, any unexpected accident, malfunction or mechanical breakdown of machinery at the company amusement park and snow parks could disrupt operations, result in increased maintenance or replacement costs, and adversely affect its business, financial condition, and results of operations."
+  },
+  {
+   "id": 71,
+   "desc": "The company business is subject to seasonal and cyclical variations in Footfalls at its Athirappilly Theme Park and may be affected by weather conditions, school vacations, public holidays and weekends and may has a disproportionate effect on its results of operations."
+  },
+  {
+   "id": 72,
+   "desc": "Its operations entail certain fixed and recurring expenses, and the company inability to manage expenses may has an adverse effect on its business, results of operations, financial condition, and cash flows."
+  },
+  {
+   "id": 73,
+   "desc": "The company has a large number of personnel deployed across its amusement cum water theme park and snow park; consequently, Its may be exposed to service-related claims and losses or employee disruptions that could has an adverse effect on its reputation, business, results of operations, financial condition, and cash flows."
+  },
+  {
+   "id": 74,
+   "desc": "The Company has filed certain legal proceedings against the State of Kerala, Union of India and certain social media platforms, including YouTube and Google. If no relief is granted to the Company in any of these legal proceedings, it may has a material adverse impact on its business operations, financial condition, and reputation."
+  },
+  {
+   "id": 75,
+   "desc": "The company business is partly dependent on factors beyond its control, including levels of discretionary consumer spending, changes in Footfall patterns, and general economic conditions. Any adverse shifts in these factors could lead to a decline in Footfall and has a material negative impact on its business operations and financial results."
+  },
+  {
+   "id": 76,
+   "desc": "The company dependent on third-party suppliers, transportation providers and vendors, and any disruption, delay or increase in costs could adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 77,
+   "desc": "The company has historically derived and are expected to derive in future all or majority of its revenue from the company\r\nAthirappilly Theme Park. Any adverse developments affecting this park could has an adverse effect on its business, results of operations, financial condition, and cash flows."
+  },
+  {
+   "id": 78,
+   "desc": "There has been certain instances of non-compliances and/or delay in compliance, including with respect to certain regulatory filings by the Company in the past. Some of its corporate records are not traceable. Any penalty or action taken by any regulatory authorities in future, for non-compliance with provisions of corporate and other law could impact the reputation and financial position of the Company to that extent."
+  },
+  {
+   "id": 79,
+   "desc": "Any accident or safety-related mishap at the company amusement parks may expose it to potential financial liabilities, legal proceedings, and adverse publicity. Such incidents can lead to third-party claims and reputational damage, which may adversely impact its business operations, hinder the company expansion plans, and adversely affect its financial condition and results of operations."
+  },
+  {
+   "id": 80,
+   "desc": "Failure to effectively develop and launch new rides and attractions may negatively impact visitor engagement, limit revenue growth, and adversely affect its business, financial condition, operating results, and future prospects."
+  },
+  {
+   "id": 81,
+   "desc": "A portion of the company business revenue is derived from other operating revenues such as photography, sale of costumes, gifts, goods from the shops, revenue from accommodation, and other activities within its Water Theme Park. Demand for the company other revenue sources may be adversely affected by the increased it of reduction in disposable income, or a change in consumer preferences."
+  },
+  {
+   "id": 82,
+   "desc": "The company operations rely heavily on the consistent and adequate supply of electricity and water at reasonable costs. Any disruption or shortage in these essential utilities could hinder its operations and has an adverse impact on its business performance and results of operations."
+  },
+  {
+   "id": 83,
+   "desc": "The company has negative cash flows in the past and may experience earnings declines or operating losses or negative cash flows in the future."
+  },
+  {
+   "id": 84,
+   "desc": "The company future growth also depends on its ability to increase Footfalls at the company existing amusement park and\r\nsnow parks, penetrate deeper into existing and new geographic locations, and increase revenue from other revenue streams, Its inability to does so could adversely and materially affect its growth"
+  },
+  {
+   "id": 85,
+   "desc": "The company funding requirements and the proposed deployment of Net Proceeds has not been appraised by a financial institution or a bank or any other independent agency. Further, the company has not entered into definitive arrangements with some of the vendors to utilize certain portions of the Net Proceeds of the Issue. the company has relied on the quotations received from third parties for estimation of the cost for its capital expenditure requirements and has not been independently appraised by a bank or a financial institution. If the company unable to deploy the proceeds of the Issue in a timely or an efficient manner, it may affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 86,
+   "desc": "The company has previously engaged in certain related-party transactions and may continue to enter into such transactions in the future, which could potentially give rise to conflicts of interest."
+  },
+  {
+   "id": 87,
+   "desc": "Negative customer experiences or negative publicity surrounding the company amusement park and snow parks could has an impact on ability to source customers. Its may also incur higher expenses towards business promotion in the future including for the promotion of the company new Lucknow Snow Park and FEC and Cable Car Project at Athirappilly, to source more customers which may has an adverse impact on its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 88,
+   "desc": "The company expansion projects, including the proposed Cable Car Project at Athirappilly and Lucknow Snow Park and FEC, involve significant capital expenditure funded substantially through debt and equity. Any delays, cost overruns or regulatory hurdles may adversely affect its business, financial condition, results of operations, and cash flows"
+  },
+  {
+   "id": 89,
+   "desc": "The Company's logo is not registered as on date of the Red Herring Prospectus. Its may be unable to adequately protect the company intellectual property. Furthermore, Its may be subject to claims alleging breach of third-party intellectual property rights."
+  },
+  {
+   "id": 90,
+   "desc": "The company has not made any alternate arrangements for meeting its capital requirements for the Objects of the Issue. Further, the company has not identified any alternate source of financing the Objects of the Issue. Any shortfall in raising/meeting the same could adversely affect its growth plans, business operations and financial condition."
+  },
+  {
+   "id": 91,
+   "desc": "The success of the company business is dependent on its ability to anticipate and respond to customer requirements. Its business may be affected if the company unable to identify and understand contemporary and evolving customer preferences or if the company unable to deliver quality service as compared to its competitors."
+  },
+  {
+   "id": 92,
+   "desc": "The entertainment and recreational industry are intensely competitive and the company inability to compete effectively may adversely affect its business, results of operations, financial condition and cash flows. Further, a significant portion of its revenue is derived from the sale of entry tickets. Increased competition from other amusement cum water theme parks may compel it to reduce ticket prices, which could adversely impact its business, financial condition, and results of operations."
+  },
+  {
+   "id": 93,
+   "desc": "The company amusement park and snow parks' operations are vulnerable to natural disasters and adverse weather conditions, which could negatively impact Its business, financial condition, results of operations, and future prospects."
+  },
+  {
+   "id": 94,
+   "desc": "The company inability to meet its obligations, including financial and other covenants under the company credit facilities,\r\ncould adversely affect the company business and financial results. Its may require additional equity or debt in the future in order to continue to grow its business, which may not be available on favourable terms or at all."
+  },
+  {
+   "id": 95,
+   "desc": "The company business is capital-intensive and may require additional financing to meet those requirements, which could has an adverse effect on its results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 96,
+   "desc": "The company Has recently started providing the food and beverage (\"F&B\") services in-house as opposed to third party\r\nservices, as the company has availed till now. Any failure to maintain the quality and hygiene standards of the food and beverages that its offer will adversely affect its business, results of operations, financial condition, and cash flows."
+  },
+  {
+   "id": 97,
+   "desc": "The company auditors has provided certain observations in the financial statements for the Financial Years ended March 31, 2026, March 31, 2025, and March 31, 2024."
+  },
+  {
+   "id": 98,
+   "desc": "The company continued success may rely significantly on the ongoing involvement of its Promoters. If The company were\r\nto lose their support or services, it could hinder the effective execution of its business strategy and has a material adverse impact on the company operations, financial condition, performance, and future prospects."
+  },
+  {
+   "id": 99,
+   "desc": "The company business relies heavily on the expertise and capabilities of its Directors, KMPs, and technically qualified staff. The company future success will depend on its continued ability to attract, develop, and retain skilled professionals. Any failure to does so could adversely impact the company operations, financial performance, and overall business growth"
+  },
+  {
+   "id": 100,
+   "desc": "The company business is subject to certain operational risks, security checks and hygiene levels. Failure to effectively manage operational, safety, hygiene and compliance risks associated with the company amusement park and snow parks may adversely impact its business and financial performance."
+  },
+  {
+   "id": 101,
+   "desc": "The company invest in capital enhancements at its amusement park and snow parks but may not fully recover\r\nthese costs, which could adversely impact the company business, financial condition, and results of operations."
+  },
+  {
+   "id": 102,
+   "desc": "The company Promoters has provided personal guarantees for the company secured loans. Revocation of these may adversely impact on its business, financials, and prospects."
+  },
+  {
+   "id": 103,
+   "desc": "While the company currently has adequate insurance coverage, the company insurance coverage in the future may not be\r\nsufficient or may not adequately protect us against all material hazards, which may adversely affect Its business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 104,
+   "desc": "The company financial performance may vary considerably due to several factors and might not meet the expectations of analysts and investors, which could lead to a decline in our stock price."
+  },
+  {
+   "id": 105,
+   "desc": "The company has contingent liabilities and commitments, and Its financial condition could be adversely affected if these contingent liabilities or commitments materialize."
+  },
+  {
+   "id": 106,
+   "desc": "This Red Herring Prospectus contains information from industry sources including the industry report commissioned from CARE Analytics and Advisory Private Limited (\"Care\") on \"Industry Research Report on the India Amusement Park Industry. Prospective investors are advised not to place undue reliance on such information"
+  },
+  {
+   "id": 107,
+   "desc": "The company capacity to distribute dividends in the future will be determined by its earnings, financial health, cash flow, working capital needs, and capital expenditure requirements at that time. the company cannot assure you that we will generate sufficient revenues to cover Its operating expenses and pay such dividends to the Company's shareholders in future consistent with its past practices, or at all."
+  },
+  {
+   "id": 108,
+   "desc": "The company Promoters and Promoter Group will continue to retain control over the Company, which may limit the ability of other shareholders to influence the outcome of shareholder votes."
+  },
+  {
+   "id": 109,
+   "desc": "There are certain instances of delays in payment of statutory dues. Any delay in payment of statutory dues or non-payment of statutory dues in dispute may attract financial penalties from the respective government authorities, which may has an adverse impact on its financial condition and cash flows."
+  },
+  {
+   "id": 110,
+   "desc": "The company ownership or other interests in the freehold land its hold may be subject to legal uncertainties, which could adversely impact its business, cash flows, financial condition, and results of operations."
+  },
+  {
+   "id": 111,
+   "desc": "Its subsidiaries i.e. Snow Storm Parks Private Limited and Silver Storm Parks Private Limited are in the same line of business as Its. There are no non-compete agreements between the Company and the Subsidiaries. Its cannot assure that the said entity will not expand which may increase its competition, which may adversely affect the company business operations and financial condition."
+  },
+  {
+   "id": 112,
+   "desc": "Any variation in the utilisation of the company Net Proceeds would be subject to certain compliance requirements, including prior Shareholders' approval."
+  },
+  {
+   "id": 113,
+   "desc": "The company dependent on contract labour and any disruption to the supply of such contract labour for its projects or the company inability to control the composition and cost of the company contract labour could adversely affect its business, results of operations, financial condition, and cash flows. Also, Its may be subject to labour unrest and increased employee costs, which may adversely impact the company business and results of operations."
+  },
+  {
+   "id": 114,
+   "desc": "The company has issued Equity Shares during the preceding twelve (12) months at prices that may be lower than the Issue Price."
+  },
+  {
+   "id": 115,
+   "desc": "The company required to obtain, renew or maintain certain statutory and regulatory permits and approvals required to operate its business, and if the company fail to does so in a timely manner or at all, Its may be unable to fully or partially operate the company business and Its results of operations may be adversely affected."
+  },
+  {
+   "id": 116,
+   "desc": "The Company has availed an unsecured loan from related parties, which are repayable on demand. Any demand for repayment of such unsecured loans may affect its cash flows and financial condition."
+  },
+  {
+   "id": 117,
+   "desc": "Any downgrade in the company credit ratings, in the future, could increase its borrowing costs, affect the company ability\r\nto obtain financing, and adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 118,
+   "desc": "A significant portion of the company visitors comprises school children and corporate outings. Serving this segment involves unique risks, including safety concerns, seasonal fluctuations, and changing school and corporate policies, any of which could adversely impact its business, reputation, and financial performance."
+  },
+  {
+   "id": 119,
+   "desc": "Cyber security risks and the failure to maintain the integrity of internal or customer data could expose it to data loss and liability and the company reputation could be significantly harmed."
+  },
+  {
+   "id": 120,
+   "desc": "The company Group Company has reported losses in past three financial years."
+  },
+  {
+   "id": 121,
+   "desc": "If the company unsuccessful in implementing its strategies, particularly the company growth strategy, its business, financial condition, results of operations, and cash flows may be adversely affected."
+  },
+  {
+   "id": 122,
+   "desc": "Its may require additional equity or debt in the future in order to continue to grow our business, which\r\nmay not be available on favourable terms or at all."
+  },
+  {
+   "id": 123,
+   "desc": ""
+  }
+ ],
+ "about": "We are an ISO 9001:2015 certified integrated amusement destination with an amusement cum water park, a snow park, an integrated resort and an upcoming aerial cable car project near Athirappilly waterfalls in Thrissur, Kerala (\"Athirappilly Theme Park\"). We are one of the renowned and established players in the region and set to become the first amusement park in the region to offer a cable car for tourist. Spread across approximately 17.38 acres, our park integrates an amusement cum water park, a snow park, and resort facilities, offering a comprehensive entertainment destination for families, students, tourists, corporate groups, and institutional visitors. We also own and operate snow park at Jamshedpur, Jharkhand, with a total area of 5,183 square feet (\"Jamshedpur Snow Park\") and are setting up a new snow park and family entertainment center at Lucknow, Uttar Pradesh with total area of more than 11,000 square feet (\"Lucknow Snow Park and FEC\").",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 266000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 266000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3000,
+   "amt": 399000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 7000,
+   "amt": 931000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 8000,
+   "amt": 1064000
+  }
+ ],
+ "slug": "silverstorm-parks-and-resorts-ltd"
+}

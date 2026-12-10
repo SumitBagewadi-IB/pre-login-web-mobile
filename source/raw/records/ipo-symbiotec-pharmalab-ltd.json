@@ -1,0 +1,441 @@
+{
+ "compDetails": {
+  "ipoId": 36114,
+  "compName": "Symbiotec Pharmalab Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE899I01028",
+  "slug": "symbiotec-pharmalab-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-08-24",
+  "endDt": "2026-08-27",
+  "listedDt": "2026-09-01",
+  "allotDt": "2026-08-28",
+  "creditOfShares": "2026-08-31",
+  "initiationOfRefunds": "2026-08-28",
+  "compCategory": "Mainboard",
+  "lowLt": 938,
+  "uppLt": 988,
+  "lotSize": 15,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 1757
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 1810.45,
+    "totalProfit": 109.88,
+    "totalRevenue": 869.15
+   },
+   {
+    "year": 2025,
+    "totalAssets": 1586.28,
+    "totalProfit": 96.78,
+    "totalRevenue": 751.55
+   },
+   {
+    "year": 2024,
+    "totalAssets": 1294.78,
+    "totalProfit": 100.06,
+    "totalRevenue": 716.25
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2025,
+    "totalAssets": 1349.04,
+    "totalProfit": 145.83,
+    "totalRevenue": 756.68
+   },
+   {
+    "year": 2024,
+    "totalAssets": 1093.22,
+    "totalProfit": 88.95,
+    "totalRevenue": 673.61
+   },
+   {
+    "year": 2023,
+    "totalAssets": 915.12,
+    "totalProfit": -22.66,
+    "totalRevenue": 563.59
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-08-24",
+   "qib": 172.027062690916,
+   "nii": 73.6335789032352,
+   "employee": 15.4070441247138,
+   "retail": 12.9584771121273,
+   "total": 71.26
+  }
+ ],
+ "strength": [
+  {
+   "id": 6,
+   "desc": "Global leadership in corticosteroid and steroidal hormone APIs."
+  },
+  {
+   "id": 7,
+   "desc": "Long-standing relationships with domestic and global customer base."
+  },
+  {
+   "id": 8,
+   "desc": "Fully-invested, multi-scale, vertically integrated manufacturing platform with sustainable practices and\r\nclean regulatory track record."
+  },
+  {
+   "id": 9,
+   "desc": "Continuous investment in R&D, with leading technological capabilities among Indian peers."
+  },
+  {
+   "id": 10,
+   "desc": "Ability to leverage science and existing competencies to increase total addressable market and deepen\r\nintellectual property-driven offerings."
+  }
+ ],
+ "risks": [
+  {
+   "id": 72,
+   "desc": "The company derives almost all of its revenue from the sale of APIs, which collectively constituted 96.07%, 99.10%\r\nand 100.00% of the company's revenue from operations in Fiscals 2026, 2025 and 2024, respectively. Further, its top five APIs constituted 62.27%, 63.16% and 60.37% of the company's revenue from operations in Fiscals 2026,\r\n2025 and 2024, respectively. Any reduction in demand for APIs, and its top products in particular, or\r\ndisruption in production, could have an adverse effect on the company's business, results of operations, financial\r\ncondition and cash flows."
+  },
+  {
+   "id": 73,
+   "desc": "The company's manufacturing facilities is subject to periodic inspections and audits by regulatory authorities and\r\nits customers. Any manufacturing or quality control failures may subject it to regulatory action, damage\r\nthe company's reputation and have an adverse effect on its business, results of operations, financial condition and\r\ncash flows."
+  },
+  {
+   "id": 74,
+   "desc": "The company exports its products to various countries and the company's revenue from external customers outside India as per\r\nInd AS 108 - \"Operating Segments\" represented 67.04%, 55.19% and 59.97% of its revenue from\r\noperations in Fiscals 2026, 2025 and 2024, respectively. The company's inability to handle risks associated with its \r\nexport sales could adversely affect the company's sales to customers in foreign countries, its results of operations,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 75,
+   "desc": "In Fiscals 2026, 2025 and 2024, revenue from the United States represented 13.12%, 4.02% and 8.97% of\r\nthe company's revenue from operations. The imposition of tariffs or other anti-outsourcing legislation by the United\r\nStates could adversely affect its results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 76,
+   "desc": "The company derives a substantial portion of its revenue from certain key customers. Revenue generated from the company's \r\ntop ten customers accounted for 57.59%, 55.90% and 61.65% of its revenue from sale of product in\r\nFiscals 2026, 2025 and 2024, respectively. Loss of the company's relationship with any of these customers or delays\r\nor reductions in their orders could have an adverse effect on its business, results of operations, financial\r\ncondition and cash flows."
+  },
+  {
+   "id": 77,
+   "desc": "The company's manufacturing facilities and dedicated R&D centres are located in the state of Madhya Pradesh in\r\nIndia. Any adverse developments affecting Madhya Pradesh or its surrounding regions could adversely\r\naffect its business, results of operations, financial condition and cash flows. A slowdown, interruption or\r\nshutdown in the company's manufacturing operations could have an adverse effect on its business, results of\r\noperations, financial condition and cash flows."
+  },
+  {
+   "id": 78,
+   "desc": "The company depends on certain suppliers for raw materials for its operations. Purchases from the company's top ten suppliers\r\naccounted for 25.50%, 18.41% and 50.33% of its total expenses in Fiscals 2026, 2025 and 2024,\r\nrespectively. Any loss of such suppliers or non-performance of their obligations could adversely affect the company's \r\nbusiness, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 79,
+   "desc": "The company operates in a highly competitive market. Its faces competition both within the company's API manufacturing\r\nbusiness and in its role as a CDMO, which the company has recently commenced. An inability to compete\r\neffectively may adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 80,
+   "desc": "The company procures a portion of its raw material requirements from different countries, including China and the\r\nUnited States. Any adverse developments in these countries, or the laws governing the company's imports from these\r\ncountries, could disrupt its raw material supply and adversely affect the company's results of operations, financial\r\ncondition and cash flows."
+  },
+  {
+   "id": 81,
+   "desc": "The company's success depends on its ability to develop and commercialise new products in a timely manner. If the company's\r\nresearch and development efforts does not succeed, or the products its commercialise does not perform as\r\nexpected, the introduction of new products may be hindered, which could adversely affect the company's business,\r\nresults of operations, financial condition and cash flows."
+  },
+  {
+   "id": 82,
+   "desc": "The company's operations involve activities and materials which is hazardous in nature and could result in a\r\nsuspension of operations, injury to its personnel, emission of pollutants or the imposition of civil or\r\ncriminal liabilities, which could adversely affect the company's business, results of operations, financial condition\r\nand cash flows."
+  },
+  {
+   "id": 83,
+   "desc": "The company is subject to extensive regulation from governmental and international authorities and if the company fails to\r\nobtain, maintain or renew the statutory and regulatory licenses, permits and approvals required for its \r\nbusiness, the company's results of operations, financial condition and cash flows may be adversely affected. Further,\r\nnon-compliance with, and changes in, environmental, health and safety, and labor laws and other\r\napplicable regulations may adversely affect its business, results of operations, financial condition and\r\ncash flows."
+  },
+  {
+   "id": 84,
+   "desc": "The company has issued Equity Shares during the preceding 12 months at prices that may be lower than the Offer\r\nPrice."
+  },
+  {
+   "id": 85,
+   "desc": "The company's business agreements include certain restrictive covenants which may restrict its business operations."
+  },
+  {
+   "id": 86,
+   "desc": "If the company's products or other products containing its corticosteroid or steroidal-hormone APIs cause, or are\r\nperceived to cause, severe side effects, the sales of such products may decrease, which may have an adverse\r\neffect on the company's results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 87,
+   "desc": "The company's operations are labour intensive, and its may be subject to strikes, work stoppages or increased wages\r\ndemands by the company's employees, which could adversely affect its business, results of operations, financial\r\ncondition and cash flows."
+  },
+  {
+   "id": 88,
+   "desc": "The company requires working capital for its continued operation and growth. The company's inability to meet its working\r\ncapital requirements could have an adverse effect on the company's business, results of operations, financial\r\ncondition and cash flows."
+  },
+  {
+   "id": 89,
+   "desc": "The company's statutory auditors examination report on the Restated Consolidated Summary Statements discloses\r\ncertain modifications included in their report on the consolidated financial statements as at and for the\r\nyears ended March 31, 2026, March 31, 2025 and March 31, 2024."
+  },
+  {
+   "id": 90,
+   "desc": "The company has in the past been in non-compliance with Section 383A of the Companies Act, 1956 and have filed\r\na compounding application with the National Company Law Tribunal, Indore (\"NCLT, Indore\"). Its \r\ncannot assure you that there will be no such non-compliances in the future and that the company will not be subject\r\nto any action including payment of penalty amount."
+  },
+  {
+   "id": 91,
+   "desc": "Motilal Oswal Investment Advisors Limited, one of the Book Running Lead Managers, is an associate of\r\none of the company's Investor Selling Shareholders, namely, India Business Excellence Fund - III."
+  },
+  {
+   "id": 92,
+   "desc": "The company's past performance may not be indicative of its future growth. The company may not be able to effectively sustain\r\nits growth or execute the company's growth strategies, which could have an adverse effect on its business, results\r\nof operations, financial condition and cash flows."
+  },
+  {
+   "id": 93,
+   "desc": "The company may not be successful in commercialising its complex injectables offerings, which the company intends to focus\r\non through the commissioned Mhow Facility, which may adversely affect the company's results of operations,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 94,
+   "desc": "Certain of the company's raw materials and production processes are sensitive and must be collected, stored and\r\ntransported in specific conditions. Failures to handle these materials and products appropriately, or undertake the sensitive processes with their complex steps, may lead to loss of the raw materials, inability\r\nto sell the products and adversely affect the company's business, results of operations, financial condition and cash\r\nflows."
+  },
+  {
+   "id": 95,
+   "desc": "Some of the company's Promoters and Directors may have interest in entities in businesses similar to its, which\r\nmay result in conflicts of interest with it."
+  },
+  {
+   "id": 96,
+   "desc": "The company is in the process of expanding its biologics capacity by setting up the Biologics Facility in Ujjain.\r\nThe establishment of this facility may be subject to delays, cost overruns, or other risks and uncertainties."
+  },
+  {
+   "id": 97,
+   "desc": "The company's CDMO business, which commenced in 2025 and which the company is expanding, is subject to risks including\r\nseasonality, which may result in seasonal fluctuations in operating results and cash flows, non-compliance\r\nwith the terms of its contracts with customers, and expiry of patent protection of customers and limited\r\nnumber of customers. Any failures to grow the company's CDMO business or mitigate these risks could adversely\r\naffect its results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 98,
+   "desc": "The company's benefit from incentives and schemes of the Government of India. Cancellation of such incentives and\r\nschemes, or its inability to meet their conditions, may adversely affect the company's results of operations, financial\r\ncondition and cash flows."
+  },
+  {
+   "id": 99,
+   "desc": "Introduction of stricter norms regulating pharmaceutical marketing practices could affect the company's ability to\r\neffectively market its products, which may have an adverse effect on the company's business, results of operations\r\nand financial condition."
+  },
+  {
+   "id": 100,
+   "desc": "The company has entered into certain transactions with related parties in the past and may continue to do so in the\r\nfuture. These transactions or any future transactions with its related parties could potentially involve\r\nconflicts of interest."
+  },
+  {
+   "id": 101,
+   "desc": "The company's operations are dependent on an adequate and uninterrupted external supply of electricity, fuel, and\r\nwater. Any disruption or shortage in electricity, fuel or water may lead to disruption in operations, higher\r\noperating cost and consequent decline in the company's operating margins."
+  },
+  {
+   "id": 102,
+   "desc": "The Investor Selling Shareholders, India Business Excellence Fund-III, together with its co-investors,\r\nand Rosewood Investments, have transferred Equity Shares held by them, to one of the company's Promoters, Satwani\r\nHoldings LLP, pursuant to the upside sharing arrangement as provided for in the Investment Agreement\r\nwhich has resulted in an increase in the pre-Offer shareholding of its Promoter, Satwani Holdings LLP."
+  },
+  {
+   "id": 103,
+   "desc": "There are certain restrictions on operations within a special economic zone (\"SEZ\") in India. The company's claim\r\ndeductions under special tax holidays for its Pithampur Facility, located in an SEZ in India. Any change\r\nin these tax holidays, or failures to comply with restrictions applicable to SEZs, may adversely affect its \r\nresults of operations, financial condition and cash flows."
+  },
+  {
+   "id": 104,
+   "desc": "Delay or failures in the performance of the company's contracts may adversely affect its business, results of\r\noperations, financial condition and cash flows."
+  },
+  {
+   "id": 105,
+   "desc": "If the company is unable to protect its proprietary information or other intellectual property, the company's business may be\r\nadversely affected."
+  },
+  {
+   "id": 106,
+   "desc": "Certain of the company's manufacturing facilities are not located on land owned by it and the company has only leasehold\r\nrights. In the event its loses or is unable to renew such leasehold rights, the company's business, results of operations,\r\nfinancial condition and cash flows may be adversely affected."
+  },
+  {
+   "id": 107,
+   "desc": "Certain of the company's corporate records and filings are not traceable or have certain discrepancies. Its cannot\r\nassure you that regulatory proceedings or actions will not be initiated against the company in the future and its will\r\nnot be subject to any penalty imposed by the competent regulatory authority in this regard."
+  },
+  {
+   "id": 108,
+   "desc": "Under-utilisation of the company's manufacturing capacities over extended periods, or significant underutilisation\r\nin the short term could increase its cost of production and the company's operating costs and adversely impact its \r\nbusiness, growth prospects and future financial performance."
+  },
+  {
+   "id": 109,
+   "desc": "The company's Promoters and certain members of the Promoter Group have encumbered certain Equity Shares of\r\nthe Company held by them in favour of Beacon Trusteeship Limited, (on behalf of debenture holder,\r\nNomura Capital (India) Private Limited, which is an affiliate of one of its BRLMs, Nomura Financial\r\nAdvisory and Securities (India) Private Limited) by way of pledge. Any enforcement of such pledge by\r\nBeacon Trusteeship Limited could dilute the shareholding of the company's Promoters, which may adversely affect\r\nits business and financial condition."
+  },
+  {
+   "id": 110,
+   "desc": "The company held a market share of over 50% by volume in products such as Hydrocortisone, Testosterone and\r\nMethylprednisolone, with market shares of 80.1%, 76.4% and 76.0% respectively, in Fiscal 2026. (Source:\r\nF&S Report) The loss of market share may adversely affect its business, results of operations, financial\r\ncondition and cash flows."
+  },
+  {
+   "id": 111,
+   "desc": "The company has capital expenditure requirements and may requires additional capital and financing in the future.\r\nIf the company is unable to obtain the required additional capital and financing when needed, its results of\r\noperations, financial condition and cash flows may be adversely affected."
+  },
+  {
+   "id": 112,
+   "desc": "The company proposes to repay or prepay all or a portion of certain outstanding borrowings availed by the Company."
+  },
+  {
+   "id": 113,
+   "desc": "The company's Promoter and Chairman and Managing Director, Anil Satwani, has provided personal guarantees for\r\ncertain borrowings availed by one of its Subsidiaries. Any failures by the Company to repay such loans\r\ncould trigger repayment obligations on the company's Promoter, which may impact their ability to effectively service\r\ntheir obligations and adversely affect its business and operations."
+  },
+  {
+   "id": 114,
+   "desc": "The company has extended certain loans to its Subsidiaries, and extended guarantees on their behalf. Any default\r\nby the Subsidiaries in fulfilling their obligations in connection with such indebtedness may lead to nonrecovery\r\nor invocation of the guarantees, which could adversely affect the company's results of operations, financial\r\ncondition and cash flows."
+  },
+  {
+   "id": 115,
+   "desc": "The company is exposed to risks in relation to the supply of its products, particularly through third party\r\ntransportation. A failures to deliver the company's products to its customers in an efficient and reliable manner could\r\nhave an adverse effect on the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 116,
+   "desc": "The Company and certain of its Directors and Subsidiaries are involved in certain legal proceedings. Any\r\nadverse decision in such proceedings may have an adverse effect on the company's business, results of operations,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 117,
+   "desc": "The company's funding requirements and proposed deployment of the Net Proceeds of the Offer have not been\r\nappraised by a bank or a financial institution and if there are any delays or unanticipated expenses, its \r\nbusiness, cash flows, financial condition and results of operations may be adversely affected."
+  },
+  {
+   "id": 118,
+   "desc": "The company's continued success is dependent on its Promoters, Directors, Senior Management, Key Managerial\r\nPersonnel and skilled manpower. The company's inability to attract and retain key personnel or the loss of services\r\nof such personnel may have an adverse effect on its business prospects."
+  },
+  {
+   "id": 119,
+   "desc": "The Company will not receive any proceeds from the Offer for Sale."
+  },
+  {
+   "id": 120,
+   "desc": "The company may pursue strategic acquisitions for inorganic growth in the future. Its may not be able to integrate\r\nany future acquisitions or may be faced with operating difficulties due to such integration, which could\r\nadversely affect the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 121,
+   "desc": "Changes in technology may render the company's current technologies obsolete or requires it to make substantial\r\ncapital investments."
+  },
+  {
+   "id": 122,
+   "desc": "The company is subject to risks arising from exchange rate fluctuations. Failures to effectively manage such risks\r\ncould adversely affect its results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 123,
+   "desc": "The company engage contract labour for carrying out certain functions of its business operations. Any default on\r\npayments to them by the agencies could lead to disruption of the company's business operations."
+  },
+  {
+   "id": 124,
+   "desc": "Information technology system failures or interruptions or breaches of the company's network security,\r\nconfidentiality of technical knowledge and process know-how may interrupt its operations adversely\r\nimpact the company's business, results of operations, financial condition, cash flows, reputation and prospects."
+  },
+  {
+   "id": 125,
+   "desc": "The company may be subject to pricing pressure from its customers, which could have an adverse effect on the company's \r\nbusiness, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 126,
+   "desc": "Certain sections of this Red Herring Prospectus disclose information from the F&S Report which has been\r\nprepared exclusively for the Offer and commissioned and paid for by it exclusively in connection with the\r\nOffer and any reliance on such information for making an investment decision in the Offer is subject to\r\ninherent risks."
+  },
+  {
+   "id": 127,
+   "desc": "The company's insurance coverage may not adequately protect it against all losses or the insurance cover may not\r\nbe available for all the losses as per the insurance policy, which could adversely affect business, results of\r\noperations, financial condition and cash flows."
+  },
+  {
+   "id": 128,
+   "desc": "Certain of the company's Subsidiaries have incurred losses during the last three Fiscals and certain of its\r\nSubsidiaries have reported negative net worth in the last three Fiscals. The company cannot assure you that its \r\nSubsidiaries will be able to generate profits and not incur losses in the future or not report negative net\r\nworth."
+  },
+  {
+   "id": 129,
+   "desc": "Any inability to recover amounts deployed in the company's Subsidiaries, including overseas Subsidiaries, resulting\r\nin write-offs may adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 130,
+   "desc": "Information relating to the maximum manufacturing capacity and capacity utilisation of the company's facilities\r\nincluded in this Red Herring Prospectus are based on various assumptions and estimates. These\r\nassumptions and estimates may prove to be inaccurate, and its future production and capacity may vary."
+  },
+  {
+   "id": 131,
+   "desc": "The company's inability to accurately forecast demand for its products and manage the company's inventory may have an\r\nadverse effect on its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 132,
+   "desc": "Any negative publicity or allegations against it, even if untrue, may adversely affect its reputation and\r\ntrust in the company's services, which could adversely affect its business, results of operations, financial condition\r\nand cash flows."
+  },
+  {
+   "id": 133,
+   "desc": "The company has incurred indebtedness and an inability to comply with repayment and other covenants in the company's \r\nfinancing agreements could adversely affect its business, results of operations, financial condition and\r\ncash flows."
+  },
+  {
+   "id": 134,
+   "desc": "Failures in internal control systems could cause operational errors which may have an adverse effect on\r\nthe company's reputation, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 135,
+   "desc": "The company is subject to counterparty credit risk and any delay in receiving payments, or non-receipt of payments,\r\nfrom its customers could have an adverse effect on the company's business, results of operations, financial condition\r\nand cash flows."
+  },
+  {
+   "id": 136,
+   "desc": "If the company inadvertently infringe on the intellectual property rights of others, its business, results of operations,\r\nfinancial condition and cash flows may be adversely affected."
+  },
+  {
+   "id": 137,
+   "desc": "The company's operations are susceptible to the risk of manufacture, distribution, and sale of counterfeit, falsified,\r\nor sub-standard drugs, particularly in the generic drug segment. Any failures to prevent or detect counterfeit\r\nproducts associated with its brand may have an adverse impact on the company's business, results of operations,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 138,
+   "desc": "Any downgrade of the company's credit ratings could adversely affect its business."
+  },
+  {
+   "id": 139,
+   "desc": "The company's Promoters, including its Chairman and Managing Director, and certain members of the company's Key\r\nManagerial Personnel and Senior Management, hold Equity Shares in the Company and are therefore\r\ninterested in the Company's performance in addition to their remuneration and reimbursement of\r\nexpenses."
+  },
+  {
+   "id": 140,
+   "desc": "The company's Promoters and members of the Promoter Group will continue to hold a significant equity stake in the \r\nCompany after the Offer and their interests may differ from those of the other shareholders."
+  },
+  {
+   "id": 141,
+   "desc": "Certain non-GAAP financial measures relating to the company's operations and financial performance have been\r\nincluded in this Red Herring Prospectus. These non-GAAP financial measures are not measures of\r\noperating performance or liquidity defined by Ind AS and may not be comparable."
+  },
+  {
+   "id": 142,
+   "desc": "Any variation in the utilisation of the Net Proceeds as disclosed in this Red Herring Prospectus shall be\r\nsubject to certain compliance requirements, including prior approval of the shareholders of the Company."
+  },
+  {
+   "id": 143,
+   "desc": "The company's ability to pay dividends in the future will depends upon its future earnings, financial condition, cash\r\nflows, working capital requirements and capital expenditures and the terms of the company's financing\r\narrangements."
+  },
+  {
+   "id": 144,
+   "desc": "Theft, internal or external fraud or misconduct by the company's employees could adversely affect its results of\r\noperations, financial condition and cash flows."
+  },
+  {
+   "id": 145,
+   "desc": "The company has adopted the Symbiotec Employee Stock Option Plan 2024 (\"ESOP Scheme\"). The grant of options\r\nunder the ESOP Scheme may increase the company's employee expenses and may adversely impact its profitability\r\nand cash flows."
+  },
+  {
+   "id": 146,
+   "desc": "The markets addressed by the company subject to certain threats and challenges, which could adversely affect\r\nits business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 147,
+   "desc": "If the company's products are found to be infringing on the intellectual property rights of a third-party, its may be\r\nrequired to cease the sale of such infringing products, causing loss of future sales revenue from such\r\nproducts and may also faces liabilities for infringement of intellectual property rights, which may adversely\r\naffect the company's business, results of operations, cash flows and financial condition."
+  }
+ ],
+ "about": "We are a research and development-driven, science-based pharmaceutical and biotechnology company with capabilities across three platforms-organic chemistry, biotechnology and complex injectables. We have a global leadership position in corticosteroid and steroidal-hormone active pharmaceutical ingredients (\"APIs\") in volume terms in Fiscal 2025, with a global volume market share of 36.2% in corticosteroid and 44.2% in steroidalhormone APIs.  We have leveraged our capabilities to operate as a contract development and manufacturing organisation (\"CDMO\") for specialty pharmaceutical and nutraceutical companies.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 15,
+   "amt": 14820
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 195,
+   "amt": 192660
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 210,
+   "amt": 207480
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 67,
+   "shares": 1005,
+   "amt": 992940
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 68,
+   "shares": 1020,
+   "amt": 1007760
+  }
+ ],
+ "slug": "symbiotec-pharmalab-ltd"
+}

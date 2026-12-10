@@ -587,7 +587,7 @@ def news():
     def side(key, title, rows_, n_total, note, link):
         return (f'<div><h3 class="ds-h3" style="margin-top:0">{title}</h3><div class="ds-tw" data-more="{key}"><table><caption class="ds-sr">{title}</caption><thead><tr><th scope="col">Stock</th><th scope="col">Price (₹)</th><th scope="col">Change</th></tr></thead><tbody>{rows_}</tbody></table>'
                 f'<button type="button" class="ds-foot" data-prod-toggle="{key}" aria-expanded="false">View more</button></div><p class="ds-note">{note} <a class="ds-a" href="{E(L(link))}">See all</a></p></div>')
-    side_html = (side('gain', 'Top gainers today', gain_rows, 10, f'Snapshot, {SNAP}. NSE prices, delayed.', '/stock/market-movers') +
+    side_html = (side('gain', 'Top gainers today', gain_rows, 10, f'Snapshot, {SNAP}.', '/stock/market-movers') +
                  '<div style="height:24px"></div>' + side('lose', 'Top losers today', los_rows, 10, f'{tag()} Illustrative values until the market data feed is connected.', '/stock/market-movers'))
     body = hero('news-and-events', 'News and <span style="color:var(--accent)">events</span>',
                 'Stocks in news, top gainers and losers, and the IPO calendar in one place. Filter by type, search by name and see what is coming up.',
@@ -600,7 +600,7 @@ def news():
         ('rocket', 'IPOs', 'Open and upcoming issues with price bands.', '/ipo', None), ('bell', 'Corporate actions', 'Dividends, splits, bonus issues and results dates.', '/stock/corporate-actions', None)], 4))
     body += band('Found a mover or IPO you like?', 'Open a free Demat account and trade at ₹11 flat per executed order*.', ('Open free account', ONBOARD), ('Download app', APP))
     faqs = [('Where do the headlines come from?', 'Company headlines load from the Indiabulls news feed on the live site. This preview builds its list from the latest market snapshot and the IPO calendar, so every item has a real source.'),
-            ('How are gainers and losers calculated?', 'Change is the difference between the latest price and the previous close, shown as a percentage. Prices are delayed.'),
+            ('How are gainers and losers calculated?', 'Change is the difference between the latest price and the previous close, shown as a percentage. Market prices are market data.'),
             ('Where can I see results dates and dividends?', 'Open Corporate actions for dividends, splits, bonus issues and board meetings.')]
     body += section('Frequently asked questions', faq(faqs))
     body += learn(LEARN[0:1] + LEARN[3:4])

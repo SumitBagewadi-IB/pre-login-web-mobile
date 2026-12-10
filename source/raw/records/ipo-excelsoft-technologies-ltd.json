@@ -1,0 +1,710 @@
+{
+ "compDetails": {
+  "ipoId": 70588,
+  "compName": "Excelsoft Technologies Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE606N01019",
+  "slug": "excelsoft-technologies-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2025-11-19",
+  "endDt": "2025-11-21",
+  "listedDt": "2025-11-26",
+  "allotDt": "2025-11-24",
+  "creditOfShares": "2025-11-25",
+  "initiationOfRefunds": "2025-11-25",
+  "compCategory": "Mainboard",
+  "lowLt": 114,
+  "uppLt": 120,
+  "lotSize": 125,
+  "exchange": [
+   "NSE",
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 500
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 687.49,
+    "totalProfit": 43.38,
+    "totalRevenue": 272.52
+   },
+   {
+    "year": 2025,
+    "totalAssets": 477.23,
+    "totalProfit": 34.7,
+    "totalRevenue": 233.29
+   },
+   {
+    "year": 2024,
+    "totalAssets": 480.36,
+    "totalProfit": 12.75,
+    "totalRevenue": 198.3
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 690.34,
+    "totalProfit": 42.25,
+    "totalRevenue": 273.1
+   },
+   {
+    "year": 2025,
+    "totalAssets": 477.22,
+    "totalProfit": 34.05,
+    "totalRevenue": 233.03
+   },
+   {
+    "year": 2024,
+    "totalAssets": 477.23,
+    "totalProfit": 12.17,
+    "totalRevenue": 192.81
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2025-11-19",
+   "qib": 47.55,
+   "nii": 101.69,
+   "employee": 0,
+   "retail": 15.62,
+   "total": 43.19
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Expertise in product engineering, development and implementation across assessments, digital learning & information management systems with robust product capabilities."
+  },
+  {
+   "id": 2,
+   "desc": "Long term relationships with global customers."
+  },
+  {
+   "id": 3,
+   "desc": "Expertise in delivering fully compliant digital learning and assessment solutions to clients globally."
+  },
+  {
+   "id": 4,
+   "desc": "Flexibility to work with diversified technologies to provide the right-fit solution, driven by agile methodologies."
+  },
+  {
+   "id": 5,
+   "desc": "Robust Operating Parameters."
+  },
+  {
+   "id": 6,
+   "desc": "Experienced Management Team and Promoters with expertise in developing products, backed by a professional management team and experienced board driving high corporate governance standards."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "Its business subjects the company to risks in multiple countries where subsidiary companies and its customers are situated. The company derives a significant portion of its revenues from clients located in the United States of America, Singapore and the United Kingdom. Should the company expand its business operations in these jurisdictions and to other geographies, any adverse developments in these markets could adversely affect its business."
+  },
+  {
+   "id": 2,
+   "desc": "A significant portion of its revenue over the last three Fiscals and the six months period ended September 30, 2024, is derived from Pearson Education Group. Any decrease in revenues from Pearson Education Group or any loss of business from Pearson Education Group may adversely affect its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 3,
+   "desc": "Its ability to retain the customers is heavily dependent upon various factors including its reputation and the company ability to maintain a high level of service quality including its satisfactory performance for the customers. Any failures by it to retain or attract customers may impact its business and revenues."
+  },
+  {
+   "id": 4,
+   "desc": "The company depends on certain key customers for a significant portion of its revenues (the company top 5, top 10 and top 20 customers contributed to 59.53%, 72.16% and 87.33%, respectively, of its revenue from operations in Fiscal 2024). Any decrease in revenues from any of its key customers or any loss of these customers may adversely affect the company business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 5,
+   "desc": "The Company had negative cash flow during certain fiscal years. Sustained negative cash flow could adversely impact its business, financial condition and results of operations."
+  },
+  {
+   "id": 6,
+   "desc": "The commercial success of its services depends to a significant extent on the success of the end use customers. If there is any downturn in the industries in which the company customers operate, it could have a material adverse effect on its business, financial condition and results of operations."
+  },
+  {
+   "id": 7,
+   "desc": "The company past growth rates may not be indicative of the company future growth, and if the company is unable to adapt to evolving market trends, manage its growth or execute the company strategies effectively, its business, financial condition and results of operations may be adversely affected."
+  },
+  {
+   "id": 8,
+   "desc": "Its services may contain coding or configuration errors or other defects that could harm its reputation, be expensive to correct, delay revenues, and expose it to litigation."
+  },
+  {
+   "id": 9,
+   "desc": "The company is dependent on the strength and recognition of its brand and reputation, which may be damaged by the activities of third-parties and entities, which could harm its brand and reputation, and further harm the results of the company operations and profitability."
+  },
+  {
+   "id": 10,
+   "desc": "There have been certain instances of non- compliances and delay in filings with respect to certain regulatory filings under the Companies Act, 2013 by the Company in the past. Further, its may be subject to regulatory actions and penalties for any such past or future non-compliance or delays and its business, financial condition and reputation may be adversely affected."
+  },
+  {
+   "id": 11,
+   "desc": "If the company is unable to keep pace with technological changes, develop or innovate its service offerings to address emerging business demands, technological trends and evolving industry standards, its business and financial condition may be adversely affected."
+  },
+  {
+   "id": 12,
+   "desc": "The company use certain software, hardware and Software-As-A-Service (SaaS), technologies from third parties. Any Interruptions, delays or unavailability of its third-party providers may affect the company operations and its business, results of operations, and financial condition may be harmed."
+  },
+  {
+   "id": 13,
+   "desc": "There have been certain delays in its filings with the Authorised Dealer/RBI under regulations issued under the Foreign Exchange Management Act, 1999 (\"FEMA\"). While the company has made the required filings as on date of this Draft Red Herring Prospectus, its may further be subject to regulatory actions and penalty fees for such non-late filings, which may adversely impact its financial condition."
+  },
+  {
+   "id": 14,
+   "desc": "A portion of the Net Proceeds may be utilised for purchasing land as a part of the Objects of the Offer for which the company has not entered into definitive agreements."
+  },
+  {
+   "id": 15,
+   "desc": "Its may be liable to the company clients for damages caused by system failures, disclosure of confidential information or data security breaches, which could harm its reputation and cause it to lose clients."
+  },
+  {
+   "id": 16,
+   "desc": "If the company is unable to collect its receivables from, or bill the company unbilled services to, its clients, the company results of operations and cash flows could be materially adversely affected."
+  },
+  {
+   "id": 17,
+   "desc": "The intellectual property developed by it has not been registered under the patent or copyright laws of India."
+  },
+  {
+   "id": 18,
+   "desc": "Its proposed plans with respect to funding the capital expenditure requirement for construction of new building as a part of expansion of existing facility at Mysore, India are subject to the risk of unanticipated delays in obtaining approvals and implementation which may adversely affect its business and results of operations."
+  },
+  {
+   "id": 19,
+   "desc": "The Company's success depends largely upon its Promoters and senior management and the company ability to attract and retain skilled personnel. its inability to retain core members of the company management, as well as sales force and certain other personnel, or its inability to recruit and train suitable personnel, may adversely affect the company business, results of operations and prospects."
+  },
+  {
+   "id": 20,
+   "desc": "The Company, Subsidiaries, Promoters and Directors are or may be involved in certain legal and regulatory proceedings. Any adverse decision in such proceedings may have a material adverse effect on its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 21,
+   "desc": "Its revenues are highly dependent on a limited number of industry verticals, and any decrease in demand for outsourced services in these industry verticals could reduce its revenues and adversely affect the company business, financial condition and results of operations."
+  },
+  {
+   "id": 22,
+   "desc": "Its marketing and advertising campaigns, may not be successful in increasing the popularity of its products and offerings. which may adversely affect the company business and results of operations."
+  },
+  {
+   "id": 23,
+   "desc": "There have been certain instances of delay in payment of EPF, ESIC & PT contributions/ amounts by the Company. Its may be subject to regulatory actions and penalties for such delays which may have an adverse effect on its business & financial condition."
+  },
+  {
+   "id": 24,
+   "desc": "Some of its Promoters have interest in entities, which are engaged in lines of business similar to that of the Company which have objects similar to that of the Company. Any conflict of interest which may occur between its business and the activities undertaken by such entities could adversely affect its business and prospects."
+  },
+  {
+   "id": 25,
+   "desc": "Its agreements have been executed on unstamped white papers because of which the validity and enforceability may be disputed and its operations may be adversely affected by any such failures to enforce such agreements."
+  },
+  {
+   "id": 26,
+   "desc": "Its business is subject to evolving laws regarding privacy, data protection and other related matters. Many of these laws are subject to change and could result in claims, changes to its business practices, monetary penalties, increased cost of operations, or declines in customer growth or engagement, which may harm its business."
+  },
+  {
+   "id": 27,
+   "desc": "Its success is also dependent on the company ability to attract, hire, train and retain experienced and skilled IT professionals. Its inability to hire and retain the company key employee force may have an adverse effect on its business."
+  },
+  {
+   "id": 28,
+   "desc": "Its profitability will suffer if the company is not able to maintain its resource utilisation levels and productivity levels."
+  },
+  {
+   "id": 29,
+   "desc": "Its business, results of operations and financial condition could be negatively affected if its incur legal liability, including with respect to the company indemnification obligations, in connection with providing its solutions and services."
+  },
+  {
+   "id": 30,
+   "desc": "Larger projects involve multiple stakeholders and components which subjects it to additional execution risks. The company failures to complete projects within budget and on time will negatively affect its profitability."
+  },
+  {
+   "id": 31,
+   "desc": "The company does not have long-term commitments with its customers, and its customers may terminate contracts before completion, negotiate adverse terms of the contract or choose not to renew contracts, which could materially adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 32,
+   "desc": "Its pricing structures does not accurately anticipate the cost and complexity of performing its work and if the company is unable to manage costs successfully, then certain of its contracts could be or become unprofitable."
+  },
+  {
+   "id": 33,
+   "desc": "Cyber risk and the failures to maintain the integrity of its operational or security systems or infrastructure, or to conduct the company business, could have a material adverse effect on its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 34,
+   "desc": "Its may fail to identify or successfully acquire target businesses, and the company acquisitions could prove difficult to integrate, disrupt its business, dilute shareholder value and strain the company resources."
+  },
+  {
+   "id": 35,
+   "desc": "Evolving customer preferences and the nature of its business strategy and product services, including the company Software as a Service (SaaS) offerings, could reduce its revenues and adversely affect the company business, financial condition and results of operations."
+  },
+  {
+   "id": 36,
+   "desc": "The company has in the past experienced, and may in the future experience, a long selling and implementation cycle with respect to certain projects that require it to make significant resource commitments prior to realising revenue for its services."
+  },
+  {
+   "id": 37,
+   "desc": "The company relies on third-party data centres and cloud computing providers, and any interruption or delay in service from these facilities could impair the delivery of its products and adversely impact the company business and results of operations."
+  },
+  {
+   "id": 38,
+   "desc": "Its investments in technology may not yield the intended results especially on the company technical development."
+  },
+  {
+   "id": 39,
+   "desc": "Its Registered Office and other properties are located on land parcels that are not owned by it and are held by the company on a leasehold basis. In the event its lose or are unable to renew such leasehold rights, the company business, results of operations, financial condition and cash flows may be adversely affected."
+  },
+  {
+   "id": 40,
+   "desc": "Any disruption in its information technology systems may adversely affect the company business, results of operations and prospects."
+  },
+  {
+   "id": 41,
+   "desc": "Its global operations expose it to numerous and sometimes conflicting legal and regulatory requirements, and violation of these regulations could harm its business."
+  },
+  {
+   "id": 42,
+   "desc": "Failures to offer client support in a timely and effective manner may adversely affect the company relationships with its clients."
+  },
+  {
+   "id": 43,
+   "desc": "Its insurance coverage may not adequately protect the company against certain operating hazards and this may have an adverse impact on its business."
+  },
+  {
+   "id": 44,
+   "desc": "The company has incurred indebtedness which exposes it to various risks which may have an effect on the company business and results of operations."
+  },
+  {
+   "id": 45,
+   "desc": "The company has incurred indebtedness which exposes it to various risks which may have an effect on the company business and results of operations."
+  },
+  {
+   "id": 46,
+   "desc": "The company is subject to transfer pricing regulations in respect of transactions with its foreign Subsidiaries. If the income tax authorities review any of the company tax returns and determine that the transfer price applied was not appropriate, its may incur increased tax liabilities, including accrued interest and penalties."
+  },
+  {
+   "id": 47,
+   "desc": "Employee fraud or misconduct could harm it by impairing the company ability to attract and retain clients and subject it to significant legal liability and reputational harm."
+  },
+  {
+   "id": 48,
+   "desc": "The company requires certain approvals or licenses in the ordinary course of business and the failure to renew, obtain or retain them in a timely manner, or at all, may adversely affect its operations."
+  },
+  {
+   "id": 49,
+   "desc": "The company does not execute long-term agreements with most of its customers and its inability to procure new orders on a regular basis or at all may adversely affect the company business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 50,
+   "desc": "Its Promoters including the company Corporate Promoter have interests in the Company, in addition to their normal remuneration or benefits and reimbursement of expenses incurred."
+  },
+  {
+   "id": 51,
+   "desc": "Its may fail to protect the company intellectual property rights and may be exposed to misappropriation and infringement claims by third parties, either of which may have a material adverse effect on its business and reputation."
+  },
+  {
+   "id": 52,
+   "desc": "The Company and Subsidiaries have incurred losses in past."
+  },
+  {
+   "id": 53,
+   "desc": "The Company has undertaken an issuance of bonus Equity Shares in the past. However, its cannot assure you that the Company will be able to undertake an issuance of bonus Equity Shares in the future."
+  },
+  {
+   "id": 54,
+   "desc": "The markets in which the company participate are intensely competitive, and if its does not compete effectively, the company operating results could be adversely affected."
+  },
+  {
+   "id": 55,
+   "desc": "Certain sections of this Draft Red Herring Prospectus disclose information from an industry report commissioned by it from Arizton Advisory and Intelligence, which is an independent third-party entity and is not related to the Company, its Promoters or Directors in manner whatsoever. Any reliance on such information for making an investment decision in the Offer is subject to inherent risks."
+  },
+  {
+   "id": 56,
+   "desc": "If the company fails to maintain an effective system of internal controls, its may not be able to successfully manage, or accurately report, its financial risks, which may adversely affect the results of the company operations."
+  },
+  {
+   "id": 57,
+   "desc": "Its Promoters will continue to retain significant shareholding in the Company after the Offer, which will allow it to exercise control over it."
+  },
+  {
+   "id": 58,
+   "desc": "The Objects of the Offer have not been appraised by any bank or financial institution. Its funding requirements and proposed deployment of the Net Proceeds are based on management estimates and may be subject to change based on various factors, some of which may be beyond its control. Any variation in the utilization of the Net Proceeds or in the terms of the conditions as disclosed in this Draft Red Herring Prospectus would be subject to certain compliance requirements, including prior shareholders' approval."
+  },
+  {
+   "id": 59,
+   "desc": "Its inability to effectively manage the company growth or to successfully implement its business plan and growth strategy could influence its business, results of operations and financial condition."
+  },
+  {
+   "id": 60,
+   "desc": "The growth of its business is largely dependent on understanding the market and implementing and executing the correct business strategy accordingly. Any failures on its part to implement and execute the required business strategy in the correct manner may have an adverse effect on its business and results of operations."
+  },
+  {
+   "id": 61,
+   "desc": "The company has in the past entered into related party transactions and may continue to do so in the future. There can be no assurance that such transactions, individually or in the aggregate, will not have an adverse effect on the Company's financial condition and results of operations."
+  },
+  {
+   "id": 62,
+   "desc": "Its cannot assure payment of dividends on the Equity Shares in the future. The company ability to pay dividends in the future will depends on its earnings, profitability, financial condition, cash flows and capital requirements."
+  },
+  {
+   "id": 63,
+   "desc": "The company has issued equity shares during the last one year at a price that may be below the Offer Price."
+  },
+  {
+   "id": 64,
+   "desc": "Its may be subject to fraud, theft, employee negligence or similar incidents."
+  },
+  {
+   "id": 65,
+   "desc": "The Company will not receive any proceeds from the Offer for Sale. However, two of its Promoters, who are Selling Shareholders, will receive proceeds from the Offer for Sale."
+  },
+  {
+   "id": 66,
+   "desc": "Its may require additional funding to finance the company operations, which may not be available on terms acceptable to it, or at all, and if the company is unable to raise funds, the value of your investment in it may be negatively impacted."
+  },
+  {
+   "id": 67,
+   "desc": "Its management will have broad discretion over the use of the Net Proceeds."
+  },
+  {
+   "id": 68,
+   "desc": "The company's revenue from Pearson Education Group accounted for 59.24%, 58.79%, 46.51% and 41.89% of its total revenue on a consolidated basis for the three months period ended June 30, 2025, Fiscal 2025, Fiscal 2024 and Fiscal 2023. Any termination of the contract entered into with Pearson Education Group may decrease the company's revenues or any loss of business from Pearson Education Group may adversely affect its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 69,
+   "desc": "The Company has provided a corporate guarantee that forms a substantial portion of its contingent liabilities which stands at 79.80% of the company's Net Worth as on June 30, 2025 to secure the Non-Convertible Debentures (\"NCDs\") issued by its Corporate Promoter, which if invoked due to a failures of the company's Corporate Promoter to repay the loan, may adversely affect the Net Worth of the Company"
+  },
+  {
+   "id": 70,
+   "desc": "There have been delays in the company's filings with the Authorised Dealer/RBI under regulations issued under the Foreign Exchange Management Act, 1999 (\"FEMA\"). While the company has made the required filings as on date of this Red Herring Prospectus, the company cannot's assure that RBI will not impose any further penalty on the Company as per their discretion for such contravention of the provisions of the Foreign Exchange Management Act, 1999 and delayed filings of the APRs and any such further imposition of penalty or fine may have an impact on its business and financial condition, which may adversely impact its financial condition."
+  },
+  {
+   "id": 71,
+   "desc": "A portion of the Net Proceeds may be utilised for purchasing land as a part of the Objects of the Offer for which we have not entered into definitive agreements."
+  },
+  {
+   "id": 72,
+   "desc": "If the Company is unable to keep pace with technological changes, develop or innovate the company's service offerings to address emerging business demands, technological trends and evolving industry standards, the company's business and financial condition may be adversely affected."
+  },
+  {
+   "id": 73,
+   "desc": "The company's services may contain coding or configuration errors or other defects that could harm its reputation, be expensive to correct, delay revenues, and expose the company to litigation."
+  },
+  {
+   "id": 74,
+   "desc": "The company has incurred indebtedness which exposes the company to various risks which may have an effect on the company's business and results of operations."
+  },
+  {
+   "id": 75,
+   "desc": "The company's insurance coverage for the previous 3 Fiscals is not 100% of the assets of the Company and thereby may not adequately protect the company against operating hazards and this may have an adverse impact on its business."
+  },
+  {
+   "id": 76,
+   "desc": "The company faces risks associated with currency exchange rate fluctuations."
+  },
+  {
+   "id": 77,
+   "desc": "The company's revenues are highly dependent on a limited number of industry verticals, and any decrease in demand for outsourced services in these industry verticals could reduce its revenues and adversely affect the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 78,
+   "desc": "The company's ability to retain the customers is heavily dependent upon various factors including its reputation and the company's ability to maintain a high level of service quality including its satisfactory performance for the customers. During the three months period ended June 30, 2025, Fiscal 2025, Fiscal 2024 and Fiscal 2023 the company has lost 2, 6,12 and 15 number of customers forming 2%, 8%, 13% and 16% of its total customer base, respectively. Any failures by the company to retain or attract customers may impact its business and revenues."
+  },
+  {
+   "id": 79,
+   "desc": "The company's Registered Office and other properties are located on land parcels that are not owned by the company and are held by the company on a leasehold basis. In the event the company loses or are unable to renew such leasehold rights, the company's business, results of operations, financial condition and cash flows may be adversely affected."
+  },
+  {
+   "id": 80,
+   "desc": "The company's agreements have been executed on unstamped white papers because of which the validity and enforceability may be disputed and the company's operations may be adversely affected by any such failures to enforce such agreements."
+  },
+  {
+   "id": 81,
+   "desc": "The company's business is subject to evolving laws regarding privacy, data protection, cyber security and other related matters. Many of these laws are subject to change and could result in claims, changes to the company's business practices, monetary penalties, increased cost of operations, or declines in customer growth or engagement, which may harm its business."
+  },
+  {
+   "id": 82,
+   "desc": "The company's business subjects the company to risks in multiple countries where subsidiary companies and the company's customers are situated. The company has deriveds 60.61%, 3.11%, 24.09% of its revenue for the three months period ended June 30, 2025, 60.45%, 3.19%, 21.47% of the company's revenue for Fiscal 2025, 55.00%, 10.05%, 19.98% of its revenue for Fiscal 2024 and 63.12%, 8.17%, 15.42% of the company's revenue for Fiscal 2023 from clients located in the United States of America, Singapore and the United Kingdom, respectively. As the Company is highly dependent on generating revenue from clients located in the United States of America, any adverse developments in this market may result in the Company losing customers in the United States of America, which could adversely affect its business and results of operations."
+  },
+  {
+   "id": 83,
+   "desc": "The company depends on its key customers for a significant portion of the company's revenues (the company's top 5, top 10 and top 20 customers contributed to 66.12%, 76.58% and 89.44%, respectively, of its revenue from operations in Fiscal 2025). Any decrease in revenues from any of the company's key customers or any loss of these customers may adversely affect its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 84,
+   "desc": "The Company has negative cash flow during few fiscal years. Sustained negative cash flow could adversely impact its business, financial condition and results of operations."
+  },
+  {
+   "id": 85,
+   "desc": "The company has in the past entered into related party transactions and may continue to do so in the future. There can be no assurance that such transactions, individually or in the aggregate, will not have an adverse effect on the Company's financial condition and results of operations."
+  },
+  {
+   "id": 86,
+   "desc": "The company's past growth rates may not be indicative of our future growth, and if the Company is unable to adapt to evolving market trends, manage its growth or execute the company's strategies effectively, the company's business, financial condition and results of operations may be adversely affected."
+  },
+  {
+   "id": 87,
+   "desc": "There have been instances of delay in payment of EPF, ESIC & PT contributions/ amounts by the Company. The company may be subject to regulatory actions and penalties for such delays which may have an adverse effect on the company's business & financial condition."
+  },
+  {
+   "id": 88,
+   "desc": "The company may be subject to fraud, theft, employee negligence or similar incidents."
+  },
+  {
+   "id": 89,
+   "desc": "There have been instances of non-compliances and delay in filings with respect to regulatory filings under the Companies Act, 2013 by the Company in the past. Further, we may be subject to regulatory actions and penalties for any such past or future non-compliance or delays under the relevant provisions of the Companies Act, which can be substantially high once adjudicated, having an impact on its business, financial condition and the company's reputation may be adversely affected. The company has also filed compounding applications and have sought adjudication, as applicable, with the Ministry of Corporate Affairs, Regional Director and the RoC, Karnataka at Bangalore with regard to the non-compliances and discrepancies in relation to statutory filings required to be made by us under the Companies Act, and adverse adjudication of the same may require the company to pay substantial penalties under the provisions of the Companies Act, which may have a significant impact on its financial condition."
+  },
+  {
+   "id": 90,
+   "desc": "The company derives a significant portion of its revenue from a limited number of customers, with its five largest customers other than Pearson Education Group accounting for 12.45% of the company's total revenue on a consolidated basis for Fiscal 2025, the loss of which, or any significant decrease in business from, could adversely affect its financial condition and results of operations."
+  },
+  {
+   "id": 91,
+   "desc": "The Company generates a considerable part of its revenue from its clients situated in North America. The company's revenue generation from such jurisdiction witnessed a downfall from the Fiscal Year 2023 to 2024. Our revenue from North America for the Fiscal Year 2023 was \r\nRs. 1,234.66 million constituting 63.28% of the total revenue of the Company and for the year Fiscal Year 2024 was Rs. 1,090.98 million constituting 55.02% of the total revenue. The company cannot's assure that there will not be any further such instances wherein the company faces a similar downfall of revenue generation from a specific jurisdiction, which may have an adverse effect of its growth, revenue and results of operations."
+  },
+  {
+   "id": 92,
+   "desc": "The company's proposed plans with respect to funding the capital expenditure requirement for construction of new building as a part of expansion of existing facility at Mysore, India are subject to the risk of unanticipated delays in obtaining approvals and implementation which may adversely affect its business and results of operations."
+  },
+  {
+   "id": 93,
+   "desc": "If the Company unable to collect its receivables from, or bill the company's unbilled services to, the company's clients, the company's results of operations and cash flows could be materially adversely affected."
+  },
+  {
+   "id": 94,
+   "desc": "The company's growth strategy includes evaluating opportunities for inorganic growth through strategic alliances, partnerships, investments, acquisitions and rebranding of acquired business. If the Company is unable to successfully identify and integrate acquisitions, the company's growth strategy, business, results of operations and prospects may be adversely affected."
+  },
+  {
+   "id": 95,
+   "desc": "The Company's success depends largely upon its Promoters and senior management and is also dependent on the company's ability to attract, hire, train and retain experienced and skilled IT professionals. The company's inability to retain core members of its management, as well as sales force and other personnel, or the company's inability to recruit and train suitable personnel including skilled IT professionals, may adversely affect its business, results of operations and prospects."
+  },
+  {
+   "id": 96,
+   "desc": "The company derives a significant portion of its revenue from clients based in the USA. There had been a decrease in the percentage of the overall revenue contribution from the USA in Fiscal 2024 from Fiscal 2023, and there can be no assurance that such revenue contribution from the USA will not further decrease in the coming years, which may have an adverse effect on the company's business, revenue from operations and financial conditions."
+  },
+  {
+   "id": 97,
+   "desc": "The utilisation of its Cash Balances as on June 30, 2025, accrued from the lease deposit received from the company's Corporate Promoter, Pedanta Technologies Private Limited shall in due course of time, be utilized for the purpose of identified proposed strategic acquisition. Any failures on the company's part to utilize such cash balances for such identified proposed strategic acquisition within a considerable period of time may affect its reputation before the investors."
+  },
+  {
+   "id": 98,
+   "desc": "The company's investments in technology may not yield the intended results especially on its technical development."
+  },
+  {
+   "id": 99,
+   "desc": "The Company is dependent on the strength and recognition of its brand and reputation, which may be damaged by the activities of third-parties and entities, which could harm the company's brand and reputation, and further harm the results of its operations and profitability."
+  },
+  {
+   "id": 100,
+   "desc": "The company's marketing and advertising campaigns, may not be successful in increasing the popularity of its products and offerings which may adversely affect the company's business and results of operations."
+  },
+  {
+   "id": 101,
+   "desc": "The company does not have long-term commitments with its customers, and the company's customers may terminate contracts before completion, negotiate adverse terms of the contract or choose not to renew contracts, which could materially adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 102,
+   "desc": "The Company, Subsidiaries, Promoters and Directors are or may be involved in legal and regulatory proceedings. Any adverse decision in such proceedings may have a material adverse effect on its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 103,
+   "desc": "The company uses software, hardware and Software-As-A-Service (SaaS), technologies from third parties. Any Interruptions, delays or unavailability of its third-party service providers may affect the company's operations and its business, results of operations, and financial condition may be harmed."
+  },
+  {
+   "id": 104,
+   "desc": "Evolving customer preferences and the nature of its business strategy and product services, including the company's Software as a Service (SaaS) offerings, could reduce its revenues and adversely affect the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 105,
+   "desc": "The company may fails to identify or successfully acquire target businesses, and the company's acquisitions could prove difficult to integrate, disrupt its business, dilute shareholder value and strain the company's resources."
+  },
+  {
+   "id": 106,
+   "desc": "The company does not execute long-term agreements with most of its customers and our inability to procure new orders on a regular basis or at all may adversely affect the company's business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 107,
+   "desc": "The company may be liable to its clients for damages caused by system failures, disclosure of confidential information or data security breaches, which could harm its reputation and cause the company to lose clients."
+  },
+  {
+   "id": 108,
+   "desc": "All the intellectual property developed by the company have not been registered under the patent or copyright laws of India."
+  },
+  {
+   "id": 109,
+   "desc": "The commercial success of the company's services depends to a significant extent on the success of the end use customers. If there is any downturn in the industries in which its customers operate, it could have a material adverse effect on the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 110,
+   "desc": "The determination of the Price Band is based on various factors and assumptions and the Offer Price of the Equity Shares may not be indicative of the market price of the Equity Shares after the Offer."
+  },
+  {
+   "id": 111,
+   "desc": "The company's Directors, and majority of its KMP's and SMP's does not have any prior experience of being associated with any listed company in India and this may present potential challenges for the Company."
+  },
+  {
+   "id": 112,
+   "desc": "The company operates in a new and rapidly evolving industry of Vertical Saas solutions for learning and assessment, which makes it difficult to evaluate its future prospects and may increase the risk that the company will not continue to be successful. If the Company is not successful in this industry going forward, it could materially adversely affect its business, reputation and cash flows."
+  },
+  {
+   "id": 113,
+   "desc": "The company's Subsidiaries for which its financials have been consolidated, namely Enhanzed Education Private Limited, Freedom To Learn Limited (former subsidiary) and Excelsoft Technologies Limited which are not Material Subsidiaries have not been audited by the company's Statutory Auditors."
+  },
+  {
+   "id": 114,
+   "desc": "Some of its Promoters have interest in entities, which are engaged in lines of business similar to that of the Company which have objects similar to that of the Company. Any conflict of interest which may occur between the company's business and the activities undertaken by such entities could adversely affect its business and prospects."
+  },
+  {
+   "id": 115,
+   "desc": "Employee fraud or misconduct could harm the company by impairing its ability to attract and retain clients and subject the company to significant legal liability and reputational harm."
+  },
+  {
+   "id": 116,
+   "desc": "The company's profitability will suffer if the Company is not able to maintain its resource utilisation levels and productivity levels."
+  },
+  {
+   "id": 117,
+   "desc": "The Company is a vertical SaaS company and are subject to occupational and operational safety norms and labour laws. Any failures to comply with these regulations could subject the company to potential liability which may have an adverse effect on the company's business and results of operations."
+  },
+  {
+   "id": 118,
+   "desc": "The company's business, results of operations and financial condition could be negatively affected if the company incurs legal liability, including with respect to its indemnification obligations, in connection with providing the company's solutions and services."
+  },
+  {
+   "id": 119,
+   "desc": "Larger projects involve multiple stakeholders and components which subjects the company to additional execution risks. The company's failures to complete projects within budget and on time will negatively affect its profitability."
+  },
+  {
+   "id": 120,
+   "desc": "The company's pricing structures does not accurately anticipate the cost and complexity of performing its work and if the  Company is unable to manage costs successfully, few of its contracts could be or become unprofitable."
+  },
+  {
+   "id": 121,
+   "desc": "The company has in the past experienced, and may in the future experience, a long selling and implementation cycle with respect to the company's projects that require the company to make significant resource commitments prior to realising revenue for our services."
+  },
+  {
+   "id": 122,
+   "desc": "The company's global operations expose the company to numerous and sometimes conflicting legal and regulatory requirements, and violation of these regulations could harm its business."
+  },
+  {
+   "id": 123,
+   "desc": "Failures to offer client support in a timely and effective manner may adversely affect its relationships with the company's clients."
+  },
+  {
+   "id": 124,
+   "desc": "The Company is subject to transfer pricing regulations in respect of transactions with its foreign Subsidiaries. If the income tax authorities review any of the company's tax returns and determine that the transfer price applied was not appropriate, the company may incur increased tax liabilities, including accrued interest and penalties."
+  },
+  {
+   "id": 125,
+   "desc": "The company requires specific approvals or licenses in the ordinary course of business and the failures to renew, obtain or retain them in a timely manner, or at all, may adversely affect its operations."
+  },
+  {
+   "id": 126,
+   "desc": "The company's Promoters including its Corporate Promoter have interests in the Company, in addition to their normal remuneration or benefits and reimbursement of expenses incurred."
+  },
+  {
+   "id": 127,
+   "desc": "The company may fails to protect its intellectual property rights and may be exposed to misappropriation and infringement claims by third parties, either of which may have a material adverse effect on the company's business and reputation."
+  },
+  {
+   "id": 128,
+   "desc": "The Company and Subsidiaries have incurred losses in past."
+  },
+  {
+   "id": 129,
+   "desc": "The Company has undertaken an issuance of bonus Equity Shares in the past. However, the company cannots assure you that the Company will be able to undertake an issuance of bonus Equity Shares in the future."
+  },
+  {
+   "id": 130,
+   "desc": "The markets in which the company participates are intensely competitive, and if the company does not compete effectively, the company's operating results could be adversely affected."
+  },
+  {
+   "id": 131,
+   "desc": "Specific sections of this Red Herring Prospectus disclose information from an industry report commissioned by the company from Arizton Advisory and Intelligence, which is an independent third-party entity and is not related to the Company, its Promoters or Directors in any manner whatsoever. Any reliance on such information for making an investment decision in the Offer is subject to inherent risks."
+  },
+  {
+   "id": 132,
+   "desc": "If the company fails to maintain an effective system of internal controls, the company may not be able to successfully manage, or accurately report, the company's financial risks, which may adversely affect the results of its operations."
+  },
+  {
+   "id": 133,
+   "desc": "The company's Promoters will continue to retain significant shareholding in the Company after the Offer, which will allow it to exercise control over the company."
+  },
+  {
+   "id": 134,
+   "desc": "The Objects of the Offer have not been appraised by any bank or financial institution.The company's funding requirements and proposed deployment of the Net Proceeds are based on management estimates and may be subject to change based on various factors, some of which may be beyond its control. Any variation in the utilization of the Net Proceeds or in the terms of the conditions as disclosed in this Red Herring Prospectus would be subject to compliance requirements, including prior shareholders' approval."
+  },
+  {
+   "id": 135,
+   "desc": "The company's inability to effectively manage its growth or to successfully implement the company's business plan and growth strategy could influence its business, results of operations and financial condition."
+  },
+  {
+   "id": 136,
+   "desc": "The growth of the company's business is largely dependent on understanding the market and implementing and executing the correct business strategy accordingly. Any failures on its part to implement and execute the required business strategy in the correct manner may have an adverse effect on the company's business and results of operations."
+  },
+  {
+   "id": 137,
+   "desc": "The company cannots assure payment of dividends on the Equity Shares in the future. The company's ability to pay dividends in the future will depends on its earnings, profitability, financial condition, cash flows and capital requirements."
+  },
+  {
+   "id": 138,
+   "desc": "The company has issued equity shares during the last one year at a price that may be below the Offer Price."
+  },
+  {
+   "id": 139,
+   "desc": "The Company will not receive any proceeds from the Offer for Sale. However, one of its Promoter's, who is the Selling Shareholder, will receive proceeds from the Offer for Sale."
+  },
+  {
+   "id": 140,
+   "desc": "The company may requires additional funding to finance its operations, which may not be available on terms acceptable to the company, or at all, and if the Company is unable to raise funds, the value of your investment in the company may be negatively impacted."
+  },
+  {
+   "id": 141,
+   "desc": "The company's management will have broad discretion over the use of the Net Proceeds."
+  },
+  {
+   "id": 142,
+   "desc": "The fluctuations in global tariff rates and adverse application of tax laws may adversely affect its business, prospects and results of operations."
+  }
+ ],
+ "about": "Our Company is a global vertical SaaS company focused on the learning and assessment market. As per Arizton Report, the global SaaS market has seen rapid growth, with vertical SaaS emerging as a dominant trend that promises specialized, industry-tailored solutions. This shift has positioned vertical SaaS to grow at an even faster pace than general SaaS, with estimates suggesting that vertical SaaS could account for nearly 50% of the SaaS market by 2030. With over two decades of experience, we provide technology-based solutions across diverse learning and assessment segments through long-term contracts with enterprise clients worldwide. Our platforms are cloud-based with open and industry standards-compliant APIs, ensuring scalability across organizations and users. Security and performance are core to our product offerings.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 125,
+   "amt": 15000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 1625,
+   "amt": 195000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 1750,
+   "amt": 210000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 66,
+   "shares": 8250,
+   "amt": 990000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 67,
+   "shares": 8375,
+   "amt": 1005000
+  }
+ ],
+ "slug": "excelsoft-technologies-ltd"
+}

@@ -1,0 +1,390 @@
+{
+ "compDetails": {
+  "ipoId": 23812,
+  "compName": "Prasol Chemicals Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE455U01024",
+  "slug": "prasol-chemicals-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-09-08",
+  "endDt": "2026-09-10",
+  "listedDt": "2026-09-16",
+  "allotDt": "2026-09-11",
+  "creditOfShares": "2026-09-15",
+  "initiationOfRefunds": "2026-09-15",
+  "compCategory": "Mainboard",
+  "lowLt": 643,
+  "uppLt": 676,
+  "lotSize": 22,
+  "exchange": [
+   "NSE",
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 500
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2025,
+    "totalAssets": 726.67,
+    "totalProfit": 43.57,
+    "totalRevenue": 1012.49
+   },
+   {
+    "year": 2024,
+    "totalAssets": 627.47,
+    "totalProfit": 18.13,
+    "totalRevenue": 876.57
+   },
+   {
+    "year": 2023,
+    "totalAssets": 693.37,
+    "totalProfit": 48.59,
+    "totalRevenue": 930.08
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 843.04,
+    "totalProfit": 83.12,
+    "totalRevenue": 1232.59
+   },
+   {
+    "year": 2025,
+    "totalAssets": 726.67,
+    "totalProfit": 43.57,
+    "totalRevenue": 1012.49
+   },
+   {
+    "year": 2024,
+    "totalAssets": 627.48,
+    "totalProfit": 18.14,
+    "totalRevenue": 876.57
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-09-08",
+   "qib": 7.21969844567515,
+   "nii": 1.79637450424638,
+   "employee": 0,
+   "retail": 1.70457897409405,
+   "total": 3.3
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Highly diversified product portfolio used across various Application Industries."
+  },
+  {
+   "id": 2,
+   "desc": "Well established R&D capabilities driving innovation with strong pipeline of products to address customised\r\ncustomer requirements."
+  },
+  {
+   "id": 3,
+   "desc": "Long standing relationships with a diversified customer base and strong global presence."
+  },
+  {
+   "id": 4,
+   "desc": "Experienced, Qualified and Professional Leadership Team with a focus on business sustainability."
+  },
+  {
+   "id": 5,
+   "desc": "Robust financial performance."
+  }
+ ],
+ "risks": [
+  {
+   "id": 57,
+   "desc": "The company's business is dependent on its manufacturing facilities and the company is subject to certain related risks. For\r\ninstance, MPCB, in the past had directed it to shut-down the company's manufacturing facilities situated at Khopoli,\r\nMaharashtra and Mahad, Maharashtra. Unplanned slowdowns, unscheduled shutdowns or prolonged\r\ndisruptions in its manufacturing operations or under - utilization of the company's manufacturing capacities could\r\nhave an adverse effect on its business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 58,
+   "desc": "Some of the raw materials that the company uses, certain by products that are generated, as well as its finished\r\nproducts are hazardous, corrosive and flammable and requires expert handling and storage, as applicable.\r\nAny accidents may result in loss of life or property and disrupt the company operations which may have an adverse\r\neffect on its results of operation, cash flows and financial condition."
+  },
+  {
+   "id": 59,
+   "desc": "There are outstanding litigations involving the Company, Promoters and Directors, and any adverse\r\noutcome in any of these proceedings may adversely affect its results of operations and financial condition."
+  },
+  {
+   "id": 60,
+   "desc": "The company's net cash from operating activities has significantly moved in the past. Any significant fluctuation in\r\nits cash flow from operating activities or negative net cash flow from operating activities in the future\r\ncould have an adverse impact on the company's growth prospects, financial condition and the trading price of the\r\nEquity Shares."
+  },
+  {
+   "id": 61,
+   "desc": "The Deputy Director, Industrial Safety & Health, Raigad District has issued show cause notices against\r\nGaurang Natwarlal Parikh (in his capacity as occupant of the Company), one of the Promoters of the\r\nCompany alleging violation of provisions of the Factories Act, 1948. While its cannot assess any definitive\r\nfinancial or operational impact of this litigation, any adverse outcome in these proceedings could have a\r\nmaterial adverse effect on the company's reputation which could in turn have a material adverse impact on its\r\nbusiness."
+  },
+  {
+   "id": 62,
+   "desc": "The report of the company's Statutory Auditors on the Audited Financial Statements for Fiscals 2026 and Audited\r\nConsolidated Financial Statements for Fiscal 2025 and 2024 contains emphasis of matter. Further, the\r\nreport of its Statutory Auditors on the Audited Financial Statements for Fiscal 2026 and Audited\r\nConsolidated Financial Statements for Fiscal 2025 and 2024 is also modified to the extent of internal\r\nfinancial controls of the Company."
+  },
+  {
+   "id": 63,
+   "desc": "The company has certain contingent liabilities and commitments, which, if materialized, may affect its financial\r\ncondition and results of operations. As of March 31, 2026, March 31, 2025 and March 31, 2024 the company\r\naggregate contingent liabilities and commitments were Rs. 1,091.22 million, Rs. 468.07 million and Rs. 675.98\r\nmillion constituting 24.33%, 12.74% and 20.75% of its net worth, respectively."
+  },
+  {
+   "id": 64,
+   "desc": "The company's business and the demand for its products is reliant on the success of the company's customers products with\r\nend consumers and any decline in the demand for the end products could have an adverse impact on its\r\nbusiness, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 65,
+   "desc": "The company requires a number of approvals, licences, registrations and permits to operates its business and the\r\nfailures to obtain or renew these licences in a timely manner, or at all, may have an adverse effect on the company's\r\nbusiness, results of operations and financial condition."
+  },
+  {
+   "id": 66,
+   "desc": "Information relating to the historical installed capacity and capacity utilization of the company's manufacturing\r\nfacilities included in this Red Herring Prospectus is based on various assumptions and estimates and its\r\nfuture production and capacity may vary. Further, an inability to utilize the company's manufacturing facility to its\r\nfull or optimal capacity, non-utilization of such capacities could have an adverse effect on the company's results of\r\noperations, cash flows and financial condition."
+  },
+  {
+   "id": 67,
+   "desc": "Any defaults or delays in payment by a significant portion of the company's customers, may have an adverse effect\r\non its cash flows, results of operations and financial condition."
+  },
+  {
+   "id": 68,
+   "desc": "The Company's Price to Earnings ratio at the upper and lower end of the Price Band is at a premium as\r\ncompared to the average Price to Earnings ratio of its listed peers. The company cannot assure you that its will in\r\nthe future perform better than the company peers in relation to the Price to Earnings ratio. Accordingly,\r\nthe investors must relies on their own examinations of accounting ratios of the Company for the purposes\r\nof investment in this Offer."
+  },
+  {
+   "id": 69,
+   "desc": "The company operates its manufacturing facilities and Registered and Corporate Office on parcels of land that are\r\nheld by the company on a leasehold basis."
+  },
+  {
+   "id": 70,
+   "desc": "The company operations are labour intensive, and its manufacturing operations may be materially adversely\r\naffected by strikes, work stoppages or increased wage demands by the company's employees or those of its suppliers.\r\nThe company's attrition rate was 27.96%, 18.07% and 36.82% during Fiscal 2026, Fiscal 2025 and Fiscal 2024,\r\nrespectively."
+  },
+  {
+   "id": 71,
+   "desc": "Inability to obtain or protect the company's intellectual property rights may adversely affect its reputation and the company's\r\nbusiness."
+  },
+  {
+   "id": 72,
+   "desc": "The Company proposes to utilize up to Rs. 600.00 million from the Net Proceeds to repay or prepay, in full\r\nor in part, all or certain outstanding borrowings availed by the Company. Its may not be able to derives\r\nthe expected benefits of the deployment of the Net Proceeds, in a timely manner, or at all."
+  },
+  {
+   "id": 73,
+   "desc": "Some of the Directors of the Company viz., Gaurang Natwarlal Parikh, Nishith Rajnikant Shah, Dhaval\r\nNalin Parikh and G Ramakrishnan were directors of other companies in the past which were voluntarily\r\nstruck off for being inoperative."
+  },
+  {
+   "id": 74,
+   "desc": "The company operations are dependent on continuous R&D to develop and commercialise new products and its\r\ninability to identify and understand evolving industry trends, technological advancements, customer\r\npreferences and develop new products to meet the company's customers demands may adversely affect its business.\r\nThe company R&D expenditure declined from Rs. 21.58 million constituting 0.24% of its total income in Fiscal 2024\r\nto Rs. 19.81 million constituting 0.20% of the company's total income in Fiscal 2025. In Fiscal 2026, though, its R&D\r\nexpenditure increased to Rs. 33.39 million constituting 0.27% of the company's total income."
+  },
+  {
+   "id": 75,
+   "desc": "The company faces foreign exchange risks that could adversely affect its results of operations and cash flows."
+  },
+  {
+   "id": 76,
+   "desc": "The company has in the past entered into related party transactions and will continue to do so in the future and its\r\ncannot assure you that the company could not have achieved more favourable terms if such transactions had not\r\nbeen entered into with related parties."
+  },
+  {
+   "id": 77,
+   "desc": "There have been certain delays in payment of statutory dues in the past. Any delay in payment of statutory\r\ndues in future, may result in the imposition of penalties and in turn may have an adverse effect on the company's\r\nbusiness, financial condition, results of operation and cash flows."
+  },
+  {
+   "id": 78,
+   "desc": "Majority of the company's directors including its independent directors does not have any experience of being a\r\ndirector in a listed company. This may requires them to divert their attention from the company's business concerns\r\nto understand the detailed operations of a listed company."
+  },
+  {
+   "id": 79,
+   "desc": "The company's business is reliant on certain key customers. Its top 10 customers contributed 23.68%, 21.96% and\r\n18.46% of the company's total revenue from operations during Fiscal 2026, Fiscal 2025 and Fiscal 2024, respectively.\r\nThe loss of any of these customers or loss of revenue from sales to any key customers could have a material\r\nadverse effect on its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 80,
+   "desc": "The company does not have long-term agreements with most of its suppliers or customers and the loss of one or more\r\nof them or a reduction in their demand for the company's products could adversely affect its business, results of\r\noperations, financial condition and cash flows. Further, the company's inability to accurately forecast demand for\r\nits products or manage the company's inventory or working capital requirements may have an adverse effect on its\r\nbusiness, results of operations and financial condition."
+  },
+  {
+   "id": 81,
+   "desc": "The company is susceptible to risks arising out of export of its products to 69 countries and with doing business\r\ninternationally, including international market conditions and regulatory risks."
+  },
+  {
+   "id": 82,
+   "desc": "The company's inability to accurately forecast demand for its products and manage the company's inventory or working\r\ncapital balances may have an adverse effect on its business, results of operations, cash flows and\r\nfinancial condition."
+  },
+  {
+   "id": 83,
+   "desc": "The company operations depends on the availability of timely and cost-efficient transportation and other logistic\r\nfacilities and any prolonged disruption may adversely affect its business, results of operations, cash flows\r\nand financial conditions."
+  },
+  {
+   "id": 84,
+   "desc": "Any increase in the cost of the company's raw material or other purchases or a shortfall in the supply of its raw\r\nmaterials, may adversely affect the pricing and supply of the company's products and have an adverse effect on its\r\nbusiness, results of operations and financial condition."
+  },
+  {
+   "id": 85,
+   "desc": "The company is subject to strict quality requirements, regular inspections and audits, and the success and wide\r\nacceptability of its products is largely dependent upon the company's quality controls and standards."
+  },
+  {
+   "id": 86,
+   "desc": "Improper storage, processing or handling of raw material and finished goods may result in damage to such\r\nraw material or finished goods, which may adversely affect the company's business prospects, results of operations\r\nand financial condition."
+  },
+  {
+   "id": 87,
+   "desc": "The company profitability largely depends upon the global prices of its products and on the pricing pressure\r\nresulting from competition with other players in the market. There is no assurance that the prices may\r\nsustain or further increase in the future. Any significant fall in global prices of the company's products may have a\r\nmaterial adverse effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 88,
+   "desc": "Tariffs or other anti-outsourcing legislation may adversely affect the company's pricing and volume of work and have\r\nan overall negative impact on its business, financial condition and results of operations."
+  },
+  {
+   "id": 89,
+   "desc": "The company failures to keep its technical knowledge confidential could erode the company's competitive advantage."
+  },
+  {
+   "id": 90,
+   "desc": "Non-compliance with increasingly stringent safety, health, environmental and labour laws and other\r\napplicable regulations, may adversely affect the company's business, results of operations, cash flows and financial\r\ncondition. Further, its may not be able to renew or maintain the company's statutory and regulatory permits and\r\napprovals required to operates its business."
+  },
+  {
+   "id": 91,
+   "desc": "The company's business is working capital intensive. If its experience insufficient cash flows from the company operations or\r\nis unable to borrow to meet its working capital requirements, it may materially and adversely affect the company's\r\nbusiness and results of operations."
+  },
+  {
+   "id": 92,
+   "desc": "The company's ability to access capital at attractive costs depends on its credit ratings. Non-availability of credit\r\nratings or a poor rating may restrict the company access to capital and thereby adversely affect its business and\r\nresults of operations."
+  },
+  {
+   "id": 93,
+   "desc": "The Company was incorporated in 1992 and some of its corporate records relating to changes in the\r\nshare capital of the Company such as buy-back of equity shares and transfers, acquisitions of Equity\r\nShares made by its Promoters, and appointment /re-appointment of Directors, are not traceable."
+  },
+  {
+   "id": 94,
+   "desc": "The company is dependent on its Promoters, the company's Directors, Key Managerial Personnel, and members of Senior\r\nManagerial. Failures to retain or replace them will adversely affect its business. Further, the success of\r\nthe company's business depends substantially on its Promoters, Key Managerial Personnel and Senior Management.\r\nThe loss of such persons, particularly the company's Promoters, could adversely affect its business, financial\r\ncondition, results of operations and cash flows. Further, the company's human resources are critical to its continued\r\nsuccess and the loss of such personnel could adversely affect the company's business."
+  },
+  {
+   "id": 95,
+   "desc": "The company's inability to manage the expansion of its products range and manufacturing capacities and execute\r\nthe company's growth strategy in a timely manner or within budget estimates, or its inability to meet the expectations\r\nto track the changing preferences of the company's customers or other stakeholders could have an adverse effect on\r\nits business, results of operations and financial condition."
+  },
+  {
+   "id": 96,
+   "desc": "The success of the company's business and operations are dependent upon certain quality accreditations which are\r\nvalid for a limited time period. An inability to renew such accreditations in a timely manner, or at all, may\r\nadversely affect its business and prospects."
+  },
+  {
+   "id": 97,
+   "desc": "The company is susceptible to product liability claims, which may requires substantial expenditure and may\r\nadversely affect its reputation and if successful, could requires the company to pay substantial sums."
+  },
+  {
+   "id": 98,
+   "desc": "One of the company's Promoters i.e., Usha Rajnikant Shah is unable to trace her educational documents.\r\nAccordingly, the details of her educational qualifications included in this Red Herring Prospectus are\r\nbased on an affidavit provided by her."
+  },
+  {
+   "id": 99,
+   "desc": "The company's insurance coverage may not be sufficient or adequate to protect it against all material hazards or\r\nbusiness losses, which may adversely affect the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 100,
+   "desc": "Failures to anticipate customer preferences and requirements including by the company's customers in their\r\nApplication Industries, and to identify changes in consumer preferences, evolving consumer requirements\r\ncould adversely affect its business, prospects, results of operations and financial condition."
+  },
+  {
+   "id": 101,
+   "desc": "As of July 15, 2026, the company total sanctioned and outstanding indebtedness (excluding accrued interest) was Rs.\r\n6,509.00 million and Rs. 3,436.66 million, respectively. Its inability to meet the company obligations, including\r\nfinancial and other covenants under its debt financing arrangements could adversely affect the company's business,\r\nresults of operations and cash flows."
+  },
+  {
+   "id": 102,
+   "desc": "Some of the company's peers have historically performed better in relation to certain key performance indicators such\r\nas Operating EBITDA, Operating EBITDA Margin, PAT Margin, Adjusted ROAE and Adjusted ROCE\r\nduring Fiscals 2024, Fiscal 2025 and Fiscal 2026. Its cannot assure you that the company will in the future perform\r\nbetter than its peers in relation to these key performance indicators or the other key performance\r\nindicators disclosed in this Red Herring Prospectus Accordingly, the investors must relies on their own\r\nexaminations of accounting ratios of the Company for the purposes of investment in this Offer."
+  },
+  {
+   "id": 103,
+   "desc": "The company is entitled to certain tax benefits under the various export promotion schemes of GoI. Its cannot\r\nassure you that the company will continue to be eligible to receive such tax benefits in the future."
+  },
+  {
+   "id": 104,
+   "desc": "As part of the company's growth strategy, its intends to undertake inorganic growth through strategic acquisitions,\r\ntechnology acquisition/licensing or joint ventures. The company cannot assure you that its will be able to\r\nsuccessfully integrate, manage or achieve the intended benefits of such inorganic acquisition. Any difficult\r\nto integrate, manage, and / or non-performance of any of the company's strategic acquisitions, technology\r\nacquisition/licensing or joint ventures could adversely affect its business, cash flows and financial\r\ncondition."
+  },
+  {
+   "id": 105,
+   "desc": "Any time or cost overrun in setting up or expanding the company's Manufacturing Facilities could have an adverse\r\nimpact on its prospects, operations, cash flows and financial condition."
+  },
+  {
+   "id": 106,
+   "desc": "The company's inability to maintain adequate internal controls, in particular pertaining to information and reporting\r\nsystems, may affect its ability to effectively manage the company operations which may adversely affect its\r\nbusiness, financial conditions and results of operations."
+  },
+  {
+   "id": 107,
+   "desc": "This Red Herring Prospectus contains certain forward-looking statements and estimates. If these\r\nstatements or estimates prove to be inaccurate, the company's prospects, operations, cash flows, and financial\r\ncondition may be adversely affected."
+  },
+  {
+   "id": 108,
+   "desc": "Fraud, theft, employee negligence or similar incidents may adversely affect the company's results of operations and\r\nfinancial condition."
+  },
+  {
+   "id": 109,
+   "desc": "Significant disruptions of information technology systems or breaches of data security could adversely\r\naffect the company's business."
+  },
+  {
+   "id": 110,
+   "desc": "Regulatory, legislative or self-regulatory developments regarding privacy and data security matters could\r\nadversely affect the company's ability to conduct its business and impact the company's financial condition."
+  },
+  {
+   "id": 111,
+   "desc": "The company failures to comply with trade restrictions such as economic sanctions and export controls could\r\nnegatively impact its reputation and results of operations."
+  },
+  {
+   "id": 112,
+   "desc": "The company's Promoters and certain of its Directors may be interested in the Company other than remuneration\r\nand reimbursement of expenses."
+  },
+  {
+   "id": 113,
+   "desc": "The company's Promoters will be able to exercise significant influence and control over the Company after this Offer\r\nand may have interests that are different from those of its other shareholders."
+  },
+  {
+   "id": 114,
+   "desc": "Certain sections of this Red Herring Prospectus contain information from CARE Report which has been\r\nexclusively commissioned and paid for by the Company."
+  },
+  {
+   "id": 115,
+   "desc": "The company cannot assure payment of dividends on the Equity Shares in the future. Its ability to pay dividends in\r\nthe future will depends upon the company's earnings, financial condition, cash flows and capital requirements."
+  },
+  {
+   "id": 116,
+   "desc": "Significant differences exist between Ind AS and other accounting principles, such as U.S. GAAP and\r\nIFRS, which may be material to the Restated Financial Information prepared and presented in accordance\r\nwith SEBI ICDR Regulations contained in this Red Herring Prospectus."
+  },
+  {
+   "id": 117,
+   "desc": "Certain non-GAAP financial measures and certain other statistical information relating to the company operations\r\nand financial performance such as Operating EBITDA, Operating EBITDA margin, PAT margin,\r\nAdjusted RoAE, Adjusted RoCE and Net Debt to Equity have been included in this Red Herring\r\nProspectus. These non-GAAP financial measures are not measures of operating performance or liquidity\r\ndefined by Ind AS and may not be comparable."
+  },
+  {
+   "id": 118,
+   "desc": "Any variation in the utilisation of proceeds from the Fresh Issue shall be subject to applicable law."
+  },
+  {
+   "id": 119,
+   "desc": "The Company will not receive any proceeds from the Offer for Sale."
+  }
+ ],
+ "about": "Our Company was incorporated in 1992 and with over 33 years of experience in the specialty chemicals industry, we are a forward integrated manufacturer of acetone and phosphorous based specialty chemicals and other specialty chemicals involving complex and differentiated chemistries. According to the CARE Report, we are a highly diversified specialty chemical player with over 150 specialty chemical products and over 1,600 customers and exports to 69 countries, as of July 15, 2026. Our products find diversified applications across numerous industries with 5 key segments being: (a) performance chemicals (including lubricant additives and mining chemicals); (b) PICA viz., paints, inks construction, &amp; adhesives; (c) pharmaceuticals; (d) agrochemicals; and (e) home and personal care (Application Industries).",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 22,
+   "amt": 14872
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 286,
+   "amt": 193336
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 308,
+   "amt": 208208
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 67,
+   "shares": 1474,
+   "amt": 996424
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 68,
+   "shares": 1496,
+   "amt": 1011296
+  }
+ ],
+ "slug": "prasol-chemicals-ltd"
+}

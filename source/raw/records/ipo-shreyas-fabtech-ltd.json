@@ -1,0 +1,437 @@
+{
+ "compDetails": {
+  "ipoId": 92686,
+  "compName": "Shreyas Fabtech Ltd",
+  "ind": null,
+  "logoUrl": "http://complogosapi.cmots.com/complogodata/ShreyasFabtechLtd_23943781_92686.png",
+  "isin": "INE0QB701013",
+  "slug": "shreyas-fabtech-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-12-07",
+  "endDt": "2026-12-09",
+  "listedDt": "2026-12-14",
+  "allotDt": "2026-12-10",
+  "creditOfShares": "2026-12-11",
+  "initiationOfRefunds": "2026-12-11",
+  "compCategory": "SME",
+  "lowLt": 66,
+  "uppLt": 70,
+  "lotSize": 2000,
+  "exchange": [],
+  "discount": null,
+  "issueSize": 40.4
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2025,
+    "totalAssets": 40.74,
+    "totalProfit": 9.2,
+    "totalRevenue": 75.55
+   },
+   {
+    "year": 2024,
+    "totalAssets": 29.59,
+    "totalProfit": 4.91,
+    "totalRevenue": 35.27
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 67.64,
+    "totalProfit": 13.08,
+    "totalRevenue": 64.81
+   },
+   {
+    "year": 2025,
+    "totalAssets": 40.61,
+    "totalProfit": 9.2,
+    "totalRevenue": 75.55
+   },
+   {
+    "year": 2024,
+    "totalAssets": 30.17,
+    "totalProfit": 4.89,
+    "totalRevenue": 35.27
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-12-07",
+   "qib": 3.52014652014652,
+   "nii": 3.21109123434705,
+   "employee": 0,
+   "retail": 0.0977130977130977,
+   "total": 1.84373488147073
+  }
+ ],
+ "strength": [
+  {
+   "id": 8,
+   "desc": "Inhouse Development Tools."
+  },
+  {
+   "id": 9,
+   "desc": "Experienced Management Team."
+  },
+  {
+   "id": 10,
+   "desc": "Sale of products in Business to Business (B2B) category."
+  },
+  {
+   "id": 11,
+   "desc": "Double Quality Checks."
+  },
+  {
+   "id": 12,
+   "desc": "Existing Supplier Relationship."
+  },
+  {
+   "id": 13,
+   "desc": "Core Technical Structure."
+  },
+  {
+   "id": 14,
+   "desc": "Providing high quality with local prices."
+  }
+ ],
+ "risks": [
+  {
+   "id": 64,
+   "desc": "The company is heavily dependent on few suppliers from whom its procure the company's material on a regular basis, the absence of readily available alternative sources may expose it to supply chain risks, which could materially affect the company operations, profitability, and financial condition."
+  },
+  {
+   "id": 65,
+   "desc": "The company's top 5 and top 10 customers contribute a major portion of its revenues for the three months period ended June 30, 2026 and for the financial year ending March 31, 2026, March 31, 2025 and March 31, 2024. Any loss of business from one or more of them may adversely affect the company's revenue and profitability."
+  },
+  {
+   "id": 66,
+   "desc": "The company has experienced significant working capital requirements in past and may continue to experience in future also. If the company's experience insufficient cash flows from its operations or are unable to borrow to meet the company's working capital requirements, it may materially and adversely affect the company's business, revenues, cash flows and results of operations."
+  },
+  {
+   "id": 67,
+   "desc": "Under-utilization of the company's manufacturing capacities and an inability to effectively utilize its expanded manufacturing capacities could have an adverse effect on the company's business, future prospects and future financial performance."
+  },
+  {
+   "id": 68,
+   "desc": "The company's Special Purpose Combined Financial Statements and Operating Data may not be representative of its results as an independent company."
+  },
+  {
+   "id": 69,
+   "desc": "The company's inability to collect receivables from its customers on time could result in the reduction of the company's profits and affect its cash flows."
+  },
+  {
+   "id": 70,
+   "desc": "There are certain discrepancies / errors noticed in some of the company's corporate records relating to forms filed with the Registrar of Companies and other provisions of Companies Act, 2013. Any penalty or action taken by any regulatory authorizes in future for non-compliance with provisions of corporate and other law could impact the financial position of the Company to that extent."
+  },
+  {
+   "id": 71,
+   "desc": "The company's revenue and purchases of raw materials are concentrated in the state of Maharashtra. Any adverse changes in the conditions affecting the state and the company's inability to grow its business in new geographic markets may adversely impact the company's business, results of operations, profitability and margins, cash flows and financial condition."
+  },
+  {
+   "id": 72,
+   "desc": "The Restated Financial Statements have been provided by Peer Reviewed Chartered Accountants who was not Statutory Auditor of the Company for the financial year ended March 2024."
+  },
+  {
+   "id": 73,
+   "desc": "There have been certain instances of delays in payment of Employee State Insurance Contributions, Employee Provident Fund Contributions and other statutory dues by the Company for three months period ended June 30, 2026 and Financial Year ended March 31, 2026, 2025 and 2024."
+  },
+  {
+   "id": 74,
+   "desc": "A significant portion of the company's revenue is concentrated in the United States, which exposes it to geopolitical and trade policy volatility."
+  },
+  {
+   "id": 75,
+   "desc": "Two of the company's Promoters are U.S. citizen, which may expose it to additional legal, tax, and compliance requirements under U.S. laws, and could create complexities in enforcement of obligations or repatriation of funds."
+  },
+  {
+   "id": 76,
+   "desc": "The company has entered into related party transactions in the past and may continue to do so in the future."
+  },
+  {
+   "id": 77,
+   "desc": "The Company word mark is registered, but logo is not registered with Registrar of Trademark; any infringement of the company's brand name or failures to get it registered may adversely affect its business. Further, any kind of negative publicity or misuse of the company's brand name could hamper its brand building efforts and the company's future growth strategy\r\ncould be adversely affected."
+  },
+  {
+   "id": 78,
+   "desc": "The company is exposed to foreign exchange rate fluctuations and are subject to regulatory compliance under the provisions of FEMA for the company's import and export activities."
+  },
+  {
+   "id": 79,
+   "desc": "The Company is dependent on third party logistics service providers, with whom the company has no formal arrangements, for the delivery of its finished goods and any disruption in their operations or a decrease in the quality of their services or an increase in the transportation costs could adversely affect the Company's reputation and results of operations."
+  },
+  {
+   "id": 80,
+   "desc": "The company's manufacturing operations are critical to its business and any shutdown of the company's manufacturing facilities may have an adverse effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 81,
+   "desc": "The company's Promoters and members of the Promoter Group will continue jointly to retain majority control over the Company after the Issue, which will allow them to determine the outcome of matters submitted to shareholders for approval."
+  },
+  {
+   "id": 82,
+   "desc": "The company's Promoter's lack of prior experience in the Company's line of business may impact decision-making and growth prospects."
+  },
+  {
+   "id": 83,
+   "desc": "The objects of the offer have not been appraised by any bank or financial institution, and the company cannot assure you that the objects of the offer will be achieved within the expected time frame, or at all, and any variation in the utilisation of the Net Proceeds would be subject to certain compliance requirements, including prior shareholders approval."
+  },
+  {
+   "id": 84,
+   "desc": "Failures to Consolidate Financial Statements of Subsidiary."
+  },
+  {
+   "id": 85,
+   "desc": "Failures to Obtain or Maintain Customer Pre-Qualifications or Loss of Approved Vendor Status May Adversely Affect the company's Business Operations."
+  },
+  {
+   "id": 86,
+   "desc": "The industry in which the company operates are labour intensive and its manufacturing operations may be materially adversely affected by strikes, work stoppages or increased wage demands by the company's employees or those of its suppliers."
+  },
+  {
+   "id": 87,
+   "desc": "Volatility in the supply and pricing of raw materials like alloy steel, low carbon and medium carbon steel may have an adverse effect on the company's business, financial condition and results of operations. The company does not generally enters into agreements with its raw material or traded goods suppliers. Any disruption in supplies from them may adversely affect the company's production process."
+  },
+  {
+   "id": 88,
+   "desc": "The company's business is dependent on customer relationships, reflected in the continuance of commercial transactions, as the company has not entered into formal purchase agreements with defined minimum order commitments."
+  },
+  {
+   "id": 89,
+   "desc": "Customer order uncertainties, such as delays, changes, cancellations, or payment issues, pose risks to the company's business, financial stability, and operational results."
+  },
+  {
+   "id": 90,
+   "desc": "The company's Promoter and Directors play key role in its functioning, and the company heavily relies on their knowledge and experience in operating its business and therefore, it is critical for the company's business that its Promoter and Directors remain associated with the company."
+  },
+  {
+   "id": 91,
+   "desc": "The industry in which the company operates are labour intensive and its manufacturing operations may be materially adversely affected by strikes, work stoppages or increased wage demands by the company's employees or those of its suppliers."
+  },
+  {
+   "id": 92,
+   "desc": "There are outstanding legal proceedings involving the Company, Promoter and Directors, Group Entity and KMPs/SMPs. Any adverse decision in such proceeding may have a material adverse effect on the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 93,
+   "desc": "Volatility in the supply and pricing of raw materials like alloy steel, low carbon and medium carbon steel may have an adverse effect on the company's business, financial condition and results of operations. The company does not generally enter into agreements with its raw material or traded goods suppliers. Any disruption in supplies from them may adversely affect the company's production process."
+  },
+  {
+   "id": 94,
+   "desc": "The shortage or non-availability of power facilities may adversely affect the company's manufacturing process and have an adverse impact on its results of operations and financial condition."
+  },
+  {
+   "id": 95,
+   "desc": "Potential Adverse Impact on the Company's Competitiveness from Delayed Adoption of Automation, Real-Time Quality Systems, and Advanced Robotic Processing the company will be unable to meet new customer expectations around quality, turnaround time, and design complexity."
+  },
+  {
+   "id": 96,
+   "desc": "The directors of the Company does not have any experience in the Listed Company."
+  },
+  {
+   "id": 97,
+   "desc": "Activities involving the company's manufacturing process can be dangerous and can cause injury to people or property in certain circumstances."
+  },
+  {
+   "id": 98,
+   "desc": "Ineffective management of the company's inventory, including understocking, overstocking, or delays in inventory turnover, could disrupt the company's ability to meet customer demand on time or result in higher holding costs and obsolescence."
+  },
+  {
+   "id": 99,
+   "desc": "The company operates in a highly competitive industry, which could limit its ability to grow. The company compete with a range of organized and unorganized competitors, depending on the nature and location of goods provided. Such competitors collectively compete with the majority of the company's product."
+  },
+  {
+   "id": 100,
+   "desc": "Significant security breaches in the company's computer systems and network infrastructure and fraud could adversely impact on its business."
+  },
+  {
+   "id": 101,
+   "desc": "The company's revenue is dependent upon its meeting specific customer requirements largely on a case-to-case basis. Any failures or limitation on the company's ability to provide services may detrimentally affect its future growth."
+  },
+  {
+   "id": 102,
+   "desc": "A high employee attrition rate can significantly disrupt the company's business operations and hinder overall performance."
+  },
+  {
+   "id": 103,
+   "desc": "The company's ability to grow its business depends on the company's relationships with its customers and any adverse changes in these relationships, or the company's inability to enters into new relationships, could negatively affect its business and results of operations."
+  },
+  {
+   "id": 104,
+   "desc": "The average cost of acquisition of Equity Shares by the Promoters may be less than the Issue Price."
+  },
+  {
+   "id": 105,
+   "desc": "The company's success depends in large part upon its qualified personnel, including the company's senior management, directors and key personnel, and its ability to attract and retain them when necessary."
+  },
+  {
+   "id": 106,
+   "desc": "The company's ability to remain competitive may be adversely affected by rapid technological changes and its ability to access such technology."
+  },
+  {
+   "id": 107,
+   "desc": "The Company has a negative cash flow in its operating activities for three months period ended June 30, 2026 & financial year ended March 31, 2024 and investing activities of the Company in three months period ended June 30, 2026 & Financial year ended on March 31, 2026, March 31, 2025 & March 31, 2024 and Financing Activities in the three months period ended June 30, 2024 & financial year ended March 31, 2026. Sustained negative cash flow could impact on the company's growth and business."
+  },
+  {
+   "id": 108,
+   "desc": "The company's inability to accurately forecast demand or price for its products and manage the company's inventory may adversely affect its business, results of operations, financial condition, and cash flows. The company's business depends on its estimate of the demand for the company's products from dealers."
+  },
+  {
+   "id": 109,
+   "desc": "The deployment of funds raised through this Offer is not subject to any Monitoring Agency and will be purely dependent on the discretion of the management of the Company."
+  },
+  {
+   "id": 110,
+   "desc": "Significant differences exist between Indian GAAP and other accounting principles, such as U.S. GAAP and IFRS, which may be material to the financial statements, prepared and presented in accordance with SEBI ICDR Regulations contained in this Red Herring Prospectus."
+  },
+  {
+   "id": 111,
+   "desc": "Risk relating to major fraud, lapses in internal controls, or system failures adversely impacting the Company's business, financial condition, and reputation."
+  },
+  {
+   "id": 112,
+   "desc": "The company's insurance coverage may prove inadequate to satisfy future claims against the company."
+  },
+  {
+   "id": 113,
+   "desc": "Delay in delivery of the products due to breakdown of machinery and /or equipment."
+  },
+  {
+   "id": 114,
+   "desc": "There are no alternate arrangements for meeting the company's requirements for the Objects of the Issue. Any shortfall in raising / meeting the same could adversely affect the company's growth plans, operations and financial performance."
+  },
+  {
+   "id": 115,
+   "desc": "The company's actual Results May Differ from Estimates and Projections Used in its Financial Statements."
+  },
+  {
+   "id": 116,
+   "desc": "Guarantees from the Promoter & Director as well as others have been taken in relation to the debt facilities provided to the company."
+  },
+  {
+   "id": 117,
+   "desc": "Any future acquisitions, joint ventures, partnerships, strategic alliances, tie-ups or investments could fails to achieve expected synergies and may disrupt the company's business and harm the results of operations and its financial condition."
+  },
+  {
+   "id": 118,
+   "desc": "The company's future funds requirements, in the form of fresh issue of capital or securities and / or loans taken by the company, may be prejudicial to the interest of the shareholders depending upon the terms on which they are eventually raised."
+  },
+  {
+   "id": 119,
+   "desc": "Industry information included in this Red Herring Prospectus has been derived from publicly available industry reports and/or websites. There can be no assurance that such third-party statistical financial and other industry information is either complete or accurate."
+  },
+  {
+   "id": 120,
+   "desc": "The Offer price of the company's Equity Shares may not be indicative of the market price of its Equity shares after the offer."
+  },
+  {
+   "id": 121,
+   "desc": "Sale of Equity Shares by the company's Promoters or other significant shareholder(s) may adversely affect the Trading price of the Equity Shares."
+  },
+  {
+   "id": 122,
+   "desc": "The company's business is dependent on the performance of certain industries both in the Indian and overseas markets, and any adverse developments in these industries could adversely affect the company's business, results of operations, and financial condition."
+  },
+  {
+   "id": 123,
+   "desc": "The company may not be successful in implementing its business strategies, including expanding the company's product portfolio, modernizing its facilities, or entering higher-value fabrication segments, which could adversely affect the company's growth and profitability."
+  },
+  {
+   "id": 124,
+   "desc": "Pricing pressure from customers may adversely affect the company's gross margins, profitability, and ability to increase prices."
+  },
+  {
+   "id": 125,
+   "desc": "The Company intends to utilise a portion of the Net Proceeds for funding the purchase of certain equipment, plant and machinery, which is subject to cost escalation, and orders for a majority of such equipment are yet to be placed."
+  },
+  {
+   "id": 126,
+   "desc": "Any unauthorized access to, or disclosure of, the company's confidential information, including proprietary data, employee records or customer information, could adversely affect its business and reputation."
+  },
+  {
+   "id": 127,
+   "desc": "Compliance with evolving environmental, health and safety laws, as well as labour and workplace regulations, may requires significant expenditures and could increase the company's overall compliance costs."
+  },
+  {
+   "id": 128,
+   "desc": "Listing of the company's Equity Shares may subject it to surveillance measures such as Additional Surveillance Measure (\"ASM\") or Graded Surveillance Measure (\"GSM\"), which may affect the market perception of the Company and the liquidity of its Equity Shares"
+  },
+  {
+   "id": 129,
+   "desc": "Non-compliance with data protection and privacy laws, including the Digital Personal Data Protection Act, 2023, and cybersecurity breaches could adversely affect the company's business operations and reputation."
+  },
+  {
+   "id": 130,
+   "desc": "Sanctions, Trade Policy and Non-Tariff Barrier Risks May Adversely Affect the company's Export Operations and Business Performance."
+  },
+  {
+   "id": 131,
+   "desc": "There can be no assurance of active trading or continued liquidity of the company's Equity Shares on the Emerge Platform of National Stock Exchange of India Limited, and discontinuation of market making arrangements may adversely affect the price and trading volume of the company's Equity Shares."
+  },
+  {
+   "id": 132,
+   "desc": "The company's operations relies on information technology systems, and any disruption, unauthorized access, or cybersecurity breach could adversely affect the company's business and operations."
+  },
+  {
+   "id": 133,
+   "desc": "The requirements of being a publicly listed company may strain its resources and divert management attention."
+  },
+  {
+   "id": 134,
+   "desc": "Information relating to the installed capacity, actual production and capacity utilization of the company's manufacturing facilities included in this Red Herring Prospectus is based on various assumptions and estimates, and future production and capacity may vary."
+  },
+  {
+   "id": 135,
+   "desc": "The Equity Shares have never been publicly traded, and, after the issue, the equity shares may experience price and volume fluctuations, and an active trading market for the equity shares may not develop. Further, the price of the equity shares may be volatile, and you may be unable to resell the equity shares at or above the issue price, or at all."
+  },
+  {
+   "id": 136,
+   "desc": "There are restrictions on daily weekly monthly movement in the price of the equity shares, which may adversely affect the shareholder's ability to sell for the price at which it can sell, equity shares at a particular point in time."
+  },
+  {
+   "id": 137,
+   "desc": "The Issue price of the company's Equity Shares may not be indicative of the market price of its Equity shares after the issue."
+  },
+  {
+   "id": 138,
+   "desc": "There is no guarantee that the company's Equity Shares will be listed on the Stock Exchanges in a timely manner or at all."
+  }
+ ],
+ "about": "Shreyas Fabtech Limited specializes in manufacturing metal components with a focus on metal fabrication, aluminium extrusion, and hot-dip galvanization. Serving industries such as telecommunications, infrastructure, automobile, and renewables, we offer advanced CNC cutting ,plasma, oxyfuel, and band saws.. With in-house design and engineering, we deliver customized, high-quality solutions and ensure client satisfaction. Since inception, product quality and customer focus have remained at the core of our operations.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 4000,
+   "amt": 280000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 4000,
+   "amt": 280000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 6000,
+   "amt": 420000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 14000,
+   "amt": 980000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 16000,
+   "amt": 1120000
+  }
+ ],
+ "slug": "shreyas-fabtech-ltd"
+}

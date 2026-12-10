@@ -1,0 +1,325 @@
+{
+ "compDetails": {
+  "ipoId": 96162,
+  "compName": "GenXAI Analytics Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1W0N01014",
+  "slug": "genxai-analytics-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-06-05",
+  "endDt": "2026-06-09",
+  "listedDt": "2026-06-12",
+  "allotDt": "2026-06-10",
+  "creditOfShares": "2026-06-11",
+  "initiationOfRefunds": "2026-06-11",
+  "compCategory": "SME",
+  "lowLt": 110,
+  "uppLt": 116,
+  "lotSize": 1200,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 54.66
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 80.95,
+    "totalProfit": 13.62,
+    "totalRevenue": 88.32
+   },
+   {
+    "year": 2025,
+    "totalAssets": 23.67,
+    "totalProfit": 6.61,
+    "totalRevenue": 28.53
+   },
+   {
+    "year": 2024,
+    "totalAssets": 11.38,
+    "totalProfit": 2.65,
+    "totalRevenue": 24.07
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 40.94,
+    "totalProfit": 8.38,
+    "totalRevenue": 33.04
+   },
+   {
+    "year": 2025,
+    "totalAssets": 21.73,
+    "totalProfit": 6.68,
+    "totalRevenue": 25.83
+   },
+   {
+    "year": 2024,
+    "totalAssets": 11.23,
+    "totalProfit": 2.8,
+    "totalRevenue": 24.07
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-06-05",
+   "qib": 17.575208913649,
+   "nii": 22.8151658767773,
+   "employee": 1.1,
+   "retail": 12.5937126939912,
+   "total": 15.8774013272791
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Long-standing strategic association with Anaplan."
+  },
+  {
+   "id": 2,
+   "desc": "Established long-term client base."
+  },
+  {
+   "id": 3,
+   "desc": "Diversified client & industry presence across high-growth sectors."
+  },
+  {
+   "id": 4,
+   "desc": "Experienced promoters with strong management team having domain knowledge."
+  }
+ ],
+ "risks": [
+  {
+   "id": 45,
+   "desc": "A significant portion of the company revenue is dependent on a limited number of customers, and the loss of any such\r\ncustomer could adversely affect its business, financial condition, and results of operations."
+  },
+  {
+   "id": 46,
+   "desc": "A significant portion of the company revenue is derived from customers located outside India, and any\r\nadverse regulatory, economic, or geopolitical developments in such countries, including the United States, may adversely affect its business and results of operations."
+  },
+  {
+   "id": 47,
+   "desc": "The company business requires highly skilled professionals. Inability to attract, train, and retain qualified AI and\r\nanalytics talent may adversely impact its operations."
+  },
+  {
+   "id": 48,
+   "desc": "The company faces risks related to dependency on third-party platforms and strategic partnerships."
+  },
+  {
+   "id": 49,
+   "desc": "The company business is dependent on demand from the key industries its serve, and any decline in demand in these\r\nindustries may adversely affect its revenue and results of operations."
+  },
+  {
+   "id": 50,
+   "desc": "The Company's existing office premises is not sufficient to accommodate proposed new hires, and its\r\nexpansion plans are dependent on securing additional leased office space."
+  },
+  {
+   "id": 51,
+   "desc": "Any real or perceived defects, errors, failures, or disruptions in the company platform could adversely impact its \r\nreputation, customer relationships, and financial performance."
+  },
+  {
+   "id": 52,
+   "desc": "The Company has not entered into binding agreements with cloud service providers and its anticipated cloud\r\ninfrastructure costs are based on preliminary quotations."
+  },
+  {
+   "id": 53,
+   "desc": "Raj Kishore Khaware, Non-Executive Director of the Company may be associated with ventures which is\r\nengaged in overlapping line of business that are an alternative to its AI solutions. Any conflict of interest\r\nwhich may occur between the company business and the activities undertaken by such companies, could adversely affect\r\nits business, prospects, results of operations and financial condition."
+  },
+  {
+   "id": 54,
+   "desc": "The Company has not incurred any expenditure towards independent research and development or scalable\r\ninfrastructure in the preceding three fiscal years, which may impact its competitiveness and scalability."
+  },
+  {
+   "id": 55,
+   "desc": "Valuation reports for certain past acquisitions, including acquisitions of foreign entities, were obtained\r\nsubsequent to the execution of the respective transactions, which may attract regulatory scrutiny."
+  },
+  {
+   "id": 56,
+   "desc": "The company offices, including its Registered Office is located on leased premises or in co-working spaces. If these\r\nleases are terminated or not renewed on terms acceptable to the company, it could has a material adverse effect on its\r\nbusiness, financial condition and results of operations."
+  },
+  {
+   "id": 57,
+   "desc": "Exchange rate fluctuations may adversely affect the company business, results of operations and cash flow."
+  },
+  {
+   "id": 58,
+   "desc": "There may has been certain discrepancies noticed in some of the company corporate records relating to forms filed\r\nwith ROC and there may has been certain instances of non-compliances with respect to certain corporate\r\nactions taken by the Company in the past. Consequently, its may be subject to regulatory actions and penalties."
+  },
+  {
+   "id": 59,
+   "desc": "The company business depends on the quality and successful implementation of its AI solutions. Delays or failures in\r\nmeeting contractual timelines or the expectation of the company clients may result in cost overrun, loss of business and\r\ndisputes which in turn could adversely impact its business, financial condition and results of operations."
+  },
+  {
+   "id": 60,
+   "desc": "The company Board of Directors does not has prior experience in managing the affairs of a listed company, which may\r\nimpact its ability to comply with regulatory requirements."
+  },
+  {
+   "id": 61,
+   "desc": "The Company has experienced negative net cash flow from operating activities in the nine months period ended\r\nDecember 31, 2025 and may continue to does so in future, which could has a material adverse effect on its\r\nbusiness, prospects, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 62,
+   "desc": "Any delay in payment of statutory dues by the Company in future, may result in the imposition of penalties and\r\nin turn may has an adverse effect on its Company's business, financial condition, results of operation and\r\ncash flows."
+  },
+  {
+   "id": 63,
+   "desc": "The company has certain contingent liabilities as stated in the Restated Consolidated Financial Information, which if\r\nthey materialize, may adversely affect its financial condition."
+  },
+  {
+   "id": 64,
+   "desc": "The Company, its subsidiaries, Promoters, Directors, KMPs and SMPs are parties to certain legal proceedings. Any adverse decision in such proceedings may has a material adverse effect on its business, results of operations\r\nand financial condition."
+  },
+  {
+   "id": 65,
+   "desc": "The Company has availed unsecured borrowing which is repayable on demand."
+  },
+  {
+   "id": 66,
+   "desc": "The company Promoters has provided personal guarantees in connection with its borrowings. The company business, financial\r\ncondition, results of operations and prospects may be adversely affected by the revocation of all or any of the\r\nguarantees provided by them in connection with its borrowings."
+  },
+  {
+   "id": 67,
+   "desc": "Any variation in the utilization of the Net Proceeds would be subject to certain compliance requirements,\r\nincluding prior shareholders' approval."
+  },
+  {
+   "id": 68,
+   "desc": "Conflicts of interest may arise out of common business undertaken by the Company and its Group Companies."
+  },
+  {
+   "id": 69,
+   "desc": "The company funding requirements and proposed deployment of the Net Proceeds of the Issue has not been appraised\r\nby a bank or a financial institution, and the proposed utilization of Net Proceeds is based on, amongst others,\r\nits current business plan and management estimates, and if there is any delays or cost overruns, the company \r\nbusiness, cash flows, financial condition and results of operations may be adversely affected."
+  },
+  {
+   "id": 70,
+   "desc": "The company is subject to restrictive covenants under its financing agreements that could limit the company flexibility in\r\nmanaging its business or to use cash or other assets. Any defaults could lead to acceleration of the company repayment\r\nobligations, cross defaults under other financing agreements, termination of one or more of its financing\r\nagreements or force the company to sell its assets, which may adversely affect the company cash flows, business, results of\r\noperations and financial condition."
+  },
+  {
+   "id": 71,
+   "desc": "The company has in this Red Herring Prospectus included certain non-GAAP financial measures and certain other\r\nindustry measures related to its operations and financial performance. These non-GAAP measures and\r\nindustry measures may vary from any standard methodology that is applicable across the industry and therefore\r\nmay not be comparable with financial or industry related statistical information of similar nomenclature\r\ncomputed and presented by other companies."
+  },
+  {
+   "id": 72,
+   "desc": "Any actual or perceived breach in data security, cyberattack, or system vulnerability could adversely affect the company \r\nbusiness operations, reputation, and financial performance."
+  },
+  {
+   "id": 73,
+   "desc": "The company is subject to evolving laws and regulations governing artificial intelligence, data privacy, cybersecurity,\r\nand intellectual property, which may increase its compliance costs and adversely affect the company business\r\noperations."
+  },
+  {
+   "id": 74,
+   "desc": "Changes in the company subscription or pricing models could adversely affect its operating results."
+  },
+  {
+   "id": 75,
+   "desc": "Fraud, errors, or misconduct by the company employees, consultants, or third-party vendors could adversely affect its\r\nreputation and financial results."
+  },
+  {
+   "id": 76,
+   "desc": "The company inability to effectively manage its growth or successfully implement the company business strategies may adversely affect its business, financial condition, and results of operations."
+  },
+  {
+   "id": 77,
+   "desc": "The company success depends on its ability to adapt to changes in client requirements, market trends, and emerging\r\ntechnologies. Failures to innovate or adopt new tools may adversely affect the company growth and competitiveness."
+  },
+  {
+   "id": 78,
+   "desc": "If the company is unable to establish and maintain effective internal controls and compliance systems, its business\r\nand reputation could be adversely affected."
+  },
+  {
+   "id": 79,
+   "desc": "If the market for enterprise cloud software develops slowly than the company expect or declines its business could be\r\nadversely affected."
+  },
+  {
+   "id": 80,
+   "desc": "Artificial general intelligence may disrupt the market and adversely affect the company business model and ability to\r\ncompete."
+  },
+  {
+   "id": 81,
+   "desc": "If the company fail to continue to enhance its platform and adapt to rapid technological change, the company ability to remain\r\ncompetitive could be impaired."
+  },
+  {
+   "id": 82,
+   "desc": "If the company is unable to obtain or maintain adequate insurance coverage, its business, financial condition, and\r\nresults of operations may be adversely affected."
+  },
+  {
+   "id": 83,
+   "desc": "Investors will not be able to sell immediately on an Indian stock exchange any of the Equity Shares they\r\npurchase in the Issue."
+  },
+  {
+   "id": 84,
+   "desc": "For its business, the company relies heavily on its Promoters namely, Rakesh Agarwal and Lakshmi Agarwal, who is \r\nthe Managing Director and Whole-Time Director, respectively as well as the company Key Managerial Personnel and\r\nSenior Management. Its business performance may has an adverse effect by their departure or by the company failures\r\nto recruit or keep them."
+  },
+  {
+   "id": 85,
+   "desc": "Any failures to offer high-quality technical, maintenance, and support services or to meet contractual timelines\r\nmay adversely affect its customer relationships, reputation, and financial performance."
+  },
+  {
+   "id": 86,
+   "desc": "Failures or disruption of the company information technology (\"IT\") systems or breach of data security could adversely\r\naffect its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 87,
+   "desc": "The company may not be able to adequately protect its intellectual property, which may adversely affect the company."
+  },
+  {
+   "id": 88,
+   "desc": "The company enter into certain related party transactions in the ordinary course of its business and the company cannot assure\r\nyou that such transactions will not adversely affect its business, results of operations, profitability and\r\nmargins, cash flows and financial condition."
+  },
+  {
+   "id": 89,
+   "desc": "The company material subsidiaries does not has any registered intellectual property, which may limit their ability to\r\nprotect their proprietary rights and may expose them to risks of infringement or imitation."
+  },
+  {
+   "id": 90,
+   "desc": "The company has undertaken, and may continue to undertake, strategic acquisitions and investments, which may not\r\nperform in line with its expectations or may be prone to other contingencies."
+  },
+  {
+   "id": 91,
+   "desc": "Failures to obtain or maintain or renew licenses, registrations, permits and approvals in a timely manner or at\r\nall may adversely affect its business, results of operations, financial condition, and cash flows."
+  },
+  {
+   "id": 92,
+   "desc": "Certain sections of this Red Herring Prospectus contain information from the D&B Report which has been\r\ncommissioned and paid for by the company and any reliance on such information for making an investment decision in\r\nthis offering is subject to inherent risks."
+  }
+ ],
+ "about": "We are a technology-driven provider of enterprise performance and analytics solutions that enable organisations to streamline workflows, improve system performance, and enhance operational efficiency. We integrate data and processes across finance, sales, operations, customer management and human resources into unified systems, enabling teams to work with a single source of information and make operational decisions more efficiently.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 278400
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 278400
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3600,
+   "amt": 417600
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 8400,
+   "amt": 974400
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 9600,
+   "amt": 1113600
+  }
+ ],
+ "slug": "genxai-analytics-ltd"
+}

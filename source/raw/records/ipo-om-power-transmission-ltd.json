@@ -1,0 +1,382 @@
+{
+ "compDetails": {
+  "ipoId": 95951,
+  "compName": "Om Power Transmission Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE25E901019",
+  "slug": "om-power-transmission-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-04-09",
+  "endDt": "2026-04-13",
+  "listedDt": "2026-04-17",
+  "allotDt": "2026-04-15",
+  "creditOfShares": "2026-04-16",
+  "initiationOfRefunds": "2026-04-16",
+  "compCategory": "Mainboard",
+  "lowLt": 166,
+  "uppLt": 175,
+  "lotSize": 85,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 150.06
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 341.86,
+    "totalProfit": 40.02,
+    "totalRevenue": 449.16
+   },
+   {
+    "year": 2025,
+    "totalAssets": 150.18,
+    "totalProfit": 22.08,
+    "totalRevenue": 279.44
+   },
+   {
+    "year": 2024,
+    "totalAssets": 117.85,
+    "totalProfit": 7.41,
+    "totalRevenue": 182.76
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-04-09",
+   "qib": 3.65,
+   "nii": 7.06,
+   "employee": 0,
+   "retail": 1.54,
+   "total": 3.33
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Track record of execution capabilities and timely completion of projects"
+  },
+  {
+   "id": 2,
+   "desc": "Strong Order Book across business vertical."
+  },
+  {
+   "id": 3,
+   "desc": "Strong and consistent financial performance"
+  },
+  {
+   "id": 4,
+   "desc": "Experienced Promoters and Senior Management team, having domain knowledge"
+  }
+ ],
+ "risks": [
+  {
+   "id": 68,
+   "desc": "Majority of the company's projects have been awarded through competitive bidding process. Failures to qualify for, compete\r\nor win new contracts could negatively impact its business, potentially affecting the company's financial condition,\r\noperational results, growth prospects, and cash flow stability."
+  },
+  {
+   "id": 69,
+   "desc": "The company's project portfolio and revenue generation has historically been concentrated in the state of Gujarat. This\r\nregional concentration could expose the Company to economic, cultural, geopolitical and local market risks."
+  },
+  {
+   "id": 70,
+   "desc": "As at the nine months period ended December 31, 2025 and as at end of Fiscals 2025, 2024, and 2023, the company's trade\r\nreceivables amounted to Rs. 14,406.60 lakhs, Rs. 9,011.20 lakhs, Rs. 6,989.09 lakhs, and Rs. 5,781.65 lakhs, respectively,\r\nout of which Rs. 1,126.02 lakhs, Rs. 861.99 lakhs, Rs. 1,367.77 lakhs, and Rs. 487.46 lakhs, aggregating to 7.82%, 9.57%,\r\n19.57%, and 8.43%, respectively, of its total trade receivables (excluding expected credit loss allowance) was\r\noutstanding for a period exceeding six months from their respective due dates of payments. The company may not be able\r\nto collect receivables due from its customers, in a timely manner, or at all, which may adversely affect its\r\nbusiness, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 71,
+   "desc": "The company's Promoters and members of Promoter Group will continue to retain a majority shareholding in the Company\r\nafter the Offer, which will allow them to exercise significant influence over the company."
+  },
+  {
+   "id": 72,
+   "desc": "$2c"
+  },
+  {
+   "id": 73,
+   "desc": "The company's business is primarily dependent on tenders from public sector undertakings, which account for\r\napproximately 83.74%, 84.21%, 87.48% and 65.77% of its Order Book for the nine months period ended\r\nDecember 31, 2025 and Fiscals 2025, 2024 and 2023, respectively. However, delays or a lack of tenders from\r\npublic sector undertakings, along with adverse changes in government policies, could materially impact the company's\r\nbusiness through contract foreclosures, terminations, restructurings, or renegotiations, affecting its operations\r\nand financial performance."
+  },
+  {
+   "id": 74,
+   "desc": "The company has Order Book of Rs. 74,460.27 lakhs as on December 31, 2025. However, the company's Order Book may not be\r\nrepresentative of its future results, as projects included in our Order Book particularly for the projects where\r\nwe are the lowest bidder, may be cancelled, modified, or delayed beyond the company's control, leading to significant\r\ndeviations from estimated income and adversely affecting its business, reputation, financial condition, and\r\nfuture prospects."
+  },
+  {
+   "id": 75,
+   "desc": "The company is dependent on the company's top ten customers who contribute to more than 97.65%, 95.68%, 97.66% and 96.76%\r\nof its revenue from operations for the nine months period ended December 31, 2025 and in Fiscals 2025, 2024\r\nand 2023, respectively and the loss of any of these customers or a significant reduction in purchases by any of\r\nthem could adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 76,
+   "desc": "The majority of the company's Order Book and its revenues are from the transmission lines sector. Significant social,\r\npolitical, or economic changes in this sector could adversely affect its business, results of operations, financial\r\ncondition, and cash flows."
+  },
+  {
+   "id": 77,
+   "desc": "The company has experienced negative net cash flow from operating, investing and financing activities in the past years\r\nand may continue to do so in future, which could have a material adverse effect on its business, prospects,\r\nfinancial condition, cash flows and results of operations."
+  },
+  {
+   "id": 78,
+   "desc": "The company has entered into, and will continue to enter into, related-party transactions which may potentially involve\r\nconflicts of interest."
+  },
+  {
+   "id": 79,
+   "desc": "Bidding for a tender involves various activities such as detailed project study and cost estimations. Inability to\r\naccurately estimate the cost may lead to a reduction in the expected rate of return and profitability estimates."
+  },
+  {
+   "id": 80,
+   "desc": "The company's actual cost incurred in completing a project may vary substantially from the assumptions underlying the company's\r\nbid. The company may be unable to recover all or some of the additional expenses incurred, which could adversely affect\r\nits financial condition, results of operation and cash flows."
+  },
+  {
+   "id": 81,
+   "desc": "There have been certain instances of non-compliances under the Companies Act and due to certain procedural\r\ndefaults by the company in the past, and we have filed a suo moto adjudication application with the RoC for adjudication\r\nof these non-compliances."
+  },
+  {
+   "id": 82,
+   "desc": "The company has certain contingent liabilities, which, if they materialize, may adversely affect its results of operations,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 83,
+   "desc": "Some premises used by the company are not registered in the company's name and are located on leased premises. There can be no\r\nassurance that these lease agreements will be renewed upon termination or that the company will be able to obtain other\r\npremises on lease on same or similar commercial terms."
+  },
+  {
+   "id": 84,
+   "desc": "The company's operating results may fluctuate from quarter-to-quarter due to seasonality, with a noticeable concentration\r\nof activities toward the third and fourth quarters of the Financial Year."
+  },
+  {
+   "id": 85,
+   "desc": "The company cannot assure that the construction of its projects will be free from any or all defects, which may adversely\r\naffect its business, financial condition, results of operations and prospects."
+  },
+  {
+   "id": 86,
+   "desc": "The company is requireds to furnish bank guarantees as part of its business. The company's inability to arrange such guarantees or\r\nthe invocation of such guarantees or the company's inability to fulfil any or all of the obligations under such bank\r\nguarantees may or may not adversely affect its cash flows and financial condition."
+  },
+  {
+   "id": 87,
+   "desc": "Delays in the acquisition of private land or rights of way, eviction of encroachments, environmental clearances\r\nfor the projects or resolution of associated land issues, which are though attributable to the company's customers, may\r\nadversely affect its timely performance of the company's contracts and lead to disputes and losses."
+  },
+  {
+   "id": 88,
+   "desc": "If any of the company's projects are terminated prematurely, the company may not receive payments due to the company, which could adversely\r\naffect its business, financial condition and results of operation."
+  },
+  {
+   "id": 89,
+   "desc": "There are outstanding legal proceedings involving the Company. Any adverse decision in such proceedings may\r\nadversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 90,
+   "desc": "The company faces certain competitive pressures from the existing competitors and new entrants in both public and private\r\nsector. Increased competition and aggressive bidding by such competitors are expected to make the company's ability to\r\nprocure business in future more uncertain which may adversely affect its business, financial condition and\r\nresults of operations."
+  },
+  {
+   "id": 91,
+   "desc": "The company has experienced growth in recent years and may be unable to sustain its growth or manage it effectively.\r\nThe company cannot assure you that the company will be able to successfully execute its growth strategies, which could affect its business, prospects, results of operations and financial condition."
+  },
+  {
+   "id": 92,
+   "desc": "The company is subject to strict quality requirements, and any failures by the company, the company's subcontractors, suppliers, or customers\r\nto comply with such standards may lead to delays in project execution, cancellation of contracts, or exposure to\r\npotential liability claims."
+  },
+  {
+   "id": 93,
+   "desc": "Trade receivables, deposit with bank held as margin money (including non-current), contract assets and\r\ninventories form a substantial part of its current assets and net worth. Failures to manage the same could have\r\nan adverse effect on the company's profitability, cash flow and liquidity."
+  },
+  {
+   "id": 94,
+   "desc": "The Company has delayed in complying with certain statutory provisions under the Companies Act, 2013 and\r\nthe Foreign Exchange Management Act, 1999 (\"FEMA\"). Such delayed compliance /lapses may attract certain\r\npenalties."
+  },
+  {
+   "id": 95,
+   "desc": "The company's insurance coverage may be inadequate, which could have an adverse effect on its financial condition and\r\nresults of operations."
+  },
+  {
+   "id": 96,
+   "desc": "The company's financing agreements contain covenants that limit its flexibility in operating the company's business. Further, the\r\nCompany has availed unsecured loans from banks and other financial institutions, which may be recalled on\r\ndemand. If the company is not in compliance with certain of these covenants and are unable to obtain waivers from the\r\nrespective lenders, the company's lenders may accelerate the repayment schedules, and enforce their respective security\r\ninterests, leading to a material adverse effect on its business and financial condition."
+  },
+  {
+   "id": 97,
+   "desc": "The company sub-contract part of the work in the company's  contracts to third parties. The company woulds be liable for any delay or default by\r\nsuch sub-contractor. Sub-contracting of maintenance activities requires prior approval from the authorities and\r\nfailures to obtain such approvals would result in a breach of the terms of the project contracts."
+  },
+  {
+   "id": 98,
+   "desc": "Certain of the company's historical corporate and secretarial records are not traceable.The company cannot assure you that\r\nregulatory proceedings or actions will not be initiated against us in the future which may impact its financial\r\ncondition and reputation and the company will not be subject to any penalty imposed by the competent regulatory authority\r\nin this regard."
+  },
+  {
+   "id": 99,
+   "desc": "High attrition rate of permanent employees may impact the company's business operations, productivity, financial\r\nperformance and growth."
+  },
+  {
+   "id": 100,
+   "desc": "There are certain defaults/ delay in payment of statutory dues by the company. Any further default/delay in payment of\r\nstatutory dues may attract regulatory action from the respective government authorities and in turn may have a\r\nmaterial adverse impact on its financial condition and cash flows."
+  },
+  {
+   "id": 101,
+   "desc": "The company has not yet placed orders in relation to the capital expenditure to be incurred which the company intends to fund\r\nthrough its Net Proceeds. In the event of any delay in placing the orders, or in the event the vendors are not\r\nable to provide the equipment in a timely manner, or at all, may result in time and cost over-runs and the company's\r\nbusiness, prospects and results of operations may be adversely affected."
+  },
+  {
+   "id": 102,
+   "desc": "The failures of a JV counterparty to perform its obligations could impose additional financial and performance\r\nobligations resulting in reduced profits or, in some cases, significant losses, and it may adversely affect its\r\nbusiness, results of operations and financial condition."
+  },
+  {
+   "id": 103,
+   "desc": "The company requires various statutory and regulatory permits and approvals in the ordinary course of its business, and\r\nthe company's failures to obtain, renew or maintain them in a timely manner may adversely affect its operations."
+  },
+  {
+   "id": 104,
+   "desc": "The company's inability to protect or use its intellectual property rights may adversely affect the company's business. The comany may also\r\nunintentionally infringe upon the intellectual property rights of others, any misappropriation of which could\r\nharm its competitive position."
+  },
+  {
+   "id": 105,
+   "desc": "The company's business model is centered around providing engineering, procurement, and construction (EPC) services\r\nwithin the Power Infrastructure domain, and it is subject to various risks related to order procurement, project\r\nexecution, revenue generation, and profit margins."
+  },
+  {
+   "id": 106,
+   "desc": "Any constraints in the availability of the electricity grid, including access to transmission lines in a timely and\r\ncost-effective manner, could materially and adversely affect its business, financial condition, results of\r\noperations and cash flow."
+  },
+  {
+   "id": 107,
+   "desc": "The company's business is exposed to sectoral, regulatory and market risks in the EPC industry, which could materially and\r\nadversely affect its operations, profitability, and growth prospects."
+  },
+  {
+   "id": 108,
+   "desc": "Complexity in project execution in remote and challenging terrains may adversely affect timelines and costs."
+  },
+  {
+   "id": 109,
+   "desc": "The total expenses of the Offer are estimated to be approximately Rs. [?] lakhs. The expenses of this Offer include,\r\namong others, fees payable to intermediaries such as, the BRLMs, Registrar to the Offer and Bankers to the\r\nOffer."
+  },
+  {
+   "id": 110,
+   "desc": "Changes in regulations and policies in the power sector, may increase costs, cause project delays, or alter project\r\nscope, which could adversely affect its business, financial condition, results of operations, and cash flows."
+  },
+  {
+   "id": 111,
+   "desc": "The company's projects are exposed to various risks and other uncertainties, and the company's risk management and project selection\r\nframework may be inadequate, which may adversely affect its business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 112,
+   "desc": "The company's contracts with government entities usually contain terms that favour the government customers, who may\r\nterminate its contracts prematurely and impose restrictions on the Company from procurement of any future\r\ncontracts under various circumstances beyond its control, which may have a material adverse impact on the company's\r\nfinancial condition and results of operations."
+  },
+  {
+   "id": 113,
+   "desc": "The company's business and operation involve inherent occupational hazards which can be dangerous and could cause\r\ninjuries to people or property."
+  },
+  {
+   "id": 114,
+   "desc": "The company relies on third party logistics providers for transportation of its products and machines to the project site or\r\ndistribution to the company's customers. Any delay or disruption or refusal by its third-party logistics providers in timely\r\ndelivery of the company's products may affect the company's business, results of operations and cash flow adversely."
+  },
+  {
+   "id": 115,
+   "desc": "The company relies on third parties, including sub-contractors for equipment and contract labour agencies, to complete the company's\r\nprojects and any failures arising from non-performance, delayed performance or inadequate quality in the\r\nperformance of work by such third parties, or a failures by third-party contract labour agencies to comply with\r\napplicable laws, to obtain the necessary approvals, or provide services on agreed terms, could adversely affect\r\nits business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 116,
+   "desc": "Fluctuation in cost of raw materials or any shortages, delay or disruption in the supply of the raw materials the company\r\nuses in the company's business operations due to factors beyond its control or may have a material adverse effect on the company's\r\nbusiness, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 117,
+   "desc": "The company operates in a labour-intensive industry and are subject to stringent labour laws and any strike, work stoppage\r\nor increased wage demand by the company's employees or any other kind of disputes with its employees could adversely\r\naffect the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 118,
+   "desc": "The company's ability to access capital at attractive costs depends on its credit ratings. Non-availability of credit ratings or\r\na poor rating or downgrading of rating may restrict the company's access to capital and thereby adversely affect its\r\nbusiness, financial conditions, cash flows and results of operations."
+  },
+  {
+   "id": 119,
+   "desc": "Objects of the Fresh Issue for which the funds are being raised have not been appraised by any bank or financial\r\ninstitutions. Any variation in the utilization of its Net Proceeds as disclosed in this Red Herring Prospectus\r\nwould be subject to certain compliance requirements, including prior Shareholders' approval."
+  },
+  {
+   "id": 120,
+   "desc": "Although subject to monitoring, the company's management will have broad discretion in how the company applys the Net Proceeds,\r\nincluding interim use of the Net Proceeds, and there is no assurance that the objects of the Offer will be achieved\r\nwithin the time frame expected or at all, or that the deployment of the Net Proceeds in the manner intended by\r\nus will result in any increase in the value of your investment."
+  },
+  {
+   "id": 121,
+   "desc": "The objects of the Fresh Issue toward funding long-term working capital requirements of the Company is based\r\non certain assumptions and estimates. Any failures in arranging adequate working capital for its operations may\r\nadversely affect the company's business, results of operations, cash flows and financial conditions."
+  },
+  {
+   "id": 122,
+   "desc": "The Offer includes an offer for sale of up to 10,00,000 Equity Shares aggregating up to Rs. [*] lakhs by the\r\nPromoter Selling Shareholder(s), and the company will not receive any proceeds from such Offer for Sale portion."
+  },
+  {
+   "id": 123,
+   "desc": "Majority of the company's Directors do not have prior experience of holding a directorship in a company listed on the Stock\r\nExchanges."
+  },
+  {
+   "id": 124,
+   "desc": "The company incurs significant employee benefits expense. An increase in employee costs, including on account of changes\r\nin regulations, may prevent the company from maintaining our competitive advantage and may reduce its profitability."
+  },
+  {
+   "id": 125,
+   "desc": "This Red Herring Prospectus contains information from industry sources including the industry report\r\ncommissioned by the Company from Dun & Bradstreet, and reliance on such information for making an\r\ninvestment decision in the Offer is subject to certain inherent risks."
+  },
+  {
+   "id": 126,
+   "desc": "The Company has not paid dividends during the last three Fiscals and during the current Fiscal. There can be\r\nno assurance that the Company will be in a position to pay dividends in the future. The company's ability to pay dividends\r\nin the future may be affected by any material adverse effect on its future earnings, financial condition or cash\r\nflows."
+  },
+  {
+   "id": 127,
+   "desc": "If the company is unable to establish and maintain an effective system of internal controls and compliances, the company's\r\nbusinesses and reputation could be adversely affected."
+  },
+  {
+   "id": 128,
+   "desc": "For the company's business, the company relies heavily on its Promoters namely, Kalpesh Dhanjibhai Patel, Kanubhai Patel and\r\nVasantkumar Narayanbhai Patel, who are the Chairman and Executive Director, Managing Director and\r\nWhole-Time Director, respectively. The company's business performance may have an adverse effect by their departure or\r\nby its failures to recruit or keep them."
+  },
+  {
+   "id": 129,
+   "desc": "The company's Promoters have provided personal guarantees as security for certain facilities availed by the Company. If\r\nthese guarantees are revoked, the company may be unable to procure alternative guarantees satisfactory to the company's lenders,\r\nwhich may adversely affect its business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 130,
+   "desc": "Certain of the company's Promoters, Directors and Key Managerial Personnel and members of Senior Management may\r\nhave interests in the company other than reimbursement of expenses incurred and normal remuneration or benefits."
+  },
+  {
+   "id": 131,
+   "desc": "The determination of the Price Band is based on various factors and assumptions and the Offer Price of the\r\nEquity Shares may not be indicative of the market price of the Equity Shares upon listing on the Stock\r\nExchanges."
+  },
+  {
+   "id": 132,
+   "desc": "The company has presented certain supplemental information of its performance and liquidity which is not prepared\r\nunder or required under Ind AS."
+  },
+  {
+   "id": 133,
+   "desc": "Significant differences exist between Ind AS and other accounting principles, such as US GAAP and\r\nInternational Financial Reporting Standards (\"IFRS\"), which investors may be more familiar with and consider\r\nmaterial to their assessment of the company's financial condition."
+  },
+  {
+   "id": 134,
+   "desc": "Pursuant to listing of the Equity Shares, the company may be subject to pre-emptive surveillance measures like Additional\r\nSurveillance Measure (ASM) and Graded Surveillance Measures (GSM) by the Stock Exchanges in order to\r\nenhance market integrity and safeguard the interest of investors."
+  }
+ ],
+ "about": "The Company is a power transmission infrastructure engineering, procurement, and construction (\"EPC\") company with over 14 years of experience. Its expertise lies in the execution of high-voltage (\"HV\") and extra-high voltage (\"EHV\") transmission lines, substations and underground cabling projects delivered on a turnkey basis, encompassing design, engineering, supply, erection, installation, testing, commissioning, and comprehensive operation and maintenance\r\n(\"O&amp;M\") services. Since commencement of its operations in 2011 in the State of Gujarat, the company has commissioned transmission lines, substations and underground cables, covering in aggregate over 1,000 circuit kilometers (\"CKM\") of\r\ntransmission lines and 11 substations respectively. Its EPC capabilities extend to transmission lines ranging from 11\r\nkilovolts (\"kV\") to 400 kV and substations up to 220 kV.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 85,
+   "amt": 14875
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 1105,
+   "amt": 193375
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 1190,
+   "amt": 208250
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 67,
+   "shares": 5695,
+   "amt": 996625
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 68,
+   "shares": 5780,
+   "amt": 1011500
+  }
+ ],
+ "slug": "om-power-transmission-ltd"
+}

@@ -1,0 +1,313 @@
+{
+ "compDetails": {
+  "ipoId": 40397,
+  "compName": "Matangi Rubber Ltd",
+  "ind": null,
+  "logoUrl": "http://complogosapi.cmots.com/complogodata/MatangiRubberLtd_97326274_40397.png",
+  "isin": "INE1DHT01017",
+  "slug": "matangi-rubber-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-12-01",
+  "endDt": "2026-12-03",
+  "listedDt": "2026-12-08",
+  "allotDt": "2026-12-04",
+  "creditOfShares": "2026-12-07",
+  "initiationOfRefunds": "2026-12-07",
+  "compCategory": "Mainboard",
+  "lowLt": 163,
+  "uppLt": 172,
+  "lotSize": 87,
+  "exchange": [],
+  "discount": null,
+  "issueSize": 125.16
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 276.88,
+    "totalProfit": 21.82,
+    "totalRevenue": 129.76
+   },
+   {
+    "year": 2025,
+    "totalAssets": 208.18,
+    "totalProfit": 19.66,
+    "totalRevenue": 101.32
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 250.77,
+    "totalProfit": 18.34,
+    "totalRevenue": 104.01
+   },
+   {
+    "year": 2025,
+    "totalAssets": 187.16,
+    "totalProfit": 17.63,
+    "totalRevenue": 92.5
+   },
+   {
+    "year": 2024,
+    "totalAssets": 130.88,
+    "totalProfit": 4.56,
+    "totalRevenue": 90.12
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-12-01",
+   "qib": 166.188145486277,
+   "nii": 527.15257111447,
+   "employee": 0,
+   "retail": 115.629345498491,
+   "total": 218.26
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Well-established manufacturing setup."
+  },
+  {
+   "id": 2,
+   "desc": "Business operations capitalizing on the location advantage."
+  },
+  {
+   "id": 3,
+   "desc": "Experienced and dedicated management team."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company derives a significant portion of its revenue from operations from the company's key customers and its top 10\r\ncustomers contributed to 99.13%, 96.04%, 99.51% and 98.24%, of the company's revenue from operations during period\r\nended June 30, 2026 and in Fiscals 2026, 2025 and 2024, respectively. Any decrease in revenue from operations\r\nfrom any of its key customers or any loss of these customers may adversely affect the company's business, financial\r\ncondition, cash flows and results of operations."
+  },
+  {
+   "id": 2,
+   "desc": "There are certain outstanding legal proceedings involving the Company, Directors, Promoters and Subsidiary\r\nwhich if determined against it, may have an adverse effect on its  business, cash flows and results of\r\noperations."
+  },
+  {
+   "id": 3,
+   "desc": "The company has experienced negative cash flows from investing and financing activities in the past and may continue\r\nto do so in the future, which could adversely affect its business, prospects, financial condition, cash flows,\r\nand results of operations."
+  },
+  {
+   "id": 4,
+   "desc": "An increase in raw material prices and fluctuations may adversely impact the company's business, financial condition,\r\nand operational results."
+  },
+  {
+   "id": 5,
+   "desc": "The company's business is dependent on a limited number of suppliers, its top 10 supplier contributed 76.19%, 73.69%,\r\n72.54% and 74.66%, respectively, of the company's total purchases during period ended June 30, 2026 and in Fiscals\r\n2026, 2025 and 2024. Any disruption in supply, increase in raw material prices, or loss of key suppliers may\r\nadversely affect its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 6,
+   "desc": "The company's business is dependent and will continue to be dependent on its manufacturing units. Any disruption,\r\nbreakdown or failures of machinery, disruption to power sources or any unplanned or temporary shutdown of\r\nits manufacturing units capacities and an inability to effectively utilize the company's expanded production capacity,\r\nmay have a material adverse effect on its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 7,
+   "desc": "The company's derived 87.14 % of its revenue for the period June 30, 2026 and 85.49%, 87.27% and 78.50% of the company's\r\nrevenue from operation from the states of Uttarakhand, Rajasthan and Madhya Pradesh collectively for the\r\nFiscal 2026, Fiscal 2025 and Fiscal 2024 respectively. Any adverse developments, social and political\r\ndevelopments and natural disaster affecting its operations in these regions could have an adverse impact on\r\nthe company's revenue and results of operations."
+  },
+  {
+   "id": 8,
+   "desc": "The company has had instance of delays in payments of statutory dues by the Company. Any delays in payment of\r\nstatutory dues may attract financial penalties from the respective government authorities and in turn may have\r\nan adverse impact on its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 9,
+   "desc": "Certain approvals, licences, registrations and consents of the Company and Material Subsidiary are\r\npending, requires amendment or renewal, or continue to reflect former names, and any delay or adverse\r\nregulatory action may adversely affect their business operations and financial condition."
+  },
+  {
+   "id": 10,
+   "desc": "Any shift from conventional tube-type tyres towards tubeless tyres may adversely affect the demand for the company's\r\nproducts and consequently affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 11,
+   "desc": "The company's intent to diversify in the recycling industry. Its may faces heavy competition and may faces failures to compete\r\neffectively which may adversely impact on its business, financial condition, results of operations and cash\r\nflows."
+  },
+  {
+   "id": 12,
+   "desc": "Rubber is a combustible commodity which may lead to any fire mishaps or accidents that could lead to property\r\ndamages, property loss and accident claim. Its main operations may be adversely affected in case of industrial\r\naccidents at the company's manufacturing units."
+  },
+  {
+   "id": 13,
+   "desc": "The company's manufacturing activities requires deployment of labours including contract labour and depends on\r\navailability of labour. In case of unavailability of such labour, its business operations could be affected."
+  },
+  {
+   "id": 14,
+   "desc": "The company's proposed expansion into solid tyre manufacturing and rubber recycling is subject to environmental,\r\npollution-control and other statutory approvals, and any delay in obtaining such approvals or failure to comply\r\nwith applicable environmental requirements may adversely affect its business, results of operations, cash\r\nflows and financial condition."
+  },
+  {
+   "id": 15,
+   "desc": "The company has entered into related party transactions in the past and may continue to do so in the future, which may\r\npotentially involve conflicts of interest with other shareholders and expose it to risks arising from the company's \r\nfinancial and operational arrangements with related parties."
+  },
+  {
+   "id": 16,
+   "desc": "Dependence upon transportation services for supply and transportation of the company's products and raw materials are\r\nsubject to various uncertainties and risks, and delays in delivery may result in rejection of products by\r\ncustomer."
+  },
+  {
+   "id": 17,
+   "desc": "The company's insurance coverage may not be adequate to protect it against all potential losses, which may have a\r\nmaterial adverse effect on its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 18,
+   "desc": "Any delays in the schedule of implementation of the proposed Objects of the Offer could have an adverse\r\nimpact on the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 19,
+   "desc": "The company has certain contingent liabilities, which, if they materialize, may adversely affect its results of operations,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 20,
+   "desc": "Certain of the company's corporate records and filings are not traceable. Its cannot assure you that regulatory\r\nproceedings or actions will not be initiated against the company in the future, and its will not be subject to any penalty\r\nimposed by the competent regulatory authority in this regard."
+  },
+  {
+   "id": 21,
+   "desc": "The Objects of the Offer for which the funds are being raised have not been appraised by any bank or financial\r\ninstitutions. Any variation in the utilization of its Net Proceeds as disclosed in this Red Herring Prospectus\r\nwould be subject to certain compliance requirements, including prior Shareholders' approval."
+  },
+  {
+   "id": 22,
+   "desc": "A part of the Net Proceeds will be utilized for the repayment or prepayment of indebtedness availed of by the\r\nCompany. Accordingly, the utilization of the Net Proceeds will not result in creation of any tangible assets."
+  },
+  {
+   "id": 23,
+   "desc": "The company operates in a competitive business environment and its inability to compete effectively may result in pricing\r\npressures from the company's customers which may in turn adversely affect its business, results of operations, financial\r\ncondition and cash flows."
+  },
+  {
+   "id": 24,
+   "desc": "The Company has applied for registration of trademark in its name. Until such registration is granted, the \r\nCompany may not be able to prevent unauthorised use of such trademark by third parties, which may lead to\r\nthe dilution of its goodwill."
+  },
+  {
+   "id": 25,
+   "desc": "The company does not own the land on which its Registered Office is located and has been obtained by it on a leave and\r\nlicense basis from Aricia Sourcing Private Limited. If the lease is terminated or not renewed on terms\r\nacceptable to the company, it could adversely affect its business, results of operations and cash flows."
+  },
+  {
+   "id": 26,
+   "desc": "The company has recently ventured into manufacturing of 2/3-Wheeler tyre and its may be unable to execute the company's \r\nstrategy to expand the business or find suitable market for tyres, which could have a material adverse effect\r\non its business, financial condition and results of operations."
+  },
+  {
+   "id": 27,
+   "desc": "The company is highly dependent on its Promoters, the company's Key Managerial Personnel and its Senior Management. The company's  \r\ninability to attract and retain or recruit skilled and qualified personnel, including its Promoters, Key\r\nManagerial Personnel and Senior Management and any inability on its part to do so, could adversely affect\r\nthe company's business, results of operations and financial condition."
+  },
+  {
+   "id": 28,
+   "desc": "The company has incurred indebtedness and an inability to comply with repayment and other covenants in the company's financing\r\nagreements could adversely affect its business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 29,
+   "desc": "The company's Promoters and Directors have extended personal guarantees with respect to loan facilities availed by the \r\nCompany. Revocation of any or all of these personal guarantees may adversely affect its business operations\r\nand financial condition."
+  },
+  {
+   "id": 30,
+   "desc": "The Company and Subsidiary have availed loans which may be recalled at any time."
+  },
+  {
+   "id": 31,
+   "desc": "The company's Promoters and members of the Promoter Group will continue to exercise significant influence and control\r\nover the Company after completion of the Issue."
+  },
+  {
+   "id": 32,
+   "desc": "The company is exposed to counterparty credit risk and any delay in receiving payments or non-receipt of payments\r\nmay adversely impact its business, financial conditions, cash flows and results of operations."
+  },
+  {
+   "id": 33,
+   "desc": "Any defects or deficiencies in the company's products may cause it to incur additional expenses and warranty costs,\r\ndamage its reputation and cause the company's sales to decline."
+  },
+  {
+   "id": 34,
+   "desc": "The loss of accreditation for the company's manufacturing units and operations could damage its reputation, business,\r\nresults of operations and cash flows."
+  },
+  {
+   "id": 35,
+   "desc": "Certain of the company's Promoters, Directors, Key Managerial Personnel and members of Senior Management may\r\nhave interests in the company other than reimbursement of expenses incurred and normal remuneration benefits."
+  },
+  {
+   "id": 36,
+   "desc": "The company cannot assure payment of dividends on the Equity Shares in the future and its ability to pay dividends in\r\nthe future may depends upon the company's future revenues, profits, financial condition, cash flows, working capital\r\nrequirements, capital expenditures and restrictive covenants in the company's financing arrangements and its may not\r\nbe able to pay dividends in the future."
+  },
+  {
+   "id": 37,
+   "desc": "If the company does not continue to invest in new technologies and equipment, its machines and equipment may become\r\nobsolete and the company's production costs may increase relative to its competitors, which may have an adverse impact\r\non the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 38,
+   "desc": "The company encounters numerous Challenges, threats and weakness that can impact its operations and profitability in\r\nthe industry the company operates."
+  },
+  {
+   "id": 39,
+   "desc": "The company's past growth rates may not be indicative of its future growth, and if the company is unable to manage its growth\r\nor any business diversification initiatives, adapt to evolving customer demands and market trends, and execute\r\nthe company's strategies effectively, its business, financial condition, cash flows and prospects may be adversely affected."
+  },
+  {
+   "id": 40,
+   "desc": "The company is exposed to losses due to fraud, employee negligence, theft or similar incidents, which may have an\r\nadverse impact on its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 41,
+   "desc": "The company's inability to identify customer demand accurately and maintain an optimal level of inventory could\r\nadversely affect its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 42,
+   "desc": "The company's industry is labour intensive and its may be subject to strikes, work stoppages or increased labour costs,\r\nwhich could adversely affect the company's business and results of operations."
+  },
+  {
+   "id": 43,
+   "desc": "Exchange rate fluctuations may adversely affect the company's results of operations as portion of its expenditures is\r\ndenominated in foreign currencies."
+  },
+  {
+   "id": 44,
+   "desc": "An inability to establish and maintain effective internal controls could lead to an adverse effect on the company's business,\r\nresults of operations, cash flows and financial condition."
+  },
+  {
+   "id": 45,
+   "desc": "The company's information technology systems form an integral part of its business. Any significant disruptions of the company's \r\ninformation technology systems or breaches of data security could adversely affect its business, financial\r\ncondition, cash flows and results of operations."
+  },
+  {
+   "id": 46,
+   "desc": "Non-compliance with and changes in safety, environmental and labour laws and other applicable regulations,\r\nmay adversely affect the company's business, results of operations, cash flows and financial conditions."
+  },
+  {
+   "id": 47,
+   "desc": "The company has used information from the Infomerics Analytics and Research Report which its commissioned from\r\nInfomerics Analytics and Research Private Limited for industry related data in this Red Herring Prospectus\r\nand any reliance on such information is subject to inherent risks."
+  },
+  {
+   "id": 48,
+   "desc": "Pursuant to listing of the Equity Shares, the company may be subject to pre-emptive surveillance measures like\r\nAdditional Surveillance Measure (ASM) and Graded Surveillance Measures (GSM) by the Stock Exchanges\r\nin order to enhance market integrity and safeguard the interest of investors."
+  }
+ ],
+ "about": "We are engaged in the business of manufacturing of tyres, tyre-flaps, tubes &amp; rubber compound. Our tyre portfolio primarily caters to the 2-wheeler and 3-wheeler segments, while the tyre flaps and tubes manufactured by us are mainly\r\nused in commercial vehicles such as trucks, buses, and heavy utility vehicles. Whereas, rubber compound is used in manufacturing of other rubber materials. We have in total five manufacturing plants out of which two plants are located at Selaqui (Dehradun, Uttarakhand), two plants at Bhind (Gwalior, Madhya Pradesh) and one plant at Gummidipoondi (Chennai, Tamil Nadu).",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 87,
+   "amt": 14964
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 1131,
+   "amt": 194532
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 1218,
+   "amt": 209496
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 66,
+   "shares": 5742,
+   "amt": 987624
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 67,
+   "shares": 5829,
+   "amt": 1002588
+  }
+ ],
+ "slug": "matangi-rubber-ltd"
+}

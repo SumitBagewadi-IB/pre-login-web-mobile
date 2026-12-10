@@ -1,0 +1,373 @@
+{
+ "compDetails": {
+  "ipoId": 97032,
+  "compName": "IC Electricals Company Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0XE501015",
+  "slug": "ic-electricals-company-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-07-03",
+  "endDt": "2026-07-07",
+  "listedDt": "2026-07-10",
+  "allotDt": "2026-07-08",
+  "creditOfShares": "2026-07-09",
+  "initiationOfRefunds": "2026-07-08",
+  "compCategory": "SME",
+  "lowLt": 94,
+  "uppLt": 99,
+  "lotSize": 1200,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 47.91
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 193.58,
+    "totalProfit": 14.08,
+    "totalRevenue": 143.04
+   },
+   {
+    "year": 2025,
+    "totalAssets": 160.23,
+    "totalProfit": 9.37,
+    "totalRevenue": 121.89
+   },
+   {
+    "year": 2024,
+    "totalAssets": 144.12,
+    "totalProfit": 4.53,
+    "totalRevenue": 99.25
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 191.22,
+    "totalProfit": 14.02,
+    "totalRevenue": 143.93
+   },
+   {
+    "year": 2025,
+    "totalAssets": 158.32,
+    "totalProfit": 9.28,
+    "totalRevenue": 121.48
+   },
+   {
+    "year": 2024,
+    "totalAssets": 142.77,
+    "totalProfit": 4.62,
+    "totalRevenue": 99.22
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-07-03",
+   "qib": 241.754248366013,
+   "nii": 567.690051020408,
+   "employee": 0,
+   "retail": 372.511904761905,
+   "total": 390.82855167646
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Designing and execution capabilities."
+  },
+  {
+   "id": 2,
+   "desc": "Experienced management team and a motivated and efficient work force."
+  },
+  {
+   "id": 3,
+   "desc": "Cordial relations with our consumers."
+  },
+  {
+   "id": 4,
+   "desc": "Quality assurance and control."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company business is heavily dependent on contracts awarded by the Ministry of Railways and its affiliated entities,\r\nand any reduction in railway sector spending, adverse policy changes or inability to maintain historical\r\nbusiness levels with Indian Railways may materially and adversely affect its business, financial condition and\r\nresults of operations."
+  },
+  {
+   "id": 2,
+   "desc": "The Company operates in a competitive industry, and increasing competition may exert pressure on its profit\r\nmargins, potentially leading to a reduction in the company market share and overall profitability."
+  },
+  {
+   "id": 3,
+   "desc": "Risk of the Company Being Blacklisted by Government Authorities."
+  },
+  {
+   "id": 4,
+   "desc": "The Company requires significant amount of working capital for a continuing growth. Its inability to meet the company working capital requirements may adversely affect its results of operations."
+  },
+  {
+   "id": 5,
+   "desc": "As an integral aspect of its business operations, it is necessary for its to provide bank guarantees and additional\r\nguarantee. Failing to secure these guarantees or the activation of such guarantees has the potential to negatively\r\nimpact the company cash flows and financial standing."
+  },
+  {
+   "id": 6,
+   "desc": "There are outstanding legal proceedings involving the Company as well as its promoter. Any adverse outcome\r\non such proceedings may affect its business, financial condition and reputation."
+  },
+  {
+   "id": 7,
+   "desc": "Its depends on a limited number of clients for a significant portion of the company revenues. The loss of a major\r\ncustomer or significant reduction in demand from any of its major clients may adversely affect the company business,\r\nfinancial condition, results of operations and prospects."
+  },
+  {
+   "id": 8,
+   "desc": "The company Top 10 Suppliers contribute a significant portion of its raw material Any dispute with one or more of\r\nthem may adversely affect its business operations."
+  },
+  {
+   "id": 9,
+   "desc": "The Company is dependent on third parties for the supply of raw materials required for its products and is exposed to risks relating to fluctuations in prices and shortage of raw material. Further, its does not has any long-term supply agreements with the raw material providers."
+  },
+  {
+   "id": 10,
+   "desc": "Its has negative cash flows from operating, investing and financing activities as per the restated financial statements in the past and may continue to have negative cash flows in the future."
+  },
+  {
+   "id": 11,
+   "desc": "Contracts in the company order book are subject to modification, cancellation, or suspension at the discretion of its\r\nclients. As a result, the order book may not be a reliable indicator of the company future revenues or profitability."
+  },
+  {
+   "id": 12,
+   "desc": "Some of the company's property used as its Registered offices, factory and branch office for the purpose of its\r\noperations is not owned by it. Any termination of the relevant lease agreements could adversely affect its operations."
+  },
+  {
+   "id": 13,
+   "desc": "The company contingent liabilities as stated in its Restated Financial Statements could adversely affect the company financial conditions."
+  },
+  {
+   "id": 14,
+   "desc": "The Company may incur penalties or liabilities for delays in filings with certain provisions of the GST Act, Income Tax Act, and other applicable laws in the last 5 Years."
+  },
+  {
+   "id": 15,
+   "desc": "Clerical Error in Statutory Filing of PAS-3 with RoC and Related Compliance Proceedings."
+  },
+  {
+   "id": 16,
+   "desc": "The Company may incur penalties or liabilities for non-compliances with certain provisions of the Companies Act and other applicable laws in the last three (3) Years."
+  },
+  {
+   "id": 17,
+   "desc": "The company operations are subject to physical hazards and similar risks that could expose it to material liabilities, loss\r\nin revenues and increased expenses."
+  },
+  {
+   "id": 18,
+   "desc": "Failures to Safeguard Confidential Project Data Could Adversely Affect its Business and Financial Performance."
+  },
+  {
+   "id": 19,
+   "desc": "The company funding requirements and proposed deployment of the Net Proceeds has not been appraised by a bank or\r\na financial institution and if there are any delays or cost overruns, its may has to incur additional cost to fund the objects of the Issue because of which the company business, financial condition and results of operations may be adversely affected."
+  },
+  {
+   "id": 20,
+   "desc": "As an integral aspect of its business operations, it is necessary for it to provide bank guarantees and additional\r\nguarantee. Failing to secure these guarantees or the activation of such guarantees has the potential to negatively\r\nimpact the company cash flows and financial standing."
+  },
+  {
+   "id": 21,
+   "desc": "Majority of the company revenues from operations are derived from the State of Uttarakhand. Any loss of business from\r\nthis state may adversely affect its revenues and profitability."
+  },
+  {
+   "id": 22,
+   "desc": "The company projects are generally assigned to its organization upon fulfillment of specified per-qualification\r\nprerequisites and subsequent engagement in a competitive tendering procedure. Any failures to secure new\r\nprojects or premature termination of contracts awarded to it could potentially has adverse repercussions on\r\nboth its business operations and financial standing."
+  },
+  {
+   "id": 23,
+   "desc": "Any loss of or breakdown of operations at the company manufacturing facility may has a material adverse effect on its\r\nbusiness, financial condition and results of operations."
+  },
+  {
+   "id": 24,
+   "desc": "The Company could be harmed by employee misconduct or errors that are difficult to detect and any such\r\nincidences could adversely affect its financial condition, results of operations and reputation."
+  },
+  {
+   "id": 25,
+   "desc": "The company procurement of raw materials is majority derived from the State of Delhi, and any disruption in this region\r\nmay adversely affect its business operations."
+  },
+  {
+   "id": 26,
+   "desc": "Its Inability to protect the company intellectual property or any claim that its infringe on the intellectual property rights of others could erode the company competitive advantage and could has a material adverse effect on it."
+  },
+  {
+   "id": 27,
+   "desc": "The Company has entered into certain related party transactions at arm length price in the past and may continue to does so in the future."
+  },
+  {
+   "id": 28,
+   "desc": "The company Promoters and senior management are integral to the company day-to-day operations, and its relies heavily on their industry knowledge, experience, and leadership. They has played a pivotal role in its growth and success. Any\r\ninability to retain the company Promoters, key managerial personnel (KMPs), or senior management personnel (SMPs)\r\ncould adversely affect its business operations and future performance."
+  },
+  {
+   "id": 29,
+   "desc": "The company promoter and member of promoter group jointly will continue to has majority control over the Company\r\nwill may allow them to determine the outcome of matters submitted to shareholders for approval."
+  },
+  {
+   "id": 30,
+   "desc": "Some of the company's Board of Directors does not has experience of listed companies."
+  },
+  {
+   "id": 31,
+   "desc": "Fluctuation of Interest rate may adversely affect the Company's business."
+  },
+  {
+   "id": 32,
+   "desc": "Complex and time-consuming tendering processes, particularly with respect to tenders issued by the Ministry of Railways and its associated entities, may adversely affect its ability to secure contracts and impact the company revenues and profitability."
+  },
+  {
+   "id": 33,
+   "desc": "If the company fail to maintain an effective system of internal controls, its may not be able to successfully manage or\r\naccurately report the company financial risk."
+  },
+  {
+   "id": 34,
+   "desc": "Its requires certain approvals and licenses in the ordinary course of business and the failures to successfully obtain/renew such registrations would adversely affect the company operations, results of operations and financial condition."
+  },
+  {
+   "id": 35,
+   "desc": "The company limited brand visibility outside the government sector may restrict its ability to expand the company customer base and adversely affect its growth prospects."
+  },
+  {
+   "id": 36,
+   "desc": "The Company has unsecured loans from promoters and directors that are repayable on demand, and any demand for repayment could adversely affect its liquidity, cash flows, and financial condition."
+  },
+  {
+   "id": 37,
+   "desc": "There is no monitoring agency appointed by the Company and the deployments of funds are at the discretion of the company Management and its Board of Directors, though it shall be monitored by the Audit Committee."
+  },
+  {
+   "id": 38,
+   "desc": "The company insurance coverage in connection with its business may not be adequate and may adversely affect the company\r\noperations and profitability."
+  },
+  {
+   "id": 39,
+   "desc": "The average cost of acquisition of Equity Shares by its Promoters could be lower than the Issue Price."
+  },
+  {
+   "id": 40,
+   "desc": "The Company's operation and growth is dependent upon successful implementation of its business strategies."
+  },
+  {
+   "id": 41,
+   "desc": "If the company fail to maintain an effective system of internal controls, its may not be able to successfully manage or\r\naccurately report the company financial risk."
+  },
+  {
+   "id": 42,
+   "desc": "Certain Agreements, deeds or licenses and certificates may be in the previous name of the company, Its to update the name of the company in all the statutory approvals and certificates due to the conversion of the Company."
+  },
+  {
+   "id": 43,
+   "desc": "Certain key performance indicators for certain listed industry peers included in this Red Herring Prospectus has been sourced from public sources and there is no assurance that such financial and other industry information is complete."
+  },
+  {
+   "id": 44,
+   "desc": "This Red Herring Prospectus contains information from third parties, including an industry report prepared by an independent third-party research agency, Dun & Bradstreet Information Services India Private Limited, which the company has commissioned and paid for purposes of confirming its understanding of the industry exclusively in connection with the Offer."
+  },
+  {
+   "id": 45,
+   "desc": "Any variation in the utilization of the Net Proceeds would be subject to certain compliance requirements, including prior shareholders' approval."
+  },
+  {
+   "id": 46,
+   "desc": "Its not identified any alternate source of funding and hence any failures or delay on the company part to mobilize the required resources or any shortfall in the issue proceeds may delay the implementation schedule."
+  },
+  {
+   "id": 47,
+   "desc": "The L1 tender system adopted by government authorities may lead to price-based competition, which could adversely affect its margins and profitability."
+  },
+  {
+   "id": 48,
+   "desc": "Delays in execution of railway projects may adversely affect its revenues, profitability and cash flows."
+  },
+  {
+   "id": 49,
+   "desc": "The Company's business is dependent on continuous research and development (\"R&D\") activities, and any inability to successfully develop new products in a timely and cost-effective manner could adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 50,
+   "desc": "Compliance with environmental, health and safety laws and labour-related regulations may increase the company operational costs, and any changes or non-compliance could adversely affect its results of operations and financial condition."
+  },
+  {
+   "id": 51,
+   "desc": "Its ability to raise capital at competitive costs depends on the company credit ratings, and any downgrade or adverse\r\nrating action may increase its borrowing costs and limit the company access to funding."
+  },
+  {
+   "id": 52,
+   "desc": "The company directors previously served on the Board of a company that was struck off due to non-filing of financial\r\nstatements, and this may adversely impact the perception of the Company."
+  },
+  {
+   "id": 53,
+   "desc": "Current promoters are not the original promoters of the Company."
+  },
+  {
+   "id": 54,
+   "desc": "Its ability to pay dividends in the future may be affected by any material adverse effect on the company future earnings,\r\nfinancial condition or cash flows."
+  },
+  {
+   "id": 55,
+   "desc": "The Company's future funding requirements, in the form of further issue of capital or other securities and/or loans that might be availed by it, may turn out to be prejudicial to the interest of the shareholders depending upon the terms and conditions on which they are raised."
+  },
+  {
+   "id": 56,
+   "desc": "Equity Shares of the Company has never been publicly traded, and after the Issue, the Equity Shares may be subject to price and volume fluctuations, and an active trading market for the Equity Shares may or may not develop. Further, the Issue Price may not be indicative of the market price of the Equity Shares after the Issue."
+  },
+  {
+   "id": 57,
+   "desc": "QIBs and Non-Institutional Investors are not permitted to withdraw or lower their Bids (in terms of quantity of Equity Shares or the Bid Amount) at any stage after the submission of their Bid, and Individual Investors are not permitted to withdraw their Bids after closure of the Bid/ Issue Closing Date."
+  },
+  {
+   "id": 58,
+   "desc": "Investors will not be able to sell immediately on an Indian stock exchange any of the Equity Shares they purchase in the Issue."
+  },
+  {
+   "id": 59,
+   "desc": "Holders of Equity Shares may be restricted in their ability to exercise pre-emptive rights under Indian law and thereby may suffer future dilution of their ownership position."
+  },
+  {
+   "id": 60,
+   "desc": "A third-party could be prevented from acquiring control of it post this Issue, because of anti-takeover provisions under Indian law."
+  }
+ ],
+ "about": "$2c",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 237600
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 237600
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3600,
+   "amt": 356400
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 8,
+   "shares": 9600,
+   "amt": 950400
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 9,
+   "shares": 10800,
+   "amt": 1069200
+  }
+ ],
+ "slug": "ic-electricals-company-ltd"
+}

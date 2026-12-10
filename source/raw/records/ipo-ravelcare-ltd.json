@@ -1,0 +1,462 @@
+{
+ "compDetails": {
+  "ipoId": 93512,
+  "compName": "Ravelcare Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0W4D01018",
+  "slug": "ravelcare-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2025-12-01",
+  "endDt": "2025-12-03",
+  "listedDt": "2025-12-08",
+  "allotDt": "2025-12-04",
+  "creditOfShares": "2025-12-05",
+  "initiationOfRefunds": "2025-12-05",
+  "compCategory": "SME",
+  "lowLt": 123,
+  "uppLt": 130,
+  "lotSize": 1000,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 24.1
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 40.33,
+    "totalProfit": 5.15,
+    "totalRevenue": 26.95
+   },
+   {
+    "year": 2025,
+    "totalAssets": 11.62,
+    "totalProfit": 5.09,
+    "totalRevenue": 24.98
+   },
+   {
+    "year": 2024,
+    "totalAssets": 9.47,
+    "totalProfit": 5.1,
+    "totalRevenue": 22.09
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2025-12-01",
+   "qib": 155.911680911681,
+   "nii": 554.927374301676,
+   "employee": 0,
+   "retail": 463.125806451613,
+   "total": 406.72
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Diversified customer base having a wide geographic presence."
+  },
+  {
+   "id": 2,
+   "desc": "Digital Distribution Channel."
+  },
+  {
+   "id": 3,
+   "desc": "Strong Customer relationships."
+  },
+  {
+   "id": 4,
+   "desc": "Product Innovations."
+  },
+  {
+   "id": 5,
+   "desc": "Consistent track record of growth and financial performance."
+  },
+  {
+   "id": 6,
+   "desc": "Strong technology backbone supported by a dedicated team."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "There are certain pending legal proceeding involving Director of the Company. Any adverse outcome on such proceeding may affect its business, financial condition and reputation."
+  },
+  {
+   "id": 2,
+   "desc": "The company has certain outstanding litigation against it, an adverse outcome of which may adversely affect the company business, reputation and results of operations."
+  },
+  {
+   "id": 3,
+   "desc": "The Company has faced losses in the past."
+  },
+  {
+   "id": 4,
+   "desc": "The Company is dependent on few suppliers for purchase of products. Loss of any of these large suppliers may affect its business operations."
+  },
+  {
+   "id": 5,
+   "desc": "The company does not own its Registered Office from where its operations are being conducted and have been taken on lease. Any difficulty in seeking renewal or extension of such lease terms may cause disruption in its operations."
+  },
+  {
+   "id": 6,
+   "desc": "There have been some instances of delay in filing of statutory and regulatory dues in the past with the various government authorities."
+  },
+  {
+   "id": 7,
+   "desc": "The company has historically not complied with Employee State Insurance (ESI) Regulations."
+  },
+  {
+   "id": 8,
+   "desc": "Its dependence on third-party manufacturer for all the company products subjects it to risks, which, if realized, could adversely affect the company business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 9,
+   "desc": "The company is significantly dependent on its Website and Digital Media Marketing for the sale of the company products."
+  },
+  {
+   "id": 10,
+   "desc": "The company may be subject to product liability claims from the company customers. Any claims arising from such liabilities may harm its reputation, requires it to incur substantial costs and/or have an adverse impact on the company business, financial conditions and results of operations."
+  },
+  {
+   "id": 11,
+   "desc": "If the company fails to identify and effectively respond to changing consumer preferences and spending patterns or changing beauty and personal care trends in a timely manner, the demand for its products could decrease, causing the company business, results of operations, financial condition and cash flows to be adversely affected."
+  },
+  {
+   "id": 12,
+   "desc": "In case of its inability to obtain, renew or maintain the statutory and regulatory licenses, permits and approvals required to operate the company business it may have a material adverse effect on its business."
+  },
+  {
+   "id": 13,
+   "desc": "The company Promoter will continue to retain significant shareholding in the company after this Issue, which will allow them to exercise significant influence over it and any substantial change in its Promoter's shareholding may have an impact on the trading price of the company Equity Shares which could have an adverse effect on its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 14,
+   "desc": "Its Promoter, Directors and Key Management Personnel may have interests other than reimbursement of expenses incurred and receipt of remuneration or benefits from the Company. Its Promoter and Directors may have interest in entities, which are in businesses similar to its and this may result in conflict of interest with the company."
+  },
+  {
+   "id": 15,
+   "desc": "The Company is in use of trademarks which has been either opposed, objected or not registered under the Trademarks Act, 1999 as on date of Draft Red Herring Prospectus. Thus, its may be subject to claims alleging breach of third-party intellectual property rights."
+  },
+  {
+   "id": 16,
+   "desc": "The company net cash flows from operating activities have been negative in some years in the past. Any negative cash flow in the future may affect its liquidity and financial condition."
+  },
+  {
+   "id": 17,
+   "desc": "The average cost of acquisition of Equity Shares by its Promoter is lower than the issue price."
+  },
+  {
+   "id": 18,
+   "desc": "The company has issued Equity Shares during the last one year at a price that may be below the issue Price."
+  },
+  {
+   "id": 19,
+   "desc": "The company has to update the registered office address of the company in some of the statutory approvals, certificates, licenses and registrations due to the change in the registered office of the Company."
+  },
+  {
+   "id": 20,
+   "desc": "The company requires several approvals, NOCs, licenses, registrations and permits in the ordinary course of its business. Some of the approvals are required to be transferred in the name of \"Ravelcare Limited\" from \"Ravelcare Private Limited\" pursuant to name change of the company and any failures or delay in obtaining the same in a timely manner may adversely affect its operations."
+  },
+  {
+   "id": 21,
+   "desc": "The improper handling, processing or storage of its products or materials (both present or future), or spoilage of and damage to such products or materials, or any real or perceived contamination in its products or materials, could subject it to regulatory action, damage its reputation and have an adverse effect on the company business, results of operations and financial condition."
+  },
+  {
+   "id": 22,
+   "desc": "The launch of new products that prove to be unsuccessful could affect its growth plans which could adversely affect the company business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 23,
+   "desc": "Maintaining and enhancing its brand and product offering is critical to expanding the company customer base and suppliers."
+  },
+  {
+   "id": 24,
+   "desc": "If the company is unable to identify consumer demand accurately and maintain an optimal level of inventory, its business, results of operations, cash flows and financial condition may be adversely affected."
+  },
+  {
+   "id": 25,
+   "desc": "The company relies on its relationships with certain marketplaces and web traffic drivers for sales through the company online channel."
+  },
+  {
+   "id": 26,
+   "desc": "The company is dependent on several third-party service providers to sell its products to consumer, and on third party technology providers for certain aspects of the company operations. Any disruptions or inefficiencies in these operations may adversely affect its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 27,
+   "desc": "Its technology infrastructure and the technology infrastructure of the company third-party providers are susceptible to security breaches and cyber-attacks."
+  },
+  {
+   "id": 28,
+   "desc": "The company is subject to payment-related risks, including risks associated with cash on delivery and payment processing risks."
+  },
+  {
+   "id": 29,
+   "desc": "Its business depends on the company ability to maintain and scale its technology. Any interruptions or delays in service on the company websites or any undetected errors or design faults could result in limited capacity, reduced demand, processing delays, and loss of consumers, suppliers or sellers."
+  },
+  {
+   "id": 30,
+   "desc": "Its business depends upon the user utilization, growth of e-commerce industry in India and continued acceptance of digital platforms."
+  },
+  {
+   "id": 31,
+   "desc": "The company faces intense competition which may lead to a reduction in its market share, cause the company to increase its expenditure on marketing and promotion as well as cause the company to offer discounts, which may result in an adverse effect on its business and a decline in the company profitability."
+  },
+  {
+   "id": 32,
+   "desc": "The success of its business depends substantially on the company management team and operational workforce. Its inability to retain them could adversely affect the company businesses."
+  },
+  {
+   "id": 33,
+   "desc": "Its may not be successful in implementing the company business strategies."
+  },
+  {
+   "id": 34,
+   "desc": "No insurance coverage obtained by it to protect the company against all potential losses to which its may be subject to and this may have a material effect on the company business and financial condition."
+  },
+  {
+   "id": 35,
+   "desc": "The company is subject to risk of fraud, theft, embezzlement by its employees, contractors and customers, employee negligence or similar incidents may adversely affect its results of operations and financial condition."
+  },
+  {
+   "id": 36,
+   "desc": "There is no monitoring agency appointed by the Company and deployment of funds are at the discretion of its Management and the company Board of Directors, though it shall be monitored by the Audit Committee."
+  },
+  {
+   "id": 37,
+   "desc": "Its ability to pay dividends in the future will depends on the company earnings, financial condition, working capital requirements, capital expenditures and restrictive covenants of its financing arrangements."
+  },
+  {
+   "id": 38,
+   "desc": "Delay in raising funds from the IPO could adversely impact the implementation schedule."
+  },
+  {
+   "id": 39,
+   "desc": "If any digital marketing channels become unavailable in India, its business operations could faces temporary disruptions. This may adversely impact its business, operational results, financial condition, and cash flows."
+  },
+  {
+   "id": 40,
+   "desc": "The company's dependence on third-party contract manufacturer for all the company products subjects it to risks, which, if realized, could adversely affect its business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 41,
+   "desc": "We intend to utilize a portion of the Net proceeds for setting up the Proposed Manufacturing Facility at Mauje Peth, Amravati, Maharashtra. We are yet to place orders for plant, machinery and equipment and apply for requisite government approvals for the Proposed Manufacturing Facility. If we are unable to commission our Proposed Manufacturing Facility without time and cost overruns or unable to adhere to the schedule of implementation, it may adversely affect our business, results of operations and financial conditions."
+  },
+  {
+   "id": 42,
+   "desc": "There can be no assurance that the Objects of the Issue will be achieved within the time frame anticipated or at all, or that the deployment of the Net Proceeds in the manner intended by us will result in any increase in the value of your investment. Further, the plan for deployment of the Net Proceeds has not been appraised by any bank or financial institution."
+  },
+  {
+   "id": 43,
+   "desc": "Our net cash flows from investing and financing activities have been negative in some years in the past. Any negative cash flow in the future may affect our liquidity and financial condition."
+  },
+  {
+   "id": 44,
+   "desc": "The company derive a significant amount of revenue from Haircare products. Any decrease in the sales of the company haircare products will adversely affect its business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 45,
+   "desc": "Its significantly dependent on the company Website and Digital Media Marketing for the sale of the company products."
+  },
+  {
+   "id": 46,
+   "desc": "The Company is in use of trademarks which has been either opposed, objected or not registered under the Trademarks Act, 1999 as on date of Red Herring Prospectus. Thus, its may be subject to claims alleging breach of third-party intellectual property rights."
+  },
+  {
+   "id": 47,
+   "desc": "The company does not own its Registered Office from where the company operations are being conducted and have been taken on lease. Any difficulty in seeking renewal or extension of such lease terms may cause disruption in the company operations."
+  },
+  {
+   "id": 48,
+   "desc": "The company has been some instances of delay in filing of statutory and regulatory dues in the past with the various government authorities."
+  },
+  {
+   "id": 49,
+   "desc": "The company success depends on its ability to develop new products in a timely manner. If the company research and development efforts does not succeed it may hinder the introduction of new products, and could adversely affect the company business, financial condition and results of operations."
+  },
+  {
+   "id": 50,
+   "desc": "Its may be subject to product liability claims from the company customers. Any claims arising from such liabilities may harm the company reputation, require it to incur substantial costs and/or have an adverse impact on the company business, financial conditions and results of operations."
+  },
+  {
+   "id": 51,
+   "desc": "The company dependent on several third-party service providers and aggregators to deliver the company products to consumer, and on third party technology providers for certain aspects of its operations. Any disruptions or inefficiencies in these operations may adversely affect the company business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 52,
+   "desc": "The company Promoter, Ayush Mahesh Varma has limited or no experience in Manufacturing Operations."
+  },
+  {
+   "id": 53,
+   "desc": "No insurance coverage obtained by it to protect it against all potential losses to which we may be subject to and this may have a material effect on the company business and financial condition."
+  },
+  {
+   "id": 54,
+   "desc": "If the company fail to identify and effectively respond to changing consumer preferences and spending patterns or changing beauty and personal care trends in a timely manner, the demand for the company products could decrease, causing its business, results of operations, financial condition and cash flows to be adversely affected."
+  },
+  {
+   "id": 55,
+   "desc": "In case of the company inability to obtain, renew or maintain the statutory and regulatory licenses, permits and approvals required to operate the company business it may have a material adverse effect on the company business."
+  },
+  {
+   "id": 56,
+   "desc": "The improper handling, processing or storage of the company products or materials (both present or future), or spoilage of and damage to such products or materials, or any real or perceived contamination in its products or materials, could subject us to regulatory action, damage the company reputation and has an adverse effect on the company business, results of operations and financial condition."
+  },
+  {
+   "id": 57,
+   "desc": "The company has certain outstanding litigation against it, an adverse outcome of which may adversely affect the company business, reputation and results of operations."
+  },
+  {
+   "id": 58,
+   "desc": "In case of the company inability to obtain, renew or maintain the statutory and regulatory licenses, permits and approvals required to operate its business it may have a material adverse effect on the company business."
+  },
+  {
+   "id": 59,
+   "desc": "There are certain delayed filings noticed in some of the company corporate records relating to forms filed with the Registrar of Companies."
+  },
+  {
+   "id": 60,
+   "desc": "If the company unable to identify consumer demand accurately and maintain an optimal level of inventory, its business, results of operations, cash flows and financial condition may be adversely affected."
+  },
+  {
+   "id": 61,
+   "desc": "The company rely on its relationships with certain marketplaces and web traffic drivers for sales through its online channel."
+  },
+  {
+   "id": 62,
+   "desc": "The technology infrastructure of the company and of the third-party service providers are susceptible to security breaches and cyber-attacks."
+  },
+  {
+   "id": 63,
+   "desc": "Its subject to payment-related risks, including risks associated with cash on delivery and payment processing risks."
+  },
+  {
+   "id": 64,
+   "desc": "The company business depends on its ability to maintain and scale the company technology. Any interruptions or delays in service on the company websites or any undetected errors or design faults could result in limited capacity, reduced demand, processing delays, and loss of consumers, suppliers or sellers."
+  },
+  {
+   "id": 65,
+   "desc": "The company's business depends upon the user utilization, growth of e-commerce industry in India and continued acceptance of digital platforms."
+  },
+  {
+   "id": 66,
+   "desc": "There is no guarantee that the Equity Shares issued pursuant to the Issue will be listed on the SME Platform of BSE Limited in a timely manner or at all."
+  },
+  {
+   "id": 67,
+   "desc": "The average cost of acquisition of Equity Shares by the company Promoters may be lower than the Floor Price."
+  },
+  {
+   "id": 68,
+   "desc": "The company's ability to pay dividends in the future will depend on the company earnings, financial condition, working capital requirements, capital expenditures and restrictive covenants of the company financing arrangements."
+  },
+  {
+   "id": 69,
+   "desc": "The company face intense competition which may lead to a reduction in its market share, cause it to increase the company expenditure on marketing and promotion as well as cause it to offer discounts, which may result in an adverse effect on its business and a decline in the company profitability."
+  },
+  {
+   "id": 70,
+   "desc": "The company inability to effectively manage the company growth or to successfully implement its business plan and growth strategies could have an adverse effect on the company business, results of operations and financial condition. The success of its business will depend greatly on the company ability to effectively implement the company business and growth strategies."
+  },
+  {
+   "id": 71,
+   "desc": "The company's subject to risk of fraud, theft, embezzlement by the company employees and customers, employee negligence or similar incidents may adversely affect its results of operations and financial condition."
+  },
+  {
+   "id": 72,
+   "desc": "Any failures or significant weakness of the company internal controls system could cause operational errors or incidents of fraud, which would adversely affect its profitability and reputation."
+  },
+  {
+   "id": 73,
+   "desc": "The determination of the Price Band is based on various factors and assumptions and the Issue Price of the Equity Shares may not be indicative of the market price of the Equity Shares after the Issue."
+  },
+  {
+   "id": 74,
+   "desc": "The company has in the past entered into related party transactions and may continue to does so in the future."
+  },
+  {
+   "id": 75,
+   "desc": "The company funding requirements and the proposed deployment of Net Proceeds are not appraised by any independent agency, which may affect the company business and results of operations."
+  },
+  {
+   "id": 76,
+   "desc": "There may be potential conflicts of interest if the company Promoters or Directors get involved in any business activities that compete with or are in the same line of activity as its business operations."
+  },
+  {
+   "id": 77,
+   "desc": "Its success largely depends upon the knowledge and experience of the company Promoters, Directors, its Key Managerial Personnel and Senior Management as well as its ability to attract and retain personnel with technical expertise. Any loss of the company Promoter, Directors, Key Managerial Personnel, Senior Management or the company ability to attract and retain them and other personnel with technical expertise could adversely affect the company business, financial condition and results of operations."
+  },
+  {
+   "id": 78,
+   "desc": "In addition to normal remuneration or benefits and reimbursement of expenses, some of the company directors and key managerial personnel are interested in the Company to the extent of their shareholding and dividend entitlement, if any in the Company."
+  },
+  {
+   "id": 79,
+   "desc": "None of the company Directors and KMPs except Bhuvnesh Kumar and Shruti Rajesh Sohane possess experience of being on the board of any listed company."
+  },
+  {
+   "id": 80,
+   "desc": "The company has not commissioned an industry report for the disclosures made in the chapter titled \"Industry Overview\" and made disclosures on the basis of the data available on the internet."
+  },
+  {
+   "id": 81,
+   "desc": "The company has not made any alternate arrangements for meeting its capital requirements for the Objects of the Issue. Further the company has not identified any alternate source of financing the `Objects of the Issue'."
+  },
+  {
+   "id": 82,
+   "desc": "There is no monitoring agency appointed by the Company and deployment of funds are at the discretion of the company Management and its Board of Directors, though it shall be monitored by the Audit Committee."
+  },
+  {
+   "id": 83,
+   "desc": "The continuing effect of the COVID-19 pandemic on the company business and operations is highly uncertain and cannot be predicted."
+  },
+  {
+   "id": 84,
+   "desc": "Any variation in the utilization of the Net Proceeds as disclosed in this Red Herring Prospectus shall be subject to certain compliance requirements, including prior Shareholders' approval."
+  },
+  {
+   "id": 85,
+   "desc": "The requirements of being a public listed company may strain the company resources and impose additional requirements."
+  }
+ ],
+ "about": "Our Company operates through a digital first distribution model in the beauty and personal care segment (\"BPC\") offering a range of haircare, skincare, and bodycare products. Our current operations are built around a direct-to-consumer (D2C) approach, supported by e-commerce and data-driven product development processes. Our products are sold through multiple channels including our website, major online marketplaces such as Amazon, Flipkart and Myntra and quick commerce platform i.e. Blinkit. The percentage of repeat orders was 36.86%, 32.55%, 22.12% and 16.81% during the period ended September 30, 2025 and financial years ended March 31, 2025, March 31, 2024 and March 31, 2023 respectively. Our revenue from operations for the period ended September 30, 2025 and Financial Year ended March 31, 2025, March 31, 2024 and March 31, 2023 was Rs. 1,439.76 lakhs, Rs. 2,497.89 lakhs, Rs. 2,208.78 lakhs and Rs. 349.36 lakhs respectively.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 260000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 260000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3000,
+   "amt": 390000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 7000,
+   "amt": 910000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 8000,
+   "amt": 1040000
+  }
+ ],
+ "slug": "ravelcare-ltd"
+}

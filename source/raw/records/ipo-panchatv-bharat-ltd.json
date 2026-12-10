@@ -1,0 +1,298 @@
+{
+ "compDetails": {
+  "ipoId": 93849,
+  "compName": "Panchatv Bharat Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0VXN01011",
+  "slug": "panchatv-bharat-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-09-10",
+  "endDt": "2026-09-15",
+  "listedDt": "2026-09-18",
+  "allotDt": "2026-09-16",
+  "creditOfShares": "2026-09-17",
+  "initiationOfRefunds": "2026-09-17",
+  "compCategory": "SME",
+  "lowLt": 140,
+  "uppLt": 140,
+  "lotSize": 1000,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 24.58
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 33.77,
+    "totalProfit": 4.03,
+    "totalRevenue": 56.85
+   },
+   {
+    "year": 2025,
+    "totalAssets": 27.16,
+    "totalProfit": 2.83,
+    "totalRevenue": 48.99
+   },
+   {
+    "year": 2024,
+    "totalAssets": 16.88,
+    "totalProfit": 2.02,
+    "totalRevenue": 39.31
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-09-10",
+   "qib": 0,
+   "nii": 0,
+   "employee": 0,
+   "retail": 0,
+   "total": 0
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Management expertise."
+  },
+  {
+   "id": 2,
+   "desc": "Good track record."
+  },
+  {
+   "id": 3,
+   "desc": "Leveraging the experience of our Promoters."
+  },
+  {
+   "id": 4,
+   "desc": "Cordial relations with our dealers."
+  },
+  {
+   "id": 5,
+   "desc": "Cordial relations with our employees and professional."
+  },
+  {
+   "id": 6,
+   "desc": "Scalable business model."
+  }
+ ],
+ "risks": [
+  {
+   "id": 87,
+   "desc": "Our Company has been formed specifically for the purpose of acquisition of the proprietorship business of our Promoters, Mr. Sanjay Gupta and Mr. Sooraj Gupta, and thus we have limited operating history as a Company which may make it difficult for Investors to evaluate our historical performance or prospects."
+  },
+  {
+   "id": 88,
+   "desc": "Our Registered Office and Corporate Office are not owned by us and the same have been taken on rent basis. A requirement to relocate our business operations from such premises could have an adverse effect on our business, prospects, results of operations and financial condition."
+  },
+  {
+   "id": 89,
+   "desc": "We have outsourced our manufacturing processes to third parties without exclusivity arrangements. Any inability to obtain sufficient quantities of processed materials of the requisite quality in a timely manner and at acceptable prices, or any slowdown, shutdown, or disruption in the operations and performance of these third parties could adversely affect our business, results of operations, and financial condition."
+  },
+  {
+   "id": 90,
+   "desc": "There have been instances of delays and inconsistencies in certain forms which were required to be filed as per the reporting requirements under the Companies Act to RoC. Such non-compliances may attract penalties and prosecution against our Company and its Directors, which could impact our financial position to that extent."
+  },
+  {
+   "id": 91,
+   "desc": "We have had negative cash flows from operating activities and investing activities in the past and may, in the future, experience similar negative cash flows, which could have an adverse impact on our cash flow requirements, business operations and growth plans."
+  },
+  {
+   "id": 92,
+   "desc": "We do not own the loom machineries used in our manufacturing operations, and any discontinuation or disruption in our arrangement to use such machineries may adversely affect our business operations."
+  },
+  {
+   "id": 93,
+   "desc": "We rely on third-party suppliers for raw materials required for our manufacturing activities, such as cotton yarn, polyester blend yarn, etc., and for purchase of finished denim fabrics for wholesale distribution. We have not entered into any long-term supply agreements with them. Any shortage and cessation in supply could adversely affect our business and results of operations. Also, volatility in the prices and non-availability of these raw materials may have an adverse impact in our business."
+  },
+  {
+   "id": 94,
+   "desc": "Our supplier base is concentrated in Gujarat, and any supply chain disruptions, operational delays, or increased costs in the region could adversely affect our business and financial performance."
+  },
+  {
+   "id": 95,
+   "desc": "Some of the immediate relatives of our Promoters, who are deemed to be a part of the Promoter Group under SEBI ICDR Regulations, have not provided their consent, information or any confirmations or undertakings pertaining to themselves which are required to be disclosed in relation to a member of the Promoter Group in this Prospectus. Our Company has disclosed details pertaining to such persons only to the extent available and accessible to our Company including publicly available information, and there can be no assurance that all relevant and/or complete disclosures pertaining to such persons are included in the Prospectus."
+  },
+  {
+   "id": 96,
+   "desc": "The company depends on the success of its relationships with the company's top customers, from whom its derives a significant portion of the company's revenue. The company does not have long term contracts with such customers. If one or more of such customers choose not to source their requirements from it, the company's business, financial condition and results of operations may be adversely affected."
+  },
+  {
+   "id": 97,
+   "desc": "Inventories and trade receivable form major parts of the company's current assets. Any failures on its part to effectively manage the company's inventory and trade receivable may result in an adverse effect on its business, revenue from manufacturing operations and financial condition, net sales, cash flow and liquidity."
+  },
+  {
+   "id": 98,
+   "desc": "If the company is unable to secure raw materials and finished fabrics of the required quality and quantity at competitive prices, or if there is a rise in cotton prices or decline in the quality of cotton (on which the company's raw material i.e., cotton yarn depends), its business, results of operations and financial condition may be adversely affected."
+  },
+  {
+   "id": 99,
+   "desc": "The company's revenue generation is majorly concentrated in the particular geographical regions of Delhi and Uttar Pradesh, and any adverse developments affecting its operations in these regions could have a significant impact on the company's revenue and results of operations."
+  },
+  {
+   "id": 100,
+   "desc": "The company operations are subject to high working capital requirements. Its inability to maintain an optimal level of working capital required for the company's business may impact its operations adversely."
+  },
+  {
+   "id": 101,
+   "desc": "The Company is promoted by first generation entrepreneurs, which could potentially impact its ability to secure funding or establish partnerships that are critical for growth."
+  },
+  {
+   "id": 102,
+   "desc": "The company is heavily dependent on its Promoters and Key Managerial Personnel for the continued success of the company's business through their continuing services and strategic guidance and support, and the loss of, or its inability to attract or retain, such persons could affect the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 103,
+   "desc": "The Company, its Promoters, the company's Directors and its Key Managerial Personnel are not involved in any pending or on-going litigations. However, they may faces any litigation proceedings in future which may have any adverse decisions in these cases against them and it may impact business and operations of the Company."
+  },
+  {
+   "id": 104,
+   "desc": "Failures to obtain or renew certain licenses in a timely manner or maintain the statutory and regulatory permits and approvals required to operates the company's business may adversely affect its operations and financial conditions."
+  },
+  {
+   "id": 105,
+   "desc": "The company's recent growth rates may not be indicative of its future performance, and any inability to sustain such growth could adversely affect the company's business, financial condition, and results of operations."
+  },
+  {
+   "id": 106,
+   "desc": "The company depends on third-party transportation arrangement by its suppliers and customers. Any disruptions may affect the company operations, business and financial condition."
+  },
+  {
+   "id": 107,
+   "desc": "The company has in the past entered into related party transactions and may continue to do so in the future. There can be no assurance that such transactions, individually or in the aggregate, will not have an adverse effect on the Company's financial condition and results of operations."
+  },
+  {
+   "id": 108,
+   "desc": "The company may not be able to protect its intellectual property or know-how from third party infringement which could harm the company's brand."
+  },
+  {
+   "id": 109,
+   "desc": "The company has incurred indebtedness which exposes it to various risks which may have an adverse effect on the company's business and results of operations."
+  },
+  {
+   "id": 110,
+   "desc": "The average cost of acquisition of Equity Shares by the company's Promoters is lower than the Issue Price, which may result in a notional gain to them and could lead to a perception of inequitable pricing for public investors."
+  },
+  {
+   "id": 111,
+   "desc": "The company will continue to be controlled by its Promoters after the completion of the Issue, which will allow them to influence the outcome of matters submitted for approval of the company's Shareholders."
+  },
+  {
+   "id": 112,
+   "desc": "The company's contingent liabilities may materially and adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 113,
+   "desc": "The deployment of funds raised through this Issue shall not be subject to any Monitoring Agency and shall be purely dependent on the discretion of the management of the Company, and an inability to effectively utilize the Issue Proceeds could have adverse effects on its finances."
+  },
+  {
+   "id": 114,
+   "desc": "The Objects of the Issue for which funds are being raised, are based on the company's management estimates and any bank or financial institution or any independent agency has not appraised the same. The deployment of funds will be entirely at its discretion, based on the parameters as mentioned in the chapter titles \"Objects of the Issue\", which could potentially delay the company's business plans and/or have an adverse impact on its expected revenues and earning."
+  },
+  {
+   "id": 115,
+   "desc": "Under-utilisation of the company's manufacturing capacity, if sustained or increases, may adversely affect its operational efficiency and financial performance."
+  },
+  {
+   "id": 116,
+   "desc": "The company has not identified any alternate source of funding and hence any failures or delay on its part to mobilize the required resources or any shortfall in the Issue Proceeds may delay the implementation schedule."
+  },
+  {
+   "id": 117,
+   "desc": "The company's insurance coverage may not be adequate to protect it against certain operating hazards, which may have a material adverse effect on the company's business."
+  },
+  {
+   "id": 118,
+   "desc": "Fraud, theft, employee negligence or similar incidents may adversely affect the company's results of operations and financial condition."
+  },
+  {
+   "id": 119,
+   "desc": "The company is subject to risks associated with rejection of its products consequential to defects, which could adversely affect the company's business, results of operations or financial condition. Also, its may in the future faces potential liabilities from lawsuits or claims by consumers including product liability claims."
+  },
+  {
+   "id": 120,
+   "desc": "Any failures to maintain quality control systems for the company's goods could have a material adverse effect on its business, reputation, results of operations and financial condition."
+  },
+  {
+   "id": 121,
+   "desc": "The Company if not able to manage its growth, or to successfully implement the company's business plan, could have an effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 122,
+   "desc": "The company may not be able to adapt to changing market trends and customer requirements in the fashion market in a timely manner, or at all which could have an adverse effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 123,
+   "desc": "Its KMPs are associated with the Company for less than one year, which may affect continuity, familiarity with its operations and effective management of the company's business."
+  },
+  {
+   "id": 124,
+   "desc": "There is no guarantee that the Equity Shares issued pursuant to the Issue will be listed on the BSE SME in a timely manner, or at all, which could adversely affect investors ability to trade the Equity Shares."
+  },
+  {
+   "id": 125,
+   "desc": "Adverse publicity regarding its products could negatively impact the company."
+  },
+  {
+   "id": 126,
+   "desc": "In addition to normal remuneration, other benefits and reimbursement of expenses, its Promoters are interested in the Company to the extent of their shareholding and entitlement to dividends in the Company. It cannot be guaranteed that the company's Promoters will exercise their shareholder rights in the best interest of the Company, thereby impacting its business operations, financial results and future prospects adversely."
+  },
+  {
+   "id": 127,
+   "desc": "The company's ability to pay dividends in the future will depends upon its future earnings, financial condition, cash flows, working capital requirements, capital expenditure and restrictive covenants in the company's financing arrangements, and there can be no assurance that its Equity Shares will appreciate in value."
+  },
+  {
+   "id": 128,
+   "desc": "Certain key performance indicators for certain listed industry peers included in this Prospectus have been sourced from public sources and there is no assurance that such financial and other industry information is complete."
+  },
+  {
+   "id": 129,
+   "desc": "Any future issuance of Equity Shares may dilute your shareholdings, and sale of the Equity Shares by the company's major shareholders may adversely affect the trading price of its Equity Shares."
+  },
+  {
+   "id": 130,
+   "desc": "Third party industry and statistical data in this Prospectus may be incomplete, incorrect or unreliable, and undue reliance may result in incorrect investment decision."
+  }
+ ],
+ "about": "Our Company was incorporated in March 2024. Our Promoters were previously engaged in textile business via their respective proprietorship concerns, SR Fabrics (since 1994), SG Trader (since 2017) and Neelmadhav Textiles (since 2023). Our Company acquired these businesses through BTAs dated April 06, 2024 with effect from March 31, 2024. We are engaged in the manufacturing and wholesale distribution of denim fabrics across India. Our Promoters provide strategic leadership; Sanjay Gupta, who began trading greige fabrics in 1993, brings three decades of expertise, while Sooraj Gupta started his entrepreneurial journey in 2017 post-education, offering eight years of experience.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 280000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 280000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3000,
+   "amt": 420000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 7000,
+   "amt": 980000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 8000,
+   "amt": 1120000
+  }
+ ],
+ "slug": "panchatv-bharat-ltd"
+}

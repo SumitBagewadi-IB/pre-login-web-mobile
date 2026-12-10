@@ -1,0 +1,346 @@
+{
+ "compDetails": {
+  "ipoId": 94486,
+  "compName": "Ashwini Container Movers Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1A6Q01010",
+  "slug": "ashwini-container-movers-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2025-12-12",
+  "endDt": "2025-12-16",
+  "listedDt": "2025-12-19",
+  "allotDt": "2025-12-17",
+  "creditOfShares": "2025-12-18",
+  "initiationOfRefunds": "2025-12-18",
+  "compCategory": "SME",
+  "lowLt": 135,
+  "uppLt": 142,
+  "lotSize": 1000,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 71
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 175.07,
+    "totalProfit": 14.06,
+    "totalRevenue": 129.19
+   },
+   {
+    "year": 2025,
+    "totalAssets": 100.72,
+    "totalProfit": 11.52,
+    "totalRevenue": 94.12
+   },
+   {
+    "year": 2024,
+    "totalAssets": 78.3,
+    "totalProfit": 1.38,
+    "totalRevenue": 78.77
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2025-12-12",
+   "qib": 1.31118143459916,
+   "nii": 2.85773195876289,
+   "employee": 0,
+   "retail": 1.15126050420168,
+   "total": 1.65541294642857
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Long-standing business and track record."
+  },
+  {
+   "id": 2,
+   "desc": "Strong relationship with diverse customer base."
+  },
+  {
+   "id": 3,
+   "desc": "Strong knowledge and experience of the company promoters."
+  }
+ ],
+ "risks": [
+  {
+   "id": 16,
+   "desc": "There have been instances of delays in filings of certain forms which were required to be filed as per the reporting requirements under the Companies Act, 2013 to RoC."
+  },
+  {
+   "id": 17,
+   "desc": "There have been some instances of delays in filing of statutory and regulatory dues in the past with the various government authorities."
+  },
+  {
+   "id": 18,
+   "desc": "The average cost of acquisition of Equity Shares by our Promoters may be lower than the issue price of Equity Share."
+  },
+  {
+   "id": 41,
+   "desc": "Our Promoters and promoter group have significant controlling interest over the Company and have the ability to direct our business and affairs; their interests may conflict with your interests as a shareholder. Further they have an interest in our Company other than reimbursement of expenses incurred or normal remuneration or benefits."
+  },
+  {
+   "id": 42,
+   "desc": "Certain Agreements, deeds or licenses may be in the previous name of the company or registered in the previous registered office of the company."
+  },
+  {
+   "id": 43,
+   "desc": "Any disruptions which affect our ability to utilize the transportation network in an uninterrupted manner could result in delays, additional costs or a loss of reputation or profitability."
+  },
+  {
+   "id": 44,
+   "desc": "Our business is significantly dependent on technology and any disruption or failure of our technology systems may affect our operations."
+  },
+  {
+   "id": 45,
+   "desc": "The increase in the age of our vehicles and an increase in the prices of vehicles may adversely affect our business and results of operations."
+  },
+  {
+   "id": 46,
+   "desc": "We are exposed to the risk of delays or non-payment by our clients and other counterparties, which may also result in cash flow mismatches."
+  },
+  {
+   "id": 47,
+   "desc": "We are exposed to various transportation risks, including delays caused by restricted port access, geopolitical tensions, adverse weather conditions, and both direct and indirect accidents. These risks may lead to cargo loss or damage, personal injury claims, or other operational challenges, which may not always be adequately insured."
+  },
+  {
+   "id": 48,
+   "desc": "Our operations are subject to environmental, health and safety laws and regulations. Our operations are subject to various Central and State environmental laws and regulations."
+  },
+  {
+   "id": 49,
+   "desc": "Potential Conflicts of Interest with Group Companies and Sole Proprietorship firms of Promoters or their immediate relatives."
+  },
+  {
+   "id": 50,
+   "desc": "The absence of long-term agreements with clients exposes the business to fluctuations in sales and operational risks, including the potential loss of key clients and increased competition."
+  },
+  {
+   "id": 51,
+   "desc": "The company generates its major portion of revenue from the company operations in certain geographical regions and any adverse developments affecting its operations in these regions could has an adverse impact on its revenue and results of operations."
+  },
+  {
+   "id": 52,
+   "desc": "The Company has negative cash flow in recent fiscals, details of which are given below. Sustained negative cash flow could adversely impact its business, financial condition and results of operation"
+  },
+  {
+   "id": 53,
+   "desc": "Non-Filing of Return of Allotment Forms for Preferential Allotment dated April 16, 2012, and Rights Issue Dated February 16, 2015."
+  },
+  {
+   "id": 54,
+   "desc": "The Company, Promoters and Directors and subsidiary are party to certain tax proceedings, any adverse decision in such proceedings may has a material adverse effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 55,
+   "desc": "There has been an instance of non-compliance with Auditor Appointment."
+  },
+  {
+   "id": 56,
+   "desc": "There has been an instance of non-compliance with requirement of de materialization of shares."
+  },
+  {
+   "id": 57,
+   "desc": "The increase in the age of the company vehicles and an increase in the prices of vehicles may adversely affect its business and results of operations."
+  },
+  {
+   "id": 58,
+   "desc": "The Company has potential risks associated with disruptions or failures in Information Technology Systems, including cybersecurity vulnerabilities."
+  },
+  {
+   "id": 59,
+   "desc": "The Company does not own the premises used by it as Parking Facilities for the company trucks and same has been taken on rent, leading to potential risk associated with non-renewal of rent agreements."
+  },
+  {
+   "id": 60,
+   "desc": "Its business is dependent on the road network in India and the company ability to utilize its vehicles in an uninterrupted manner. Any disruptions or delays in this regard could adversely affect it and lead to a loss of reputation and/or profitability."
+  },
+  {
+   "id": 61,
+   "desc": "A significant part of Its revenue is derived from a limited number of customers. The loss of one or more key customers could materially and adversely impact the company business, cash flow, operational results, and financial condition."
+  },
+  {
+   "id": 62,
+   "desc": "Inadequate driver profiling & experience verification, inappropriate behavior, and high turnover rate could lead to safety issues, operational disruptions, and increased costs, impacting service reliability and profitability."
+  },
+  {
+   "id": 63,
+   "desc": "Protests and Strikes by Drivers May Adversely Affect its Business Operations."
+  },
+  {
+   "id": 64,
+   "desc": "The company has been instances of delays in filings of certain forms which were required to be filed as per the reporting requirements under the Companies Act, 2013 to RoC."
+  },
+  {
+   "id": 65,
+   "desc": "The company has been some instances of delays in filing of statutory and regulatory dues in the past with the various government authorities."
+  },
+  {
+   "id": 66,
+   "desc": "The average cost of acquisition of Equity Shares by its Promoters may be lower than the issue price of Equity Share."
+  },
+  {
+   "id": 67,
+   "desc": "The company Contingent Liability and Commitments could affect its financial position."
+  },
+  {
+   "id": 68,
+   "desc": "Its substantially and heavily dependent upon the services of the company Promoters for its entire business. Further, the company success depends largely upon the services of its Directors, Promoters and other Key Managerial Personnel and its ability to attract and retain them."
+  },
+  {
+   "id": 69,
+   "desc": "The company insurance coverage may not be adequate to protect it against certain operating hazards and this mayhas a material adverse effect on its business and financial conditions."
+  },
+  {
+   "id": 70,
+   "desc": "The company intend to utilize a portion of the Net Issue Proceeds for funding its Capital Expenditure for purchase of trucks. the company yet to place orders for such trucks."
+  },
+  {
+   "id": 71,
+   "desc": "Any delays in the schedule of implementation of the company proposed objects could has an adverse impact on its business, financial condition and results of operations."
+  },
+  {
+   "id": 72,
+   "desc": "Its Promoters and Promoter Group will continue to retain majority shareholding in the Company after this Issue which will allow it to exercise significant influence over it."
+  },
+  {
+   "id": 73,
+   "desc": "The Objects of the Issue for which funds are being raised are based on the company management estimates and the same has not been appraised by any bank or financial institution or any independent agency. The deployment of funds in the project is entirely at its discretion, based on the parameters as mentioned in the chapter titled Objects of the Issue."
+  },
+  {
+   "id": 74,
+   "desc": "Its may not be able to adequately protect or continue to use the company intellectual property."
+  },
+  {
+   "id": 75,
+   "desc": "Potentials Adverse Impact on Business Operations Due to Delays or Defaults in Vendor Payments."
+  },
+  {
+   "id": 76,
+   "desc": "Improper handling of goods could damage its reputation and has an adverse effect on the company business, results of operations and financial condition."
+  },
+  {
+   "id": 77,
+   "desc": "Its business is subject to risk of Traffic Violations and Challans."
+  },
+  {
+   "id": 78,
+   "desc": "Any adverse impact on the company clients who due to restrictions on import or export on goods they operate in, may result in loss of business for it."
+  },
+  {
+   "id": 79,
+   "desc": "Accidents could result in the slowdown or stoppage of the company operations and could also cause damage to life and property."
+  },
+  {
+   "id": 80,
+   "desc": "The company Long-term Growth and Competitiveness Depend on its Ability to Control Costs and Effectively Pass on increase in operating expenses."
+  },
+  {
+   "id": 81,
+   "desc": "The company Success Depends on Generating Sufficient Freight Volumes and Optimizing Revenue to achieve desired profit margin."
+  },
+  {
+   "id": 82,
+   "desc": "The company has in past entered into related party transactions and its may continue to does so in the future."
+  },
+  {
+   "id": 83,
+   "desc": "Its inability to deliver products in a timely manner may affect the company reputation and business prospects."
+  },
+  {
+   "id": 84,
+   "desc": "The Company requires a significant amount of working capital for continuing growth. its inability to meet the company working capital requirements may adversely affect its results of operations."
+  },
+  {
+   "id": 85,
+   "desc": "Its marketing and advertising activities may not be successful in increasing the popularity of the Company among customers. If its marketing or advertising initiatives are not effective, this may affect the popularity of the Company."
+  },
+  {
+   "id": 86,
+   "desc": "The company required to maintain certain approvals and licenses required in the ordinary course of business and\r\nthe failure to obtain or renew them in a timely manner or at all may adversely affect its operations."
+  },
+  {
+   "id": 87,
+   "desc": "If its unable to continue to innovate or if the company fail to adapt to changes in its industry, its business, financial condition, cash flows and results of operations would be adversely affected."
+  },
+  {
+   "id": 88,
+   "desc": "The Company may incur penalties or liabilities for non-compliance with certain provisions of the GST Act, Income Tax and other applicable laws in previous years."
+  },
+  {
+   "id": 89,
+   "desc": "Its Promoters and promoter group has significant controlling interest over the Company and has the ability to direct its business and affairs; their interests may conflict with your interests as a shareholder. Further they has an interest in the Company other than reimbursement of expenses incurred or normal remuneration or benefits."
+  },
+  {
+   "id": 90,
+   "desc": "Certain Agreements, deeds or licenses may be in the previous name of the company or registered in the previous registered office of the company."
+  },
+  {
+   "id": 91,
+   "desc": "Any disruptions which affect its ability to utilize the transportation network in an uninterrupted manner could result in delays, additional costs or a loss of reputation or profitability."
+  },
+  {
+   "id": 92,
+   "desc": "Its business is significantly dependent on technology and any disruption or failures of the company technology systems may affect its operations."
+  },
+  {
+   "id": 93,
+   "desc": "Its exposed to the risk of delays or non-payment by the company clients and other counter parties, its may also result in cash flow mismatches."
+  },
+  {
+   "id": 94,
+   "desc": "The company exposed to various transportation risks, including delays caused by restricted port access, geopolitical tensions, adverse weather conditions, and both direct and indirect accidents. These risks may lead to cargo loss or damage, personal injury claims, or other operational challenges, which may not always be adequately insured."
+  },
+  {
+   "id": 95,
+   "desc": "The company operations are subject to environmental, health and safety laws and regulations. its operations are subject to various Central and State environmental laws and regulations."
+  },
+  {
+   "id": 96,
+   "desc": "Its business relies heavily on technology, including software for vehicle tracking and GPS systems. Any disruption, such as server slowdowns or cyberattacks on GPS systems, could significantly impact the insights on whereabouts of the trucks, its operations and overall performance."
+  }
+ ],
+ "about": "$2c",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 284000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 284000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3000,
+   "amt": 426000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 7000,
+   "amt": 994000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 8000,
+   "amt": 1136000
+  }
+ ],
+ "slug": "ashwini-container-movers-ltd"
+}

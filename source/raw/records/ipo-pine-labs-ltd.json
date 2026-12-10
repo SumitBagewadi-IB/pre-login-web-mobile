@@ -1,0 +1,382 @@
+{
+ "compDetails": {
+  "ipoId": 77096,
+  "compName": "Pine Labs Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE15B701018",
+  "slug": "pine-labs-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2025-11-07",
+  "endDt": "2025-11-11",
+  "listedDt": "2025-11-14",
+  "allotDt": "2025-11-12",
+  "creditOfShares": "2025-11-13",
+  "initiationOfRefunds": "2025-11-13",
+  "compCategory": "Mainboard",
+  "lowLt": 210,
+  "uppLt": 221,
+  "lotSize": null,
+  "exchange": [
+   "NSE",
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 3899.91
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 13327.73,
+    "totalProfit": 112.51,
+    "totalRevenue": 2710.59
+   },
+   {
+    "year": 2025,
+    "totalAssets": 10746.96,
+    "totalProfit": -145.49,
+    "totalRevenue": 2274.27
+   },
+   {
+    "year": 2024,
+    "totalAssets": 9648.56,
+    "totalProfit": -341.9,
+    "totalRevenue": 1769.55
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 13504.11,
+    "totalProfit": 149.88,
+    "totalRevenue": 1926.09
+   },
+   {
+    "year": 2025,
+    "totalAssets": 10803.52,
+    "totalProfit": 28.02,
+    "totalRevenue": 1597.31
+   },
+   {
+    "year": 2024,
+    "totalAssets": 7923.93,
+    "totalProfit": -187.16,
+    "totalRevenue": 1333.13
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2025-11-07",
+   "qib": 4.00045833381243,
+   "nii": 0.294467240289851,
+   "employee": 7.20120204120204,
+   "retail": 1.2007471424312,
+   "total": 2.46
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Platform with proven scale and growth in operating profitability."
+  },
+  {
+   "id": 2,
+   "desc": "Ecosystem which brings together merchants, consumer brands and enterprises, and financial institutions enabling commerce transactions and creating network effects."
+  },
+  {
+   "id": 3,
+   "desc": "Deep partnerships with large merchants, consumer brands and enterprises, and financial institutions."
+  },
+  {
+   "id": 4,
+   "desc": "Full stack, cloud-based flexible and scalable technology platform."
+  },
+  {
+   "id": 5,
+   "desc": "Ability to consistently innovate new solutions and features."
+  },
+  {
+   "id": 6,
+   "desc": "Experienced, professional management team with entrepreneurial leadership. "
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company has incurred losses in the recent past, including a loss for the year of Rs.1,454.87 million in Fiscal Year 2025 primarily driven by the Company's total expenses, which was 104.29% of total income in Fiscal Year 2025. There can be no assurance that the company will not continue to suffer losses in the future."
+  },
+  {
+   "id": 2,
+   "desc": "The company has had negative cash flows from operations in the recent past. The Company's net cash used in operating activities in the three months period ended June 30, 2025 was Rs.2,811.93 million. There can be no assurance that the company will not continue to generate negative cash flows in the future."
+  },
+  {
+   "id": 3,
+   "desc": "If the company is unable to retain the Company's existing customers and acquire additional customers, the Company's business, financial condition and results of operations could be adversely affected."
+  },
+  {
+   "id": 4,
+   "desc": "The Company's top 10 customers accounted for 29.30% and 30.95% of its revenue from operations for the three months period ended June 30, 2025 and Fiscal Year 2025, respectively. The Company's revenue from operations is concentrated among a few key customers, and any decision by these customers to reduce or terminate their business with it could significantly impact the Company's business, financial condition and results of operations."
+  },
+  {
+   "id": 5,
+   "desc": "The auditor's reports on the Company's financial statements contain certain remarks and modifications including adverse opinions for the Fiscal Years 2025, 2024 and 2023. There can be no assurance that future audit reports will not include remarks from its auditors, which may have an adverse effect on the Company's business, financial condition and results of operations."
+  },
+  {
+   "id": 6,
+   "desc": "The Company's operations are subject to regulation, oversight and inspection by the Reserve Bank of India (\"RBI\") and the Reserve Bank Information Technology Private Limited (\"ReBIT\"), and any adverse observations, proceedings or notices from the RBI or ReBIT may adversely affect its business, financial condition, results of operations and prospects."
+  },
+  {
+   "id": 7,
+   "desc": "The company may not be able to prevent others from unauthorized use of the Company's intellectual property or may be subject to claims by third parties for alleged infringement, misappropriation, or other violation of their intellectual property or other proprietary rights, any of which could harm its business and competitive position."
+  },
+  {
+   "id": 8,
+   "desc": "There are outstanding legal proceedings against the Company and Subsidiaries. Any adverse decision in such proceedings may render it/ them liable to liabilities/ penalties and may adversely affect the Company's business, cash flows and reputation."
+  },
+  {
+   "id": 9,
+   "desc": "The company has in the past and may in the future be subject to cybersecurity, data or privacy breaches that could interrupt the Company's operations and adversely affect its reputation, brand, business, financial condition and results of operations."
+  },
+  {
+   "id": 10,
+   "desc": "The company has not obtained credit ratings. A failures to obtain credit ratings and any downgrade in any future credit ratings the company may have could increase the Company's borrowing costs and adversely affect its ability to obtain financing."
+  },
+  {
+   "id": 11,
+   "desc": "The Company's Pine Labs Prepaid business and its Pine Labs Online business are subject to applicable anti-money laundering laws and regulations including the Prevention of Money Laundering Act, 2002 (\"PMLA\"). The company and its financial institution partners are also subject to various counter-terrorist financing and economic sanction laws and regulations. In addition, the company is required to conduct KYC checks for the Company's online infrastructure business, and the acquiring banks which the company partner with, for which its in-store infrastructure business require it to conduct KYC checks on their behalf. Any non-compliance with such obligations, laws and regulations may lead to adverse outcomes for the Company."
+  },
+  {
+   "id": 12,
+   "desc": "The company operates in a highly competitive industry and the Company's inability to compete successfully would materially and adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 13,
+   "desc": "The Company's future growth and financial success will be harmed if there is a decline in the use of credit cards, debit cards, prepaid cards, UPI, wallets and other payments methods enabled on its platform, as payment mechanisms for consumers, adverse developments with respect to the payment processing industry in general, or if there is a decrease in demand for alternative financial services."
+  },
+  {
+   "id": 14,
+   "desc": "The company is dependent on acquiring banks for the Company's operations, and any the failures of, or refusal by, any of these entities to maintain service quality or renew its agreements could adversely affect the Company's business, financial condition and result of operations."
+  },
+  {
+   "id": 15,
+   "desc": "The company intend to utilize a portion of the Net Proceeds for inorganic growth through acquisitions, although such acquisition targets have yet to be identified. Further, if the allocated portion of the Net Proceeds is insufficient to cover for the cost of the relevant inorganic acquisition, the company may need to seek alternative forms of funding."
+  },
+  {
+   "id": 16,
+   "desc": "There may be challenges in expanding into new geographic regions, owing to the unfamiliar competitive landscape, limited market experience and regulatory hurdles, potentially leading to the incurrence of substantial expenditure and/or delayed returns on investment, which could adversely affect the Company's business, financial condition and results of operations."
+  },
+  {
+   "id": 17,
+   "desc": "The Company's success depends on the continuing efforts of its Key Managerial Personnel and Senior Management Personnel, and the Company's ability to recruit and retain talent. If the companys fail to hire, retain or motivate its employees, maintain the company culture and our values as the company grow, the Company's business may suffer"
+  },
+  {
+   "id": 18,
+   "desc": "The scale of the Company's business has increased significantly in recent years as result of strategic acquisitions and organic growth, and may not be indicative of its future growth prospects."
+  },
+  {
+   "id": 19,
+   "desc": "Real or perceived software errors, interruptions, failures, bugs, defects, or outages of the Company's technology platform or IT systems and any potential inadequacies in the Company's redundancies, business continuity plans or disaster recovery plans, could impair its ability to effectively provide the Company's products, services and solutions, which could adversely affect its business and reputation."
+  },
+  {
+   "id": 20,
+   "desc": "If the company does not continue to innovate and further develop the Company's platform and offerings or if the company is unable to keep pace with technological developments, the company may not remain competitive and its business, financial condition and results of operations could be adversely affected."
+  },
+  {
+   "id": 21,
+   "desc": "The Company's Digital Infrastructure and Transaction Platform operating segment accounted for 70.53% and 70.49% of its revenue from operations in the three months period ended June 30, 2025 and Fiscal Year 2025, respectively. Any disruption in the Company's Digital Infrastructure and Transaction Platform offering could adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 22,
+   "desc": "If the company is unable to obtain, renew or maintain the statutory permits, approvals and licenses necessary for the operation of the Company's business, the Company's business, financial condition, results of operations and prospects could be materially and adversely affected."
+  },
+  {
+   "id": 23,
+   "desc": "Any difficulties in identifying, consummating and integrating acquisitions, investments, alliances, or entries into new businesses and any difficulties in consummating divestitures may expose it to potential risks and have an adverse effect on the Company's business, financial condition and results of operations."
+  },
+  {
+   "id": 24,
+   "desc": "The company is exposed to risks associated with chargebacks and refunds across the Company's operating segments, particularly in cases of billing disputes and fraudulent transactions."
+  },
+  {
+   "id": 25,
+   "desc": "There have been certain instances of delays in payment of statutory dues by the Company and Subsidiaries. Any further delays in payment of statutory dues may attract financial penalties from the respective government authorities and in turn may have a material adverse impact on the Company's financial condition and cash flows."
+  },
+  {
+   "id": 26,
+   "desc": "Failures to prevent or manage fraudulent transactions and illegal activities on the Company's platform could cause us to incur losses and liability and otherwise harm its business."
+  },
+  {
+   "id": 27,
+   "desc": "If the company is unable to comply with repayment and other covenants in the Company's financing agreements, the Company's business, financial condition and cash flows could be adversely affected."
+  },
+  {
+   "id": 28,
+   "desc": "84.69% and 85.15% of the company's revenue from external customers for the three months period ended June 30, 2025 and Fiscal Year 2025, respectively was from India. The Company's revenue from external customers is geographically concentrated in India, and any adverse changes in the economic, legal, political, regulatory, public health, and other circumstances in India could disrupt the Company's business and reduce its overall sales volume, thereby affecting the Company's business, financial condition and results of operations."
+  },
+  {
+   "id": 29,
+   "desc": "The \"Pine Labs\" brand is critical to the Company's ability to acquire new users and grow its business. Any failures to maintain, protect and enhance the Company's brand and reputation could have a material adverse effect on its business, financial condition and results of operations, and the Company's brand and reputation could be harmed by complaints, unfavourable media coverage and negative publicity regarding the Company or its solutions."
+  },
+  {
+   "id": 30,
+   "desc": "Any impediment in procuring hardware, software and cloud systems and services in a timely manner and at competitive costs, or at all, and any significant disruption in, or errors in, service on the Company's platform or relating to third parties that the company work with may have a material adverse effect on its business, financial condition, results of operations and prospects."
+  },
+  {
+   "id": 31,
+   "desc": "The company relies on various third-party vendors and operating system providers in connection with the Company's business operations. Any deterioration in its relationships with, or disruption of the services provided by, such vendors could adversely affect the Company's business, financial condition and results of operations."
+  },
+  {
+   "id": 32,
+   "desc": "The Company's customer's experience and satisfaction depends on the interoperability of its platform across devices, operating systems and third-party systems and networks that the company does not control. Any changes to the technologies utilized on the Company's platform or third-party applications could reduce the functionality of its platform."
+  },
+  {
+   "id": 33,
+   "desc": "The processing of payment transactions is concentrated among a few payment card networks. Any changes to their terms and conditions, any non-compliance with these terms, could impact the Company's business, financial condition and result of operations."
+  },
+  {
+   "id": 34,
+   "desc": "The Company's results of operations are significantly impacted by the financial performance, business decisions and regulatory challenges faced by its merchants, consumer brands and enterprises, and financial institution partners, which are outside the Company's control."
+  },
+  {
+   "id": 35,
+   "desc": "The company exposed to credit risks associated with providing instant and early settlement for the Company's customers."
+  },
+  {
+   "id": 36,
+   "desc": "The Company's reliance on third-party data, technology and software introduces risks of regulatory non-compliance, intellectual property infringements, misappropriations and malfunctions outside our control, which could result in financial losses and damage to its business and reputation."
+  },
+  {
+   "id": 37,
+   "desc": "The Company's success depends on merchants promoting, integrating and supporting its platform, and a failures to do so could materially and adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 38,
+   "desc": "Disruptions in third-party software systems and unfavourable changes to the algorithms, policies or access to online channels could limit audience engagement and traffic. Moreover, poor placement or reviews of its Apps in application marketplaces could decrease usage and brand recognition, materially and adversely affecting the Company's business, financial condition and results of operations."
+  },
+  {
+   "id": 39,
+   "desc": "The company has in the past entered into related party transactions and may continue to do so in the future, which may potentially involve conflicts of interest with the equity shareholders."
+  },
+  {
+   "id": 40,
+   "desc": "The company has not entered into any definitive arrangements to utilize certain portions of the Net Proceeds. The Company's funding requirements and deployment of the Net Proceeds of the Fresh Issue are based on management estimates and have not been independently appraised. Any variation in the utilization of its Net Proceeds as disclosed in this Red Herring Prospectus would be subject to certain compliance requirements, including prior Shareholders' approval."
+  },
+  {
+   "id": 41,
+   "desc": "A portion of the Net Proceeds is proposed to be utilized for repayment or pre-payment, in full or part, all or a portion of certain loans availed by it from Axis Bank Limited and Citibank N.A., affiliates of certain BRLMs to the Offer."
+  },
+  {
+   "id": 42,
+   "desc": "Some aspects of the Company's platforms include open source software and the Company's use of such software could adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 43,
+   "desc": "Misconduct and errors by the Company's employees, vendors, service providers and/ or customers could harm its business and reputation."
+  },
+  {
+   "id": 44,
+   "desc": "The company may require additional capital to support the growth of its business and this capital might not be available on acceptable terms, if at all."
+  },
+  {
+   "id": 45,
+   "desc": "The company has Rs.3,310.40 million of contingent liabilities as of June 30, 2025. If any of these contingent liabilities materialize, the Company's financial condition, results of operations and cash flows could be adversely affected."
+  },
+  {
+   "id": 46,
+   "desc": "The Company's Directors have been unable to locate specific records of their past employment experience to supplement their past experience and therefore the company has been constrained to include limited disclosure for their respective profiles in this Red Herring Prospectus."
+  },
+  {
+   "id": 47,
+   "desc": "The Company's Associate and Group Company, Agya Technologies Private Limited (\"Agya\"), is currently non-compliant with the RBI's requirement relating to the constitution of a nomination and remuneration committee, and has filed an application with the RBI for appointment of directors, which is currently pending."
+  },
+  {
+   "id": 48,
+   "desc": "Certain of the Company's corporate records are not traceable. Further, certain filings may have inadvertent errors or inaccuracies.The company cannot assure you that regulatory proceedings or actions will not be initiated against it in the future or that we will not be subject to any penalty imposed by the competent regulatory authority."
+  },
+  {
+   "id": 49,
+   "desc": "Changes in market interest rates, or rules and regulations surrounding market interest rates, could have an adverse effect on the Company's business, financial condition and results of operations."
+  },
+  {
+   "id": 50,
+   "desc": "The Company's insurance policies may not be sufficient to protect it from all business risks, and if the Company's insurance coverage is inadequate, it may have an adverse effect on its business, financial condition and results of operations."
+  },
+  {
+   "id": 51,
+   "desc": "The Company's inability to collect trade receivables and default in payment from its customers could adversely affect the Company's business, financial condition and results of operations and cash flows."
+  },
+  {
+   "id": 52,
+   "desc": "The Company's Directors, Key Managerial Personnel and Senior Management Personnel have interests in the Company beyond their remuneration and reimbursement of any expenses."
+  },
+  {
+   "id": 53,
+   "desc": "A significant portion of the Company's asset base includes digital check-out points, goodwill and intangible assets which could be subject to impairment."
+  },
+  {
+   "id": 54,
+   "desc": "The company may not be able to renew leases or control rent increases at the Company's existing offices on commercially reasonable terms, or at all, which could have an adverse impact on its operations and results of operations."
+  },
+  {
+   "id": 55,
+   "desc": "Any failures or significant weakness of its internal control systems could result in operational errors or incidents of fraud, which would adversely affect the Company's profitability and reputation."
+  },
+  {
+   "id": 56,
+   "desc": "The Company and certain of its Subsidiaries have availed loans from banks and other financial institutions, which may be recalled on demand."
+  },
+  {
+   "id": 57,
+   "desc": "The company is subject to risks associated with exchange rate fluctuations, which can adversely affect the Company's net profit, finance costs and margins."
+  },
+  {
+   "id": 58,
+   "desc": "The Company's business, our internal projections and its ability to forecast the Company's business opportunities and revenues are subject to certain significant risks, assumptions, estimates and uncertainties, including factors beyond the Company's control, and the company has experienced in the past, and expect to continue to experience, fluctuations in the Company's revenues."
+  },
+  {
+   "id": 59,
+   "desc": "Certain sections of this Red Herring Prospectus contain information from the Redseer Report which has been exclusively commissioned and paid for by it in relation to the Offer and any reliance on such information for making an investment decision in this offering is subject to inherent risks."
+  },
+  {
+   "id": 60,
+   "desc": "The company tracks certain operational and non-GAAP metrics with internal systems and tools that are not independently verified by third parties. Certain of its operational metrics are subject to inherent challenges in measurement and any real or perceived inaccuracies in such metrics may adversely affect the Company's business and reputation."
+  }
+ ],
+ "about": "We are a technology company focused on digitizing commerce through digital payments and issuing solutions for merchants, consumer brands and enterprises, and financial institutions. Our advanced technology infrastructure helps to accelerate the digitization journey of our customers in India, Malaysia, UAE, Singapore, Australia, the U.S and Africa. We broadly categorize our offerings into our \"Digital Infrastructure and Transaction Platform\" and our \"Issuing and Acquiring Platform\".",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 67,
+   "amt": 14807
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 871,
+   "amt": 192491
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 938,
+   "amt": 207298
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 67,
+   "shares": 4489,
+   "amt": 992069
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 68,
+   "shares": 4556,
+   "amt": 1006876
+  }
+ ],
+ "slug": "pine-labs-ltd"
+}

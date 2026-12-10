@@ -1,0 +1,333 @@
+{
+ "compDetails": {
+  "ipoId": 90636,
+  "compName": "Aegeus Technologies Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0WR901013",
+  "slug": "aegeus-technologies-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-08-04",
+  "endDt": "2026-08-06",
+  "listedDt": "2026-08-11",
+  "allotDt": "2026-08-07",
+  "creditOfShares": "2026-08-10",
+  "initiationOfRefunds": "2026-08-07",
+  "compCategory": "SME",
+  "lowLt": 100,
+  "uppLt": 105,
+  "lotSize": 1200,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 23.71
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 39.36,
+    "totalProfit": 4.02,
+    "totalRevenue": 40.94
+   },
+   {
+    "year": 2025,
+    "totalAssets": 22.19,
+    "totalProfit": 1.39,
+    "totalRevenue": 21.89
+   },
+   {
+    "year": 2024,
+    "totalAssets": 13.56,
+    "totalProfit": 0.93,
+    "totalRevenue": 15.27
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 39.6,
+    "totalProfit": 4.47,
+    "totalRevenue": 40.94
+   },
+   {
+    "year": 2025,
+    "totalAssets": 22.14,
+    "totalProfit": 1.35,
+    "totalRevenue": 21.89
+   },
+   {
+    "year": 2024,
+    "totalAssets": 13.89,
+    "totalProfit": 1.03,
+    "totalRevenue": 15.27
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-08-04",
+   "qib": 23.8837920489297,
+   "nii": 23.2451361867704,
+   "employee": 0,
+   "retail": 25.5851063829787,
+   "total": 24.33
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Designing and execution capabilities."
+  },
+  {
+   "id": 2,
+   "desc": "Experienced management team and a motivated and efficient work force."
+  },
+  {
+   "id": 3,
+   "desc": "Cordial relations with our consumers."
+  },
+  {
+   "id": 4,
+   "desc": "Quality assurance and control."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "We depend on a limited number of customers for a significant portion of our revenues. The loss of a major\r\ncustomer or significant reduction in demand from any of our major customers may adversely affect our business,\r\nfinancial condition, results of operations and profitability."
+  },
+  {
+   "id": 2,
+   "desc": "Unpredictable soiling patterns, seasonal variations and extreme weather events could materially and\r\nadversely affect the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 3,
+   "desc": "Manufacturing or quality control issues in the company's products could adversely affect its business and reputation."
+  },
+  {
+   "id": 4,
+   "desc": "Limited market adoption of robotic solar panel cleaning solutions and uncertainty regarding industry maturity."
+  },
+  {
+   "id": 5,
+   "desc": "Rapid technological change and risk of obsolescence in robotic cleaning solutions."
+  },
+  {
+   "id": 6,
+   "desc": "There are outstanding legal proceedings involving our Company as well as our promoter/promoter group, Key\r\nManagerial personel (KMPs) and Senior Manager Personel . Any adverse outcome on such proceedings may\r\naffect our business, financial condition and reputation."
+  },
+  {
+   "id": 7,
+   "desc": "Dependence on timely completion of land acquisition and construction for capacity expansion."
+  },
+  {
+   "id": 8,
+   "desc": "Our Top 10 Suppliers contribute a significant portion of our raw material Any dispute with one or more of them\r\nmay adversely affect our business operations."
+  },
+  {
+   "id": 9,
+   "desc": "Under-utilization of our current manufacturing facility and any inability to effectively utilize our manufacturing\r\ncapacity could have an adverse effect on our business, future prospects and financial performance."
+  },
+  {
+   "id": 10,
+   "desc": "Risks related to allocation of net proceeds towards product development."
+  },
+  {
+   "id": 11,
+   "desc": "A significant portion of the company's revenue is derived from the unicorn smart product."
+  },
+  {
+   "id": 12,
+   "desc": "Our Company requires significant amount of working capital for a continuing growth. Our inability to meet our\r\nworking capital requirements may adversely affect our results of operations."
+  },
+  {
+   "id": 13,
+   "desc": "Our company's property used as its Registered offices and factory for the purpose of its operations is not owned\r\nby us. Any termination of the relevant lease agreements could adversely affect our operations."
+  },
+  {
+   "id": 14,
+   "desc": "We had negative cash flows from operating, investing and financing activities as per the restated financial\r\nstatements in the past and may continue to have negative cash flows in the future."
+  },
+  {
+   "id": 15,
+   "desc": "Our recent revenue and profitability growth may not be sustainable, and any adverse changes in market\r\nconditions, supplier arrangements or costs could adversely affect our financial performance."
+  },
+  {
+   "id": 16,
+   "desc": "Our Company is dependent on third parties for the supply of raw materials required for our products and is\r\nexposed to risks relating to fluctuations in prices and shortage of raw materials. Further, we do not have any\r\nlong-term supply agreements with the raw material providers."
+  },
+  {
+   "id": 17,
+   "desc": "Reliance on key promoters, senior management, and technical personnel for business continuity."
+  },
+  {
+   "id": 18,
+   "desc": "The Pre-IPO shareholding of our promoters and promoter group is 64.75% and the post-IPO shareholding will\r\nremain 47.29%. The market's perception of their reduced shareholding may impact the valuation and liquidity\r\nof their shares."
+  },
+  {
+   "id": 19,
+   "desc": "We do not have long-term arrangements with online platforms, event organizers, or other marketing partners,\r\nwhich may affect the continuity and effectiveness of our marketing initiatives."
+  },
+  {
+   "id": 20,
+   "desc": "Our Company have made delays/Non-Compliance with certain statutory provisions of the Companies Act, 2013\r\nand Foreign Exchange Management Act, 1999. Such delayed filings/Non-Compliance may attract penalties and\r\nprosecution against the Company and its directors, which could impact the financial position of the Company to\r\nthat extent."
+  },
+  {
+   "id": 21,
+   "desc": "Our Company may incur penalties or liabilities for non-compliance with certain provisions of the GST Act,\r\nIncome Tax and other applicable laws in the last 5 years."
+  },
+  {
+   "id": 22,
+   "desc": "The Company has entered into certain related party transactions in the past and may continue to do so in the\r\nfuture."
+  },
+  {
+   "id": 23,
+   "desc": "Our Company has obtained unsecured loans amounting to Rs. 531.33 Lakhs on the basis of restated consolidated\r\nfinancial statements that may be recalled by the lenders at any time."
+  },
+  {
+   "id": 24,
+   "desc": "We may not be able to prevent infringement or unauthorized use of our trademarks and patents, which could\r\ndilute our competitive advantage and adversely affect our business, results of operations, and financial\r\ncondition."
+  },
+  {
+   "id": 25,
+   "desc": "Our insurance coverage in connection with our business may not be adequate and may adversely affect our\r\noperations and profitability."
+  },
+  {
+   "id": 26,
+   "desc": "Our Company's operation and growth is dependent upon successful implementation of our business strategies."
+  },
+  {
+   "id": 27,
+   "desc": "Cybersecurity threats continue to increase in frequency and sophistication. A successful cybersecurity attack\r\ncould interrupt or disrupt our information technology systems, softwares, websites, applications or cause the loss\r\nof confidential or protected data, which could disrupt our business, force us to incur excessive costs or cause\r\nreputational harm."
+  },
+  {
+   "id": 28,
+   "desc": "In addition to normal remuneration, other benefits and reimbursement of expenses, some of our directors\r\n(including our Promoters) and Key Management Personnel are interested in our Company to the extent of their\r\nshareholding and dividend entitlement in our Company."
+  },
+  {
+   "id": 29,
+   "desc": "If we fail to maintain an effective system of internal controls, we may not be able to successfully manage or\r\naccurately report our financial risk."
+  },
+  {
+   "id": 30,
+   "desc": "None of our company's Board of Directors does not have experience of listed companies."
+  },
+  {
+   "id": 31,
+   "desc": "Expansion into new market segments and diversification of our products and services may expose us to\r\noperational challenges and may adversely affect our growth and profitability."
+  },
+  {
+   "id": 32,
+   "desc": "Fluctuation of Interest rate may adversely affect the Company's business."
+  },
+  {
+   "id": 33,
+   "desc": "Significant differences exist between Indian GAAP and other accounting principles, such as Ind AS, IFRS and\r\nU.S. GAAP, which may be material to investors' assessments of our financial condition, result of operations and\r\ncash flows."
+  },
+  {
+   "id": 34,
+   "desc": "Any variation in the utilisation of the Net Proceeds would be subject to certain compliance requirements,\r\nincluding prior shareholders' approval."
+  },
+  {
+   "id": 35,
+   "desc": "Our Company is subject to foreign exchange control regulations which can pose a risk of currency fluctuations."
+  },
+  {
+   "id": 36,
+   "desc": "Our Company's operation and growth is dependent upon successful implementation of our business strategies."
+  },
+  {
+   "id": 37,
+   "desc": "The Company has not paid any dividends in the past 3 financial years and its ability to pay dividends in the\r\nfuture may be affected by any material adverse effect on the company's future earnings, financial condition or cash flows."
+  },
+  {
+   "id": 38,
+   "desc": "Our business operations are significantly dependent on the continued involvement of our Promoters, senior\r\nmanagement, and other key personnel. The loss of any of these individuals, or our inability to attract and retain\r\nqualified and experienced professionals, could adversely impact our business performance, results of operations,\r\nfinancial condition, and cash flows."
+  },
+  {
+   "id": 39,
+   "desc": "This Red Herring Prospectus contains information from third parties, including an industry report prepared by\r\nan independent third-party research agency, Infomerics Analytics and Research Private Limited, which we have\r\ncommissioned and paid for purposes of confirming our understanding of the industry exclusively in connection\r\nwith the Offer."
+  },
+  {
+   "id": 40,
+   "desc": "The company could be harmed by employee misconduct, errors, fraud, theft, misbehaviour, negligence, or data theft, which\r\nare difficult to detect, and any such incidents could adversely affect its financial condition, results of operations,\r\nand reputation."
+  },
+  {
+   "id": 41,
+   "desc": "Absence of directly comparable listed peers may limit the relevance of industry comparisons used for valuation\r\nand investor analysis."
+  },
+  {
+   "id": 42,
+   "desc": "Changes in privacy and data protection laws could result in claims and may adversely affect the company's business,\r\nfinancial condition, and growth prospects."
+  },
+  {
+   "id": 43,
+   "desc": "The equity shares may be delayed in listing or may not be listed on the SME platform of BSE Limited,\r\nwhich could adversely affect the liquidity of the equity shares."
+  },
+  {
+   "id": 44,
+   "desc": "The Company's future funding requirements, in the form of further issue of capital or other securities and/or\r\nloans that might be availed by it, may turn out to be prejudicial to the interest of the shareholders depending\r\nupon the terms and conditions on which they are raised."
+  },
+  {
+   "id": 45,
+   "desc": "The average cost of acquisition of Equity Shares by the company's Promoters is lower than the issue price."
+  },
+  {
+   "id": 46,
+   "desc": "The company is subject to certain covenants under its borrowing arrangements, and any breach of these covenants may\r\nadversely affect the company's business, financial condition, and operations."
+  },
+  {
+   "id": 47,
+   "desc": "The company's present promoters are first-generation entrepreneurs and their limited experience in managing a\r\nlisted company may adversely affect its business and growth prospects."
+  },
+  {
+   "id": 48,
+   "desc": "The company has not identified any alternate source of funding and hence any failures or delay on its part to mobilize\r\nthe required resources or any shortfall in the issue proceeds may delay the implementation schedule."
+  },
+  {
+   "id": 49,
+   "desc": "Compliance with public listing requirements and increased regulatory scrutiny may strain the company's resources and\r\nadversely affect its business operations."
+  },
+  {
+   "id": 50,
+   "desc": "The company's independent directors does not possess educational qualifications relevant to its business operations, which\r\nmay affect their ability to provide effective oversight."
+  }
+ ],
+ "about": "Our Company is engaged in the business of designing and developing robotic and intelligent automation solutions for the solar energy sector. We focus on solar panel cleaning and operations &amp; maintenance (O&amp;M) two vital functions that significantly influence the efficiency, performance, and sustainability of solar power plants. Through our advanced waterless robotic cleaning systems, we effectively address soiling losses, enabling solar asset owners to enhance energy generation, minimize downtime, and optimize operational efficiency.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 252000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 252000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3600,
+   "amt": 378000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 8400,
+   "amt": 882000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 9600,
+   "amt": 1008000
+  }
+ ],
+ "slug": "aegeus-technologies-ltd"
+}

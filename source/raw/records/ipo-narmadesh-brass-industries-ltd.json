@@ -1,0 +1,546 @@
+{
+ "compDetails": {
+  "ipoId": 93340,
+  "compName": "Narmadesh Brass Industries Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0S1B01014",
+  "slug": "narmadesh-brass-industries-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-01-12",
+  "endDt": "2026-01-16",
+  "listedDt": "2026-01-21",
+  "allotDt": "2026-01-19",
+  "creditOfShares": "2026-01-20",
+  "initiationOfRefunds": "2026-01-20",
+  "compCategory": "SME",
+  "lowLt": 515,
+  "uppLt": 515,
+  "lotSize": 240,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 44.87
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 76.2,
+    "totalProfit": 3.55,
+    "totalRevenue": 95.22
+   },
+   {
+    "year": 2025,
+    "totalAssets": 57.39,
+    "totalProfit": 5.07,
+    "totalRevenue": 87.79
+   },
+   {
+    "year": 2024,
+    "totalAssets": 46.68,
+    "totalProfit": 7.1,
+    "totalRevenue": 78.88
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-01-12",
+   "qib": 0,
+   "nii": 0,
+   "employee": 0,
+   "retail": 0,
+   "total": 0
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Strategically located manufacturing facilities."
+  },
+  {
+   "id": 2,
+   "desc": "Stringent quality control mechanism ensuring standardized product quality."
+  },
+  {
+   "id": 3,
+   "desc": "Experienced Management team."
+  },
+  {
+   "id": 4,
+   "desc": "High standard of product quality and customer service."
+  },
+  {
+   "id": 5,
+   "desc": "In-house R&D, tool room and continuous new product developmentIn-house R&D, tool room and continuous new product development."
+  },
+  {
+   "id": 6,
+   "desc": "Well-equipped manufacturing facility."
+  },
+  {
+   "id": 7,
+   "desc": "Strategic location of its manufacturing facility."
+  },
+  {
+   "id": 8,
+   "desc": "Product Portfolio."
+  },
+  {
+   "id": 9,
+   "desc": "Experienced Promoters and Management Team."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "Our Company has been recently incorporated thus we have limited operating history as a Company which may make it difficult for investors to evaluate our historical performance or future prospects."
+  },
+  {
+   "id": 2,
+   "desc": "Our Company has negative cash flows from its operating and investing activities in the past years, details of which are given below. Sustained negative cash flow could impact on our growth and business."
+  },
+  {
+   "id": 3,
+   "desc": "An increase in the prices of our basic raw materials i.e. Brass Scrap, Copper and Zinc will raise our manufacturing costs and could adversely affect our profitability."
+  },
+  {
+   "id": 4,
+   "desc": "Under-utilization of our manufacturing capacities and an inability to effectively utilize our existing manufacturing capacities could have an adverse effect on our business, future prospects and future financial performance."
+  },
+  {
+   "id": 5,
+   "desc": "We require high working capital for our smooth day to day operations of business and any discontinuance or our inability to acquire adequate working capital timely and on favourable terms at a future date, may have an adverse effect on our operations, profitability and growth prospects."
+  },
+  {
+   "id": 6,
+   "desc": "Our business operates on a high volume-low margin model, which impacts our overall profitability."
+  },
+  {
+   "id": 7,
+   "desc": "Our top ten customers contribute majority of our revenues from operations. Any loss of business from one or more of them may adversely affect our revenues and profitability."
+  },
+  {
+   "id": 8,
+   "desc": "Certain typographical errors have been noticed in ROC filings at the time of conversion in URC-1 which was rectified at later stage by filing MGT-14."
+  },
+  {
+   "id": 9,
+   "desc": "We require certain approvals, licenses, registrations and permits to operate our business, and failure to obtain or renew them in a timely manner or maintain the statutory and regulatory permits and approvals required to operate our business may adversely affect our operations and financial conditions."
+  },
+  {
+   "id": 10,
+   "desc": "Failure to manage our trade receivables could have an adverse effect on our net sales, profitability, cash flow and liquidity."
+  },
+  {
+   "id": 11,
+   "desc": "Our operations involve melting of brass scrap in the furnaces which can be extremely dangerous and any accident, could cause serious injury to people or property which may adversely affect our production schedules, costs, sales and ability to meet customer demand."
+  },
+  {
+   "id": 12,
+   "desc": "There exists a potential conflict of interest between our Company and our Group Companies which may adversely affect our business."
+  },
+  {
+   "id": 13,
+   "desc": "We are subject to strict quality requirements and therefore incur significant expenses to maintain our product quality. Any failure to comply with such quality standards may lead to cancellation of existing and future orders which may adversely affect our reputation, financial conditions, cash flows and results of operations."
+  },
+  {
+   "id": 14,
+   "desc": "We require a number of approvals, NOCs, licences, registrations and permits in the ordinary course of our business. Some of the approvals are required to be transferred in the name of Narmadesh Brass Industries Limited from M/s. Narmada Brass Industries pursuant to conversion of partnership firm into our company and any failure or delay in obtaining the same in a timely manner may adversely affect our operations."
+  },
+  {
+   "id": 15,
+   "desc": "Any penalty or action taken by any regulatory authorities in future for non-compliance with provisions of corporate and other law could impact the financial position of the Company to that extent."
+  },
+  {
+   "id": 16,
+   "desc": "Our inability to accurately forecast demand for our products, and accordingly manage our inventory, may have an adverse effect on our business, cash flows, financial condition, and results of operations."
+  },
+  {
+   "id": 17,
+   "desc": "We do not own the manufacturing facilities, registered office and other place of operations from which we carry out our business activities. In case of non-renewal of lease agreements or dispute in relation to use of the said premise, our business and results of operations can be adversely affected."
+  },
+  {
+   "id": 18,
+   "desc": "The continued operation of our manufacturing facilities is crucial to our business. Any disruption, breakdown, or failure of machinery, disruption to power sources, or temporary shutdown of our manufacturing facility may significantly impact our business, financial condition, and cash flows."
+  },
+  {
+   "id": 19,
+   "desc": "Our business operations are majorly concentrated in certain geographical regions and any adverse developments affecting our operations in these regions could have a significant impact on our revenue and results of operations."
+  },
+  {
+   "id": 20,
+   "desc": "We are subject to competition from both organized and unorganized players in the market, which may significantly affect the fixation and realization of the price for our product, which may adversely affect our business operation and financial condition."
+  },
+  {
+   "id": 21,
+   "desc": "Our Company is in use of trademark, which is not registered under the Trademarks Act, 1999 as on date of Draft Prospectus. Thus, we may be subject to claims alleging breach of third party intellectual property rights."
+  },
+  {
+   "id": 22,
+   "desc": "We are heavily dependent on our Promoters and Key Managerial Personnel for the continued success of our business through their continuing services and strategic guidance and support."
+  },
+  {
+   "id": 23,
+   "desc": "We have in the past entered into related party transactions and may continue to do so in the future."
+  },
+  {
+   "id": 24,
+   "desc": "If we are not able to successfully manage our growth, our business and results of operations may be adversely affected."
+  },
+  {
+   "id": 25,
+   "desc": "Changes in technology may render our current technologies obsolete or require us to make substantial investments."
+  },
+  {
+   "id": 26,
+   "desc": "Adverse publicity regarding our products could negatively impact us."
+  },
+  {
+   "id": 27,
+   "desc": "The average cost of acquisition of Equity Shares by our Promoters and Selling Shareholders could be lower than the Offer price."
+  },
+  {
+   "id": 28,
+   "desc": "There are outstanding legal proceedings involving our Company, our Directors and our Promoters. Any adverse decisions could impact our cashflows and profit or loss to the extent of demand amount, interest and penalty, divert management time and attention, consume financial resources in their defense or prosecution, affect our reputation, standing and future business and have an adverse effect on our business, prospects, results of operations and financial condition."
+  },
+  {
+   "id": 29,
+   "desc": "Our industry is labour intensive and our business operations may be materially adversely affected by strikes, work stoppages or increased wage demands by our employees or those of our suppliers."
+  },
+  {
+   "id": 30,
+   "desc": "Dependence upon transportation services for supply and transportation of our products are subject to various uncertainties and risks, and delays in delivery may result in rejection of products by customer."
+  },
+  {
+   "id": 31,
+   "desc": "Our insurance coverage may not be adequate to protect us against certain operating hazards and this may have a material adverse effect on our business."
+  },
+  {
+   "id": 32,
+   "desc": "We have not made any alternate arrangements for meeting our capital requirements for the Objects of the Offer. Further we have not identified any alternate source of financing the Objects of the Offer. Any shortfall in raising / meeting the same could adversely affect our growth plans, business operations and financial condition."
+  },
+  {
+   "id": 33,
+   "desc": "The Promoters (including Promoter Group) and Directors hold almost 100% of the Equity Shares of our Company and are therefore interested in the Company's performance in addition to their remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 34,
+   "desc": "We have incurred significant indebtedness which exposes us to various risks which may have an adverse-affect on our business and results of our operations"
+  },
+  {
+   "id": 35,
+   "desc": "Our Company will not receive any proceeds from the Offer for Sale. The proceeds from the Offer for Sale shall be received directly by the Selling Shareholders."
+  },
+  {
+   "id": 36,
+   "desc": "Our Company has unsecured loans which are repayable on demand. Any demand from lenders for repayment of such unsecured loans may adversely affect our cash flows."
+  },
+  {
+   "id": 37,
+   "desc": "Fraud, theft, employee negligence or similar incidents may adversely affect our results of operations and financial condition."
+  },
+  {
+   "id": 38,
+   "desc": "We could be harmed by employee misconduct or errors that are difficult to detect and any such incidences could adversely affect our financial condition, results of operations and reputation."
+  },
+  {
+   "id": 39,
+   "desc": "We may not be able to sustain effective implementation of our business and growth strategy."
+  },
+  {
+   "id": 40,
+   "desc": "We are subject to the restrictive covenants of banks in respect of the Loans/ Credit Limits and other banking facilities availed from them."
+  },
+  {
+   "id": 41,
+   "desc": "Any Penalty or demand raised by statutory authorities in future will affect our financial position of the Company."
+  },
+  {
+   "id": 42,
+   "desc": "The Objects of the Offer for which funds are being raised, are based on our management estimates and have not been appraised by any bank or financial institution or any independent agency."
+  },
+  {
+   "id": 43,
+   "desc": "Information relating to our production capacities and the historical capacity utilization of our production facilities included in this Draft Prospectus is based on certain assumptions and has been subjected to rounding off, and future production and capacity utilization may vary."
+  },
+  {
+   "id": 44,
+   "desc": "Our Company has higher debt-equity ratio which requires significant cash flows to service our debts obligations, and this, together with the conditions and restrictions imposed by our financing arrangements, fluctuations in the interest rates may limit our ability to operate freely and grow our business."
+  },
+  {
+   "id": 45,
+   "desc": "Our ability to pay dividends in the future will depend upon our future earnings, financial condition, cash flows, working capital requirements, capital expenditure and restrictive covenants in our financing arrangements."
+  },
+  {
+   "id": 46,
+   "desc": "Certain key performance indicators for certain listed industry peers included in this Draft Prospectus have been sourced from public sources and there is no assurance that such financial and other industry information is complete"
+  },
+  {
+   "id": 47,
+   "desc": "There is no monitoring agency appointed by Our Company to monitor the utilization of the Issue proceeds. "
+  },
+  {
+   "id": 48,
+   "desc": "Our Promoters and the Promoter Group will jointly continue to retain majority shareholding in our Company after the issue, which will allow them to determine the outcome of the matters requiring the approval of shareholders."
+  },
+  {
+   "id": 49,
+   "desc": "Any future issuance of Equity Shares may dilute your shareholdings, and sale of the Equity Shares by our major shareholders may adversely affect the trading price of our Equity Shares."
+  },
+  {
+   "id": 50,
+   "desc": "We cannot guarantee the accuracy or completeness of facts and other statistics with respect to India, the Indian economy and industry in which we operate contained in the Draft Prospectus."
+  },
+  {
+   "id": 51,
+   "desc": "The company derives a significant portion of its revenue from the sale of brass rods and brass billets and any reduction in demand or in the manufacturing of such products could have an adverse effect on the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 52,
+   "desc": "The company is dependent on a few suppliers for supply of raw materials and any major disruption to the timely and adequate supplies of its raw materials could adversely affect the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 53,
+   "desc": "The company is significantly dependent on few customers for its revenue in a particular financial year. The loss of any one or more of such customers may have a material effect on the company's business operations and profitability."
+  },
+  {
+   "id": 54,
+   "desc": "Trade Receivables, Inventories and other current assets form a substantial part of the company's Total Assets. Failures to manage its trade receivables and inventories could have an adverse effect on the company's net sales, profitability, cash flow and liquidity."
+  },
+  {
+   "id": 55,
+   "desc": "Majority of revenue contribution comes from the Gujarat, Maharashtra and Delhi which contributed 91.85% 73.06%, 94.29%, 95.89% of the company's revenue from products in for the period ended September 30, 2025 and FY 2024-25, FY 2023-24 and F.Y 2022-23 respectively."
+  },
+  {
+   "id": 56,
+   "desc": "The company's manufacturing facility and Warehouse are not owned by it, and the company has only leasehold rights. In the event the company lose or are unable to renew such leasehold rights, the company's business, results of operations, financial condition and cash flows may be adversely affected."
+  },
+  {
+   "id": 57,
+   "desc": "The company has reported negative net cash flows in the past and may does so in the future, which may have adverse effect on its business operation."
+  },
+  {
+   "id": 58,
+   "desc": "The Company may have potential Conflicts of interest with its Promoter Company as they are engaged in similar line of business, which may have adverse effect on the company's business operation."
+  },
+  {
+   "id": 59,
+   "desc": "The Company, its Promoters, its Directors and its Group Companies are parties to certain legal proceedings. Any adverse decision in such proceedings may have a material adverse effect on the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 60,
+   "desc": "The company not entered into any agreement with the suppliers of machinery and equipment as specified in the Objects of the Offer. Further the amount allocated for purchases of machinery and equipment are based on the quotation received from supplier."
+  },
+  {
+   "id": 61,
+   "desc": "The Company has been recently incorporated thus the company has limited operating history as a Company which may make it difficult for investors to evaluate the company's historical performance or future prospects."
+  },
+  {
+   "id": 62,
+   "desc": "The company's revenue and cost of production is exposed to fluctuations in the prices of raw materials required for the manufacture as well as its availability, higher cost may have adverse effect on its business operation and margins."
+  },
+  {
+   "id": 63,
+   "desc": "The Company has availed unsecured loan from its Directors / Promoters which is repayable on demand. Any demand from the lender for repayment of such unsecured loan may affect the company's cash flow and financial condition."
+  },
+  {
+   "id": 64,
+   "desc": "The deployment of the Net Proceeds from the Fresh Issue are based on management estimates and have not been independently appraised by any bank or financial institution and is not subject to any monitoring by any independent agency and the Company's management will have flexibility in utilizing the Net Proceeds from the Fresh Issue"
+  },
+  {
+   "id": 65,
+   "desc": "The company's insurance coverage may not be sufficient or may not adequately protect it against any or all hazards, which may adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 66,
+   "desc": "Under-utilization of the company's manufacturing capacities and an inability to effectively utilize its existing manufacturing capacities could have an adverse effect on the company's business, future prospects and future financial performance."
+  },
+  {
+   "id": 67,
+   "desc": "The company's business is subject to seasonality and has sluggish sales in the first half of the financial year and picks up in second half and which may continue in the future."
+  },
+  {
+   "id": 68,
+   "desc": "The company has made certain typographical error in subscriber shareholding details in the past and the same were corrected. Recurrence of such instances in the future can expose it to compliance risk and penalties and can have adverse impact on the company's profitability and business operation."
+  },
+  {
+   "id": 69,
+   "desc": "The company requires a number of approvals, NOCs, licenses, registrations and permits in the ordinary course of its business. Some of the approvals are required to be transferred in the name of the Company \"Narmadesh Brass Industries Limited\" from the company's partnership firm .Narmada Brass Industries\" pursuant to conversion of partnership firm into company and any failures or delay in obtaining the same in a timely manner may adversely affect the company's operations."
+  },
+  {
+   "id": 70,
+   "desc": "The Company has purchased second hand machinery from its group company."
+  },
+  {
+   "id": 71,
+   "desc": "The company's existing manufacturing facility is concentrated in a single region i.e. Jamnagar, Gujarat, hence the company faces geographical concentration related risks."
+  },
+  {
+   "id": 72,
+   "desc": "In addition to normal remuneration, other benefits and reimbursement of expenses the company's directors (including its Promoters) and Key Management Personnel are interested in the Company to the extent of their shareholding and dividend entitlement in the Company."
+  },
+  {
+   "id": 73,
+   "desc": "The company's Promoters and Key Managerial Personnel play key role in the company's functioning and the company heavily rely on their knowledge and experience in operating its business and therefore, it is critical for the company's business that they remain associated with it."
+  },
+  {
+   "id": 74,
+   "desc": "The company's Balance sheet has a significant portion of Property Plant and Equipment including intangible asset. Any destruction, breakdown, theft its major plants or equipment or failures to repair or maintain the same may adversely affect the company's business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 75,
+   "desc": "Any delay or defaults in receipt of payments or dues from the company's customers could result in a reduction of its profits."
+  },
+  {
+   "id": 76,
+   "desc": "Any disruption to the steady and regular supply of workforce for its operations, including due to strikes, work stoppages or increased wage demands by the company's workforce or any other kind of disputes with our workforce or its inability to control the composition and cost of the company's workforce could adversely affect its business, cash flows and results of operations."
+  },
+  {
+   "id": 77,
+   "desc": "There have been past instances of procedural delays by the Company in making payments under the Employees Provident Fund and Miscellaneous Provisions Act, 1952 during the period ended September 30, 2025 and financials year ended 2024-25, 2023-24 and 2022-23. Any future instances of such delays may result in levy of penalties on the Company from the respective government authorities and in turn may have a material adverse impact on its financial condition and cash flows."
+  },
+  {
+   "id": 78,
+   "desc": "The Company is in use of trademark, which is not registered under the Trademarks Act, 1999 as on date of Prospectus. Thus, the company may be subject to claims alleging breach of third party intellectual property rights."
+  },
+  {
+   "id": 79,
+   "desc": "The market for brass products is growing and getting competitive."
+  },
+  {
+   "id": 80,
+   "desc": "The company's operations involve melting of brass scrap in the furnaces which can be extremely dangerous and any accident, could cause serious injury to people or property which may adversely affect its production schedules, costs, sales and ability to meet customer demand."
+  },
+  {
+   "id": 81,
+   "desc": "The company's failures to keep its technical knowledge confidential could erode the company's competitive advantage. The company possess certain technical knowledge about its products."
+  },
+  {
+   "id": 82,
+   "desc": "The company has incurred indebtedness which exposes it to various risks which may have an adverse effect on the company's business and results of operations. The company may also be unable to obtain future financing to fund its operations, expected capital expenditure and working capital requirements on favorable terms, or at all."
+  },
+  {
+   "id": 83,
+   "desc": "The company's Promoters Hitesh Dudhagara, Ronak Dudhagara, Krish Dudhagara and Sprayking Limited has extended personal guarantees in connection with certain of its debt facilities."
+  },
+  {
+   "id": 84,
+   "desc": "The company has not made any alternate arrangements for working capital requirements for the Objects of the Offer. Further the company has not identified any alternate source of financing the `Objects of the Offer'."
+  },
+  {
+   "id": 85,
+   "desc": "The company's working capital object is based on certain assumptions, any deviation from assumptions could affect its financial position."
+  },
+  {
+   "id": 86,
+   "desc": "The company has not commissioned an industry report for the disclosures made in the section titled `Industry Overview' and made disclosures on the basis of the data available on the internet and such data has not been independently verified by it."
+  },
+  {
+   "id": 87,
+   "desc": "Information relating to its installed capacities and the historical capacity utilization included in this Prospectus is based on various assumptions and estimates and future production and capacity utilisation may vary."
+  },
+  {
+   "id": 88,
+   "desc": "The average cost of acquisition of Equity Shares held by the company's Promoters could be lower than the Issue Price."
+  },
+  {
+   "id": 89,
+   "desc": "The Company has higher debt-equity ratio which requires significant cash flows to service its debts obligations, and this, together with the conditions and restrictions imposed by its financing arrangements, fluctuations in the interest rates may limit the company's ability to operate freely and grow its business."
+  },
+  {
+   "id": 90,
+   "desc": "In the event there is any delay in the completion of the Issue, there would be a corresponding delay in the completion of the objects/ schedule of implementation of this Issue which would in turn affect the company's revenues and results of operations."
+  },
+  {
+   "id": 91,
+   "desc": "The company is dependents on third party transportation providers for the delivery of its products to the company's customers."
+  },
+  {
+   "id": 92,
+   "desc": "Employee misconduct, errors or fraud could expose it to business risks or losses that could adversely affect the company's business prospects, results of operations and financial condition."
+  },
+  {
+   "id": 93,
+   "desc": "The company is subject to quality requirements and therefore incur significant expenses to maintain the company's product quality. Any failures to comply with such quality standards may lead to cancellation of existing and future orders which may adversely affect the company's reputation, financial conditions, cash flows and results of operations."
+  },
+  {
+   "id": 94,
+   "desc": "If the company is unable to manage its growth effectively or raise additional capital, the company's business, future financial performance and results of operations could be materially and adversely affected."
+  },
+  {
+   "id": 95,
+   "desc": "The Company may not be able to bring growth or successfully implement its business plan which could have an effect on the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 96,
+   "desc": "Changes in technology may render its current technologies obsolete or require it to make substantial investments."
+  },
+  {
+   "id": 97,
+   "desc": "The company may also be unable to obtain future financing to fund its operations, expected capital expenditure and working capital requirements on favorable terms, or at all."
+  },
+  {
+   "id": 98,
+   "desc": "Key challenges in the global brass industry such as global slowdown, availability of raw materials and price volatility, Trade barriers and environmental concerns and regulations that are beyond its control may have an adverse effect on the company's business and results of operations."
+  },
+  {
+   "id": 99,
+   "desc": "Any future issuance of Equity Shares may dilute your shareholding and sale of Equity Shares by the Promoter may adversely affect the trading price of the Equity Shares."
+  },
+  {
+   "id": 100,
+   "desc": "The company's ability to pay dividends in the future will depend upon future earnings, financial condition, cash flows, working capital requirements, capital expenditures and restrictive covenants in its financing arrangements."
+  },
+  {
+   "id": 101,
+   "desc": "There is no guarantee that the Equity Shares issued pursuant to the Issue will be listed on the SME Platform of BSE in a timely manner, or at all."
+  },
+  {
+   "id": 102,
+   "desc": "Pursuant to listing of the Equity Shares, the company may be subject to pre-emptive surveillance measures like Additional Surveillance Measure (\"ASM\") and Graded Surveillance Measures (\"GSM\") by the Stock Exchange in order to enhance market integrity and safeguard the interest of investors."
+  },
+  {
+   "id": 103,
+   "desc": "Non-compliance with and changes in, safety, health and environmental laws and other applicable regulations, might adversely affect the Company's results of operations and its financial condition."
+  }
+ ],
+ "about": "Narmada Brass Industries Limited manufactures brass products for domestic and international markets. Operating from an ISO 9001:2015 certified facility in Jamnagar, it produces billets, rods, and components, offering casting and forging services with a total annual capacity of 10,240 MT.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 480,
+   "amt": 247200
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 480,
+   "amt": 247200
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 720,
+   "amt": 370800
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 8,
+   "shares": 1920,
+   "amt": 988800
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 9,
+   "shares": 2160,
+   "amt": 1112400
+  }
+ ],
+ "slug": "narmadesh-brass-industries-ltd"
+}

@@ -1,0 +1,513 @@
+{
+ "compDetails": {
+  "ipoId": 94634,
+  "compName": "Gallard Steel Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0BUQ01012",
+  "slug": "gallard-steel-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2025-11-19",
+  "endDt": "2025-11-21",
+  "listedDt": "2025-11-26",
+  "allotDt": "2025-11-24",
+  "creditOfShares": "2025-11-25",
+  "initiationOfRefunds": "2025-11-25",
+  "compCategory": "SME",
+  "lowLt": 142,
+  "uppLt": 150,
+  "lotSize": 1000,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 37.5
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 90.39,
+    "totalProfit": 9.1,
+    "totalRevenue": 68.04
+   },
+   {
+    "year": 2025,
+    "totalAssets": 48.77,
+    "totalProfit": 6.07,
+    "totalRevenue": 53.32
+   },
+   {
+    "year": 2024,
+    "totalAssets": 39.13,
+    "totalProfit": 3.2,
+    "totalRevenue": 26.82
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 74.73,
+    "totalProfit": 6.74,
+    "totalRevenue": 57.47
+   },
+   {
+    "year": 2025,
+    "totalAssets": 37.86,
+    "totalProfit": 4.73,
+    "totalRevenue": 42.61
+   },
+   {
+    "year": 2024,
+    "totalAssets": 39.12,
+    "totalProfit": 3.18,
+    "totalRevenue": 26.82
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2025-11-19",
+   "qib": 228.48,
+   "nii": 463.85,
+   "employee": 0,
+   "retail": 351.58,
+   "total": 349.4
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "In-house manufacturing facilities."
+  },
+  {
+   "id": 2,
+   "desc": "Diverse Customer base."
+  },
+  {
+   "id": 3,
+   "desc": "Wide Geographical reach."
+  },
+  {
+   "id": 4,
+   "desc": "Stringent quality control mechanism ensuring standardized product quality."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company derives a significant portion of the revenue from the sale of traction motors and bogie assembly components to the railway sector and any decline in their demand may adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 2,
+   "desc": "Substantial portion of the revenue has been dependent upon few customers with which its do not have any firm commitments. The loss of any one or more of the major customers would have a material adverse effect on its business, cash flows, results of operations and financial conditions."
+  },
+  {
+   "id": 3,
+   "desc": "The Company does not have long-term agreements with suppliers for the input materials and a significant increase in the cost of, or a shortfall in the availability, or deterioration in the quality, of such input materials could have an adverse effect on its business and results of operations."
+  },
+  {
+   "id": 4,
+   "desc": "There are outstanding legal proceedings involving the Company, Subsidiary, Directors and Promoters. Any adverse decisions could impact its cash flows and profit or loss to the extent of demand amount, interest and penalty, divert management time and attention and have an adverse effect on the business, prospects, results of operations and financial condition."
+  },
+  {
+   "id": 5,
+   "desc": "Our Company and certain of its Directors have been subject to proceedings before the Hon'ble National Company Law\r\nTribunal (\"NCLT\") in connection with compounding application filed by our Company for violation of Section 185 of the\r\nCompanies Act, 2013, which may result in monetary penalties and could adversely affect our financial condition and\r\nreputation."
+  },
+  {
+   "id": 6,
+   "desc": "Its business operations are majorly concentrated in certain geographical regions and any adverse developments affecting its operations in these regions could have a significant impact on the revenue and results of operations."
+  },
+  {
+   "id": 7,
+   "desc": "The company does not own the existing manufacturing facility & registered office from which the carry out its business activities. In case of non-renewal of lease agreements or dispute in relation to use of the said premise, the business and results of operations can be adversely affected."
+  },
+  {
+   "id": 8,
+   "desc": "Expansion of the manufacturing facility requires substantial capital outlay before its realize any benefits or returns on investments."
+  },
+  {
+   "id": 9,
+   "desc": "Any disruptions or shutdown of the manufacturing operations at the existing facility could have an adverse effect on the business, financial condition and results of operations."
+  },
+  {
+   "id": 10,
+   "desc": "The company requires certain approvals, licenses, registrations and permits to operate its business and failure to obtain or renew them in a timely manner or maintain the statutory and regulatory permits and approvals required to operate the business may adversely affect its operations and financial conditions."
+  },
+  {
+   "id": 11,
+   "desc": "There have been instances of delays and non-deposit of certain statutory dues, including ESIC, PF and Professional Tax. Any cognizance being taken by respective authorities on non-compliance in payment of statutory obligations may result in penalties, interest liabilities, or regulatory actions, which could adversely impact the business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 12,
+   "desc": "One of the promoter, Kaid Johar Kalabhai, was disqualified from being a director by MCA in the past for period from November 01, 2016 to October 31, 2021."
+  },
+  {
+   "id": 13,
+   "desc": "The company intend to utilize a portion of the Net Proceeds for funding the capital expenditure requirements. While its have shortlisted vendors and obtained quotations from them, Its yet to place orders or enter into definitive agreements with the vendors in relation to such capital expenditure requirements, except for the Horizontal Center Nexus 8800 machine."
+  },
+  {
+   "id": 14,
+   "desc": "Its failures to identify and understand evolving industry trends and preferences and to develop new products to meet its customers' demands may materially adversely affect the business."
+  },
+  {
+   "id": 15,
+   "desc": "Trade receivables form a major part of the current assets and net worth. Failure to manage its trade receivables could have an adverse effect on the net sales, profitability, cash flow and liquidity."
+  },
+  {
+   "id": 16,
+   "desc": "The Company had negative cash flows in the past, details of which are given below. Sustained negative cash flow could impact its growth and business."
+  },
+  {
+   "id": 17,
+   "desc": "The company insurance coverage may not be adequate to protect it against certain operating hazards and this may have a material adverse effect on the business."
+  },
+  {
+   "id": 18,
+   "desc": "Under-utilization of the manufacturing capacities and an inability to effectively utilize its expanded manufacturing capacities could have an adverse effect on the business, future prospects and future financial performance."
+  },
+  {
+   "id": 19,
+   "desc": "Any failures to accurately forecast demand for the products and accordingly manage the inventory, may have an adverse effect on its business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 20,
+   "desc": "The Company is in use of trademark, which is not registered under the Trademarks Act, 1999 as on date of Draft Red Herring Prospectus. Thus, its may be subject to claims alleging breach of third party intellectual property rights."
+  },
+  {
+   "id": 21,
+   "desc": "The company is dependent upon the experience and skill of the Promoters, Key Managerial Personnel and Senior Management Personnel for conducting its business and undertaking our day-to-day operations. The loss of or its inability to retain, such persons could materially and adversely affect the business performance. In addition, excess rate of attrition amongst the personnel engaged by the Company may have an adverse impact on the business operations."
+  },
+  {
+   "id": 22,
+   "desc": "There are certain non-compliances made by the Company in respect of the provisions of Companies Act, 2013. Any penalty or action taken by regulatory authorities in the future for these or other corporate or legal non-compliances could impact the financial position of the Company."
+  },
+  {
+   "id": 23,
+   "desc": "The company have in the past entered into related party transactions and may continue to do so in the future."
+  },
+  {
+   "id": 24,
+   "desc": "The company operates in a competitive industry and increased competition may lead to a reduction in the revenues, reduced profit margins or a loss of market share."
+  },
+  {
+   "id": 25,
+   "desc": "Changes in technology may render the current technologies obsolete or require it to make substantial investments."
+  },
+  {
+   "id": 26,
+   "desc": "Adverse publicity regarding the products could negatively impact it."
+  },
+  {
+   "id": 27,
+   "desc": "If the company is not able to successfully manage its growth, our business and results of operations may be adversely affected."
+  },
+  {
+   "id": 28,
+   "desc": "The average cost of acquisition of Equity Shares by the Promoters could be lower than the Issue price."
+  },
+  {
+   "id": 29,
+   "desc": "The Promoters or directors do not possess experience in managing publicly listed companies."
+  },
+  {
+   "id": 30,
+   "desc": "Its industry is labour intensive and the business operations may be materially adversely affected by strikes, work stoppages or increased wage demands by the employees or those of the suppliers."
+  },
+  {
+   "id": 31,
+   "desc": "The company is majorly dependent on third-party logistics service providers for the transportation of raw materials and finished products."
+  },
+  {
+   "id": 32,
+   "desc": "The company operations are subject to high working capital requirements. Its inability to maintain an optimal level of working capital required for the business may impact the operations adversely."
+  },
+  {
+   "id": 33,
+   "desc": "The Promoters (including Promoter Group), Directors, KMP's and Senior Management Personnel hold 95.14% of the Equity Shares of the Company and are therefore interested in the Company's performance in addition to their remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 34,
+   "desc": "The company has incurred significant indebtedness which exposes it to various risks which may have an adverse-affect on its business and results of operations."
+  },
+  {
+   "id": 35,
+   "desc": "Fraud, theft, employee negligence or similar incidents may adversely affect the results of operations and financial condition."
+  },
+  {
+   "id": 36,
+   "desc": "The company could be harmed by employee misconduct or errors that are difficult to detect and any such incidences could adversely affect the financial condition, results of operations and reputation."
+  },
+  {
+   "id": 37,
+   "desc": "Loans availed by the Company has been secured on personal guarantees of the Promoters. The company business, financial condition, results of operations, cash flows and prospects may be adversely affected in case of invocation of any personal guarantees provided by the Promoters."
+  },
+  {
+   "id": 38,
+   "desc": "The company has not identified any alternate source of funding and hence any failure or delay on its part to mobilize the required resources or any shortfall in the Issue proceeds may delay the implementation schedule."
+  },
+  {
+   "id": 39,
+   "desc": "The Company engages contract labour at its manufacturing facility and its may be liable for or exposed to litigations, sanctions, penalties or losses arising from accidents or damages caused by the workers or contractors."
+  },
+  {
+   "id": 40,
+   "desc": "Its subject to the restrictive covenants of banks in respect of the Loans/ Credit Limits and other banking facilities availed from them."
+  },
+  {
+   "id": 41,
+   "desc": "Any variation in the utilization of the Net Proceeds would be subject to certain compliance requirements, including prior shareholders' approval."
+  },
+  {
+   "id": 42,
+   "desc": "The Objects of the Issue for which funds are being raised, are based on its management estimates and have not been appraised by any bank or financial institution or any independent agency."
+  },
+  {
+   "id": 43,
+   "desc": "Information relating to the production capacities and the historical capacity utilization of its production facilities included in this Draft Red Herring Prospectus is based on certain assumptions and has been subjected to rounding off and future production and capacity utilization may vary."
+  },
+  {
+   "id": 44,
+   "desc": "Its ability to pay any dividends will depend upon future earnings, financial condition, cash flows, working capital requirements and capital expenditures."
+  },
+  {
+   "id": 45,
+   "desc": "Certain key performance indicators for certain listed industry peers included in this Draft Red Herring Prospectus have been sourced from public sources and there is no assurance that such financial and other industry information is complete."
+  },
+  {
+   "id": 46,
+   "desc": "There is no monitoring agency appointed by the Company to monitor the utilization of the Issue proceeds."
+  },
+  {
+   "id": 47,
+   "desc": "The Promoter and the Promoter Group will jointly continue to retain majority shareholding in the Company after the issue, which will allow them to determine the outcome of the matters requiring the approval of shareholders."
+  },
+  {
+   "id": 48,
+   "desc": "Any future issuance of Equity Shares may dilute your shareholdings and sale of the Equity Shares by its major shareholders may adversely affect the trading price of the Equity Shares."
+  },
+  {
+   "id": 49,
+   "desc": "Certain data mentioned in this Draft Red Herring Prospectus has not been independently verified."
+  },
+  {
+   "id": 50,
+   "desc": "One of our promoter, Mr. Kaid Johar Kalabhai, was disqualified from being a director by MCA in the past for period from\r\nNovember 01, 2016 to October 31, 2021."
+  },
+  {
+   "id": 51,
+   "desc": "Our Company had negative cash flows in the past, details of which are given below. Sustained negative cash flow could\r\nimpact our growth and business."
+  },
+  {
+   "id": 52,
+   "desc": "Any disruptions or shutdown of our manufacturing operations at our existing facility could have an adverse effect on our\r\nbusiness, financial condition and results of operations."
+  },
+  {
+   "id": 53,
+   "desc": "We require certain approvals, licenses, registrations and permits to operate our business and failure to obtain or renew\r\nthem in a timely manner or maintain the statutory and regulatory permits and approvals required to operate our business\r\nmay adversely affect our operations and financial conditions."
+  },
+  {
+   "id": 54,
+   "desc": "There have been instances of delays and non-deposit of certain statutory dues, including ESIC, PF and Professional Tax.\r\nAny cognizance being taken by respective authorities on non-compliance in payment of statutory obligations may result\r\nin penalties, interest liabilities, or regulatory actions, which could adversely impact our business, financial condition,\r\nresults of operations and cash flows."
+  },
+  {
+   "id": 55,
+   "desc": "We intend to utilize a portion of the Net Proceeds for funding our capital expenditure requirements. While we have\r\nshortlisted vendors and obtained quotations from them, we are yet to place orders or enter into definitive agreements with\r\nthe vendors in relation to such capital expenditure requirements, except for the Horizontal Center Nexus 8800 machine."
+  },
+  {
+   "id": 56,
+   "desc": "Dependence on third-party job work to meet excess production demands may adversely impact our operations and\r\nfinancial performance."
+  },
+  {
+   "id": 57,
+   "desc": "Past Delays in Statutory Filings with the Registrar of Companies and Associated Regulatory Risks"
+  },
+  {
+   "id": 58,
+   "desc": "We are subject to strict quality requirements and any failure to comply with quality standards may lead to cancellation of\r\nexisting and future orders, product recalls, product liability, warranty claims and other disputes and claims."
+  },
+  {
+   "id": 59,
+   "desc": "Our failure to identify and understand evolving industry trends and preferences and to develop new products to meet our\r\ncustomers' demands may materially adversely affect our business."
+  },
+  {
+   "id": 60,
+   "desc": "Trade receivables form a major part of our current assets and net worth. Failure to manage our trade receivables could\r\nhave an adverse effect on our net sales, profitability, cash flow and liquidity."
+  },
+  {
+   "id": 61,
+   "desc": "Our insurance coverage may not be adequate to protect us against certain operating hazards and this may have a material\r\nadverse effect on our business."
+  },
+  {
+   "id": 62,
+   "desc": "Under-utilization of our manufacturing capacities and an inability to effectively utilize our expanded manufacturing\r\ncapacities could have an adverse effect on our business, future prospects and future financial performance."
+  },
+  {
+   "id": 63,
+   "desc": "Certain statutory registration certificates, which including the Professional Tax registration certificates, is currently not\r\ntraceable."
+  },
+  {
+   "id": 64,
+   "desc": "Any failure to accurately forecast demand for our products and accordingly manage our inventory, may have an adverse\r\neffect on our business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 65,
+   "desc": "Our Company is in use of trademark, which is not registered under the Trademarks Act, 1999 as on date of Red Herring\r\nProspectus. Thus, we may be subject to claims alleging breach of third party intellectual property rights."
+  },
+  {
+   "id": 66,
+   "desc": "We are dependent upon the experience and skill of our Promoters, Key Managerial Personnel and Senior Management\r\nPersonnel for conducting our business and undertaking our day-to-day operations. The loss of or our inability to retain,\r\nsuch persons could materially and adversely affect our business performance. In addition, excess rate of attrition amongst\r\nthe personnel engaged by our Company may have an adverse impact on our business operations."
+  },
+  {
+   "id": 67,
+   "desc": "There are certain non-compliances made by our Company in respect of the provisions of Companies Act, 2013. Any\r\npenalty or action taken by regulatory authorities in the future for these or other corporate or legal non-compliances could\r\nimpact the financial position of the Company."
+  },
+  {
+   "id": 68,
+   "desc": "We have in the past entered into related party transactions and may continue to do so in the future."
+  },
+  {
+   "id": 69,
+   "desc": "We operate in a competitive industry and increased competition may lead to a reduction in our revenues, reduced profit\r\nmargins or a loss of market share."
+  },
+  {
+   "id": 70,
+   "desc": "Changes in technology may render our current technologies obsolete or require us to make substantial investments."
+  },
+  {
+   "id": 71,
+   "desc": "Adverse publicity regarding our products could negatively impact us."
+  },
+  {
+   "id": 72,
+   "desc": "If we are not able to successfully manage our growth, our business and results of operations may be adversely affected."
+  },
+  {
+   "id": 73,
+   "desc": "The average cost of acquisition of Equity Shares by our Promoters could be lower than the Issue price."
+  },
+  {
+   "id": 74,
+   "desc": "Our Promoters or directors do not possess experience in managing publicly listed companies."
+  },
+  {
+   "id": 75,
+   "desc": "Our industry is labour intensive and our business operations may be materially adversely affected by strikes, work\r\nstoppages or increased wage demands by our employees or those of our suppliers."
+  },
+  {
+   "id": 76,
+   "desc": "Our company is majorly dependent on third-party logistics service providers for the transportation of raw materials and\r\nfinished products."
+  },
+  {
+   "id": 77,
+   "desc": "Our operations are subject to high working capital requirements. Our inability to maintain an optimal level of working\r\ncapital required for our business may impact our operations adversely."
+  },
+  {
+   "id": 78,
+   "desc": "Our Promoters (including Promoter Group), Directors, KMP's and Senior Management Personnel hold 91.14% of the\r\nEquity Shares of our Company and are therefore interested in the Company's performance in addition to their\r\nremuneration and reimbursement of expenses."
+  },
+  {
+   "id": 79,
+   "desc": "We have incurred significant indebtedness which exposes us to various risks which may have an adverse-affect on our\r\nbusiness and results of operations"
+  },
+  {
+   "id": 80,
+   "desc": "Fraud, theft, employee negligence or similar incidents may adversely affect our results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 81,
+   "desc": "We could be harmed by employee misconduct or errors that are difficult to detect and any such incidences could adversely\r\naffect our financial condition, results of operations and reputation."
+  },
+  {
+   "id": 82,
+   "desc": "Loans availed by our Company has been secured on personal guarantees of our Promoters. Our business, financial\r\ncondition, results of operations, cash flows and prospects may be adversely affected in case of invocation of any personal\r\nguarantees provided by our Promoters."
+  },
+  {
+   "id": 83,
+   "desc": "We have not identified any alternate source of funding and hence any failure or delay on our part to mobilize the required\r\nresources or any shortfall in the Issue proceeds may delay the implementation schedule."
+  },
+  {
+   "id": 84,
+   "desc": "Our Company engages contract labour at its manufacturing facility and we may be liable for or exposed to litigations,\r\nsanctions, penalties or losses arising from accidents or damages caused by our workers or contractors."
+  },
+  {
+   "id": 85,
+   "desc": "We are subject to the restrictive covenants of banks in respect of the Loans/ Credit Limits and other banking facilities\r\navailed from them."
+  },
+  {
+   "id": 86,
+   "desc": "Any variation in the utilization of the Net Proceeds would be subject to certain compliance requirements, including prior\r\nshareholders' approval."
+  },
+  {
+   "id": 87,
+   "desc": "The Objects of the Issue for which funds are being raised, are based on our management estimates and have not been\r\nappraised by any bank or financial institution or any independent agency."
+  },
+  {
+   "id": 88,
+   "desc": "Information relating to our production capacities and the historical capacity utilization of our production facilities\r\nincluded in this Red Herring Prospectus is based on certain assumptions and has been subjected to rounding off and\r\nfuture production and capacity utilization may vary."
+  },
+  {
+   "id": 89,
+   "desc": "Our ability to pay any dividends will depend upon future earnings, financial condition, cash flows, working capital\r\nrequirements and capital expenditures."
+  },
+  {
+   "id": 90,
+   "desc": "Certain key performance indicators for certain listed industry peers included in this Red Herring Prospectus have been\r\nsourced from public sources and there is no assurance that such financial and other industry information is complete."
+  },
+  {
+   "id": 91,
+   "desc": "There is no monitoring agency appointed by Our Company to monitor the utilization of the Issue proceeds."
+  },
+  {
+   "id": 92,
+   "desc": "Our Promoter and the Promoter Group will jointly continue to retain majority shareholding in our Company after the\r\nissue, which will allow them to determine the outcome of the matters requiring the approval of shareholders."
+  },
+  {
+   "id": 93,
+   "desc": "Any future issuance of Equity Shares may dilute your shareholdings and sale of the Equity Shares by our major\r\nshareholders may adversely affect the trading price of our Equity Shares."
+  },
+  {
+   "id": 94,
+   "desc": "Certain data mentioned in this Red Herring Prospectus has not been independently verified."
+  },
+  {
+   "id": 95,
+   "desc": "There can be no assurance that the Equity Shares offered through this Issue will be listed on the SME Platform of BSE."
+  }
+ ],
+ "about": "Incorporated in 2015, we are an engineering company engaged in the manufacturing of ready-to-use components, assemblies, and subassemblies for Indian railways, defence, power generation and allied industries. Our product portfolio includes critical components such as traction motor components and bogie assembly components for the railway sector, sub assemblies for thermal and hydro turbines used in the power generation sector and components for industrial machinery, equipment and the defence sector. These components are manufactured using unmachined and machined castings made from metals including carbon steel, ductile iron, grey cast iron and medium and low alloy steels. Our clientele primarily comprises companies operating in the heavy engineering, railways and defence sector.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 300000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 300000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3000,
+   "amt": 450000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 6,
+   "shares": 6000,
+   "amt": 900000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 7,
+   "shares": 7000,
+   "amt": 1050000
+  }
+ ],
+ "slug": "gallard-steel-ltd"
+}

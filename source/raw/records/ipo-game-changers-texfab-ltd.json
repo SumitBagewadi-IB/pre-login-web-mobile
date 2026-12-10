@@ -1,0 +1,453 @@
+{
+ "compDetails": {
+  "ipoId": 94584,
+  "compName": "Game Changers Texfab Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1GUJ01014",
+  "slug": "game-changers-texfab-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2025-10-28",
+  "endDt": "2025-10-30",
+  "listedDt": "2025-11-04",
+  "allotDt": "2025-10-31",
+  "creditOfShares": "2025-11-03",
+  "initiationOfRefunds": "2025-11-03",
+  "compCategory": "SME",
+  "lowLt": 96,
+  "uppLt": 102,
+  "lotSize": null,
+  "exchange": [],
+  "discount": null,
+  "issueSize": 54.84
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 111.15,
+    "totalProfit": 18.23,
+    "totalRevenue": 138.75
+   },
+   {
+    "year": 2025,
+    "totalAssets": 51.41,
+    "totalProfit": 12.07,
+    "totalRevenue": 115.56
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 111.13,
+    "totalProfit": 18.24,
+    "totalRevenue": 138.75
+   },
+   {
+    "year": 2025,
+    "totalAssets": 51.41,
+    "totalProfit": 12.07,
+    "totalRevenue": 115.56
+   },
+   {
+    "year": 2024,
+    "totalAssets": 41.39,
+    "totalProfit": 4.27,
+    "totalRevenue": 97.84
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2025-10-28",
+   "qib": 1.00652173913043,
+   "nii": 1.35300925925926,
+   "employee": 0,
+   "retail": 1.18389261744966,
+   "total": 1.16
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Deemed Manufacturing."
+  },
+  {
+   "id": 2,
+   "desc": "International Tie-ups."
+  },
+  {
+   "id": 3,
+   "desc": "Technology Integration."
+  },
+  {
+   "id": 4,
+   "desc": "Designer On-boarding Initiative."
+  },
+  {
+   "id": 5,
+   "desc": "Digital Commerce Arrangements."
+  },
+  {
+   "id": 6,
+   "desc": "Boutique Partnerships."
+  },
+  {
+   "id": 7,
+   "desc": "Retail and Online Expansion."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "Its top customers contribute significant portion in the revenue of the Company. Any loss of business from one or more of them may adversely affect its revenues and profitability."
+  },
+  {
+   "id": 2,
+   "desc": "The company's top suppliers contribute majority of the purchases. Any loss of business with one or more of them may adversely affect its business operations and profitability."
+  },
+  {
+   "id": 3,
+   "desc": "The Company has not entered into any long-term contracts with any of its customers and the company typically operate on the basis of purchase orders. Inability to maintain regular order flow would adversely impact the company revenues and profitability."
+  },
+  {
+   "id": 4,
+   "desc": "Its business depends on the deemed manufacturing units for bulk Customization, Value Additions and other manufacturing operations. Any loss of or shutdown of operations of these units on any grounds could adversely affect its business or results of operations."
+  },
+  {
+   "id": 5,
+   "desc": "Any change in its consumer's likes, preferences or a change in their perception regarding the quality of the products may negatively affect the image and the reputation and in turn affect its revenues and profitability."
+  },
+  {
+   "id": 6,
+   "desc": "The future operating results are difficult to predict and may fluctuate or adversely vary from the past performance."
+  },
+  {
+   "id": 7,
+   "desc": "The company revenue seems to be quite concentrated, generating major part of its revenue from few domestic states."
+  },
+  {
+   "id": 8,
+   "desc": "There have been instances in the past where its have not made certain regulatory filings with the ROC and there were certain instances of discrepancies in relation to certain statutory filings and corporate records of the company."
+  },
+  {
+   "id": 9,
+   "desc": "The Company, Promoters, and Directors is involved in certain legal and regulatory proceedings. Any adverse decision in such proceedings may have a material adverse effect on its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 10,
+   "desc": "The company has delayed in filing some returns of statutory dues. Delays in making statutory payments may attract penalties, or any demand raised by statutory authorities in the future may affect the financial position of the company."
+  },
+  {
+   "id": 11,
+   "desc": "An inability to comply with repayment and other covenants in the financing agreements could adversely affect its business, financial condition, cash flows and credit rating."
+  },
+  {
+   "id": 12,
+   "desc": "If the company is unable to attract new clients the growth of the business and cash flows will be adversely affected."
+  },
+  {
+   "id": 13,
+   "desc": "The company limited digital presence may limit its growth and results of operations."
+  },
+  {
+   "id": 14,
+   "desc": "The company is dependent on third party logistics and support service providers for the delivery of raw materials and finished products and any disruptions in their services including transportation services or a decrease in the quality of their services may adversely affect its business, financial conditions and results of operations."
+  },
+  {
+   "id": 15,
+   "desc": "Its business is subject to seasonality."
+  },
+  {
+   "id": 16,
+   "desc": "The company registered office and retail stores are not located on land owned by it and is unregistered the company have only leasehold rights. Also in the event its lose or are unable to renew such leasehold rights, its business, results of operations, financial condition and cash flows may be adversely affected."
+  },
+  {
+   "id": 17,
+   "desc": "The company has significant power requirements for continuous running of the retail stores. Any disruption to the operations on account of interruption in power supply or any irregular or significant hike in power tariffs may have an effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 18,
+   "desc": "The company has entered into certain related party transactions and may continue to do so in future."
+  },
+  {
+   "id": 19,
+   "desc": "Any failures to protect or enforce the company  rights to own or use the trademark could have an adverse effect on its business and competitive position."
+  },
+  {
+   "id": 20,
+   "desc": "Any delays and/or defaults in customer payments could result in increase of working capital investment and/or reduction of the Company's profits, thereby affecting our operation and financial condition."
+  },
+  {
+   "id": 21,
+   "desc": "The company import Outdoor and PVC fabric from international suppliers and any adverse foreign exchange fluctuation could increase the cost of operations and affect its profitability. Further, any restriction or embargo on the sourcing of raw materials from certain countries could adversely affect its business and financial condition."
+  },
+  {
+   "id": 22,
+   "desc": "An inability to maintain adequate insurance cover in connection with its business may adversely affect the operations and profitability."
+  },
+  {
+   "id": 23,
+   "desc": "Any failures to obtain, renew and maintain requisite statutory and regulatory permits, licenses and approvals for the company operations from time to time may adversely affect its business."
+  },
+  {
+   "id": 24,
+   "desc": "The company has experienced negative cash flows from operating, investing as well as financing activities in the past year and may do so in the future, which could have a material adverse effect on its business, prospects, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 25,
+   "desc": "The company faces competition in its business from organized and unorganized players, which may adversely affect the business operation and financial condition."
+  },
+  {
+   "id": 26,
+   "desc": "The Company has not yet paid the applicable stamp duty on the allotment of securities. However, the process for making the stamp duty payment has been initiated and is currently underway. Non-payment of stamp duty may adversely affect its financial condition."
+  },
+  {
+   "id": 27,
+   "desc": "If the company service providers at deemed manufacturing units and its key suppliers from sourcing units is not able to or do not fulfil their service obligations, the company operations could be disrupted, and the operating results could be effected."
+  },
+  {
+   "id": 28,
+   "desc": "The company success largely depends upon its ability to attract and retain the Promoters, Directors, Key Managerial personnel with technical expertise. The company inability to attract and retain them and other personnel with technical expertise could adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 29,
+   "desc": "Its revenue from operations has reduced in Fiscal 2024 as compared to Fiscal 2023. If the company is unable to maintain or increase its revenue from operations, then it may have an adverse effect on the business operations and the growth strategies."
+  },
+  {
+   "id": 30,
+   "desc": "The company inability to manage inventory in an effective manner could affect its business."
+  },
+  {
+   "id": 31,
+   "desc": "The Issue Price, market capitalization to total income multiple, price to earnings ratio and enterprise value to EBITDA ratio based on the Issue Price of the Company, may not be indicative of the market price of the Equity Shares on listing."
+  },
+  {
+   "id": 32,
+   "desc": "The company has relied on the quotations received from third parties in relation to the funding Capital Expenditure towards opening of new stores which is proposed to be financed from the Issue proceeds of the IPO."
+  },
+  {
+   "id": 33,
+   "desc": "The deployment of funds raised through this Issue shall not be subject to any Monitoring Agency and shall be purely dependent on the discretion of the management of the Company."
+  },
+  {
+   "id": 34,
+   "desc": "The management will have broad discretion in how its apply the Net Proceeds, including interim use of the Net Proceeds, and there is no assurance that the objects of the Issue will be achieved within the time frame expected or at all, or that the deployment of the Net Proceeds in the manner intended by it will result in any increase in the value of the investment."
+  },
+  {
+   "id": 35,
+   "desc": "Its proposed capacity expansion plans is subject to the risk of unanticipated delays in implementation due to factors including delays in construction, obtaining regulatory approvals in timely manner and cost overruns."
+  },
+  {
+   "id": 36,
+   "desc": "The company funding requirements and the deployment of Net Proceeds is based on management estimates and quotations received and have not been independently appraised. Any variation in the utilisation of Net Proceeds of the Fresh Issue as disclosed in this Draft Red Herring Prospectus shall be subject to compliance requirements, including prior shareholders' approval."
+  },
+  {
+   "id": 37,
+   "desc": "Its ability to pay dividends in the future may be affected by any material adverse effect on the company future earnings, financial condition or cash flows."
+  },
+  {
+   "id": 38,
+   "desc": "The company is subject to the risk of failure of or a material weakness in its internal control systems."
+  },
+  {
+   "id": 39,
+   "desc": "The Company's top customers contribute significant portion in the revenue of the Company. Any loss of business from one or\r\nmore of them may adversely affect its revenues and profitability."
+  },
+  {
+   "id": 40,
+   "desc": "The Company's top suppliers contribute majority of its purchases. Any loss of business with one or more of them may\r\nadversely affect its business operations and profitability"
+  },
+  {
+   "id": 41,
+   "desc": "The Company has not entered into any long-term contracts with any of its customers and the company typically operate on\r\nthe basis of purchase orders. Inability to maintain regular order flow would adversely impact its revenues and\r\nprofitability."
+  },
+  {
+   "id": 42,
+   "desc": "The Company's business depends on its deemed manufacturing units for bulk Customization, Value Additions and other\r\nmanufacturing operations. Any loss of or shutdown of operations of these units on any grounds could adversely\r\naffect the Company's business or results of operations."
+  },
+  {
+   "id": 43,
+   "desc": "There have been instances of frequent changes in the statutory auditors of the Company in the past 3 financial\r\nyears. The company cannot assure you that such instances shall not occur in the future."
+  },
+  {
+   "id": 44,
+   "desc": "Any change in the Company's consumer's likes, preferences or a change in their perception regarding the quality of its\r\nproducts may negatively affect the image and the Company's reputation and in turn affect its revenues and profitability."
+  },
+  {
+   "id": 45,
+   "desc": "There have been instances in the past where the company has not made certain regulatory filings with the ROC and there\r\nwere certain instances of discrepancies in relation to certain statutory filings and corporate records of the Company's\r\ncompany."
+  },
+  {
+   "id": 46,
+   "desc": "The company's business is subject to seasonality."
+  },
+  {
+   "id": 47,
+   "desc": "The Company's registered office and retail stores are not located on land owned by it and are unregistered we have only\r\nleasehold rights. Also in the event the company lose or are unable to renew such leasehold rights, the Company's business, results of\r\noperations, financial condition and cash flows may be adversely affected."
+  },
+  {
+   "id": 48,
+   "desc": "The company has experienced negative cash flows from operating, investing as well as financing activities in the past year\r\nand may do so in the future, which could have a material adverse effect on its business, prospects, financial\r\ncondition, cash flows and results of operations."
+  },
+  {
+   "id": 49,
+   "desc": "The future operating results are difficult to predict and may fluctuate or adversely vary from the past\r\nperformance."
+  },
+  {
+   "id": 50,
+   "desc": "The Company's revenue seems to be quite concentrated, generating major part of its revenue from few domestic states."
+  },
+  {
+   "id": 51,
+   "desc": "The Company, Promoters, and Directors are involved in certain legal and regulatory proceedings. Any adverse\r\ndecision in such proceedings may have a material adverse effect on the Company's business, financial condition, cash flows\r\nand results of operations.javascript:__doPostBack('ctl00$ContentPlaceHolder1$GridRisk$ctl02$LibtnUpdate','')"
+  },
+  {
+   "id": 52,
+   "desc": "The Company had initially failed to pay the applicable stamp duty on the allotment of securities, as required under\r\nthe Indian Stamp Act, 1899 in a timely manner, the delayed payment of stamp duty may adversely affect the Company's\r\nbusiness operations and financial condition."
+  },
+  {
+   "id": 53,
+   "desc": "If the Company's service providers at deemed manufacturing units and its key suppliers from sourcing units are not able to\r\nor do not fulfil their service obligations,the Company's operations could be disrupted, and its operating results could be\r\neffected."
+  },
+  {
+   "id": 54,
+   "desc": "The company has delayed in filing some returns of statutory dues. Delays in making statutory payments may attract\r\npenalties, or any demand raised by statutory authorities in the future may affect the financial position of the\r\ncompany."
+  },
+  {
+   "id": 55,
+   "desc": "An inability to comply with repayment and other covenants in the financing agreements could adversely affect the Company's\r\nbusiness, financial condition, cash flows and credit rating."
+  },
+  {
+   "id": 56,
+   "desc": "If the company is unable to attract new clients the growth of its business and cash flows will be adversely affected."
+  },
+  {
+   "id": 57,
+   "desc": "The Company's limited digital presence may limit its growth and results of operations."
+  },
+  {
+   "id": 58,
+   "desc": "The Company's Promoter Group Entity,  Shree Balaji Tirpal Private Limited and Capitol Enterprises is engaged in\r\nsimilar line of business in fabrics. Any conflict of interest in future may occur between the business of Shree\r\nBalaji Tirpal Private Limited, Capitol Enterprises and us which may adversely affect its business, prospects,\r\nresults of operations and financial condition."
+  },
+  {
+   "id": 59,
+   "desc": "The company is dependent on third party logistics and support service providers for the delivery of raw materials and\r\nfinished products and any disruptions in their services including transportation services or a decrease in the quality\r\nof their services may adversely affect its business, financial conditions and results of operations."
+  },
+  {
+   "id": 60,
+   "desc": "The company has significant power requirements for continuous running of its retail stores. Any disruption to the Company's\r\noperations on account of interruption in power supply or any irregular or significant hike in power tariffs may\r\nhave an effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 61,
+   "desc": "The company has entered into certain related party transactions and may continue to do so in future."
+  },
+  {
+   "id": 62,
+   "desc": "Any failures to protect or enforce the Company's rights to own or use its trademark could have an adverse effect on the Company's\r\nbusiness and competitive position."
+  },
+  {
+   "id": 63,
+   "desc": "Any delays and/or defaults in customer payments could result in increase of working capital investment and/or\r\nreduction of the Company's profits, thereby affecting its operation and financial condition."
+  },
+  {
+   "id": 64,
+   "desc": "The company imports Outdoor and PVC fabric from international suppliers and any adverse foreign exchange fluctuation\r\ncould increase the Company's cost of operations and affect its profitability. Further, any restriction or embargo on the\r\nsourcing of raw materials from certain countries could adversely affect the Company's business and financial condition."
+  },
+  {
+   "id": 65,
+   "desc": "An inability to maintain adequate insurance cover in connection with the Company's business may adversely affect its\r\noperations and profitability."
+  },
+  {
+   "id": 66,
+   "desc": "Any failures to obtain, renew and maintain requisite statutory and regulatory permits, licenses and approvals for\r\nthe Company's operations from time to time may adversely affect its business."
+  },
+  {
+   "id": 67,
+   "desc": "The company faces competition in the Company's business from organized and unorganized players, which may adversely affect its\r\nbusiness operation and financial condition."
+  },
+  {
+   "id": 68,
+   "desc": "The Company's success largely depends upon its ability to attract and retain the Company's Promoters, Directors, Key Managerial\r\npersonnel with technical expertise. The Company's inability to attract and retain them and other personnel with technical\r\nexpertise could adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 69,
+   "desc": "The Company's revenue from operations has reduced in Fiscal 2024 as compared to Fiscal 2023. If the company is unable to maintain\r\nor increase its revenue from operations, then it may have an adverse effect on the Company's business operations and its\r\ngrowth strategies."
+  },
+  {
+   "id": 70,
+   "desc": "The Company's inability to manage inventory in an effective manner could affect its business."
+  },
+  {
+   "id": 71,
+   "desc": "The Issue Price, market capitalization to total income multiple, price to earnings ratio and enterprise value to\r\nEBITDA ratio based on the Issue Price of the Company, may not be indicative of the market price of the Equity\r\nShares on listing."
+  },
+  {
+   "id": 72,
+   "desc": "The company has relied on the quotations received from third parties in relation to the funding Capital Expenditure towards\r\nopening of new stores which is proposed to be financed from the Issue proceeds of the IPO."
+  },
+  {
+   "id": 73,
+   "desc": "The Company's Promoters, Directors and KMPs may have interests other than reimbursement of expenses incurred and\r\nnormal remuneration or benefits in the Company."
+  },
+  {
+   "id": 74,
+   "desc": "The Company's management will have broad discretion in how the company apply the Net Proceeds, including interim use of the Net\r\nProceeds, and there is no assurance that the objects of the Issue will be achieved within the time frame expected\r\nor at all, or that the deployment of the Net Proceeds in the manner intended by us will result in any increase in the\r\nvalue of your investment."
+  },
+  {
+   "id": 75,
+   "desc": "The Company's proposed capacity expansion plans are subject to the risk of unanticipated delays in implementation due to\r\nfactors including delays in construction, obtaining regulatory approvals in timely manner and cost overruns."
+  },
+  {
+   "id": 76,
+   "desc": "The Company's funding requirements and the deployment of Net Proceeds are based on management estimates and quotations\r\nreceived and have not been independently appraised. Any variation in the utilisation of Net Proceeds of the Fresh\r\nIssue as disclosed in this Red Herring Prospectus shall be subject to compliance requirements, including prior\r\nshareholders' approval."
+  },
+  {
+   "id": 77,
+   "desc": "The Company's ability to pay dividends in the future may be affected by any material adverse effect on its future earnings,\r\nfinancial condition or cash flows."
+  },
+  {
+   "id": 78,
+   "desc": "The company is subject to the risk of failures of or a material weakness in the Company's internal control systems."
+  },
+  {
+   "id": 79,
+   "desc": "Strikes, work stoppages or other employee disputes could adversely affect the Company's operations."
+  }
+ ],
+ "about": "Our company is engaged in finding the finest fabric material as per customer specifications and sourcing them from the right suppliers, ensuring the right material solutions. `Sourcing of Fabrics' refers to the process of selecting and procuring raw materials for textile production, which includes identifying suppliers, negotiating prices, and ensuring the quality and sustainability of the fabrics. Our company deals with variety\r\nof fabrics but specializes in women's wear fabrics and technical textiles fabrics, including outdoor and PVCcoated fabrics for a variety of uses such as awnings, outdoor furniture upholstery, tarpaulins, sports goods, tents, etc.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 244800
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 244800
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3600,
+   "amt": 367200
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 8,
+   "shares": 9600,
+   "amt": 979200
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 9,
+   "shares": 10800,
+   "amt": 1101600
+  }
+ ],
+ "slug": "game-changers-texfab-ltd"
+}

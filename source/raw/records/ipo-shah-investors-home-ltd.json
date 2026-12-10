@@ -1,0 +1,298 @@
+{
+ "compDetails": {
+  "ipoId": 71825,
+  "compName": "Shah Investor's Home Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE029N01014",
+  "slug": "shah-investors-home-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-09-28",
+  "endDt": "2026-09-30",
+  "listedDt": "2026-10-06",
+  "allotDt": "2026-10-01",
+  "creditOfShares": "2026-10-05",
+  "initiationOfRefunds": "2026-10-05",
+  "compCategory": "Mainboard",
+  "lowLt": 159,
+  "uppLt": 167,
+  "lotSize": 85,
+  "exchange": [
+   "NSE",
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 90.17
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 271.75,
+    "totalProfit": 13.2,
+    "totalRevenue": 71.48
+   },
+   {
+    "year": 2025,
+    "totalAssets": 283.87,
+    "totalProfit": 23.39,
+    "totalRevenue": 94.28
+   },
+   {
+    "year": 2024,
+    "totalAssets": 285.75,
+    "totalProfit": 17.93,
+    "totalRevenue": 78.93
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 258.98,
+    "totalProfit": 13.67,
+    "totalRevenue": 71.45
+   },
+   {
+    "year": 2025,
+    "totalAssets": 287.81,
+    "totalProfit": 22.11,
+    "totalRevenue": 92.21
+   },
+   {
+    "year": 2024,
+    "totalAssets": 285.59,
+    "totalProfit": 15.53,
+    "totalRevenue": 75.24
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-09-28",
+   "qib": 28.0502204030227,
+   "nii": 95.5393576826196,
+   "employee": 0,
+   "retail": 19.25940086362,
+   "total": 38.12
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Sizeable clientele across Gujarat."
+  },
+  {
+   "id": 2,
+   "desc": "Strong track record of financial performance and operating efficiency."
+  },
+  {
+   "id": 3,
+   "desc": "Leveraging technology to enhance client satisfaction."
+  },
+  {
+   "id": 4,
+   "desc": "Integrated brokerage model with long term client relationships."
+  },
+  {
+   "id": 5,
+   "desc": "Experienced Promoters and Management Team."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company's broking segment contributes 64.78%, 68.90%, and 71.60% of its revenue for the Fiscals 2026, 2025\r\nand 2024, respectively of which a significant portion is derived from a few geographical regions in which\r\nGujarat contributes 93.74%, 93.30% and 93.53%, respectively Any reduction in the company's revenue from broking\r\nsegment could have a material adverse effect on its business, results of operations, cash flows and\r\nfinancial condition."
+  },
+  {
+   "id": 2,
+   "desc": "The company is subject to extensive statutory and regulatory requirements and supervision. Any failures to comply\r\nwith applicable law or changes in the regulatory framework could result in action being initiated against\r\nthe company by relevant authorities which may have a material adverse impact on its business, results of operations\r\nand financial condition."
+  },
+  {
+   "id": 3,
+   "desc": "The company relies heavily on its network of Authorised Persons associated with the company. Loss of a significant number of\r\nAuthorised Persons, or failures to expand its network of Authorised Persons may have an adverse impact\r\non the company's business, results of operations and financial conditions. Further, its could be liable for the lapses\r\nof the company's Authorised Persons."
+  },
+  {
+   "id": 4,
+   "desc": "Any failures to obtain, renew and maintain requisite statutory and regulatory permits, licenses and\r\napprovals for the company operations from time to time may adversely affect its business."
+  },
+  {
+   "id": 5,
+   "desc": "The company relies on the Indian exchanges for a significant portion of its business, and the company is registered with such\r\nexchanges and is subject to the rules and regulations framed by such exchanges. Any disruption in the\r\nfunctioning of the exchanges or a disruption to the company connection with the exchanges or failures to comply\r\nwith exchange rules and regulations could have a material adverse effect on its business and results of\r\noperations."
+  },
+  {
+   "id": 6,
+   "desc": "The company's continued success and growth will be dependent on its ability to retain and grow the company's client base and\r\nnetwork of Authorised Person and relationship managers. Failures to retain and augment its client base\r\ncould have a material adverse effect on the company's business, financial condition and growth prospectus."
+  },
+  {
+   "id": 7,
+   "desc": "The company has high working capital requirements. Any failures in arranging adequate working capital for its\r\noperations may adversely affect the company's business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 8,
+   "desc": "The company has applied for registrations of certain intellectual property rights and any failures to enforce its\r\nrights could have an adverse effect on the company's business prospects."
+  },
+  {
+   "id": 9,
+   "desc": "The company has incurred negative net cash flows from operating activities in Fiscal 2026. Negative net cash flows\r\ncould have an adverse impact on its growth prospects."
+  },
+  {
+   "id": 10,
+   "desc": "The company's financial performance is subject to interest rate risk, and an inability to manage its interest rate risk\r\nmay have a material adverse effect on the company's business prospects, financial condition and results of operation."
+  },
+  {
+   "id": 11,
+   "desc": "The company is exposed to credit risk arising out of receivables in its day-to-day operations. If these credit risks\r\nmaterialise it would increase the level of the company's non-performing assets, and expose it to significant losses."
+  },
+  {
+   "id": 12,
+   "desc": "The company may be exposed to risks related to its MTF product and the company may fails to manage its MTF business,\r\nwhich may adversely affect the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 13,
+   "desc": "There are certain discrepancies, errors, and non-compliance which have occurred in some of the company's\r\ncorporate records relating to forms filed with the RoC and other provisions of Companies Act, 2013/1956.\r\nAny penalty or action taken by any regulatory authorities in future, for non-compliance with provisions of\r\ncorporate or any other law could impact the financial position of the Company to that extent."
+  },
+  {
+   "id": 14,
+   "desc": "The company's contingent liabilities as at March 31, 2026 as per Ind AS 37, as disclosed in its Restated Consolidated\r\nFinancial Information could adversely affect the company's financial condition."
+  },
+  {
+   "id": 15,
+   "desc": "The company has in the past entered into related party transactions and may continue to enters into such transactions under Ind AS 24, in the future, and there can be no\r\nassurance that the company could not have achieved more favourable terms had such transactions not been entered into with related parties."
+  },
+  {
+   "id": 16,
+   "desc": "The company is unable to trace some of its historical corporate records. The company cannot assure you that no legal\r\nproceedings or regulatory actions will be initiated against the Company in future in relation to the missing\r\ncorporate records which may impact its cash flows, financial condition and reputation."
+  },
+  {
+   "id": 17,
+   "desc": "Competition from existing and new market participants in the company line of business may affect its market\r\nshare, or results of operations."
+  },
+  {
+   "id": 18,
+   "desc": "A significant decrease in the company's liquidity could negatively affect its business, in particular the Broking\r\nSegment, reduce client confidence in the company and may also adversely impact its brand."
+  },
+  {
+   "id": 19,
+   "desc": "The company is heavily reliant on its Promoters, Key Managerial Personnel, and Senior Management. Failures to\r\nretain or replace them will adversely affect the company's business."
+  },
+  {
+   "id": 20,
+   "desc": "The Company had issued Equity Shares to more than 49 investors in the past and as a matter of abundant\r\ncaution for better corporate governance, the Company has given an exit offer to the eligible shareholders."
+  },
+  {
+   "id": 21,
+   "desc": "The Company has ventured into the margin trading business during Fiscal 2025. The company's inability to\r\nsuccessfully expand this product offering may adversely affect its growth and negatively impact the company\r\nprofitability."
+  },
+  {
+   "id": 22,
+   "desc": "Objects of the Issue for which the funds are being raised have not been appraised by any bank or financial\r\ninstitutions. Any variation in the utilization of the company's Net Proceeds as disclosed in this Red Herring\r\nProspectus would be subject to certain compliance requirements, including prior Shareholders approval."
+  },
+  {
+   "id": 23,
+   "desc": "The company could be subject to claims by clients or actions by regulators or both for alleged mis-selling. Any case\r\nof mis-selling, or fraud, could result in claims and fines against the company and could have a material adverse\r\neffect on its business, financial condition, cash flows, results of operations and reputation."
+  },
+  {
+   "id": 24,
+   "desc": "The company may fails to detect money laundering and other illegal or improper activities on a timely basis, which\r\nmay lead to criminal and, or, regulatory proceedings against the company which could have a material adverse effect\r\non its reputation, business operations, financial condition and results of operation."
+  },
+  {
+   "id": 25,
+   "desc": "The company's directors including its independent directors does not have any experience of being a director in a listed\r\ncompany or in the financial sector. This may requires them to divert their attention from its business\r\nconcerns to understand the detailed operations of a listed company or in the financial sector."
+  },
+  {
+   "id": 26,
+   "desc": "There are outstanding litigation against the Company, Subsidiary, its Directors, KMPs and Senior\r\nManagement (\"SM\") which if determined adversely, could affect the company's business and results of operations."
+  },
+  {
+   "id": 27,
+   "desc": "The company is dependent on technology in carrying out its business activities and information technology forms\r\nan integral part of its business. The company is dependent on third party suppliers for these technologies and\r\nsoftware. Any failures or inadequacies in its information technology systems may hamper the company's ability to\r\ncompete effectively which may result in lower revenue, higher costs and would adversely affect its\r\nbusiness and results of operations."
+  },
+  {
+   "id": 28,
+   "desc": "The company has incurred indebtedness including in the form of loans from banks may incur substantial additional\r\nindebtedness. Conditions and restrictions imposed on the company pursuant to such indebtedness could adversely\r\naffect its ability to obtain financing in the future."
+  },
+  {
+   "id": 29,
+   "desc": "The Company has acquired certain premises including branch offices from its Promoters and members\r\nof Promoter Group, who may be deemed to be interested in the said acquisition."
+  },
+  {
+   "id": 30,
+   "desc": "Some of the properties from which the company operates its business have been taken on leave and license basis /\r\nrent. The company cannot assure you that the leave and license, and, or rent agreements will be renewed upon\r\ntermination or that its will be able to obtain other premises on similar commercial terms."
+  },
+  {
+   "id": 31,
+   "desc": "There are operational risks associated with the company's business activities which, if realised, may have a material\r\nadverse effect on its business, financial condition, cash flows, results of operations and growth prospects."
+  },
+  {
+   "id": 32,
+   "desc": "The company depends on the accuracy and completeness of information about clients and counterparties for its\r\nbusiness. Any misrepresentation, errors in or incompleteness of such information could adversely affect\r\nthe company's business and financial performance."
+  },
+  {
+   "id": 33,
+   "desc": "If research reports disseminated by the company contain errors, then it could have a material adverse effect on the company's\r\nbusiness, financial condition or results of operations."
+  },
+  {
+   "id": 34,
+   "desc": "The Company has paid dividends in the last 3 Fiscals. There can be no assurance that the Company will\r\ncontinue to pay dividends in the future."
+  },
+  {
+   "id": 35,
+   "desc": "Certain sections in this Red Herring Prospectus contain information from the CARE Report, which was\r\nprepared by CARE Analytics and Advisory Private Limited and exclusively commissioned and paid for by\r\nthe Company for the purposes of the Issue, and any reliance on such information for making an\r\ninvestment decision in the Issue is subject to inherent risks."
+  },
+  {
+   "id": 36,
+   "desc": "The company has a large pool of employees and employee benefits expense is a significant portion of its total\r\nexpenses. Also, the company operations could be adversely affected by strikes or increased wage demands by its\r\nemployees which could adversely affect the company operations and its profitability."
+  },
+  {
+   "id": 37,
+   "desc": "An inability to maintain adequate insurance cover in connection with the company's business may adversely affect\r\nits operations and profitability."
+  },
+  {
+   "id": 38,
+   "desc": "Certain non-GAAP financial measures and certain other statistical information relating to the company operations\r\nand financial performance such as EBITDA, EBITDA margin, interest coverage ratio, net debt to\r\nEBITDA ratio, return on capital employed and return on equity have been included in this Red Herring\r\nProspectus. These non-GAAP financial measures are not measures of operating performance or liquidity\r\ndefined by Ind AS and may not be comparable."
+  },
+  {
+   "id": 39,
+   "desc": "If the company is subject to any frauds, theft, or embezzlement by its employees, Authorised Persons or others the company is\r\n associated with, it could adversely affect the company's reputation, results of operations, financial condition and\r\ncash flows."
+  },
+  {
+   "id": 40,
+   "desc": "Some of its Group Companies and Promoter Group entities are associated with companies which operates\r\nin a similar line of business as the Company, which may lead to competition with these entities and could\r\npotentially result in a loss of business opportunity for the Company."
+  }
+ ],
+ "about": "We are a retail brokering company that offers a range of services covering equity brokerage services and derivatives brokerage services, with over three decades of experience. Our services facilitate the buying and selling of financial products such as equities, IPO investing, mutual funds distribution, and other securities. While our core operations include equity and derivatives brokerage, we primarily focus on providing secondary market brokering services to retail customers, comprising both resident and non-resident Indians. In addition to executing buy and sell orders, our business extends to offering mutual fund distribution, margin funding, and stock lending and borrowing services, which are carried out under the brand name \"Shah Investors\".",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 85,
+   "amt": 14195
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 14,
+   "shares": 1190,
+   "amt": 198730
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 15,
+   "shares": 1275,
+   "amt": 212925
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 70,
+   "shares": 5950,
+   "amt": 993650
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 71,
+   "shares": 6035,
+   "amt": 1007845
+  }
+ ],
+ "slug": "shah-investors-home-ltd"
+}

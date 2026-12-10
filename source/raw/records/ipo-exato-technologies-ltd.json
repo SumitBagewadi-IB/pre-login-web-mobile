@@ -1,0 +1,337 @@
+{
+ "compDetails": {
+  "ipoId": 96053,
+  "compName": "Exato Technologies Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1E4401010",
+  "slug": "exato-technologies-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2025-11-28",
+  "endDt": "2025-12-02",
+  "listedDt": "2025-12-05",
+  "allotDt": "2025-12-03",
+  "creditOfShares": "2025-12-04",
+  "initiationOfRefunds": "2025-12-04",
+  "compCategory": "SME",
+  "lowLt": 133,
+  "uppLt": 140,
+  "lotSize": 1000,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 37.45
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 123.4,
+    "totalProfit": 16.09,
+    "totalRevenue": 168
+   },
+   {
+    "year": 2025,
+    "totalAssets": 95.24,
+    "totalProfit": 9.65,
+    "totalRevenue": 124.23
+   },
+   {
+    "year": 2024,
+    "totalAssets": 54.47,
+    "totalProfit": 5.31,
+    "totalRevenue": 113.91
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 123.81,
+    "totalProfit": 16.09,
+    "totalRevenue": 166.58
+   },
+   {
+    "year": 2025,
+    "totalAssets": 95.53,
+    "totalProfit": 9.45,
+    "totalRevenue": 123.37
+   },
+   {
+    "year": 2024,
+    "totalAssets": 55.17,
+    "totalProfit": 6.16,
+    "totalRevenue": 113.91
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2025-11-28",
+   "qib": 327.084645669291,
+   "nii": 1102.37209302326,
+   "employee": 0,
+   "retail": 1068.74157303371,
+   "total": 880.96
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Experienced Promoters having deep domain knowledge to scale up the business."
+  },
+  {
+   "id": 2,
+   "desc": "Management team with an established track record."
+  },
+  {
+   "id": 3,
+   "desc": "Established track record of successfully completed orders."
+  },
+  {
+   "id": 4,
+   "desc": "Efficient operational team."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "If the company cannot maintain and expand its existing client base, the company business, financial condition, cash flows\r\nand results of operations may be adversely affected."
+  },
+  {
+   "id": 2,
+   "desc": "Its business operates in industries characterized by rapid technological changes, and the company inability to\r\nkeep pace with such changes may adversely affect its competitiveness, business, and financial\r\nperformance."
+  },
+  {
+   "id": 3,
+   "desc": "The company is significantly dependent on its technology partnerships, and any adverse change in these\r\nrelationships may adversely affect its business, operations, and financial condition."
+  },
+  {
+   "id": 4,
+   "desc": "The Company's success depends largely upon its skilled professionals and its ability to attract and retain\r\nthese personnel. The industry where the Company operates requires highly skilled and technical\r\nemployees."
+  },
+  {
+   "id": 5,
+   "desc": "The company generates a significant percentage of its revenue from operations from customers in Maharashtra and\r\nMadhya Pradesh in India. If its operations in these states are negatively affected, its financial results\r\nand future prospects would be adversely impacted."
+  },
+  {
+   "id": 6,
+   "desc": "The company is dependent on a few vendors/ suppliers. Any loss of such suppliers or any increase in the price will have an adverse impact on its business and the company revenue."
+  },
+  {
+   "id": 7,
+   "desc": "Its success depends largely upon the knowledge and experience of the company Promoters and senior\r\nManagement. Any loss of its Promoters, senior Management and key managerial personnel or the company ability\r\nto attract and retain them could adversely affect its business, operations and financial condition."
+  },
+  {
+   "id": 8,
+   "desc": "If the company information security measures are compromised, damaged or interrupted by cyberattacks, breaches,\r\ncomputer viruses or other security problems, its business, reputation and financial condition could be\r\nadversely affected."
+  },
+  {
+   "id": 9,
+   "desc": "The company depends on few Customer Industries for majority of its revenue from operations. Loss of customers\r\nin these Customer industries may result in an adverse effect on the company business, revenue from operations\r\nand financial conditions."
+  },
+  {
+   "id": 10,
+   "desc": "There have been some instances of delays in filing of statutory forms and regulatory dues in the past with\r\nthe various government authorities."
+  },
+  {
+   "id": 11,
+   "desc": "One of its objects of the Issue is investment in product development, and any failures to successfully\r\ndevelop, protect, or monetize the company intellectual property may adversely affect its business and financial\r\nresults."
+  },
+  {
+   "id": 12,
+   "desc": "The company has working capital requirements. If its experience insufficient cash flows to make required\r\npayments on its debt or fund working capital requirements, there may be an adverse effect on its results\r\nof operations."
+  },
+  {
+   "id": 13,
+   "desc": "The company operates in a highly competitive industry and may be unable to compete successfully against existing\r\nor new competitors."
+  },
+  {
+   "id": 14,
+   "desc": "The company has had negative cash flows from Operating activities in the past in some of the recent years."
+  },
+  {
+   "id": 15,
+   "desc": "Its Registered Office and the company Regional Office from where the company operate is not owned by it. If the company is unable\r\nto renew or continue the lease arrangements on commercially acceptable or favourable terms in the\r\nfuture, it may adversely impact its operations."
+  },
+  {
+   "id": 16,
+   "desc": "The Company's performance in the past may not be an indicative factor for Company's future growth or\r\nperformance."
+  },
+  {
+   "id": 17,
+   "desc": "Its business is exposed to risks of project delays and execution challenges, and any inability to meet\r\nclient expectations or contractual obligations may adversely affect the company business, reputation, and financial\r\nresults."
+  },
+  {
+   "id": 18,
+   "desc": "The Company and its Directors are party to certain legal proceeding. Any adverse decision in such\r\nproceedings may have a material adverse effect on the company business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 19,
+   "desc": "Failures to offer customer support in a timely and effective manner may adversely affect its relationship\r\nwith the company customers."
+  },
+  {
+   "id": 20,
+   "desc": "The Company has taken unsecured loans that may be recalled by the lenders at any time and the Company\r\nmay not have adequate working capital to make timely payments or at all."
+  },
+  {
+   "id": 21,
+   "desc": "One of its Promoter Mr. Appuorv K Sinha has provided personal guarantee to certain loan facilities\r\navailed by it, which if revoked may requires alternative guarantees, repayment of amounts due or\r\ntermination of the facilities."
+  },
+  {
+   "id": 22,
+   "desc": "The company has in the past entered into related party transactions and may continue to do so in the future."
+  },
+  {
+   "id": 23,
+   "desc": "One of its Promoter Mrs. Swati Sinha does not have prior experience in the industry in which the company operates."
+  },
+  {
+   "id": 24,
+   "desc": "Research and development in the software industry is a long and costly process which is subject to various\r\nuncertainties. Its may not be able to sufficiently invest in the same or generate a timely return on its\r\ninvestment."
+  },
+  {
+   "id": 25,
+   "desc": "Any failures to comply with financial and other restrictive covenants imposed on it under the company financing\r\nagreements may affect its operational flexibility, business, results of operations and prospects."
+  },
+  {
+   "id": 26,
+   "desc": "Its Directors does not have any prior experience of being a director in any other listed company in India."
+  },
+  {
+   "id": 27,
+   "desc": "The company requires certain approvals and licenses in the ordinary course of business and are required to comply\r\nwith certain rules and regulations to operate its business, any failures to obtain, retain and renew such\r\napprovals and licences or comply with such rules and regulations may adversely affect its operations."
+  },
+  {
+   "id": 28,
+   "desc": "Its contingent liabilities as stated in the company Restated Financial Statements could affect its financial\r\ncondition."
+  },
+  {
+   "id": 29,
+   "desc": "The Company has some instances of non-compliances and delayed in compliances with some statutory\r\nprovisions of the Companies Act and delayed compliance may attract penalties against the company\r\nwhich could impact the financial position of it to that extent."
+  },
+  {
+   "id": 30,
+   "desc": "Its may be unable to sufficiently obtain, maintain, protect, or enforce the company intellectual property and other\r\nproprietary rights."
+  },
+  {
+   "id": 31,
+   "desc": "Its insurance coverage may not be adequate to protect it against all potential losses to which its may be\r\nsubject and this may have an adverse effect on the company business and financial condition."
+  },
+  {
+   "id": 32,
+   "desc": "The company faces foreign exchange risks that could affect its results of operations."
+  },
+  {
+   "id": 33,
+   "desc": "Its marketing and advertising campaigns may not be successful in increasing the popularity of the company\r\nservices and offerings. If its marketing initiatives are not effective, this may adversely affect the company business\r\nand results of operations."
+  },
+  {
+   "id": 34,
+   "desc": "If the company fails to maintain an effective system of internal controls, its may not be able to successfully manage,\r\nor accurately report, the company financial risks."
+  },
+  {
+   "id": 35,
+   "desc": "Its ability to pay dividends in the future will depends upon the company future earnings, financial condition, cash\r\nflows, working capital requirements and restrictive covenants in its financing arrangements."
+  },
+  {
+   "id": 36,
+   "desc": "In addition to normal remuneration or benefits and reimbursement of expenses, some of its Promoters\r\nand/ or Directors are interested in the Company to the extent of their shareholding and dividend\r\nentitlement thereon in the Company."
+  },
+  {
+   "id": 37,
+   "desc": "Its Promoters and Promoter Group will continue to exercise significant influence over it and may cause\r\nthe company to take actions that are not in the best interest of its other shareholders."
+  },
+  {
+   "id": 38,
+   "desc": "The Objects of the Issue for which funds are being raised, are based on its management estimates and\r\nany bank or financial institution or any independent agency has not appraised the same. The deployment\r\nof funds in the project is entirely at its discretion, based on the parameters as mentioned in the chapter\r\ntitles \"Objects of the Issue\"."
+  },
+  {
+   "id": 39,
+   "desc": "The company could be harmed by employee misconduct or errors that are difficult to detect and any such incidences\r\ncould adversely affect its financial condition, results of operations and reputation."
+  },
+  {
+   "id": 40,
+   "desc": "The deployment of funds raised through this Offer shall not be subject to any Monitoring Agency and\r\nshall be purely dependent on the discretion of the management of the Company."
+  },
+  {
+   "id": 41,
+   "desc": "The company has not independently verified certain data in this Red Herring Prospectus."
+  },
+  {
+   "id": 42,
+   "desc": "The average cost of acquisition of Equity Shares by its Promoters could be lower than the issue price."
+  },
+  {
+   "id": 43,
+   "desc": "The company will not receive any proceeds from the Offer for Sale. The Promoter Selling Shareholders will receive\r\nthe Net Proceeds from the Offer for Sale."
+  },
+  {
+   "id": 44,
+   "desc": "Its Equity Shares have never been publicly traded and may experience price and volume fluctuations\r\nfollowing the completion of the Issue, an active trading market for the Equity Shares may not develop,\r\nthe price of its Equity Shares may be volatile and you may be unable to resell your Equity Shares at or\r\nabove the Issue Price or at all."
+  },
+  {
+   "id": 45,
+   "desc": "The company cannot assure you that its Equity Shares will be listed on the BSE SME in a timely manner or at all,\r\nwhich may restrict your ability to dispose of the equity shares."
+  },
+  {
+   "id": 46,
+   "desc": "Any future issuance of Equity Shares or convertible securities, including options under any stock option\r\nplan or other equity linked securities may dilute your shareholding, and significant sales of Equity Shares\r\nby its major shareholders, may adversely affect the trading price of the company Equity Shares."
+  },
+  {
+   "id": 47,
+   "desc": "After this Issue, the price of the Equity Shares may be highly volatile, or an active trading market for the\r\nEquity Shares may not develop."
+  },
+  {
+   "id": 48,
+   "desc": "QIBs and Non-Institutional Investors are not permitted to withdraw or lower their Bids (in terms of\r\nquantity of Equity Shares or the Bid Amount) at any stage after submitting a Bid and Individual Investors\r\nwho applies for minimum application size are not permitted to withdraw their Bids after Bid/Offer Closing\r\nDate."
+  },
+  {
+   "id": 49,
+   "desc": "Rights of shareholders under Indian laws may be more limited than under the laws of other jurisdictions."
+  },
+  {
+   "id": 50,
+   "desc": "The company has not identified any alternate source of funding and hence any failures or delay on its part to\r\nmobilize the required resources or any shortfall in the Issue proceeds may delay the implementation\r\nschedule."
+  },
+  {
+   "id": 51,
+   "desc": "You may be subject to Indian taxes arising out of capital gains on the sale of the Equity Shares."
+  }
+ ],
+ "about": "We are a Customer Transformation Partner that helps businesses improve how they serve and communicate with their consumers. Our offerings are built around Customer Experience-as-a-Service (CXaaS) and AI-as-a-Service, helping organizations enhance customer engagement, streamline operations, and achieve measurable business outcomes.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 280000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 280000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3000,
+   "amt": 420000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 7000,
+   "amt": 980000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 8000,
+   "amt": 1120000
+  }
+ ],
+ "slug": "exato-technologies-ltd"
+}

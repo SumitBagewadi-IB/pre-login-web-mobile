@@ -1,0 +1,342 @@
+{
+ "compDetails": {
+  "ipoId": 93590,
+  "compName": "Quanto Agroworld Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0OAB01019",
+  "slug": "quanto-agroworld-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-09-15",
+  "endDt": "2026-09-17",
+  "listedDt": "2026-09-22",
+  "allotDt": "2026-09-18",
+  "creditOfShares": "2026-09-21",
+  "initiationOfRefunds": "2026-09-18",
+  "compCategory": "SME",
+  "lowLt": 67,
+  "uppLt": 67,
+  "lotSize": 2000,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 31.02
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 40,
+    "totalProfit": 8.38,
+    "totalRevenue": 40.35
+   },
+   {
+    "year": 2025,
+    "totalAssets": 33.85,
+    "totalProfit": 6.63,
+    "totalRevenue": 16.49
+   },
+   {
+    "year": 2024,
+    "totalAssets": 24.82,
+    "totalProfit": 5.37,
+    "totalRevenue": 15.55
+   }
+  ],
+  "standalone": []
+ },
+ "subscription": [
+  {
+   "date": "2026-09-15",
+   "qib": 0,
+   "nii": 1.59753086419753,
+   "employee": 0,
+   "retail": 0.785454545454545,
+   "total": 1.37278617710583
+  }
+ ],
+ "strength": [
+  {
+   "id": 5,
+   "desc": "Experienced Promoters and Management Team."
+  },
+  {
+   "id": 6,
+   "desc": "End-to-end execution capabilities."
+  },
+  {
+   "id": 7,
+   "desc": "Long term Relationship with the Clients."
+  },
+  {
+   "id": 8,
+   "desc": "Scalable Business Model."
+  }
+ ],
+ "risks": [
+  {
+   "id": 55,
+   "desc": "Our inability to collect trade receivables from our customers in a timely manner could adversely affect our business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 56,
+   "desc": "Our Company has previously compounded a non-compliance under the Companies Act, 2013, which may have regulatory and reputational implications."
+  },
+  {
+   "id": 57,
+   "desc": "Our existing distillation plant and proposed distillation plant are/will be operated under partially covered shed areas, which may expose our operations to certain risks."
+  },
+  {
+   "id": 58,
+   "desc": "A significant portion of our purchases has been undertaken from a related party, and any adverse developments affecting such related party or our relationship with them may adversely affect our business operations and financial condition."
+  },
+  {
+   "id": 59,
+   "desc": "Unfavourable local and global weather patterns and climate-related factors could adversely affect our business,results of operations and financial condition."
+  },
+  {
+   "id": 60,
+   "desc": "Our Company has experienced negative cash flows from its investing and financing activities in certain periods,and any continued negative cash flows may adversely affect our growth prospects and business."
+  },
+  {
+   "id": 61,
+   "desc": "We operate in two business verticals and our inability to manage our diversified operations may have an adverseeffect on our business, results of operations and financial condition."
+  },
+  {
+   "id": 62,
+   "desc": "We generate a significant percentage of our revenue from few clients. The loss of any one or more of our major clients would have a material adverse effect on our business operations and profitability."
+  },
+  {
+   "id": 63,
+   "desc": "Our Company, Promoters, Directors, and Group Companies are involved in certain legal proceedings, and any adverse outcome in such matters may have an adverse effect on our business, financial condition, results of operations, and reputation."
+  },
+  {
+   "id": 64,
+   "desc": "The proposed capital expenditure for expansion and development of our farmlands is subject to risks relating to identification and securing of land, which may affect the implementation of the objects of the Issue."
+  },
+  {
+   "id": 65,
+   "desc": "Our top ten suppliers contribute majority of our purchases. Any loss of business with one or more of them may adversely affect our business operations and profitability."
+  },
+  {
+   "id": 66,
+   "desc": "Our Company operates with only 11 employees and is significantly dependent on contract labour engaged on a need basis without any formal agreements, which exposes us to risks relating to availability, continuity and cost of such labour and may adversely impact our operations."
+  },
+  {
+   "id": 67,
+   "desc": "We do not own the premises used for our registered office or the farmlands from which we conduct our business operations, and any inability to continue occupying such premises may adversely affect our business."
+  },
+  {
+   "id": 68,
+   "desc": "There have been past instances of deficiencies and non-compliances by our Company, which may subject us to regulatory scrutiny and could adversely impact our business, financial condition and reputation."
+  },
+  {
+   "id": 69,
+   "desc": "Our business is subject to extensive governmental regulation, and changes in the regulatory framework or our failure to comply with applicable laws may adversely affect our business, financial condition, and results of operations."
+  },
+  {
+   "id": 70,
+   "desc": "Our Company has entered into purchase and sale transactions with our Group Companies, namely Quanto Kisan Private Limited and Quanto Agritech Private Limited, while such transactions have been conducted on an arm's length basis, any future changes or regulatory scrutiny may adversely affect our business."
+  },
+  {
+   "id": 71,
+   "desc": "Our Company has not yet placed orders for the plant and machinery required for setting up the proposed distillation plant, and any delay or increase in procurement costs may adversely affect the implementation of the objects of the Issue."
+  },
+  {
+   "id": 72,
+   "desc": "There are certain discrepancies/errors noticed in some of our corporate records relating to forms filed with the Registrar of Companies and other provisions of Companies Act, 2013 during the last five years. Any penalty or action taken by any regulatory authorizes in future for non-compliance with provisions of corporate and other law could impact the financial position of the Company to that extent."
+  },
+  {
+   "id": 73,
+   "desc": "Our business is subject to region-specific risks due to the concentration of our operations in Maharashtra and Gujarat, which could materially and adversely affect our revenues and results of operations."
+  },
+  {
+   "id": 74,
+   "desc": "There exist common pursuits between the Company and its subsidiary, Quanto Agritech Private Limited, as both operate in a similar line of business."
+  },
+  {
+   "id": 75,
+   "desc": "There have been multiple changes in our Statutory Auditors in recent years, which may be viewed adversely and could impact our regulatory compliance and business operations."
+  },
+  {
+   "id": 76,
+   "desc": "Our involvement in similar lines of business as other entities may give rise to potential conflicts of interest and competitive overlap, which could adversely impact our business, and we may not have non-compete arrangements with such entities."
+  },
+  {
+   "id": 77,
+   "desc": "Adverse weather conditions, including as a result of climate change, may adversely effect our operations and operating results."
+  },
+  {
+   "id": 78,
+   "desc": "Our inability to service our indebtedness or comply with financing covenants, or adverse changes in interest rates, could materially and adversely affect our business, results of operations and financial condition."
+  },
+  {
+   "id": 79,
+   "desc": "Frequent changes in our Directors and Key Managerial Personnel may adversely affect our business continuity, strategic decision-making and overall operations."
+  },
+  {
+   "id": 80,
+   "desc": "Our insurance coverage may not adequately protect us against all material risks."
+  },
+  {
+   "id": 81,
+   "desc": "We may require raising additional equity or debt in the future in order to continue to grow our business, which may not be available on favorable terms or at all."
+  },
+  {
+   "id": 82,
+   "desc": "All the Directors of our Company do not have prior experience of directorship in any of companies listed on recognized stock exchanges, therefore, they will be able to provide only a limited guidance in relation to the affairs of our Company post listing."
+  },
+  {
+   "id": 83,
+   "desc": "We generally do business with our customers on purchase order basis and do not enter into long term contracts with them. Our inability to maintain relationships with our customers could have an adverse effect on our business, prospects, results of operations and financial condition."
+  },
+  {
+   "id": 84,
+   "desc": "Any variation in the utilisation of the Net Proceeds of the Issue would be subject to statutory and regulatory approvals, including prior shareholders' approval, and any delay or inability to obtain such approvals could adversely affect our business and operations"
+  },
+  {
+   "id": 85,
+   "desc": "The average cost of acquisition of Equity shares by our Promoter is lower than the Issue price."
+  },
+  {
+   "id": 86,
+   "desc": "The company's Promoters and some of its Directors have interests in the Company other than the reimbursement of expenses and normal remuneration or benefits. Any such interests may result in a conflict of interest, which may have an adverse effect on its business."
+  },
+  {
+   "id": 87,
+   "desc": "Government policies and regulations affecting the agricultural sector and related industries could adversely affect the company operations and profitability."
+  },
+  {
+   "id": 88,
+   "desc": "The company has in the past entered into related party transactions and may continue to do so in the future."
+  },
+  {
+   "id": 89,
+   "desc": "If the company is unable to establish and maintain an effective system of internal controls and compliances, its business and reputation could be adversely affected."
+  },
+  {
+   "id": 90,
+   "desc": "The company's trademark is registered in the name of one of its Directors and not directly in the name of the Company, which may expose it to risks relating to ownership, control and enforcement of intellectual property rights."
+  },
+  {
+   "id": 91,
+   "desc": "The company's business operations are highly dependent on the availability, consistency and pricing of agricultural produce, which are inherently uncertain."
+  },
+  {
+   "id": 92,
+   "desc": "Volatility in raw material prices could adversely impact the company profitability, inventory management and overall cost structure."
+  },
+  {
+   "id": 93,
+   "desc": "Inconsistency in the quality of agricultural inputs may adversely impact the company's product quality, customer relationships, and market standing."
+  },
+  {
+   "id": 94,
+   "desc": "The company's success depends largely upon the knowledge and experience of its Promoters, other Key Managerial Personnel and Senior Management. Any loss of the company's key managerial personnel or its ability to attract and retain them could adversely affect the company's business, operations and financial condition."
+  },
+  {
+   "id": 95,
+   "desc": "The requirements of being a publicly listed company may strain its resources. Further non compliances of the regulatory requirements applicable to publicly listed companies may lead to suspension of the Company."
+  },
+  {
+   "id": 96,
+   "desc": "Its Promoters will continue to retain significant control over the Company after the Public Issue."
+  },
+  {
+   "id": 97,
+   "desc": "The company faces competition in its business from organized and unorganized players, which may adversely affect the company's business operation and financial condition."
+  },
+  {
+   "id": 98,
+   "desc": "The company could be exposed to risks arising from misconduct, fraud and trading errors by its employees and Business Associates."
+  },
+  {
+   "id": 99,
+   "desc": "Delays or defaults in customer payments could result in a reduction of the company's profits and cash flows."
+  },
+  {
+   "id": 100,
+   "desc": "Any disproportionate increase in labour costs including increase in wage/salary demand, labour unrest or labour claims arising from accidents may adversely affect the company's business operations and financial conditions."
+  },
+  {
+   "id": 101,
+   "desc": "Changes in technology may affect the company's business by making its equipment or products less competitive or obsolete."
+  },
+  {
+   "id": 102,
+   "desc": "Significant disruptions of information technology systems or breaches of data security could adversely affect the company's business."
+  },
+  {
+   "id": 103,
+   "desc": "The company could be adversely affected due to misconduct or errors of its employees that are difficult to detect and any such incidents could adversely affect the company's financial condition, results of operations and reputation."
+  },
+  {
+   "id": 104,
+   "desc": "The company's fund requirements and deployment of Net Proceeds are based on internal management estimates and have not been independently appraised, which may result in variations from the proposed utilization and may adversely affect the expected benefits from the Issue."
+  },
+  {
+   "id": 105,
+   "desc": "The Objects of the Issue for which funds are being raised, are based on the company's management estimates and the same have not been appraised by any bank or financial institution or any independent agency. The deployment of funds in the project is entirely at its discretion, based on the parameters as mentioned in the chapter titled as \"Objects of the Issue\"."
+  },
+  {
+   "id": 106,
+   "desc": "The company may not be adequately insured for certain risks associated with its business operations, and any uninsured losses or claims could materially and adversely affect the company's financial condition."
+  },
+  {
+   "id": 107,
+   "desc": "The company may revise or reallocate the planned deployment of Net Proceeds based on changes in business priorities, cost estimates, or external factors, which may affect the implementation schedule and utilization of Issue proceeds."
+  },
+  {
+   "id": 108,
+   "desc": "The company's ability to pay any dividends will depends upon future earnings, financial condition, cash flows, working capital requirements and capital expenditures. Moreover, its might not sustain historical dividend levels moving forward."
+  },
+  {
+   "id": 109,
+   "desc": "Any future issuance of the company's Equity Shares may dilute prospective investors shareholding, and sales of its Equity Shares by the company's major shareholders may adversely affect the trading price of its Equity Shares."
+  },
+  {
+   "id": 110,
+   "desc": "In the event there is any delay in the completion of the Issue, or delay in schedule of implementation, there would be a corresponding delay in the completion of the objects of this Issue which would in turn affect the company's revenues and results of operations."
+  },
+  {
+   "id": 111,
+   "desc": "The requirements of being a public listed company may strain its resources and impose additional requirements."
+  }
+ ],
+ "about": "Our Company is engaged in the cultivation, processing and supply of aromatic and medicinal crops and the production of essential oils and aroma oil used in pharmaceuticals, personal care, food, and wellness industries. Founded in 2018 and headquartered in Mumbai, our company follows a soil to oil model, integrating farming, processing, and manufacturing. Its facilities in Maharashtra operate on a zero-waste, sustainable approach using regenerative agriculture and circular economy practices. Quanto Agro caters to growing global demand for natural and eco-friendly ingredients, positioning itself as a sustainable, innovation-driven player in India's fast-expanding agro-based manufacturing and essential oils industry.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 4000,
+   "amt": 268000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 4000,
+   "amt": 268000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 6000,
+   "amt": 402000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 14000,
+   "amt": 938000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 16000,
+   "amt": 1072000
+  }
+ ],
+ "slug": "quanto-agroworld-ltd"
+}

@@ -1,0 +1,341 @@
+{
+ "compDetails": {
+  "ipoId": 95584,
+  "compName": "Clear Secured Services Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1EF801010",
+  "slug": "clear-secured-services-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2025-12-01",
+  "endDt": "2025-12-03",
+  "listedDt": "2025-12-08",
+  "allotDt": "2025-12-04",
+  "creditOfShares": "2025-12-05",
+  "initiationOfRefunds": "2025-12-04",
+  "compCategory": "SME",
+  "lowLt": 125,
+  "uppLt": 132,
+  "lotSize": 1000,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 85.6
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 359.27,
+    "totalProfit": 30.2,
+    "totalRevenue": 777.97
+   },
+   {
+    "year": 2025,
+    "totalAssets": 227.55,
+    "totalProfit": 9.92,
+    "totalRevenue": 476.18
+   },
+   {
+    "year": 2024,
+    "totalAssets": 170.04,
+    "totalProfit": 12.08,
+    "totalRevenue": 347.54
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 317,
+    "totalProfit": 15.27,
+    "totalRevenue": 358.46
+   },
+   {
+    "year": 2025,
+    "totalAssets": 217.4,
+    "totalProfit": 9.91,
+    "totalRevenue": 430.64
+   },
+   {
+    "year": 2024,
+    "totalAssets": 164.37,
+    "totalProfit": 11.74,
+    "totalRevenue": 279.14
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2025-12-01",
+   "qib": 9.97646103896104,
+   "nii": 9.51481184947958,
+   "employee": 0,
+   "retail": 6.60111317254174,
+   "total": 8.28272590036662
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Integrated Service Offerings and Strategic Business Model Positioned for Industry Growth."
+  },
+  {
+   "id": 2,
+   "desc": "Strong, Ongoing Relationships with Clients Across Key Sectors."
+  },
+  {
+   "id": 3,
+   "desc": "Proven Financial Success Driven by Scalable, Efficient Business Model and Consistently High-Quality Service Delivery."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company's business requires significant working capital. the company may not be able to secure future financing on favourable terms or at all, nor may its be able to provide bank guarantees when needed. If the experience insufficient cash flows from its operations or are unable to obtain the necessary funds to meet the company working capital requirements, it could materially and adversely impact the business and results of operations."
+  },
+  {
+   "id": 2,
+   "desc": "The Company, Promoters, Subsidiaries, and Directors are currently involved in ongoing legal proceedings. Any unfavorable outcome in these proceedings could result in liabilities or penalties, which may negatively impact the business, financial performance, cash flows, and reputation."
+  },
+  {
+   "id": 3,
+   "desc": "One of the company Promoters, who exercises significant influence over the Company, is subject to serious pending criminal litigation, which may adversely impact the Company's operations, financial performance, reputation, and stakeholder confidence."
+  },
+  {
+   "id": 4,
+   "desc": "The company business revenue is primarily dependent on a few key customers."
+  },
+  {
+   "id": 5,
+   "desc": "A considerable portion of its revenue comes from government contracts secured through a competitive bidding process. However, there is no guarantee that its will qualify for, win, or successfully compete for these tenders, nor that the company will be able to sustain these customer relationships."
+  },
+  {
+   "id": 6,
+   "desc": "A substantial portion of the company revenue is generated from a limited number of geographical regions, and any negative developments in these areas could adversely impact the business, cash flows, operational results, and financial condition."
+  },
+  {
+   "id": 7,
+   "desc": "A large portion of our business revenue comes from a limited number of segments."
+  },
+  {
+   "id": 8,
+   "desc": "Incomplete documentation of educational qualifications by certain Key and Senior Managerial Personnel may lead to reputational or regulatory concerns and could adversely impact stakeholder perception and our corporate governance standards."
+  },
+  {
+   "id": 9,
+   "desc": "Any historical or ongoing non-compliance with certain state-level regulatory requirements may require corrective actions and increased compliance efforts as we expand our operations across jurisdictions."
+  },
+  {
+   "id": 10,
+   "desc": "We require a number of approvals, NOCs, licenses, registrations and permits in the ordinary course of our business. Some of these approvals are required to be transferred in the name of \"Clear Secured Services Limited\" from \"Clear Secured Services Private Limited\" pursuant to conversion and name and address change of our company and any failure or delay in obtaining such approvals or renewal of the same in a timely manner may adversely affect our operations."
+  },
+  {
+   "id": 11,
+   "desc": "There have been certain instances of non-compliances in respect of ROC benefit related filing or payments. (Till stub period)."
+  },
+  {
+   "id": 12,
+   "desc": "The company has in past entered into related party transactions and we may continue to does so in the future."
+  },
+  {
+   "id": 13,
+   "desc": "Operational risks are an inherent part of our business, given the diverse environments in which we operate based on customer requirements. Failing to effectively manage these risks-such as errors, defects, service disruptions, or the inability to meet expected or agreed-upon service standards-could negatively affect our business, cash flow, operational results, and financial condition."
+  },
+  {
+   "id": 14,
+   "desc": "Given the company large workforce deployed across various workplaces and customer premises, its may faces service-related claims, employee disruptions, and regulatory risks associated with the employees. These factors could negatively impact its reputation, business, cash flows, operational results, and financial condition."
+  },
+  {
+   "id": 15,
+   "desc": "Its business is highly manpower-intensive, and any challenges in attracting and retaining skilled personnel could negatively affect the company growth, operations, and financial condition. Additionally, if the company unable to manage employee attrition effectively, its may struggle to meet customer expectations, which could further impact the company financial health."
+  },
+  {
+   "id": 16,
+   "desc": "The company may faces negative impacts if existing customers does not renew their contracts or if the company unable to attract new ones."
+  },
+  {
+   "id": 17,
+   "desc": "The company has complied with the timely filing requirement for statutory dues but made delays in payment of statutory dues in a few cases whose details have been explained below."
+  },
+  {
+   "id": 18,
+   "desc": "Its may faces challenges in conducting background verification procedures for the company personnel, including billable employees, before assigning them to the customers."
+  },
+  {
+   "id": 19,
+   "desc": "The company revenues and profitability fluctuate across different business segments, making it difficult to predict the future financial performance."
+  },
+  {
+   "id": 20,
+   "desc": "Any major disruptions to the company information technology or ERP systems, as well as breaches in data security, could has a negative impact on the business. Additionally, Its may faces risks and incur costs related to safeguarding the integrity and security of both the company systems and the sensitive operational and confidential information of the customers."
+  },
+  {
+   "id": 21,
+   "desc": "The company may face regulatory and operational challenges in the event of any variation in the utilisation of Net Proceeds or modification of disclosed contractual terms, which could adversely affect its business, cash flows, results of operations, and financial condition."
+  },
+  {
+   "id": 22,
+   "desc": "The company has sustained negative cash flows from operating activities in the past and may experience earnings declines or operating losses or negative cash flows from operating activities in the future."
+  },
+  {
+   "id": 23,
+   "desc": "The company has recently transferred the Trading of Agro Foods segment to the company wholly owned subsidiary, Clear Secured Venture Private Limited which contributed 26.89% of the company total consolidated revenue for the five months period ended August 31, 2025. This segment is entirely dependent on a single client, and any reduction or loss of business from this client may materially and adversely affect the company financial performance."
+  },
+  {
+   "id": 24,
+   "desc": "A downgrade in our credit ratings could materially adversely affect our business, financial condition, and our ability to raise capital in the future."
+  },
+  {
+   "id": 25,
+   "desc": "The company dependent on third-party vendors for the supply of equipment and support services used in delivering our services, and any disruption in such supply or price fluctuations may adversely affect the business, financial condition, cash flows, and results of operations."
+  },
+  {
+   "id": 26,
+   "desc": "Its propose to repay or prepay all or a portion of certain outstanding borrowings availed by the Company from the Net Proceeds of the Issue, and there can be no assurance that such repayment or prepayment will improve our financial condition or result in any significant benefit to the Company."
+  },
+  {
+   "id": 27,
+   "desc": "The company does not own the trademarks and logos used in the business and have not entered into trademark license agreements with its Promoters for the usage of such intellectual property rights, which may adversely impact its business and brand identity."
+  },
+  {
+   "id": 28,
+   "desc": "The company lack of alternate financing arrangements for the Objects of the Issue and proposed deployment of Net Proceeds in the company Subsidiary without direct asset creation may adversely affect the operations, financial position, and growth prospects."
+  },
+  {
+   "id": 29,
+   "desc": "Its may need to obtain or renew certain approvals or licenses as part of the regular business operations or when launching new ventures. If the company fail to secure, maintain, or renew the necessary licenses, registrations, permits, or approvals, it could negatively impact the business, cash flow, and financial performance."
+  },
+  {
+   "id": 30,
+   "desc": "Its business relies on a number of key personnel, including senior management. The loss of, or the company inability to attract and retain, these individuals could have a negative impact on the business, cash flow, financial performance, and overall operations."
+  },
+  {
+   "id": 31,
+   "desc": "The industries its operate in are highly competitive, with some segments having low barriers to entry. If the company unable to compete effectively, it could have a negative impact on the business, cash flows, financial performance, and overall operations."
+  },
+  {
+   "id": 32,
+   "desc": "The company faces risks related to its contracts, including accurately evaluating pricing terms, employee expenses, and other financial commitments, as well as managing the growing complexity of the agreements and the possibility of early termination or scope changes by clients."
+  },
+  {
+   "id": 33,
+   "desc": "Political and administrative decisions may impact its ability to fulfill contracts with public sector undertakings or governmental customers."
+  },
+  {
+   "id": 34,
+   "desc": "The company customers may delay or default on payments for services rendered. If the company unable to collect receivables, it could negatively impact Its profits, cash flows, and liquidity."
+  },
+  {
+   "id": 35,
+   "desc": "The company financing agreements include covenants that limit the company flexibility in operating its business. Failure to meet the company obligations, including financial and other covenants under these debt financing arrangements, could negatively impact its business, cash flows, results of operations, and financial condition."
+  },
+  {
+   "id": 36,
+   "desc": "The company has previously entered into related party transactions and may continue to does so in the future. These transactions could potentially have an adverse effect on the company business."
+  },
+  {
+   "id": 37,
+   "desc": "The company recent conversion from a private limited company to a public limited company may lead to administrative complexities and a failure to update all the company agreements, including leave and license agreements for the company branches, with its new company name, which could adversely affect the company operations and financial performance."
+  },
+  {
+   "id": 38,
+   "desc": "Outsource certain operations of the business to third parties."
+  },
+  {
+   "id": 39,
+   "desc": "Dependence on brand recognition. Negative publicity, failures to maintain and enhance awareness of brand or any damage to reputation could have a material adverse effect."
+  },
+  {
+   "id": 40,
+   "desc": "Engagement of contract workers for carrying out functions of business operations."
+  },
+  {
+   "id": 41,
+   "desc": "The Company is subject to increasingly stringent environmental, health and safety laws, regulations and standards in India and abroad."
+  },
+  {
+   "id": 42,
+   "desc": "Its subject to risks arising from interest rate fluctuations, which could reduce the company profitability and affect the company business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 43,
+   "desc": "The company insurance coverage may not be sufficient to cover all risks or material hazards, potentially leaving it vulnerable to losses. If significant risks are not adequately insured, it could adversely impact the company business, cash flows, and financial condition."
+  },
+  {
+   "id": 44,
+   "desc": "The company faces risks from health crises like epidemics and pandemics, including COVID-19, which could harm its business."
+  },
+  {
+   "id": 45,
+   "desc": "The company management will has significant discretion in utilizing the Net Proceeds, subject to monitoring. While the company intend to apply the Net Proceeds as specified, there is no guarantee that the objectives of the Issue will be achieved within the expected timeline, or at all. Additionally, there is no assurance that deploying the Net Proceeds as planned will lead to an increase in the value of your investment."
+  },
+  {
+   "id": 46,
+   "desc": "The company Statutory Auditors have not provided any observations in their reports for five month ended August 31, 2025 and FYs 2025, 2024, and 2023 under the Companies (Auditors Report) Order, 2020."
+  },
+  {
+   "id": 47,
+   "desc": "The company has not paid any dividends in the past, and its ability to pay dividends in the future will depend on factors such as the company earnings, financial condition, working capital needs, the performance of the company acquired businesses, capital expenditures, and the restrictive covenants of the company financing arrangements."
+  },
+  {
+   "id": 48,
+   "desc": "The premises for the company branch offices are held on a leasehold basis, which exposes it to risks such as lease renewals, rent increases, and potential disputes with landlords. These risks could impact the company operations and financial stability if leases are not renewed or if terms become unfavorable."
+  },
+  {
+   "id": 49,
+   "desc": "This Red Herring Prospectus includes information from an Industry Report commissioned by it from Infomerics Analytics & Research. However, there is no assurance that the third-party statistical, financial, and industry information provided is complete or accurate."
+  },
+  {
+   "id": 50,
+   "desc": "If the company fail to maintain an effective system of internal controls, its may struggle to manage the company financial risks effectively or report the company financial position accurately, which could have a negative impact on its business and financial results."
+  },
+  {
+   "id": 51,
+   "desc": "Its may need to adjust the company pricing models to remain competitive. Failing to does so could negatively impact its business, cash flows, financial condition, and results of operations."
+  },
+  {
+   "id": 52,
+   "desc": "Some of the company Promoters, Directors, Key Managerial Personnel, and Senior Management may have interests in the Company beyond normal remuneration or expense reimbursement, which could lead to potential conflicts of interest."
+  },
+  {
+   "id": 53,
+   "desc": "Conflicts of interest may arise due to common business objectives between the Company, Its Promoters, Group Companies, and certain members of the company Promoter Group."
+  }
+ ],
+ "about": "Our Company provides a range of services aimed at improving operational efficiency and supporting business functions across different sectors. We specialize in Integrated Facility Management (IFM), offering both soft services such as housekeeping, security services, payment management services, and staffing services and hard services, including electro-mechanical services, repair and maintenance services, facade cleaning and pest control services. These services are tailored to meet the operational needs of commercial and industrial clients, focusing on cleanliness, safety, and reliability.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 264000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 264000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3000,
+   "amt": 396000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 7000,
+   "amt": 924000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 8000,
+   "amt": 1056000
+  }
+ ],
+ "slug": "clear-secured-services-ltd"
+}

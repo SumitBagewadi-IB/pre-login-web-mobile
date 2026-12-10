@@ -1,0 +1,334 @@
+{
+ "compDetails": {
+  "ipoId": 95355,
+  "compName": "LAPL Automotive Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0X9I01023",
+  "slug": "lapl-automotive-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-08-06",
+  "endDt": "2026-08-10",
+  "listedDt": "2026-08-13",
+  "allotDt": "2026-08-11",
+  "creditOfShares": "2026-08-12",
+  "initiationOfRefunds": "2026-08-12",
+  "compCategory": "SME",
+  "lowLt": 88,
+  "uppLt": 94,
+  "lotSize": 1200,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 32.4
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 62.69,
+    "totalProfit": 8.63,
+    "totalRevenue": 93.25
+   },
+   {
+    "year": 2025,
+    "totalAssets": 44.36,
+    "totalProfit": 5.03,
+    "totalRevenue": 65.98
+   },
+   {
+    "year": 2024,
+    "totalAssets": 32.81,
+    "totalProfit": 2.17,
+    "totalRevenue": 60.73
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-08-06",
+   "qib": 200.233455882353,
+   "nii": 321.70788530466,
+   "employee": 0,
+   "retail": 387.780334728033,
+   "total": 320.29
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Experienced Promoters having deep domain knowledge to scale up the business."
+  },
+  {
+   "id": 2,
+   "desc": "In house manufacturing capabilities."
+  },
+  {
+   "id": 3,
+   "desc": "Management team with an established track record."
+  },
+  {
+   "id": 4,
+   "desc": "Established track record of successfully completed orders."
+  },
+  {
+   "id": 5,
+   "desc": "Efficient operational team."
+  },
+  {
+   "id": 6,
+   "desc": "Experienced Promoters having deep domain knowledge to scale up the business."
+  },
+  {
+   "id": 7,
+   "desc": "In house manufacturing capabilities."
+  },
+  {
+   "id": 8,
+   "desc": "Management team with an established track record."
+  },
+  {
+   "id": 9,
+   "desc": "Established track record of successfully completed orders."
+  },
+  {
+   "id": 10,
+   "desc": "Efficient operational team."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company generates its major portion of sales from the company's operations from Maharashtrian regions and any adverse developments\r\naffecting its operations in these regions could have an adverse impact on the company's revenue and results of operations."
+  },
+  {
+   "id": 2,
+   "desc": "The company derives a significant part of its revenue from few customers and the loss of any of these customers or a significant\r\nreduction in purchases by any of them and if the company's customers opt for backward integration, it could adversely affect its \r\nbusiness, results of operations and financial condition."
+  },
+  {
+   "id": 3,
+   "desc": "The company is primarily dependent upon few key suppliers within limited geographical location for procurement of raw materials\r\nand the company does not has any long-term agreements with such suppliers. Any disruption in the supply of the raw materials or\r\nfluctuations in their prices could have a material adverse effect on its business operations and financial conditions."
+  },
+  {
+   "id": 4,
+   "desc": "Any non-compliance or delays in ESIC Return Filings may expose it to penalties from the regulators."
+  },
+  {
+   "id": 5,
+   "desc": "There have been certain lapses and discrepancies and/or typographical errors in Statutory filings. The company cannot assure you that\r\nno regulatory action will be initiated against it and that no penalties will be imposed on the company on account of these lapses."
+  },
+  {
+   "id": 6,
+   "desc": "The company's Promoters, Directors, members of its Promoter Group entities associated with them may have interests that could\r\ngive rise to potential conflicts of interest."
+  },
+  {
+   "id": 7,
+   "desc": "Certain historical filings made by the Company with the Registrar of Companies are not available in certified form and any\r\nnon-availability of such certified records may expose it to regulatory or legal risks."
+  },
+  {
+   "id": 8,
+   "desc": "The company's manufacturing operations is subject to various operating risks, including risks beyond its control such as fire,\r\nbreakdown or failures of machinery and equipment, industrial accidents, power disruptions, labour issues, severe weather\r\nconditions and natural disasters."
+  },
+  {
+   "id": 9,
+   "desc": "The Company procures a substantial portion of its raw materials from suppliers located in the State of Maharashtra and any\r\ndisruption affecting such region may adversely affect the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 10,
+   "desc": "The company has not yet placed orders in relation to the funding Capital Expenditure towards purchase of plant and machinery which\r\nis proposed to be financed from the Issue proceeds of the IPO. In the event of any delay in placing the orders, or in the event\r\nthe vendors are not able to provide the Plant and Machinery in a timely manner, or at all, may result in time and cost overruns\r\nand the company's business, prospects and results of operations may be adversely affected. Its proposed Manufacturing Facility\r\nis subject to the risk of unanticipated delays in implementation due to factors including delays in construction, obtaining\r\nregulatory approvals in timely manner and cost overruns."
+  },
+  {
+   "id": 11,
+   "desc": "Certain vehicles and related vehicle loans were historically recorded in the company's books of account, although such vehicles and\r\ncorresponding borrowings were registered in the name of one of its Promoters, Neeraj Goyal."
+  },
+  {
+   "id": 12,
+   "desc": "The company may be unable to sufficiently obtain, maintain, protect, or enforce its intellectual property and other proprietary rights."
+  },
+  {
+   "id": 13,
+   "desc": "The Company and its Promoters is party to certain litigation and claims. These legal proceedings are pending at different\r\nlevels of adjudication before various forums and regulatory authorities. Any adverse decision may make it liable to\r\nliabilities/penalties and may adversely affect the company's reputation, business and financial status."
+  },
+  {
+   "id": 14,
+   "desc": "The Company may faces several risks associated with the Proposed Expansion, which could hamper its growth, prospects,\r\ncash flows and business and financial condition."
+  },
+  {
+   "id": 15,
+   "desc": "The Company has in the past entered into related party transactions and may continue to do so in the future. There can be\r\nno assurance that such transactions, individually or in the aggregate, will not have an adverse effect on the company's financial\r\ncondition and results of operations."
+  },
+  {
+   "id": 16,
+   "desc": "The company's inability to accurately forecast order volumes or optimally schedule production, may lead to under or over capacity\r\nutilisation, which could adversely affect its manufacturing schedules and related costs."
+  },
+  {
+   "id": 17,
+   "desc": "The company requires to obtain, renew or maintain statutory and regulatory approvals, licenses, registration and permits for its \r\nbusiness, and the failures to obtain or renew them in a timely manner may adversely affect the company's operations."
+  },
+  {
+   "id": 18,
+   "desc": "The company's operations at its manufacturing facility could be adversely affected by strikes, work stoppages, increased wages demands\r\nby the company's employees, or other industrial disputes. Any such disruption may lead to interruptions in production, delays in order\r\nfulfilment, and increased operating costs, which could materially impact its business, financial condition, and results of\r\noperations."
+  },
+  {
+   "id": 19,
+   "desc": "The company's business is working capital intensive involving relatively long implementation periods. Its requires substantial financing\r\nfor the company's business operations. Its indebtedness and the conditions and restrictions imposed on by the company's financing arrangements\r\ncould adversely affect its ability to conduct the company's business."
+  },
+  {
+   "id": 20,
+   "desc": "The company's Promoters has issued personal guarantees in relation to debt facilities availed by it, which if revoked, may requires\r\nalternative guarantees, repayment of amounts due or termination of the facilities."
+  },
+  {
+   "id": 21,
+   "desc": "All of the company's directors lack prior experience as Directors in Listed Companies."
+  },
+  {
+   "id": 22,
+   "desc": "The company's insurance coverage may not be adequate to protect it against certain operating hazards and this may have a material\r\nadverse effect on its business."
+  },
+  {
+   "id": 23,
+   "desc": "Few documents of the Neeraj Goyal, promoter of the company, is untraceable."
+  },
+  {
+   "id": 24,
+   "desc": "One of the company's Promoter and Non-Executive Director, Anita Goyal has limited formal Educational Qualifications."
+  },
+  {
+   "id": 25,
+   "desc": "The Company proposes to utilize part of the Net Proceeds for repayment or pre-payment, in full or in part, of all or certain\r\nsecured borrowings availed by the Company and accordingly, the utilization of that portion of the Net Proceeds will not result\r\nin creation of any tangible assets."
+  },
+  {
+   "id": 26,
+   "desc": "The company has incurred indebtedness, and an inability to comply with repayment and other covenants in the company's financing agreements\r\ncould adversely affect its business and financial condition."
+  },
+  {
+   "id": 27,
+   "desc": "The Company may be not be able to procure Equipment/Machineries at costs specified in \"Objects to Issue Chapter\" of the Red\r\nHerring Prospectus."
+  },
+  {
+   "id": 28,
+   "desc": "The Company may be exposed to risks arising from employee attrition and inability to retain skilled and experienced\r\npersonnel."
+  },
+  {
+   "id": 29,
+   "desc": "The company's manufacturing operations is substantially dependent on contractual labour engaged in the production department and\r\nany disruption in availability of such labour may adversely affect its operations."
+  },
+  {
+   "id": 30,
+   "desc": "The company's ability to pay dividends in the future will depends upon its future earnings, financial condition, cash flows, working\r\ncapital requirements, capital expenditure and restrictive covenants in the company's financing arrangements."
+  },
+  {
+   "id": 31,
+   "desc": "The company's business is significantly dependent on the expertise, experience, and continued involvement of its directors, senior\r\nmanagement, and key managerial personnel."
+  },
+  {
+   "id": 32,
+   "desc": "The average cost of acquisition of Equity Shares by the company's Promoters is lower than the Issue Price."
+  },
+  {
+   "id": 33,
+   "desc": "The company's manufacturing facilities may operates at under-utilized capacity, which could adversely affect its business, financial\r\ncondition and results of operations."
+  },
+  {
+   "id": 34,
+   "desc": "The company is subject to various safety, health, environmental, labour, and workplace-related laws and regulations in the\r\njurisdictions in which its operates. Non-compliance to any of such losses may adversely impact the company's business operations."
+  },
+  {
+   "id": 35,
+   "desc": "Any Variation or changes in the Utilization of the Net Proceeds shall be subject to certain compliance requirements."
+  },
+  {
+   "id": 36,
+   "desc": "Any shortage or unavailability of Electricity or Water may adversely affect the company's manufacturing operations."
+  },
+  {
+   "id": 37,
+   "desc": "The company's inability to collect receivables and defaults in payment from its customers could result in the reduction of the company's profits\r\nand affect its cash flows."
+  },
+  {
+   "id": 38,
+   "desc": "The Objects of the Issue for which funds are being raised have not been appraised by any bank or financial institution. The\r\ndeployment of funds is entirely at the discretion of the company's management and as per the details mentioned in the section titled\r\n\"Objects of the Issue\". Any revision in the estimates may requires it to reschedule the company's expenditure and may have a bearing\r\non its expected revenues and earnings."
+  },
+  {
+   "id": 39,
+   "desc": "The company is required to obtain consents under environmental laws for operating its manufacturing facility. However, any failures\r\nobtains such consents may adversely impact the company's business operations."
+  },
+  {
+   "id": 40,
+   "desc": "The company is required to effectively utilize its manufacturing capacity to maximize operational efficiency, any underutilization\r\nmay result into under manufacturing and resulting into adverse impact on business operations."
+  },
+  {
+   "id": 41,
+   "desc": "The company is required to address contingent liabilities not provided for."
+  },
+  {
+   "id": 42,
+   "desc": "The company may requires further equity issuance, which will lead to dilution of equity and may affect the market price of its Equity\r\nShares or additional funds through incurring debt to satisfy the company's capital needs, which its may not be able to procure and any\r\nfuture equity offerings by it."
+  },
+  {
+   "id": 43,
+   "desc": "The company may be negatively impacted by any early obsolescence of its manufacturing equipment and the spare parts or software\r\nused in such equipment."
+  },
+  {
+   "id": 44,
+   "desc": "The company's Directors, Key Managerial Personnel and Senior Management may have interests other than reimbursement of expenses\r\nincurred and normal remuneration or benefits in the Company."
+  },
+  {
+   "id": 45,
+   "desc": "The company's Promoters and members of the Promoter Group will continue jointly to retain majority control over the Company after\r\nthe Issue, which will allow them to determine the outcome of matters submitted to shareholders for approval."
+  },
+  {
+   "id": 46,
+   "desc": "Adverse publicity regarding the company's products could negatively impact it."
+  },
+  {
+   "id": 47,
+   "desc": "The company is exposed to losses due to fraud, employee negligence, theft or similar incidents, which may have an adverse impact on\r\nits business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 48,
+   "desc": "Industry information included in this Red Herring Prospectus has been derived from industry reports. There can be no\r\nassurance that such third-party statistical, financial and other industry information is either complete or accurate."
+  },
+  {
+   "id": 49,
+   "desc": "Information relating to the historical capacity of the company's manufacturing facilities included in this Red Herring Prospectus is\r\nbased on various assumptions and estimates and its future production and capacity may vary."
+  }
+ ],
+ "about": "Our Company is an integrated automotive components manufacturer operating across ODM (Original Design Manufacturing) and OBM (Original Brand Manufacturing) models, with a diversified product portfolio spanning automotive lighting systems, mirrors, and plastic moulded components. Our Company caters to automobile OEMs across passenger vehicles, commercial vehicles, twowheelers, and electric mobility segments. With a diversified product portfolio, our company caters to the products of tail lamps, front and rear indicators, reflex reflectors, head lamp, stop lamp, position lamp, reverse lamp and roof lamp, etc., the motor segments covers starter motor, wiper motor, rotors etc. and other components and accessories segment such as hood, stators, small BLDC fans and many more for various spectrum of vehicles.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 225600
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 225600
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3600,
+   "amt": 338400
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 8,
+   "shares": 9600,
+   "amt": 902400
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 9,
+   "shares": 10800,
+   "amt": 1015200
+  }
+ ],
+ "slug": "lapl-automotive-ltd"
+}

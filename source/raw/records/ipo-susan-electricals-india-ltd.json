@@ -1,0 +1,346 @@
+{
+ "compDetails": {
+  "ipoId": 83723,
+  "compName": "Susan Electricals India Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE2L0V01019",
+  "slug": "susan-electricals-india-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-06-11",
+  "endDt": "2026-06-15",
+  "listedDt": "2026-06-18",
+  "allotDt": "2026-06-16",
+  "creditOfShares": "2026-06-17",
+  "initiationOfRefunds": "2026-06-17",
+  "compCategory": "SME",
+  "lowLt": 120,
+  "uppLt": 127,
+  "lotSize": 1000,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 70.38
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 130.05,
+    "totalProfit": 18.25,
+    "totalRevenue": 269.36
+   },
+   {
+    "year": 2025,
+    "totalAssets": 73.68,
+    "totalProfit": 5.65,
+    "totalRevenue": 135.74
+   },
+   {
+    "year": 2024,
+    "totalAssets": 38.08,
+    "totalProfit": 0.76,
+    "totalRevenue": 103.48
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-06-11",
+   "qib": 142.654527559055,
+   "nii": 210.54619787408,
+   "employee": 0,
+   "retail": 207.556179775281,
+   "total": 192.06
+  }
+ ],
+ "strength": [
+  {
+   "id": 5,
+   "desc": "Vendor registrations and approvals across multiple states, supporting tender participation with government\r\nentities."
+  },
+  {
+   "id": 6,
+   "desc": "In-House Manufacturing facilities supported by quality certifications."
+  },
+  {
+   "id": 7,
+   "desc": "Geographically dispersed customer base."
+  },
+  {
+   "id": 8,
+   "desc": "Experienced Promoter having domain knowledge."
+  }
+ ],
+ "risks": [
+  {
+   "id": 56,
+   "desc": "The company derives a major portion of its revenue from Government customers, particularly state-owned electricity distribution utilities (\"DISCOMs\"), and any reduction in Government expenditure, adverse changes in procurement policies or failures\r\nto secure tenders may adversely affect the company business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 57,
+   "desc": "The company derives a significant portion of its revenue from the sale of the company key product, namely Low Tension (\"LT\") cables. Any\r\ndecline in demand for LT cables could has an adverse effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 58,
+   "desc": "The company has recently commenced manufacturing of Low Tension (LT) cables in Fiscal 2023-24 and High Tension (HT) cables\r\nin Fiscal 2025-26 and given its limited operating history in these product categories, the company may faces operational, technical\r\nand commercial challenges that could adversely affect the company business, financial condition, results of operations and future\r\ngrowth prospects."
+  },
+  {
+   "id": 59,
+   "desc": "Majority of the company revenue is derived from a limited number of customers, and any reduction in orders from such customers\r\nmay adversely affect its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 60,
+   "desc": "The Company had negative cash flows in the past, details of which is given below. Sustained negative cash flow could\r\nimpact its growth and business."
+  },
+  {
+   "id": 61,
+   "desc": "The company derives a significant portion of its revenue from trading activities, which is a relatively low-margin and competitive\r\nbusiness and may expose the company to risks that could adversely affect its financial performance."
+  },
+  {
+   "id": 62,
+   "desc": "The company is dependent on the performance of the cables market and any adverse changes in the conditions affecting the cables\r\nmarket can adversely impact its business, financial condition, results of operations, cash flows and prospects."
+  },
+  {
+   "id": 63,
+   "desc": "The company has significant power and fuel requirements and any disruption to power sources could increase its production costs\r\nand adversely affect the company results of operations and cash flows."
+  },
+  {
+   "id": 64,
+   "desc": "The company is significantly dependent on a limited number of suppliers for procurement of its raw materials, with which the company does\r\nnot has any long-term agreements and any disruption in supply or volatility in raw material prices may adversely affect its\r\nbusiness, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 65,
+   "desc": "There has been certain discrepancies, errors and delays in filings relating to forms submitted with the Registrar of\r\nCompanies (\"RoC\") under the provisions of the Companies Act, 2013/1956 and the rules made thereunder. In addition,\r\ncertain historical corporate secretarial records are presently untraceable. Any penalty or action taken by any regulatory\r\nauthorities in future, for non-compliance with provisions of corporate and other law could impact the reputation and\r\nfinancial position of the Company to that extent."
+  },
+  {
+   "id": 66,
+   "desc": "The company requires certain approvals, licenses, registrations and permits to operates its business and failures to obtain or renew them\r\nin a timely manner or maintain the statutory and regulatory permits and approvals required to operates the company business may\r\nadversely affect its operations and financial conditions."
+  },
+  {
+   "id": 67,
+   "desc": "Any disruption, breakdown or shutdown of the company Manufacturing Units may has a material adverse effect on its business,\r\nfinancial condition, results of operations and cash flows."
+  },
+  {
+   "id": 68,
+   "desc": "There is outstanding legal proceedings involving the Company. Any adverse decision could impact its cash flows and profit\r\nor loss to the extent of demand amount, interest and penalty, divert management time and attention and has an adverse\r\neffect on the company business, prospects, results of operations and financial condition."
+  },
+  {
+   "id": 69,
+   "desc": "The company products is subject to stringent technical, quality and safety standards, and any failures to comply with applicable\r\nspecifications, certifications or inspection requirements may adversely affect its business, financial condition, results of\r\noperations and cash flows."
+  },
+  {
+   "id": 70,
+   "desc": "The Company does not own the premises from which its registered office, corporate office, warehouse and manufacturing\r\nunits operates, including one manufacturing facility and warehouse held under a sub-lease arrangement. Any non-renewal,\r\ntermination or adverse regulatory action in respect of such lease or sub-lease arrangements may adversely affect its business,\r\nfinancial condition and results of operations."
+  },
+  {
+   "id": 71,
+   "desc": "The company is subject to strict quality requirements and any product having defect issues or failures by its or the company raw material\r\nsuppliers to comply with quality standards may lead to the cancellation of existing and future orders, recalls and exposure to\r\npotential product liability claims."
+  },
+  {
+   "id": 72,
+   "desc": "The company may not be able to maintain historical levels of orders from its existing customers or secure repeat tenders from\r\nGovernment customers, and any reduction in order volumes may adversely affect the company business, financial condition, results\r\nof operations and cash flows."
+  },
+  {
+   "id": 73,
+   "desc": "Inventories and trade receivables form a major part of the company current assets, and ineffective management of the same could\r\nadversely affect its business, cash flows, profitability and liquidity."
+  },
+  {
+   "id": 74,
+   "desc": "The company relies on third-party logistics and transportation providers for procurement of raw materials and delivery of finished\r\nproducts, and any disruption in such services may adversely affect its operations, revenues and cash flows."
+  },
+  {
+   "id": 75,
+   "desc": "There has been certain delays in payment of statutory dues in the past. Any delay in payment of statutory dues in future,\r\nmay result in the imposition of penalties and in turn may has an adverse effect on the company business, financial condition, results\r\nof operation and cash flows."
+  },
+  {
+   "id": 76,
+   "desc": "There has been certain delays in payment of statutory dues in the past. Any delay in payment of statutory dues in future,\r\nmay result in the imposition of penalties and in turn may has an adverse effect on the company business, financial condition, results\r\nof operation and cash flows."
+  },
+  {
+   "id": 77,
+   "desc": "The Company has unsecured loans which are repayable on demand. Any demand from lenders for repayment of such\r\nunsecured loans may adversely affect its cash flows."
+  },
+  {
+   "id": 78,
+   "desc": "The company operates in a competitive industry and increased competition may lead to a reduction in its revenues, reduced profit\r\nmargins or a loss of market share."
+  },
+  {
+   "id": 79,
+   "desc": "The company Promoter group entity is engaged in the similar line of business activities as those undertaken by its Company, which\r\nmay result in conflict of interest."
+  },
+  {
+   "id": 80,
+   "desc": "The company business operations is majorly concentrated in certain geographical regions and any adverse developments affecting\r\nits operations in these regions could has a significant impact on the company revenue and results of operations."
+  },
+  {
+   "id": 81,
+   "desc": "The company intend to utilize a portion of the Net Proceeds for funding its capital expenditure requirements. The company has shortlisted\r\nvendors and obtained quotations from them, however, the company is yet to place orders or enter into definitive agreements with the\r\nvendors in relation to such capital expenditure requirements."
+  },
+  {
+   "id": 82,
+   "desc": "The Company is in use of trademark, which is not registered under the Trademarks Act, 1999 as on date of Red Herring\r\nProspectus. Thus, its may be subject to claims alleging breach of third-party intellectual property rights."
+  },
+  {
+   "id": 83,
+   "desc": "Under-utilization of the company manufacturing capacities and an inability to effectively utilize its expanded manufacturing\r\ncapacities could has an adverse effect on the company business, future prospects and future financial performance."
+  },
+  {
+   "id": 84,
+   "desc": "Any negative publicity regarding the Company, brand or products, whether substantiated or not, including concerns about\r\nproduct quality, misbranding or customer service issues, could adversely impact its reputation, consumer trust and market\r\nposition, which may materially affect the company business, financial condition and results of operations."
+  },
+  {
+   "id": 85,
+   "desc": "The company has certain contingent liabilities and commitments, which, if they materialize, may adversely affect its results of\r\noperations, financial condition and cash flows."
+  },
+  {
+   "id": 86,
+   "desc": "The company failures to identify and adapt to evolving industry trends, technological developments and customer preferences may\r\nmaterially and adversely affect its business."
+  },
+  {
+   "id": 87,
+   "desc": "The company is dependent upon the experience and skill of the company Promoters, Key Managerial Personnel and Senior\r\nManagement Personnel for conducting its business and undertaking the company day to day operations. The loss of or its inability\r\nto retain, such persons could materially and adversely affect the company business performance. In addition, excess rate of attrition\r\namongst the personnel engaged by its Company may has an adverse impact on the company business operations."
+  },
+  {
+   "id": 88,
+   "desc": "The company operations and the work force is exposed to a variety of occupational and operational hazards, which may adversely\r\naffect its business, financial condition and results of operations."
+  },
+  {
+   "id": 89,
+   "desc": "The Promoters (including Promoter Group) and Directors hold 92.47% of the Equity Shares of the Company and is\r\ntherefore interested in the Company's performance in addition to their remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 90,
+   "desc": "The company has in the past entered into related party transactions and may continue to does so in the future."
+  },
+  {
+   "id": 91,
+   "desc": "If the company is not able to successfully manage its growth, the company business and results of operations may be adversely affected."
+  },
+  {
+   "id": 92,
+   "desc": "The company may be subject to third-party claims, indemnification obligations or invocation of guarantees arising from defects,\r\naccidents or damages related to its Wires, Conductor and Cables. Any such claims or liabilities could adversely impact the company \r\nbusiness operations, cash flows, financial condition, results of operations and reputation."
+  },
+  {
+   "id": 93,
+   "desc": "The company operations is subject to high working capital requirements. Its inability to maintain an optimal level of working\r\ncapital required for the company business may impact its operations adversely."
+  },
+  {
+   "id": 94,
+   "desc": "The average cost of acquisition of Equity Shares by the company Promoters could be lower than the Offer price."
+  },
+  {
+   "id": 95,
+   "desc": "The company has incurred significant indebtedness which exposes its to various risks which may has an adverse effect on the company \r\nbusiness and results of operations."
+  },
+  {
+   "id": 96,
+   "desc": "The company industry is labour intensive, and its business operations may be materially adversely affected by strikes, work stoppages\r\nor increased wages demands by the company employees or those of its suppliers."
+  },
+  {
+   "id": 97,
+   "desc": "The company insurance coverage may not be adequate to protect its against certain operating hazards, and this may has a material\r\nadverse effect on the company business."
+  },
+  {
+   "id": 98,
+   "desc": "Loans availed by the Company has been secured on personal guarantees of its Promoters. The company business, financial\r\ncondition, results of operations, cash flows and prospects may be adversely affected in case of invocation of any personal\r\nguarantees provided by its Promoters."
+  },
+  {
+   "id": 99,
+   "desc": "Fraud, theft, employee negligence or similar incidents may adversely affect the company results of operations and financial condition."
+  },
+  {
+   "id": 100,
+   "desc": "The company could be harmed by employee misconduct or errors that is difficult to detect and any such incidences could adversely\r\naffect the company financial condition, results of operations and reputation."
+  },
+  {
+   "id": 101,
+   "desc": "The company has not identified any alternate source of funding and hence any failures or delay on its part to mobilize the required\r\nresources or any shortfall in the Offer proceeds may delay the implementation schedule."
+  },
+  {
+   "id": 102,
+   "desc": "The company is subject to the restrictive covenants of banks in respect of the Loans/ Credit Limits and other banking facilities availed\r\nfrom them."
+  },
+  {
+   "id": 103,
+   "desc": "The Company will not receive any proceeds from the Offer for Sale portion of the Offer."
+  },
+  {
+   "id": 104,
+   "desc": "The Objects of the Offer for which funds is being raised, are based on the company management estimates and has not been\r\nappraised by any bank or financial institution or any independent agency."
+  },
+  {
+   "id": 105,
+   "desc": "Any variation in the utilization of the Net Proceeds would be subject to certain compliance requirements, including prior\r\nshareholders' approval."
+  },
+  {
+   "id": 106,
+   "desc": "Information relating to the company production capacities and the historical capacity utilization of its production facilities included\r\nin this Red Herring Prospectus is based on certain assumptions and has been subjected to rounding off and future\r\nproduction and capacity utilization may vary."
+  },
+  {
+   "id": 107,
+   "desc": "The company ability to pay any dividends will depends upon future earnings, financial condition, cash flows, working capital\r\nrequirements and capital expenditures."
+  },
+  {
+   "id": 108,
+   "desc": "Certain key performance indicators for certain listed industry peers included in this Red Herring Prospectus has been\r\nsourced from public sources and there is no assurance that such financial and other industry information is complete."
+  },
+  {
+   "id": 109,
+   "desc": "The company has issued Equity Shares during the preceding one year at a price that may be below the Issue Price."
+  },
+  {
+   "id": 110,
+   "desc": "The company Promoter and the Promoter Group will jointly continue to retain majority shareholding in its Company after the Offer,\r\nwhich will allow them to determine the outcome of the matters requiring the approval of shareholders."
+  },
+  {
+   "id": 111,
+   "desc": "There is no guarantee that the Equity Shares of the Company will be listed on the Stock Exchanges in a timely manner or\r\nat all."
+  },
+  {
+   "id": 112,
+   "desc": "Certain sections of this Red Herring Prospectus disclose information from industry report commissioned and paid for by the company \r\nand any reliance on such information for making an investment decision in the Issue is subject to inherent risks."
+  },
+  {
+   "id": 113,
+   "desc": "The Offer price of the company Equity Shares may not be indicative of the market price of its Equity Shares after the Issue and the\r\nmarket price of the company Equity Shares may decline below the offer price and you may not be able to sell your Equity Shares at\r\nor above the offer Price."
+  }
+ ],
+ "about": "Incorporated in 2007, we are engaged in the manufacturing of aluminium and copper-based electrical winding wires, conductors and cables in various specifications, sizes and configurations. Under the cables segment, we manufacture low tension (LT) cables, including Low Tension Aerial Bunched (LT AB) cables (up to 1.1 kV), High Tension (HT) cables of specified voltage grades and Medium Voltage Covered Conductor (\"MVCC\") Cables. Under the wires and conductors segment, our offerings include winding aluminium wires and strips, winding copper wires and strips and aluminium conductors, manufactured in accordance with prescribed specifications.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 254000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 254000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3000,
+   "amt": 381000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 7000,
+   "amt": 889000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 8000,
+   "amt": 1016000
+  }
+ ],
+ "slug": "susan-electricals-india-ltd"
+}

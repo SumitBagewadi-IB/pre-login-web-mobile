@@ -1,0 +1,383 @@
+{
+ "compDetails": {
+  "ipoId": 95946,
+  "compName": "Optimystix Entertainment India Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1JZB01022",
+  "slug": "optimystix-entertainment-india-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-08-07",
+  "endDt": "2026-08-11",
+  "listedDt": "2026-08-14",
+  "allotDt": "2026-08-12",
+  "creditOfShares": "2026-08-13",
+  "initiationOfRefunds": "2026-08-13",
+  "compCategory": "SME",
+  "lowLt": 166,
+  "uppLt": 175,
+  "lotSize": 800,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 108.5
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 166.79,
+    "totalProfit": 23.96,
+    "totalRevenue": 134.99
+   },
+   {
+    "year": 2025,
+    "totalAssets": 138.84,
+    "totalProfit": 17.24,
+    "totalRevenue": 124.39
+   },
+   {
+    "year": 2024,
+    "totalAssets": 105.7,
+    "totalProfit": 6.69,
+    "totalRevenue": 54.76
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2024,
+    "totalAssets": 105.03,
+    "totalProfit": 5.87,
+    "totalRevenue": 54.76
+   },
+   {
+    "year": 2023,
+    "totalAssets": 61.64,
+    "totalProfit": -7.54,
+    "totalRevenue": 31.1
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-08-07",
+   "qib": 1.84229390681004,
+   "nii": 1.48767123287671,
+   "employee": 0,
+   "retail": 2.26453726453726,
+   "total": 1.91010243730131
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Proven legacy of culturally iconic, record-setting tv franchises."
+  },
+  {
+   "id": 2,
+   "desc": "Multi-genre, multi-platform engine with diversified revenues."
+  },
+  {
+   "id": 3,
+   "desc": "Leadership with complementary creative & strategic strengths."
+  },
+  {
+   "id": 4,
+   "desc": "Integrated & scalable production model with risk management."
+  },
+  {
+   "id": 5,
+   "desc": "Early digital expansion & strategic tech/platform partnerships."
+  },
+  {
+   "id": 6,
+   "desc": "Relationships across the entertainment ecosystem."
+  },
+  {
+   "id": 7,
+   "desc": "In-house creative & production capabilities."
+  },
+  {
+   "id": 8,
+   "desc": "Technology-Enabled Production Standards."
+  }
+ ],
+ "risks": [
+  {
+   "id": 50,
+   "desc": "The company's revenues is highly dependent on a limited number of broadcasters, Film studios and streaming platforms. The\r\nloss of, or a significant reduction in orders from, any of its major customers could have a material adverse effect\r\non the company's business, financial condition, results of operations and prospects."
+  },
+  {
+   "id": 51,
+   "desc": "The success of the company's business is dependent on the commercial viability of its television shows, web-series and films,\r\nwhich is inherently unpredictable and subject to audience preferences."
+  },
+  {
+   "id": 52,
+   "desc": "The production of television, film and OTT/Digital content is a complex process, and the company is subject to risks such as\r\nproduction delays and cost overruns."
+  },
+  {
+   "id": 53,
+   "desc": "The company's strategy to shift from a commission model to owning and monetising intellectual property (IP) increases capital\r\nintensity and earnings volatility; success depends on the performance of the underlying content and monetisation\r\nwindows."
+  },
+  {
+   "id": 54,
+   "desc": "The company derives a majority of its revenues from a limited number of customers, including broadcasters, film studios, OTT\r\nplatforms and distributors."
+  },
+  {
+   "id": 55,
+   "desc": "The company's rapid growth and planned expansion into new content formats may strain its financial and operational\r\nresources and adversely affect the company's performance."
+  },
+  {
+   "id": 56,
+   "desc": "The company does not own its registered office premises and relies on leased/leave and license arrangements for certain facilities."
+  },
+  {
+   "id": 57,
+   "desc": "The company does not own the intellectual property rights for its television and Over-the-Top (OTT) content as the company operates on\r\na 'cost-plus' model. This limits its ability to generate long-term revenue streams from the company's content library and makes\r\nit dependent on the continuous commissioning of new projects from broadcasters and platforms."
+  },
+  {
+   "id": 58,
+   "desc": "The Company has negative cash flows from its operating, investing and financing activities in the past years, details\r\nof which are given below. Sustained negative cash flow could impact on the company's growth and business."
+  },
+  {
+   "id": 59,
+   "desc": "The company is dependent on its Promoter, senior management, and availability of key creative talent."
+  },
+  {
+   "id": 60,
+   "desc": "The company's operations is subject to hazards inherent in film and TV production."
+  },
+  {
+   "id": 61,
+   "desc": "The company's insurance coverage may not adequately protect it against all material risks."
+  },
+  {
+   "id": 62,
+   "desc": "The company may has certain contingent liabilities, which if materialised, could adversely affect its business and results of\r\noperations."
+  },
+  {
+   "id": 63,
+   "desc": "Piracy of the company's content may adversely impact its revenues."
+  },
+  {
+   "id": 64,
+   "desc": "The company may be subject to intellectual property infringement claims."
+  },
+  {
+   "id": 65,
+   "desc": "Delays, cost overruns, cancellations or abandonment of projects may adversely affect the company's business."
+  },
+  {
+   "id": 66,
+   "desc": "The company relies on key relationships and strategic partnerships; any deterioration, non-renewal or change in terms may\r\nadversely affect its pipeline and monetisation."
+  },
+  {
+   "id": 67,
+   "desc": "Dependence on key creative and managerial talent; loss of, or reduced availability of, such personnel could adversely\r\naffect the company."
+  },
+  {
+   "id": 68,
+   "desc": "Regulatory and policy risks for media and digital businesses may increase compliance burden and affect\r\nmonetisation."
+  },
+  {
+   "id": 69,
+   "desc": "The company's digital initiatives (including AI-enabled content creation, short-form apps/platforms and YouTube-first IP)\r\nexpose the company to product, technology, data protection and platform-policy risks."
+  },
+  {
+   "id": 70,
+   "desc": "A significant portion of the company's revenues is dependent on the box office performance of its films."
+  },
+  {
+   "id": 71,
+   "desc": "The company's business is exposed to risks from content-related controversies, negative publicity, and social media campaigns,\r\nwhich can harm its reputation, lead to legal action, and impact the company's financial performance."
+  },
+  {
+   "id": 72,
+   "desc": "The company's success is primarily dependent on audience acceptance of its films, web series, original digital content and\r\ntelevision content, which is inherently unpredictable."
+  },
+  {
+   "id": 73,
+   "desc": "Fluctuations in foreign exchange rates may adversely affect the company's business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 74,
+   "desc": "The company is exposed to credit risk from its customers and any significant delay or default in the collection of the company's trade\r\nreceivables could adversely affect its cash flows and financial condition."
+  },
+  {
+   "id": 75,
+   "desc": "The company's future growth depends on its unproven digital-first strategy, which includes leveraging emerging generative\r\nAI technologies and creating new digital IP. This pivot from its traditional business model exposes the company to significant\r\nexecution, technological, and financial risks."
+  },
+  {
+   "id": 76,
+   "desc": "Intensifying competition for commissioning slots, talent and IP may lead to cost escalation and margin compression."
+  },
+  {
+   "id": 77,
+   "desc": "The company has entered into transactions with related parties. Its cannot assure you that the company could not have achieved more\r\nfavourable terms if such transactions were not with related parties."
+  },
+  {
+   "id": 78,
+   "desc": "The Company has significant outstanding dues and has entered into material transactions with related parties,\r\nincluding loans to a Promoter-Director and substantial receivables from a related LLP, which may result in conflicts\r\nof interest, credit risk and adverse impact on its financial condition. Further, the company has not filed the statutory form\r\nin relation to the issue of shares."
+  },
+  {
+   "id": 79,
+   "desc": "The company relies on a network of third-party vendors, freelancers, executive producers and line producers for its production\r\nactivities, and their failures to perform or comply with laws could adversely affect the company's business."
+  },
+  {
+   "id": 80,
+   "desc": "The company's business is exposed to risks from content-related controversies, negative publicity, and social media campaigns,\r\nwhich can harm its reputation, lead to legal action, and impact the company's financial performance."
+  },
+  {
+   "id": 81,
+   "desc": "The company has in the past reported negative cash flows and may continue to do so in the future. Any negative cash flows\r\nin the future would adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 82,
+   "desc": "The company bear the entire risk of completion and commercial success in standalone productions, while in co-productions\r\nits may not always retain full monetization rights."
+  },
+  {
+   "id": 83,
+   "desc": "There are outstanding legal proceedings involving the Company, its Directors, and the company's Promoters. Any adverse\r\ndecisions could impact its cashflows and profit or loss to the extent of demand amount, interest and penalty, divert\r\nmanagement time and attention and have an adverse effect on the company's business, prospects, results of operations and\r\nfinancial condition."
+  },
+  {
+   "id": 84,
+   "desc": "The media and entertainment industry in India is highly competitive, and the company's inability to compete effectively could\r\nadversely affect its business."
+  },
+  {
+   "id": 85,
+   "desc": "The company's film business is dependent on its strategic partnership with T-Series for project financing and distribution, and this collaboration is not governed by a long-term agreement."
+  },
+  {
+   "id": 86,
+   "desc": "The media and entertainment industry is subject to rapid technological changes, and the company's failures to adapt to these\r\nchanges could harm its business."
+  },
+  {
+   "id": 87,
+   "desc": "The company's business is subject to various laws and regulations, and any changes in the regulatory landscape could adversely\r\naffect its operations."
+  },
+  {
+   "id": 88,
+   "desc": "The company's film production business requires significant upfront investment in projects with long and unpredictable\r\ndevelopment cycles; any delays or project cancellations could lead to a loss of its investment."
+  },
+  {
+   "id": 89,
+   "desc": "The company may not be able to successfully compete for audiences with films released by other producers and with alternative\r\nforms of entertainment."
+  },
+  {
+   "id": 90,
+   "desc": "The company's revenues and profitability vary across its business verticals, thereby making the company's future financial results less\r\npredictable."
+  },
+  {
+   "id": 91,
+   "desc": "The company's business operations has substantial working capital requirements. Its inability to obtain and/or maintain\r\nsufficient cash flow, credit facilities and other sources of funding in a timely manner to meet the company's requirements of\r\nworking capital or payment of its debts, could adversely affect the company's operations."
+  },
+  {
+   "id": 92,
+   "desc": "The company's profit margins may not be sustainable and could decline due to various cost pressures."
+  },
+  {
+   "id": 93,
+   "desc": "The company has certain contingent liabilities that have been disclosed in the Restated Financial Information, which if they\r\nmaterialize, may adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 94,
+   "desc": "The company's success also depends on its ability to attract, hire, train and retain skilled permanent and temporary personnel.\r\nAn inability to recruit, train and retain suitably qualified and skilled personnel could adversely impact the company's business,\r\nresults of operations, financial condition and cash flows."
+  },
+  {
+   "id": 95,
+   "desc": "The company is required to obtain, maintain or renew statutory and regulatory licenses in respect of its principal business\r\nlines, and if the company fails to do so, in a timely manner or at all, its may be unable to fully or partially operates the company's businesses\r\nand its results of operations may be adversely affected."
+  },
+  {
+   "id": 96,
+   "desc": "Any IT system failures or lapses on the part of any of the company's employees may lead to operational interruption, liabilities,\r\nor reputational harm."
+  },
+  {
+   "id": 97,
+   "desc": "If the company is unable to collect its receivables from the company's clients, its results of operations and cash flows could be\r\nadversely affected."
+  },
+  {
+   "id": 98,
+   "desc": "The company's success also depends on its ability to attract, hire, train and retain skilled permanent and temporary personnel.\r\nAn inability to recruit, train and retain suitably qualified and skilled personnel could adversely impact the company's business,\r\nresults of operations, financial condition and cash flows."
+  },
+  {
+   "id": 99,
+   "desc": "The schedule of the company's estimated deployment of Net Proceeds is subject to inherent uncertainties."
+  },
+  {
+   "id": 100,
+   "desc": "The company depends on the skills and experience of its Promoters, Key Managerial Personnel, Senior Management for the company's \r\nbusiness and future growth."
+  },
+  {
+   "id": 101,
+   "desc": "The company may requires raising additional equity or debt in the future in order to continue to grow its business, which may\r\nnot be available on favorable terms or at all."
+  },
+  {
+   "id": 102,
+   "desc": "Failures in internal control systems could cause operational errors which may have an adverse effect on the company's \r\nreputation, business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 103,
+   "desc": "After the completion of the Offer, the company's Promoters & Promoter Group will continue to collectively hold majority of the\r\nshareholding in the Company, which will allow them to influence the outcome of matters requiring shareholder\r\napproval."
+  },
+  {
+   "id": 104,
+   "desc": "All the Directors of the Company does not has prior experience of directorship in any of companies listed on\r\nrecognized stock exchanges, therefore, they will be able to provide only a limited guidance in relation to the affairs\r\nof the Company post listing."
+  },
+  {
+   "id": 105,
+   "desc": "In addition to normal remuneration or benefits and reimbursement of expenses, some of the company's Promoters and/or\r\nDirectors are interested in the Company to the extent of their shareholding and dividend entitlement thereon in the\r\nCompany."
+  },
+  {
+   "id": 106,
+   "desc": "The requirements of being a publicly listed company may strain its resources. Further non compliances of the\r\nregulatory requirements applicable to publicly listed companies may lead to suspension of the Company."
+  },
+  {
+   "id": 107,
+   "desc": "The average cost of acquisition of Equity by the company's Promoters and promoter group could be lower than the Offer\r\nPrice."
+  },
+  {
+   "id": 108,
+   "desc": "The Company may not be able to pay dividends in the future. Its ability to pay dividends in the future will depends\r\nupon the company's future earnings, financial condition, cash flows, working capital requirements and capital expenditures\r\nand the terms of its financing arrangements."
+  },
+  {
+   "id": 109,
+   "desc": "This Red Herring Prospectus contains information from third parties, including an industry report prepared by an\r\nindependent third-party research agency, Dun & Bradstreet Information Services India Private Limited (\"D&B\"),\r\nwhich the company has commissioned and paid for purposes of confirming its understanding of the industry exclusively in\r\nconnection with the Offer."
+  }
+ ],
+ "about": "Our Company is engaged in Content Creation and production for television, films, OTT/and other streaming digital platforms, offering end-to-end creative and production services including development, ideation, scripting, filming, and post-production. We operate across both fiction and non-fiction formats and develop programming across genres such as comedy, crime, and children's content for broadcasters and OTT platforms. We design original shows, formats, and franchises for multiple platforms to cater to evolving audience preferences. By leveraging our in-house production capabilities and multi-platform distribution, we provide comprehensive entertainment solutions across TV, Films, OTT and other streaming platforms, delivering high-quality, engaging content while capitalizing on the growing demand for multi- format entertainment in India's expanding media and entertainment industry.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 1600,
+   "amt": 280000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 1600,
+   "amt": 280000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 2400,
+   "amt": 420000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 5600,
+   "amt": 980000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 6400,
+   "amt": 1120000
+  }
+ ],
+ "slug": "optimystix-entertainment-india-ltd"
+}

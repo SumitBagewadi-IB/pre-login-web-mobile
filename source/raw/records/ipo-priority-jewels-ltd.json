@@ -1,0 +1,373 @@
+{
+ "compDetails": {
+  "ipoId": 70979,
+  "compName": "Priority Jewels Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE15EH01014",
+  "slug": "priority-jewels-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-08-28",
+  "endDt": "2026-09-01",
+  "listedDt": "2026-09-04",
+  "allotDt": "2026-09-02",
+  "creditOfShares": "2026-09-03",
+  "initiationOfRefunds": "2026-09-02",
+  "compCategory": "Mainboard",
+  "lowLt": 190,
+  "uppLt": 200,
+  "lotSize": 75,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 91.5
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 291.95,
+    "totalProfit": 17.82,
+    "totalRevenue": 538.95
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 286.51,
+    "totalProfit": 18.01,
+    "totalRevenue": 537.07
+   },
+   {
+    "year": 2025,
+    "totalAssets": 309.15,
+    "totalProfit": 10.51,
+    "totalRevenue": 435.5
+   },
+   {
+    "year": 2024,
+    "totalAssets": 268.99,
+    "totalProfit": 7.15,
+    "totalRevenue": 410.51
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-08-28",
+   "qib": 39.8690983606557,
+   "nii": 166.493770491803,
+   "employee": 0,
+   "retail": 106.763278688525,
+   "total": 100.45
+  }
+ ],
+ "strength": [
+  {
+   "id": 6,
+   "desc": "Diversified product portfolio supported by design capabilities and customer-centric approach."
+  },
+  {
+   "id": 7,
+   "desc": "Integrated manufacturing facilities and established operational systems."
+  },
+  {
+   "id": 8,
+   "desc": "Experienced Promoters and leadership team."
+  },
+  {
+   "id": 9,
+   "desc": "Longstanding relationships with customers."
+  },
+  {
+   "id": 10,
+   "desc": "Strong presence across domestic and international markets."
+  }
+ ],
+ "risks": [
+  {
+   "id": 61,
+   "desc": "The company derived 53.19% of its revenue from the company's top ten customers for the period ended June 30, 2026, of which 33.36% of\r\nits revenue was derived from the company's top five customers. Loss of such customers or reduction in business from such\r\ncustomers will have a significant adverse impact on the company's business and results of operation."
+  },
+  {
+   "id": 62,
+   "desc": "The non-availability or high cost of gold, diamonds, precious and semi-precious metals and stones may have an adverse\r\neffect on the company's business, results of operations, financial condition and prospects. The cost of raw materials and\r\ncomponents consumed as a percentage of its total expenses, for the three months ended June 30, 2026 and Fiscals 2026, 2025, and 2024 was 108.13%, 92.53%, 85.41%, and 86.37% respectively. Further, the company does not have long term\r\nagreements for supply of its raw materials. Any disruption in the timely procurement of these materials from its \r\nexisting vendors, or a failures to source suitable alternatives on acceptable terms, could adversely impact the company's production\r\nschedules, increase its costs, and materially affect the company's business and financial condition."
+  },
+  {
+   "id": 63,
+   "desc": "The company purchased 59.40% of its total raw materials and other components from the company's top 10 suppliers for the three months\r\nended June 30, 2026 of which, its top 3 suppliers contributed towards 34.85%, and the company's top 5 suppliers contributed\r\n43.44%, of its total purchases of raw materials and other components. A continued dependence on a concentrated\r\nsupplier base may adversely affect the company's ability to manage its supply chain efficiently and could have a material adverse\r\neffect on the company's business, results of operations, cash flows, and financial condition."
+  },
+  {
+   "id": 64,
+   "desc": "The company has not entered into any long-term contracts with its clients to whom the company's supply its products. In the absence\r\nof long-term contracts, the company cannot assure you that its will be able to maintain continuous demand of the company's products\r\nin the future, including from its top 10 customers, which may adversely affect the company's financial performance."
+  },
+  {
+   "id": 65,
+   "desc": "The company's significant export operations are subject to international market risks that could materially affect its business,\r\nresults of operations, and financial condition. Further, the company's sources of export revenue is concentrated to certain\r\ngeographical locations. For the three months ended June 30, 2026 and Fiscals 2026, 2025, and 2024, export sales to the company's largest jurisdiction accounted for 40.65%, 37.46%, 39.61%, and 37.62%, respectively of its total export revenues.\r\nAdditionally, compliance with export norms, and customs-related uncertainties could adversely affect the company's financial\r\ncondition and results of operations."
+  },
+  {
+   "id": 66,
+   "desc": "The company is significantly dependent on its customers located in Maharashtra. For the three months ended June 30, 2026\r\nand Fiscals 2026, 2025, and 2024, the company derived 58.19%, 69.13%, 74.48%, and 70.73%, of its total domestic revenue from\r\nsales in Maharashtra. Loss of customers and revenue in Maharashtra could materially affect the company's business, results of\r\noperations, and financial condition."
+  },
+  {
+   "id": 67,
+   "desc": "The company operates in a single business segment, and any adverse developments in this segment could have a material adverse\r\neffect on its business, financial condition, and results of operations."
+  },
+  {
+   "id": 68,
+   "desc": "Any downgrade in the company's credit ratings could increase its borrowing costs, affect the company's ability to obtain financing, and\r\nadversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 69,
+   "desc": "The company's business is dependent and will continue to depends on its manufacturing facilities situated in Maharashtra, which\r\nexposes it to regional risks and risks in relation to the company's manufacturing process. Any disruption, slowdown, or shutdown\r\nin the company's manufacturing operations could adversely affect its business, results of operations, financial condition and cash\r\nflows."
+  },
+  {
+   "id": 70,
+   "desc": "The company has issued Equity Shares during the preceding twelve months (by way of the Pre-IPO Placement) at a price which\r\nmay be below the Issue Price."
+  },
+  {
+   "id": 71,
+   "desc": "The company does not register its jewellery design under the Designs Act, 2000 and the company may suffer a loss of income if the company's designs\r\nare duplicated by its competitors. Moreover, the company is susceptible to litigation arising out of infringement of copyright of\r\ndesigns. This could materially and adversely affect the company's reputation, results of operations and financial condition."
+  },
+  {
+   "id": 72,
+   "desc": "Volatility in commodity prices may materially affect the company's production costs, operating margins, and overall financial\r\nperformance."
+  },
+  {
+   "id": 73,
+   "desc": "If the company is unable to accurately identify customer demand and maintain an optimal level of inventory, its business,\r\nresults of operations and cash flows may be adversely affected. A decline in revenues without a commensurate reduction\r\nin inventory levels has in the past resulted in and may in the future result in an increased inventory holding period,\r\nwhich may adversely affect the company's working capital requirements, operational efficiency and profitability."
+  },
+  {
+   "id": 74,
+   "desc": "The company has entered into and will continue to enter into related party transactions. Its cannot assure you that the company could not\r\nhave achieved more favourable terms had such transactions not been entered into with related parties. The company also cannot\r\nassure you that such transactions, individuals or in the aggregate, will not have an adverse effect on its business,\r\nfinancial condition, results of operations and cash flows."
+  },
+  {
+   "id": 75,
+   "desc": "The company's export operations may potentially be impacted by the geopolitical instability stemming from the geopolitical\r\nconflicts worldwide, which may materially impact its business, results of operation and financial condition. For the\r\nthree months ended June 30, 2026 and Fiscals 2026, 2025, and 2024, export sales accounted for 49.56%, 49.13%,\r\n36.41%, and 42.33% respectively of the company's revenue."
+  },
+  {
+   "id": 76,
+   "desc": "The company's corporate logo is not registered and its inability to protect or use the company's intellectual property rights may adversely\r\naffect its business. The company may also unintentionally infringe upon the intellectual property rights of others, any\r\nmisappropriation of which could harm its competitive position."
+  },
+  {
+   "id": 77,
+   "desc": "The company does not own its premises including the company's Registered Office, MIDC facility and SEEPZ facility. Any termination or\r\nfailures by it to renew the lease agreements in a favourable and timely manner, or at all, could adversely affect the company's \r\nbusiness and results of operations."
+  },
+  {
+   "id": 78,
+   "desc": "The company has had negative cash flows in the past and may continue to have negative cash flows in the future."
+  },
+  {
+   "id": 79,
+   "desc": "The Company requires significant amounts of working capital for continued growth. As of June 30, 2026, the company has\r\nutilised working capital loans amounting to Rs. 967.45 million (comprising fund based facility, non-fund based facility\r\nand working capital term loan of Rs. 837.95 million, Rs. 22.50 million and Rs. 107.00 million, respectively), and had a total\r\nsanctioned working capital loan amount of Rs. 1,097.00 million. The company's inability to meet its working capital requirements,\r\non commercially acceptable terms, may have an adverse impact on the company's business, financial condition and results of\r\noperations."
+  },
+  {
+   "id": 80,
+   "desc": "The company has delayed payments of certain statutory dues and have also paid interest towards such delayed payments. For\r\nsome form filings with the MCA, the company is unable to locate the corresponding challans. Although no legal or regulatory\r\nactions have been initiated to date, future delays in statutory payments or irregularities relating to maintaining corporate records could result in the imposition of penalties or additional interest charges. Such developments could adversely\r\naffect its cash flows and financial condition."
+  },
+  {
+   "id": 81,
+   "desc": "Under-utilisation of the company's manufacturing capacities and an inability to effectively utilise its expanded manufacturing\r\ncapacities could have an adverse effect on the company's business, future prospects and future financial performance."
+  },
+  {
+   "id": 82,
+   "desc": "The company's failure to continue to develop innovative, fashionable and popular designs, identify and understand evolving\r\nindustry trends and preferences to develop new products to meet its customers' demands and counter the challenges\r\nthat the industry faces could adversely affect the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 83,
+   "desc": "The company's sales are subject to seasonality, which may contribute to fluctuations in the company's results of operations."
+  },
+  {
+   "id": 84,
+   "desc": "Any inability to attract and retain skilled and qualified manpower or to effectively manage the company's employees could\r\nadversely affect its profitability."
+  },
+  {
+   "id": 85,
+   "desc": "Interruptions in the Supply of Diamonds and Precious Metals Resulting From Fluctuations in Global Demand, Supply\r\nChain Disruptions, and Economic Slowdowns May Adversely Impact the Company's Business and Financial Performance."
+  },
+  {
+   "id": 86,
+   "desc": "Obsolescence, destruction, theft, and breakdowns of the company's equipment or failures to repair or maintain equipment may\r\nadversely affect its business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 87,
+   "desc": "The Company proposes to utilise 75% of the Net Proceeds to repay/pre-pay certain working capital borrowings availed\r\nby the Company. Its management will have broad discretion over the use of the Net Proceeds. Any changes to these\r\nplans, or any unforeseen factors affecting the company's ability to repay or pre-pay the identified borrowings, could have a material\r\nadverse impact on its business, financial condition, and results of operations."
+  },
+  {
+   "id": 88,
+   "desc": "The success of the company's business operations is extensively dependent on its Promoters, and on Directors, Key Managerial\r\nPersonnel and Senior Management as well as the company's ability to attract, train and retain employees. The loss of or its \r\ninability to attract or retain such persons could adversely affect the company's business, financial condition, results of operations\r\nand cash flows."
+  },
+  {
+   "id": 89,
+   "desc": "Jewellery purchases are discretionary and are often perceived to be a luxury purchase. Any factor negatively\r\nimpacting discretionary spending by end-consumers may adversely affect the company's business, results of operations,\r\nfinancial condition and prospects."
+  },
+  {
+   "id": 90,
+   "desc": "A shortage or non-availability of essential utilities such as power and fuel could affect the company's manufacturing operations\r\nand have an adverse effect on its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 91,
+   "desc": "The company has included certain Non-GAAP Measures, industry metrics and key performance indicators related to its \r\noperations and financial performance in this Red Herring Prospectus that is subject to inherent measurement\r\nchallenges. These Non-GAAP Measures, industry metrics and key performance indicators may not be comparable with\r\nfinancial, or industry-related statistical information of similar nomenclature computed and presented by other\r\ncompanies. Such supplemental financial and operational information is therefore of limited utility as an analytical tool\r\nfor investors and there can be no assurance that there will not be any issues or such tools will be accurate going forward."
+  },
+  {
+   "id": 92,
+   "desc": "The company is measured against high quality standards and stringent performance requirements by the company's customers. Any failures\r\nby it to comply with these standards or performance requirements may lead to the cancellation of existing and future\r\norders, recalls, liquidated damages, or warranty and indemnity or liability claims, which could adversely affect the company's \r\nreputation, business, results from operations, financial conditions, cash flows and prospects."
+  },
+  {
+   "id": 93,
+   "desc": "The company may not be able to collect receivables due from its customers, in a timely manner, or at all, which may adversely\r\naffect its business, financial condition, results of operations and cash flows. As of the three months ended June 30,\r\n2026, Fiscal 2026, Fiscal 2025, and Fiscal 2024, the company's trade receivables were Rs. 1,417.60 million, Rs. 1,328.88 million, Rs.\r\n1,467.36 million, and Rs. 909.40 million, respectively."
+  },
+  {
+   "id": 94,
+   "desc": "The company has availed unsecured loans amounting to Rs. 130.78 million as on the three months ended June 30, 2026 from one\r\nof its Promoters, which are repayable on demand. Any demand for repayment of such unsecured loans, may adversely\r\naffect its cash flows."
+  },
+  {
+   "id": 95,
+   "desc": "The company's reliance on third-party logistics providers exposes it to operational, financial, and liability risks, which could\r\nadversely impact the company's business, financial condition, and results of operations."
+  },
+  {
+   "id": 96,
+   "desc": "The Company has outstanding borrowings totalling Rs. 1,127.45 million (including a non-fund based facility, i.e., a bank\r\nguarantee, of Rs. 22.50 million) as of the three months ended June 30, 2026 and is subject to certain restrictive covenants\r\nin the company's loan documents, which may restrict its operations and ability to grow and may adversely affect the company's business and\r\nits inability in obtaining timely access to borrowings can have an adverse impact on the Company's liquidity and\r\nfinancial condition. Further, its lenders have charge over the company's movable and immovable properties in respect of finance\r\navailed by it."
+  },
+  {
+   "id": 97,
+   "desc": "The company faces competitive pressures from existing players and new entrants in the jewellery manufacturing industry, which\r\nmay adversely impact its business, financial condition, and results of operations."
+  },
+  {
+   "id": 98,
+   "desc": "The Company's growth rate may not be in-line with the growth rate of its industry or the company's peers, which could\r\nimpact its competitive position and financial performance."
+  },
+  {
+   "id": 99,
+   "desc": "The company cannot assure you that its will be able to successfully execute the company's growth strategies, which could affect its business,\r\nprospects, results of operations and financial condition."
+  },
+  {
+   "id": 100,
+   "desc": "An increase in employee costs, including on account of changes in regulations, may prevent it from maintaining the company's \r\ncompetitive advantage and may reduce its profitability. For the three months ended June 30, 2026 and Fiscal Years\r\n2026, 2025, and 2024, the company's employee benefits expenses were Rs. 45.50 million, Rs.148.60 million, Rs. 127.85 million, and\r\nRs.118.40 million, respectively, representing 3.10%, 2.76%, 2.94%, and 2.88%, of its revenue from operations."
+  },
+  {
+   "id": 101,
+   "desc": "The company depends on its Promoters and Promoter Group, and upon completion of the Issue, the company's Promoters and Promoter\r\nGroup will continue to retain control over it, which will allow them to influence the outcome of matters submitted for\r\napproval of the company's shareholders."
+  },
+  {
+   "id": 102,
+   "desc": "Information relating to installed capacities, actual utilisation and capacity utilisation of the company's Manufacturing Facilities\r\nincluded in this Red Herring Prospectus is based on various assumptions and estimates by the chartered engineer\r\nverifying such information and future production and capacity utilisation may vary."
+  },
+  {
+   "id": 103,
+   "desc": "The company requires various statutory and regulatory permits and approvals in the ordinary course of its business, and the company's \r\nfailure to obtain, renew or maintain them in a timely manner may adversely affect its operations."
+  },
+  {
+   "id": 104,
+   "desc": "The company has undertaken buybacks of its Equity Shares in the recent past, and such buybacks may affect investor perception\r\nand the company's ability to deploy capital for future growth."
+  },
+  {
+   "id": 105,
+   "desc": "Any variation in the utilisation of the Net Proceeds from the Issue as disclosed in this Red Herring Prospectus shall be\r\nsubject to certain compliance requirements, including prior Shareholders' approval."
+  },
+  {
+   "id": 106,
+   "desc": "Fraud, theft, employee negligence or similar incidents may adversely affect the company's results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 107,
+   "desc": "The company is subject to risks arising from interest rate fluctuations, which could reduce the profitability of its projects and\r\nadversely affect the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 108,
+   "desc": "The company depends on third parties to certify its jewellery products. Fraudulent or invalid certification or negative publicity\r\nsurrounding such third parties may impact the credibility of the company's products, which could adversely affect its business,\r\nthe company's results of operations, and financial condition."
+  },
+  {
+   "id": 109,
+   "desc": "The company may be subject to labour unrests, labour union activities slowdowns and increased employee costs, which may\r\nadversely impact its business and results of operations."
+  },
+  {
+   "id": 110,
+   "desc": "The operation of the company's business is dependent on information technology, and the company is subject to risks arising from any\r\nfailures or disruption to its Information Technology systems."
+  },
+  {
+   "id": 111,
+   "desc": "The company has contingent liabilities, and its financial condition could be adversely affected if any of these contingent\r\nliabilities materialise. As of three months ended June 30, 2026, the company's contingent liabilities totalled Rs. 60.55 million and its \r\ncontingent liability to net worth ratio stood at 4.16%."
+  },
+  {
+   "id": 112,
+   "desc": "Negative publicity with respect to its products or the industry in which the company operates could adversely affect its business,\r\nfinancial condition and results of operations."
+  },
+  {
+   "id": 113,
+   "desc": "If the company is unable to establish and maintain an effective system of internal controls and compliances, its businesses and\r\nreputation could be adversely affected."
+  },
+  {
+   "id": 114,
+   "desc": "There are outstanding litigation proceedings and regulatory inquiries involving the Company, Promoters and Directors.\r\nAny adverse outcome in such proceedings may have an adverse impact on its reputation, business, financial condition,\r\nresults of operations and cash flows."
+  },
+  {
+   "id": 115,
+   "desc": "The company's Individual Promoters have provided personal guarantees in connection with certain loan facilities availed by it,\r\nwhich if revoked may requires alternative guarantees, repayment of amounts due or termination of the facilities."
+  },
+  {
+   "id": 116,
+   "desc": "The company's current insurance policies may not be adequate to cover all losses incurred in the company's business. An inability to maintain\r\nadequate insurance cover to protect it from material adverse incidents in connection with its business may adversely\r\naffect the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 117,
+   "desc": "Non-compliance with, and changes in, environmental, health, labour and safety laws and regulations or stringent\r\nenforcement of existing environmental, health, labour and safety laws and regulations may result in increased liabilities\r\nand increased capital expenditures may adversely affect the company's cash flows, business results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 118,
+   "desc": "The average cost of acquisition of Equity Shares by the company's Promoters may be less than the Issue Price."
+  },
+  {
+   "id": 119,
+   "desc": "The Company has issued bonus shares in the past. However, there can be no assurance or certainty that the Company\r\nwill issue bonus shares in the future."
+  },
+  {
+   "id": 120,
+   "desc": "The company's ability to pay dividends in the future will depends upon future earnings, financial condition, cash flows, working\r\ncapital requirements and capital expenditures."
+  },
+  {
+   "id": 121,
+   "desc": "Grants of stock options under the company's employee stock option plan may result in a charge to its statement of profit and loss\r\naccount and, to that extent, adversely affect the company's business, financial condition, results of operations, and prospects."
+  },
+  {
+   "id": 122,
+   "desc": "Industry information included in this Red Herring Prospectus has been derived from an industry report exclusively\r\ncommissioned and paid for by the Company."
+  }
+ ],
+ "about": "We are engaged in designing, manufacturing and sale of a wide range of light-weight, affordable diamond-studded gold and platinum fine jewellery. We sell directly to independent jewellers and jewellery chains in India as well as select international markets. We supply our products to jewellery chains, including CaratLane Trading Private Limited, Kalyan Jewellers India Limited, Reliance Retail Limited, Malabar Gold &amp; Diamonds FZCO, Tribhovandas Bhimji Zaveri Limited and Senco Gold Limited. Our ability to blend craftsmanship with innovation has enabled us to establish long-standing relationships with major Indian retail jewellery players, reinforcing our position as a trusted supplier to our customers. Our manufacturing process begins with designing and then involves rapid prototyping, model making, mould making, waxing, casting, sprue grinding, filing, polishing, stone setting, final polishing, rhodium plating, and quality control.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 75,
+   "amt": 15000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 975,
+   "amt": 195000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 1050,
+   "amt": 210000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 66,
+   "shares": 4950,
+   "amt": 990000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 67,
+   "shares": 5025,
+   "amt": 1005000
+  }
+ ],
+ "slug": "priority-jewels-ltd"
+}

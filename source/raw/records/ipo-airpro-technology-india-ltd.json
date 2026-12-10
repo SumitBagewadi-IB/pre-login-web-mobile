@@ -1,0 +1,346 @@
+{
+ "compDetails": {
+  "ipoId": 97129,
+  "compName": "Airpro Technology India Ltd",
+  "ind": null,
+  "logoUrl": "http://complogosapi.cmots.com/complogodata/AirproTechnologyIndiaLtd_83855400_97129.png",
+  "isin": "INE2DGI01010",
+  "slug": "airpro-technology-india-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-11-27",
+  "endDt": "2026-12-01",
+  "listedDt": "2026-12-04",
+  "allotDt": "2026-12-02",
+  "creditOfShares": "2026-12-03",
+  "initiationOfRefunds": "2026-12-03",
+  "compCategory": "SME",
+  "lowLt": 99,
+  "uppLt": 99,
+  "lotSize": 1200,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 35.64
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 25.15,
+    "totalProfit": 6.08,
+    "totalRevenue": 39.09
+   },
+   {
+    "year": 2025,
+    "totalAssets": 21.26,
+    "totalProfit": 2.29,
+    "totalRevenue": 28.01
+   },
+   {
+    "year": 2024,
+    "totalAssets": 19.83,
+    "totalProfit": 1.13,
+    "totalRevenue": 22
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-11-27",
+   "qib": 0,
+   "nii": 1.15418781725888,
+   "employee": 0,
+   "retail": 2.35252808988764,
+   "total": 1.723
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Geographical presence."
+  },
+  {
+   "id": 2,
+   "desc": "Strong, cordial & long-term relationship with our clients."
+  },
+  {
+   "id": 3,
+   "desc": "Strong and diversified supplier base for sourcing raw material."
+  },
+  {
+   "id": 4,
+   "desc": "Timely fulfilment of orders."
+  },
+  {
+   "id": 5,
+   "desc": "Well experienced promoter and management team."
+  },
+  {
+   "id": 6,
+   "desc": "Consistent financial performance with focus on growth of our Company."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "A substantial portion of the company's revenue is generated through its national distributor, and any reduction in business from such\r\ndistributor or termination of the company's relationship with such distributor could adversely affect its business, results of operations,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 2,
+   "desc": "The company is dependent on its regional distributors and system integrators for a significant portion of the company's sales, and any disruption\r\nin such relationships may adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 3,
+   "desc": "The company depends on imported semiconductor chipsets and other critical electronic components for its products, and any disruption\r\nin the supply of such components may adversely affect the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 4,
+   "desc": "A significant portion of the company's revenue may be derived from a limited number of customers, and the loss of any such customer\r\nor a reduction in business from such customers could adversely affect its business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 5,
+   "desc": "While the company undertake assembly operations for certain products, its remain dependent on third-party manufacturers and\r\nsuppliers for certain products, components and critical inputs, and the absence of long-term supply contracts or arrangements\r\nand any disruption in such relationships could adversely affect the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 6,
+   "desc": "Product defects, performance failures, warranty claims, cybersecurity vulnerabilities or quality issues relating to the company's products\r\nand solutions could adversely affect its reputation, customer relationships, business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 7,
+   "desc": "The company operates in a highly competitive industry and may be unable to compete effectively against established domestic and\r\ninternational players, which could adversely affect its business, market position, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 8,
+   "desc": "The company's business depends on its ability to respond to rapid technological developments, evolving networking standards and\r\nchanging customer requirements, and any failures to continuously enhance the company's principal product categories may adversely\r\naffect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 9,
+   "desc": "The company's business requires significant working capital, and any inability to efficiently manage its working capital requirements\r\nmay adversely affect the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 10,
+   "desc": "A substantial portion of the company's revenue is derived from customers located in certain states of India, and any adverse developments\r\naffecting such regions may adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 11,
+   "desc": "There have been instances of past discrepancies and non-compliances in filings with the Registrar of Companies (ROC) under\r\nthe Companies Act, which may result in penalties."
+  },
+  {
+   "id": 12,
+   "desc": "There have been instances of delayed filings in the past with certain Regulatory Authorities. If the Regulatory Authorities\r\nimpose any monitory penalties on it or take any punitive actions against the Company in relation to the same, its business,\r\nfinancial condition and results of operations could be adversely affected."
+  },
+  {
+   "id": 13,
+   "desc": "Any delay or inability in obtaining the requisite statutory approvals, licenses, permits and registrations for the proposed capital\r\nexpenditure may adversely affect the implementation of the company's expansion plans and result in a delay in the utilization of the Net\r\nProceeds from the Offer."
+  },
+  {
+   "id": 14,
+   "desc": "The company is exposed to counterparty credit risk from its distributors and system integrators, and any delay or failures in receiving\r\npayments from them could adversely affect the company's business, financial condition and cash flows."
+  },
+  {
+   "id": 15,
+   "desc": "The company is exposed to foreign exchange fluctuation risks due to imports of components and products, and any adverse movement\r\nin foreign exchange rates may adversely affect its profitability and financial condition."
+  },
+  {
+   "id": 16,
+   "desc": "The company's ability to participate in government and institutional procurement opportunities is dependent upon compliance with\r\napplicable procurement requirements, empanelment criteria, technical specifications and eligibility conditions, and any\r\nfailures to satisfy such requirements may adversely affect the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 17,
+   "desc": "A significant portion of the Net Proceeds is proposed to be utilised towards establishing a manufacturing facility in Jaipur,\r\nRajasthan, and any delay in implementation, cost overruns, failures to achieve anticipated operational efficiencies or inability\r\nto successfully operationalise the facility may adversely affect the company's business, results of operations, financial condition and\r\nutilisation of the Net Proceeds."
+  },
+  {
+   "id": 18,
+   "desc": "The anticipated benefits from the company proposed transition towards increased in-house manufacturing and domestic value addition\r\nmay not materialise to the extent expected, which could adversely affect its business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 19,
+   "desc": "A substantial portion of the Net Proceeds is proposed to be utilised towards the establishment of the company proposed manufacturing\r\nfacility, including the procurement of imported plant and machinery and related technology and know-how. Any delay in\r\nprocurement, installation, commissioning, technology transfer, training or operationalisation of the facility may adversely\r\naffect implementation of the project and the anticipated benefits therefrom."
+  },
+  {
+   "id": 20,
+   "desc": "The company is dependent on its Promoters, key managerial personnel and key technical personnel, and the loss of their services or\r\nthe company's inability to attract and retain qualified personnel may adversely affect its business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 21,
+   "desc": "The company is dependent upon the recognition and reputation of the \"AirPro\" brand and any deterioration in the perception of its\r\nproducts, solutions or services may adversely affect the company's business, results of operations and growth prospects."
+  },
+  {
+   "id": 22,
+   "desc": "The Company, Promoters and Directors are party to certain legal proceedings. Any adverse outcome in such proceedings may\r\nadversely affect its business, financial condition, reputation and results of operations."
+  },
+  {
+   "id": 23,
+   "desc": "The company may be unable to successfully expand its business into new geographies, customer segments, product categories or\r\ninternational markets, which may adversely affect the company's growth prospects."
+  },
+  {
+   "id": 24,
+   "desc": "The company is exposed to cybersecurity risks, data breaches, unauthorised access and other security incidents that may adversely\r\naffect its business, operations, reputation and financial condition."
+  },
+  {
+   "id": 25,
+   "desc": "The land proposed to be used for the company's manufacturing facility has been obtained under a long-term lease from Rajasthan State\r\nIndustrial Development and Investment Corporation Limited (\"RIICO\") and is subject to various conditions, restrictions and\r\ncompliance requirements. Any failures to comply with such conditions may adversely affect the company proposed manufacturing\r\noperations, expansion plans, business and financial condition."
+  },
+  {
+   "id": 26,
+   "desc": "The company's future growth depends upon its ability to expand, manage and strengthen the company's distribution network, and any inability to\r\ndo so may adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 27,
+   "desc": "The company requires certain licences, registrations, approvals, certifications and permits in the ordinary course of its business, and\r\nany failures to obtain, maintain, renew or comply with the conditions of such approvals may adversely affect the company's business,\r\nresults of operations, financial condition and cash flows."
+  },
+  {
+   "id": 28,
+   "desc": "The company has entered into certain transactions with related parties in the past and may continue to do so in the future. These\r\ntransactions or any future transactions with its related parties could potentially involve conflicts of interest."
+  },
+  {
+   "id": 29,
+   "desc": "Fraud, misconduct, theft, misappropriation or other unauthorized actions by the company's employees, consultants, channel partners or\r\nother third parties may adversely affect its business, reputation, results of operations and financial condition."
+  },
+  {
+   "id": 30,
+   "desc": "The company's insurance coverage may not adequately protect it against all losses, or it may not be available for all the losses as per\r\nthe insurance policy, which could adversely affect the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 31,
+   "desc": "The company has experienced negative cash flows in the past. Any negative cash flows in the future would adversely affect its cash\r\nflow requirements, which may adversely affect the company's ability to operates its business and implement the company's growth plans, thereby\r\naffecting its financial condition."
+  },
+  {
+   "id": 32,
+   "desc": "The company's Promoters will continue to hold a significant equity stake in the Company after the Offer and their interests may differ\r\nfrom those of its other shareholders."
+  },
+  {
+   "id": 33,
+   "desc": "The company's Promoters and Directors hold Equity Shares in the Company and is therefore interested in its performance\r\nin addition to their remuneration, benefits and reimbursement of expenses."
+  },
+  {
+   "id": 34,
+   "desc": "Some of the company's business operations are conducted from leased premises and any inability to renew, extend or continue such\r\nlease arrangements may adversely affect its business operations, financial condition and results of operations."
+  },
+  {
+   "id": 35,
+   "desc": "As a recently proposed listed company, its will be subject to enhanced corporate governance, disclosure and compliance\r\nrequirements, and any failures to comply with such requirements may adversely affect the company's business, reputation and the market\r\nprice of its Equity Shares."
+  },
+  {
+   "id": 36,
+   "desc": "There is no assurance that the company's Equity Shares will be listed on the Emerge Platform of National Stock Exchange of India\r\nLimited in a timely manner or at all."
+  },
+  {
+   "id": 37,
+   "desc": "The company's lenders have charge over its movable and immovable properties in respect of the financing facilities availed by the company. Any\r\ndefault in repayment of such facilities may result in enforcement of security interests by the lenders."
+  },
+  {
+   "id": 38,
+   "desc": "The Company has not paid any dividends in the past and its may not be able to pay dividends in the future."
+  },
+  {
+   "id": 39,
+   "desc": "Certain data mentioned in this Prospectus has not been independently verified."
+  },
+  {
+   "id": 40,
+   "desc": "The company has not made any alternate arrangements in order to meet its capital requirements for the Objects of the Offer."
+  },
+  {
+   "id": 41,
+   "desc": "Any increase in interest rates would have an adverse effect on its results of operations and will expose the Company to\r\ninterest rate risks."
+  },
+  {
+   "id": 42,
+   "desc": "Rights of shareholders under Indian law may be more limited than under the laws of other jurisdictions."
+  },
+  {
+   "id": 43,
+   "desc": "The company's Equity Shares are quoted in Indian Rupees in India, and therefore investors may be subject to potential losses arising\r\nout of exchange rate risk on the Indian Rupee and risks associated with the conversion of Indian Rupee proceeds into foreign\r\ncurrency."
+  },
+  {
+   "id": 44,
+   "desc": "Applicants to this Offer are not allowed to withdraw their Applications after the Offer Closing Date."
+  },
+  {
+   "id": 45,
+   "desc": "The company is subject to governmental regulation and its may incur material liabilities under, or costs in order to comply with,\r\nexisting or future laws and regulation, and the company failures to comply may result in enforcements, recalls, and other adverse\r\nactions."
+  },
+  {
+   "id": 46,
+   "desc": "After this Offer, the price of the company's Equity Shares may be volatile, or an active trading market for its Equity Shares may not be\r\nsustained."
+  },
+  {
+   "id": 47,
+   "desc": "There are restrictions on daily movements in the price of the Equity Shares, which may adversely affect a shareholder's ability\r\nto sell, or the price at which it can sell, Equity Shares at a particular point in time."
+  },
+  {
+   "id": 48,
+   "desc": "You may be subject to Indian taxes arising out of capital gains on sale of Equity Shares."
+  },
+  {
+   "id": 49,
+   "desc": "A majority of the company's Directors have no prior experience of serving on the board of a listed company, which may pose challenges\r\nin complying with the regulatory, governance and disclosure requirements applicable to listed companies."
+  },
+  {
+   "id": 50,
+   "desc": "The Company has availed unsecured loans which are repayable on demand. Any demand by the lenders for repayment of\r\nsuch loans may adversely affect its liquidity, cash flows, business, financial condition and results of operations."
+  },
+  {
+   "id": 51,
+   "desc": "The original Tax Deduction and Collection Account Number (TAN) certificate of the Company is not traceable, and its cannot\r\nassure you that the company will not be subject to any penalty imposed by regulatory authorities in this respect."
+  },
+  {
+   "id": 52,
+   "desc": "Atul Bhansali, a member of the company's Promoter Group and a relative of one of its Directors,  Pankaj Bhansali, is a politically\r\nexposed person. Any adverse developments in relation to his public office may expose the company to reputational or other risks."
+  },
+  {
+   "id": 53,
+   "desc": "SEBI has imposed a monetary penalty on Mehta Financial Services Private Limited forming part of the company's Promoter Group,\r\nand its cannot assure you that similar action will not occur in the future."
+  },
+  {
+   "id": 54,
+   "desc": "A Group Company has been compulsorily struck off by the Registrar of Companies, and the company cannot assure you that this will\r\nnot result in adverse regulatory action."
+  },
+  {
+   "id": 55,
+   "desc": "The Company was a respondent in proceedings before the NCLT, Mumbai Bench, pursuant to which the company were directed to\r\nrefund an amount of Rs. 48.00 lakh, subject to permitted deductions."
+  },
+  {
+   "id": 56,
+   "desc": "The company is dependent on its top 10 suppliers for a significant portion of the company's purchases, and any disruption in its relationship\r\nwith such suppliers may adversely affect the company's business, results of operations and financial condition."
+  }
+ ],
+ "about": "We are a technology-driven company engaged in the design, assembly, distribution, and servicing of wired and wireless\r\nnetworking products and solutions. We operate as a brand owner focused on delivering reliable, scalable, and cost-effective\r\nnetworking solutions that enable enterprises and institutions to build, manage, and optimize high-performance connectivity\r\ninfrastructure.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 237600
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 237600
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3600,
+   "amt": 356400
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 8,
+   "shares": 9600,
+   "amt": 950400
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 9,
+   "shares": 10800,
+   "amt": 1069200
+  }
+ ],
+ "slug": "airpro-technology-india-ltd"
+}

@@ -1,0 +1,377 @@
+{
+ "compDetails": {
+  "ipoId": 88192,
+  "compName": "Technocraft Ventures Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1D0W01018",
+  "slug": "technocraft-ventures-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-08-07",
+  "endDt": "2026-08-11",
+  "listedDt": "2026-08-14",
+  "allotDt": "2026-08-12",
+  "creditOfShares": "2026-08-13",
+  "initiationOfRefunds": "2026-08-13",
+  "compCategory": "Mainboard",
+  "lowLt": 200,
+  "uppLt": 212,
+  "lotSize": 70,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 251.88
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 354.43,
+    "totalProfit": 43.32,
+    "totalRevenue": 345
+   },
+   {
+    "year": 2025,
+    "totalAssets": 269.74,
+    "totalProfit": 28.2,
+    "totalRevenue": 279.56
+   },
+   {
+    "year": 2024,
+    "totalAssets": 258.07,
+    "totalProfit": 19.05,
+    "totalRevenue": 226.1
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 354.43,
+    "totalProfit": 43.32,
+    "totalRevenue": 345
+   },
+   {
+    "year": 2025,
+    "totalAssets": 269.74,
+    "totalProfit": 28.2,
+    "totalRevenue": 279.56
+   },
+   {
+    "year": 2024,
+    "totalAssets": 262.29,
+    "totalProfit": 19.37,
+    "totalRevenue": 226.21
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-08-07",
+   "qib": 42.2600381202429,
+   "nii": 65.0585416491317,
+   "employee": 0,
+   "retail": 25.3463008164296,
+   "total": 38.69
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Diversified EPC Capabilities across Core Infrastructure Sectors."
+  },
+  {
+   "id": 2,
+   "desc": "Execution of High Value Government and Multilateral Funded Projects."
+  },
+  {
+   "id": 3,
+   "desc": "Regulatory Approved Electrical EPC Capabilities with Statewide Licenses."
+  },
+  {
+   "id": 6,
+   "desc": "Promoter - Led Business with Strong Execution Capabilities."
+  },
+  {
+   "id": 7,
+   "desc": "Consistent Revenue Growth and Strengthening Profitability."
+  }
+ ],
+ "risks": [
+  {
+   "id": 66,
+   "desc": "The company's business is significantly dependent on contracts awarded by Government authorities under Government programmes, and any failures or delay in securing, executing or collecting payments under such contracts could materially and adversely affect its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 67,
+   "desc": "The company's ability to secure projects is dependent on successful qualification and bidding under government tendering processes, and any failures to qualify or win tenders may adversely affect its order book and financial performance."
+  },
+  {
+   "id": 68,
+   "desc": "Certain unspent Corporate Social Responsibility (\"CSR\") amounts pertaining to the Financial Years ended March 31, 2026, March 31, 2025 and March 31, 2024 remain to be utilised in accordance with the provisions of the Companies Act, 2013. Any delay in complying with the applicable CSR requirements may expose the company to regulatory action, penalties and reputational risks."
+  },
+  {
+   "id": 69,
+   "desc": "There are outstanding legal proceedings involving the Company, Directors, Promoters, Key Managerial Personnel (KMPs) and Senior Managerial Personnel (SMPs) which may adversely affect its business, financial conditions, and results of operations."
+  },
+  {
+   "id": 70,
+   "desc": "The company's business is largely concentrated in two states (\"States\") and is affected by various factors associated with these states."
+  },
+  {
+   "id": 71,
+   "desc": "The Company was incorporated in the year 1998 and, accordingly, certain historical corporate records including forms filed with the Registrar of Companies are not traceable while certain statutory forms were filed with delay with Registrar of Companies. For certain forms its cannot assure you that the company will not be subject to regulatory action or penalties in respect of such matters, which may adversely affect the company's business, financial condition and reputation."
+  },
+  {
+   "id": 72,
+   "desc": "The company's operations is working capital intensive, and any shortfall or delay in the availability of working capital may adversely affect its project execution, business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 73,
+   "desc": "The company's growth is significantly dependent on leveraging government initiatives in the water and wastewater infrastructure sector and its inability to capitalize on these opportunities could adversely affect the company's business prospects."
+  },
+  {
+   "id": 74,
+   "desc": "The company's business is subject to seasonal fluctuations that could result in delays or disruptions to its operations during the critical periods of the company's projects and cause severe damages to its premises and equipment's."
+  },
+  {
+   "id": 75,
+   "desc": "The company relies on its in-house engineering and construction teams and on the continued services of the company's Key Managerial Personnel (KMPs) and Senior Management Personnel (SMPs). Loss of key talent, inability to recruit/retain skilled manpower, or elevated attrition may adversely affect its operations and growth."
+  },
+  {
+   "id": 76,
+   "desc": "The company is required to furnish bank guarantees as part of its business. The company's inability to arrange such guarantees or the invocation of such guarantees may adversely affect its cash flows and financial condition."
+  },
+  {
+   "id": 77,
+   "desc": "Failures to meet performance standards or retain skilled staff in the company's Operations and Maintenance (O&M) segment may adversely impact its long-term contracts and client relationships."
+  },
+  {
+   "id": 78,
+   "desc": "The company's reliance on contract labour introduced through sub-contractors may create operational uncertainties and impact project timelines and cost efficiency."
+  },
+  {
+   "id": 79,
+   "desc": "The company has entered into, and may continue to enter into, related-party transactions with its Group Company, VVIP Infratech Limited, representing 4.76% and 26.64% of the company's cost of revenue from operations for the Financial Year ended March 31, 2026 and March 31, 2025, respectively. Its cannot assure you that such transactions, individually or in the aggregate, will not have an adverse effect on the company's business, results of operations, financial condition, or cash flows, or that they may potentially involve conflicts of interest."
+  },
+  {
+   "id": 80,
+   "desc": "The company's Order Book may not be a reliable indicator of its future revenue or profitability, and any delay, modification, or cancellation of projects may materially affect the company's financial performance, liquidity, and cash flows."
+  },
+  {
+   "id": 81,
+   "desc": "The company cannot assure you that the Objects of the Offer will be achieved within the expected time frame, any variation in the utilisation of the Net Proceeds of the Fresh Issue as disclosed in this Red Herring Prospectus shall be subject to certain compliance requirements, including prior Shareholders' approval."
+  },
+  {
+   "id": 82,
+   "desc": "The company relies on joint venture partners for selective project bids and the execution of certain awarded projects. Failures by such partners to perform their obligations could adversely impact the company's operations, increase its financial and performance-related responsibilities, and reduce the company's profitability."
+  },
+  {
+   "id": 83,
+   "desc": "The company depends on external suppliers for critical inputs, and any shortfall in their performance could adversely affect its project delivery timelines and quality."
+  },
+  {
+   "id": 84,
+   "desc": "The company has certain contingent liabilities, which, if materialized, may affect its financial condition and results of operations."
+  },
+  {
+   "id": 85,
+   "desc": "The company enters into various contract agreements with its customers for the company's construction projects. Such agreements contain conditions and requirements, the non-fulfilment of which could result in delays or inability to implement and complete its projects as contemplated."
+  },
+  {
+   "id": 86,
+   "desc": "Destruction, theft, breakdowns of the company's major plants or equipment or failures to repair or maintain the same may adversely affect its business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 87,
+   "desc": "Trade Receivables and Inventories form a substantial part of the company's current assets and net worth. Failures to accurately forecast and manage inventory could result in an unexpected shortfall and/or surplus of raw materials, equipment and manpower, which could affect its business and financial condition."
+  },
+  {
+   "id": 88,
+   "desc": "The Company has availed Rs. 314.93 million and Rs. 320.04 million as on March 31, 2026 and May 31, 2026 respectively, as unsecured loan which are repayable on demand. Any demand from the lenders for repayment of such unsecured loan may affect its cash flow and financial condition."
+  },
+  {
+   "id": 89,
+   "desc": "Increases in the cost of raw materials, labour, and contract execution charges may impact the company's profitability and cash flows."
+  },
+  {
+   "id": 90,
+   "desc": "Variations in project execution costs from bid-stage assumptions may result in reduced profitability or losses."
+  },
+  {
+   "id": 91,
+   "desc": "The company requires certain approvals and licenses in the ordinary course of business and are required to comply with certain rules and regulations to operates its business, and the failures to obtain, retain and renew such approvals and licences in timely manner or comply with such rules and regulations or at all may adversely affect the company's operations."
+  },
+  {
+   "id": 92,
+   "desc": "Institutional capacity constraints at government and municipal authorities, and evolving regulatory standards may delay inspections, certifications and approvals, adversely affecting billing timelines, costs and cash flows."
+  },
+  {
+   "id": 93,
+   "desc": "The company's reliance on advanced and rapidly evolving technologies for the design, construction and operation of wastewater treatment plants (\"WWTPs\") and water supply scheme projects (\"WSSPs\") exposes the company to the risk of disqualification from tenders and loss of competitiveness."
+  },
+  {
+   "id": 94,
+   "desc": "The company's government contracts typically contain terms that are more favourable to government authorities. Its limited ability to negotiate such contracts, coupled with provisions permitting unilateral suspension or termination and other onerous obligations, may adversely affect the company's project execution, profitability, financial condition and results of operations."
+  },
+  {
+   "id": 95,
+   "desc": "Inadequate performance or failures to comply with contractual standards under Operation and Maintenance (O&M) works may result in penalties, termination of contracts, or reputational harm, and could adversely impact the company's business and financial condition."
+  },
+  {
+   "id": 96,
+   "desc": "The company is presently unable to trace the educational certificates of one of its Director & Promoter, Key Managerial Personnel and certain Senior Management Personnel."
+  },
+  {
+   "id": 97,
+   "desc": "Potential and perceivable conflict of interest in view of  Sanjay Tyagi's prior employment with Ghaziabad Development Authority (GDA) during the period after its incorporation may expose the company to scrutiny and could adversely affect its reputation and business."
+  },
+  {
+   "id": 98,
+   "desc": "The Company has experienced multiple instances of minor delays in filing of returns required under the CGST Act, 2017, the Employees' Provident Fund and Miscellaneous Provisions Act, 1952."
+  },
+  {
+   "id": 99,
+   "desc": "The company may be subject to liability claims or claims for damages or termination of contracts for failures to meet project completion timelines or defective work, which may adversely impact its profitability, cash flows, results of operations and reputation."
+  },
+  {
+   "id": 100,
+   "desc": "Environmental protection policies, legislation, regulations, and judicial directives significantly influence government spending on water reuse solutions. These frameworks are subject to change due to evolving political, social, and economic factors. Amendments to laws and regulations related to environmental protection, water supply, treatment, and discharge may alter the demand for its services. Such changes could materially and adversely impact the company's business, financial condition, and results of operations."
+  },
+  {
+   "id": 101,
+   "desc": "The company's operations across diverse geographical regions expose the company to executional, regulatory, and logistical challenges that may adversely affect its project performance and financial condition."
+  },
+  {
+   "id": 102,
+   "desc": "Failures to increase the size of the company's projects or enhance its pre-qualification credentials may negatively impact the company's growth prospects."
+  },
+  {
+   "id": 103,
+   "desc": "The Company, Promoters, members of Promoter Group and relatives of its Promoters & Promoter Group has mortgaged their personal properties and provided personal guarantees for the company's borrowings to secure its loans. The company's business, financial condition, results of operations, cash flows and prospects may be adversely affected by the revocation of all or any of the personal guarantees provided by its Promoters, members of Promoters Group and relatives of the company's Promoters & Promoter Group in connection with the Company's borrowings."
+  },
+  {
+   "id": 104,
+   "desc": "The company may not be able to successfully protect its brand name and trademark, which may adversely affect the company's business, reputation, and competitive position."
+  },
+  {
+   "id": 105,
+   "desc": "The company's inability to respond effectively to increasing competition may adversely impact its business, financial condition, and results of operations."
+  },
+  {
+   "id": 106,
+   "desc": "Industry information included in this Red Herring Prospectus has been derived from an industry report issued by CRISIL Intelligence dated July 2026 (\"CRISIL Report\"). There can be no assurance that such third-party statistical, financial and other industry information is complete, reliable or accurate."
+  },
+  {
+   "id": 107,
+   "desc": "Some of the company's borrowings carry restrictive covenants or conditions and could affect its ability to manage the company's \r\nbusiness operations. "
+  },
+  {
+   "id": 108,
+   "desc": "The Company has engaged in related party transactions in the past with its Directors, KMPs, members/entities of the Promoter Group and Group Companies and may continue to do so in the future. There can be no assurance that such transactions, individually or in aggregate, will not have an adverse effect on the company's financial condition and results of operations."
+  },
+  {
+   "id": 109,
+   "desc": "If the company is not successful in managing its growth, the company's business may be disrupted and its profitability may be reduced."
+  },
+  {
+   "id": 110,
+   "desc": "The average cost of acquisition of Equity Shares by the company's Promoters is lower than the floor price."
+  },
+  {
+   "id": 111,
+   "desc": "Any adverse revision to the company's credit rating by rating agencies may adversely affect its ability to raise additional financing and the interest rates and other commercial terms at which such funding is available."
+  },
+  {
+   "id": 112,
+   "desc": "The company's inability to effectively execute its growth strategies, including expansion into Hybrid Annuity Model \r\n(HAM) projects and new geographies, could adversely impact the company's business, financial condition, and results of \r\noperations. "
+  },
+  {
+   "id": 113,
+   "desc": "The company may not be able to obtain adequate financing on acceptable terms in the future, which could adversely impact its growth plans and business operations."
+  },
+  {
+   "id": 114,
+   "desc": "Inadequate or insufficient insurance coverage may expose the company to significant losses, liabilities, or regulatory consequences, which could adversely affect its business, financial condition, and results of operations."
+  },
+  {
+   "id": 115,
+   "desc": "The company will not receive any proceeds from the Offer for Sale. The Promoter Selling Shareholder will receive the \r\nNet Proceeds from the Offer for Sale."
+  },
+  {
+   "id": 116,
+   "desc": "The company's ability to pay dividends in the future will depends upon future earnings, financial condition, cash flows, working capital requirements and capital expenditures."
+  },
+  {
+   "id": 117,
+   "desc": "The company's operations may be adversely affected in case of industrial accidents at its construction sites."
+  },
+  {
+   "id": 118,
+   "desc": "The company cannot assure you that the construction of its projects will be free from any and all defects."
+  },
+  {
+   "id": 119,
+   "desc": "Water treatment or reuse and zero liquid discharge technology is subject to rapid change. These changes may affect the demand for its services. If the company is unable to keep abreast of the technological changes and new introductions its business, results of operations and financial condition may be adversely affected."
+  },
+  {
+   "id": 120,
+   "desc": "The company's employees may engage in misconduct or other improper activities, including non-compliance with regulatory standards and requirements and the same may results into imposition of criminal proceedings, fines, revocation of regulatory approvals and harm to its reputation, any of which could form a material adverse effect on the company's business."
+  },
+  {
+   "id": 121,
+   "desc": "If the company is unable to establish and maintain an effective internal control and compliance system, its business and reputation could be adversely affected."
+  },
+  {
+   "id": 122,
+   "desc": "The company is exposed to the risks of malfunctions or disruptions of information technology systems, which could adversely affect its business operations and financial condition."
+  },
+  {
+   "id": 123,
+   "desc": "The company's funding requirements and the proposed deployment of Net Proceeds from issue of fresh equity shares (\"Net Proceeds\") have not been appraised by any bank or financial institution or any other independent agency and its management will have broad discretion over the use of the Net Proceeds."
+  },
+  {
+   "id": 124,
+   "desc": "Significant differences exist between Ind AS and other accounting principles, such as U.S. GAAP and IFRS, which investors may be more familiar with and may consider material to their assessment of the company's financial condition."
+  },
+  {
+   "id": 125,
+   "desc": "The company's Promoters and certain members of its Board of Directors hold Equity Shares in the Company and are therefore interested in the company's performance beyond remuneration and reimbursement of expenses."
+  }
+ ],
+ "about": "We are a multidisciplinary public infrastructure development company engaged in the execution of turnkey Engineering, Procurement and Construction (\"EPC\") contracts. We operate across various infrastructure segments, including Water &amp; Wastewater Infrastructure such as Water Supply Scheme Projects (\"WSSPs\"), Sewerage Networks, Sewerage Treatment Plants (\"STPs\"), Wastewater Treatment Plants (\"WWTPs\"), Transmission mains, Reservoirs, Trenchless &amp; Micro tunnelling Works, Roads and Highways work, Electrical Transmission work, Urban Infrastructure which includes sector-level planning and execution of residential building projects and Operation and Maintenance (\"O&amp;M\") of public utilities. We execute projects primarily for state governments and government agencies across Northern &amp; Central India, including Uttar Pradesh, Uttarakhand, Rajasthan and the National Capital Territory of Delhi. Recently, we have expanded our footprint in the State of Madhya Pradesh, Bihar and Odisha.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 70,
+   "amt": 14840
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 910,
+   "amt": 192920
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 980,
+   "amt": 207760
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 67,
+   "shares": 4690,
+   "amt": 994280
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 68,
+   "shares": 4760,
+   "amt": 1009120
+  }
+ ],
+ "slug": "technocraft-ventures-ltd"
+}

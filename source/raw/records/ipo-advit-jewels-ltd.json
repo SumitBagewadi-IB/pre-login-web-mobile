@@ -1,0 +1,370 @@
+{
+ "compDetails": {
+  "ipoId": 95972,
+  "compName": "Advit Jewels Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1SJO01012",
+  "slug": "advit-jewels-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-06-23",
+  "endDt": "2026-06-25",
+  "listedDt": "2026-07-01",
+  "allotDt": "2026-06-29",
+  "creditOfShares": "2026-06-30",
+  "initiationOfRefunds": "2026-06-30",
+  "compCategory": "Mainboard",
+  "lowLt": 130,
+  "uppLt": 138,
+  "lotSize": 100,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 165.16
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 172.01,
+    "totalProfit": 34.39,
+    "totalRevenue": 167.02
+   },
+   {
+    "year": 2025,
+    "totalAssets": 140.93,
+    "totalProfit": 25.37,
+    "totalRevenue": 124.94
+   },
+   {
+    "year": 2024,
+    "totalAssets": 67.35,
+    "totalProfit": 14.71,
+    "totalRevenue": 69.44
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-06-23",
+   "qib": 174.975967566664,
+   "nii": 536.378749930428,
+   "employee": 0,
+   "retail": 95.2966109785203,
+   "total": 212.63
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Organized Manufacturing Under One Roof."
+  },
+  {
+   "id": 2,
+   "desc": "Design and Innovation: Diversified Product Offering Across Customer Segments."
+  },
+  {
+   "id": 3,
+   "desc": "Robust Operational Systems and Risk Mitigation Framework."
+  },
+  {
+   "id": 4,
+   "desc": "Experienced Leadership with Proven Execution Capability."
+  },
+  {
+   "id": 5,
+   "desc": "Unwavering Commitment to Quality."
+  }
+ ],
+ "risks": [
+  {
+   "id": 45,
+   "desc": "Prices of products manufactured by the company is highly dependent on the prices of gold, diamond polki\r\nand precious & semi- precious stones and cost of these raw materials comprises 99.85%, 99.66%,\r\n99.95%, 99.76% of total cost of material consumed in production of product for the period ended\r\non December 31, 2025 and for the fiscal years ended on March 31, 2025, 2024 and 2023\r\nrespectively. Any non-availability or significant increase in the cost of gold, diamond polki, and\r\nother precious or semi-precious stones and absence of long-term contracts with its suppliers could\r\nadversely affect the company business, results of operations, financial condition and prospects."
+  },
+  {
+   "id": 46,
+   "desc": "The company inventory holding increased significantly from Rs. 1,041.67 Lakhs in Fiscal 2023 to Rs. 4,491.67\r\nLakhs in Fiscal 2024 and further to Rs. 10,723.91 Lakhs in Fiscal 2025. Further, inventory constituted\r\n36.38%, 68.99%, 85.07% and 68.68% of its total current assets as of March 31, 2023, 2024 and\r\n2025 and December 31, 2025, respectively. Inventory also represented 22.35%, 64.68%, 85.83% and\r\n79.99% of the company revenue from operations for Fiscal 2023, 2024 and 2025 and the period ended\r\nDecember 31, 2025, respectively, while its inventory holding days were 91 days, 158 days, 199\r\ndays and 154 days for the corresponding periods. The high level of inventory maintained by the company\r\nexposes its to risks associated with inventory management, demand forecasting, valuation,\r\ncarrying costs and supply chain disruptions, which may adversely affect the company working capital\r\nrequirements, liquidity, profitability and overall financial condition."
+  },
+  {
+   "id": 47,
+   "desc": "The company business is significantly dependent on Jaipur City as its entire manufacturing operations is \r\nbased thereon along with 18.18%, 73.09%, 77.32% and 80.56% of the company total raw material purchases\r\nfor the period ended on December 31, 2025 and for the Fiscal years ended on March 31, 2025, 2024\r\nand 2023 are sourced from suppliers who are based in Jaipur City. This dependence exposes its to\r\nregional risk or a location risk. Any disruption, slowdown, or shutdown in Jaipur City or\r\nsurroundings areas will affect the company manufacturing operations and/or its principal raw materials\r\nsupplies which could adversely affect the company business, results of operations, financial condition and\r\ncash flows."
+  },
+  {
+   "id": 48,
+   "desc": "The Company has recently acquired a registered trademark for brand name `Rambhajo' from its \r\nPromoter Group member by way of assignment, for which approval of form TM - P to record the said assignment is pending. The Company has also made application for registration of brand name\r\n`Advit' which is pending. Any inability to protect its brand, business processes or proprietary\r\ninformation may adversely affect the company business, financial condition and results of operations."
+  },
+  {
+   "id": 49,
+   "desc": "The Company has low average employee base of 45 people in FY 25, 19 in FY 24 and 15 in FY 23 and\r\nsignificant number of employees leave the company every year. The percentage of attrition ratio\r\nreached nearly 50% in FY25 and its company weighted average attrition rate for the last three FYs\r\nis 38.95% which is way higher than the industry attrition rate, which may adversely impact the company \r\nbusiness operations, continuity and financial performance."
+  },
+  {
+   "id": 50,
+   "desc": "The company relies on limited number of suppliers and procure 88.27%, 76.55%, 73.15% and 82.93% of its \r\nRaw Materials for the period ended on December 31, 2025 and for the Fiscal Years ended on March\r\n31, 2025, 2024 and 2023 respectively from the company Top 5 suppliers and 93.55%, 86.96%, 79.98% and\r\n88.36% of its Raw Material from the company top 10 suppliers for the period ended on December 31, 2025\r\nand the Fiscal Years ended on March 31, 2025, 2024 and 2023 respectively. Any delay or disruption\r\nin supply from these suppliers or any failures of its to maintain good business relations and\r\ncontinued arrangements with such suppliers may adversely affect the company results of operations and\r\nfinancial condition."
+  },
+  {
+   "id": 51,
+   "desc": "The company business is subject to seasonal fluctuations and any decline in sales during peak seasons may\r\ndisproportionately impact its results of operations."
+  },
+  {
+   "id": 52,
+   "desc": "The Company proposes to repay in full or in partial payment of sanctioned working capital facilities\r\nof Rs. 4,075 lakhs from HDFC Bank Ltd Rs. 3,000 lakhs from ICICI Bank Ltd from the issue proceeds. The\r\nworking capital facilities from HDFC Bank Ltd were sanctioned in FY23 but were availed only for\r\nlimited period in FY24 and fully availed in FY25 only whereas ICICI Bank Ltd working capital facilities\r\nwere sanctioned and availed in FY25. Its intention to utilize a portion of the Issue Proceeds for\r\nrepayment of recently availed working capital facilities may not yield the anticipated benefits and\r\nmay expose the company to refinancing and liquidity risks."
+  },
+  {
+   "id": 53,
+   "desc": "The company inventory holding days were 199 days, 158 days and 91 days in Fiscal 2025, 2024 and 2023\r\nrepresenting 118% increase from Fiscal 2023 to Fiscal 2025. Also, the trade payable days were 39\r\ndays in FY 24 which significantly reduced to 7 days in FY 25. The sharp increase in inventory levels\r\ncoupled with a reduction in supplier credit exposes its Company to risks of liquidity constraints,\r\nincreased financing costs, and potential inventory obsolescence or valuation losses."
+  },
+  {
+   "id": 54,
+   "desc": "The company has had negative cash flows from operating activities and investing activities in the past.\r\nSustained negative cash flow could adversely impact its business, financial condition and growth."
+  },
+  {
+   "id": 55,
+   "desc": "The company has derived 13.04%%, 9.85%, 10.92%, and 38.48% of its revenue from operations from the company \r\ntop customer, 38.15%, 37.14%, 29.17%, and 66.89% from its top 5 (five) customers and 56.49%,\r\n54.17%, 43.06% and 75.47% of the company revenue from its top 10 (Ten) customers for period ended on\r\nDecember 31, 2025 and for the fiscal years ended on March 31, 2025, 2024 and 2023 respectively.\r\nThe loss of one or more such customers, deterioration of their financial condition, any cancellation\r\nor delay of orders or the company inability to meet their expectations could adversely affect its business,\r\nresults of operations and financial condition."
+  },
+  {
+   "id": 56,
+   "desc": "The company Registered Office, Corporate Office, Manufacturing Facility, display center and Administrative\r\nOffice is located on premises which are occupied on leasehold basis. Any failures to comply with\r\nthe terms of these leases agreements, inability to renew existing agreements or enter into new\r\nagreements on commercially favourable terms, or adverse regulatory developments, may\r\nmaterially and adversely affect the company business, results of operations and financial condition."
+  },
+  {
+   "id": 57,
+   "desc": "The company depends on Karigars for manufacturing of its Kundan Polki jewellery. As of April 30, 2026, the company \r\nhad 35 Karigars employed in its manufacturing facility. If the company fail to retain or engage such Karigars,\r\nit may adversely impact its business, results of operations and financial condition."
+  },
+  {
+   "id": 58,
+   "desc": "The company property, plant and equipment increased 13 times in the past from Rs. 7.92 lakhs in FY2022-23\r\nto Rs. 1,396.34 lakhs in FY 2024-25. The company is isunable to sustain this increase in Property, plant and\r\nequipment in future, its business, results of operations and financial condition may be adversely\r\naffected."
+  },
+  {
+   "id": 59,
+   "desc": "The company has significant working capital requirements which has historically been funded through\r\nborrowings. 41.91%, 54.59%, 41.30% and 27.55% of the working capital requirements has been\r\nfunded through borrowings for the period ended on December 31, 2025 and for the fiscal years\r\nended on March 31, 2025, 2024 and 2023. Any inability to access adequate working capital loans\r\non commercially reasonable terms may adversely affect its business, financial condition and\r\nresults of operations."
+  },
+  {
+   "id": 60,
+   "desc": "The company 2 promoters out of 4 promoters, namely Vipul Gilara and Krishan Vardhan Gilara, does not has\r\na formal higher educational degree as on the date of RHP, which may adversely affect stakeholder\r\nperception and its brand image."
+  },
+  {
+   "id": 61,
+   "desc": "The company revenue from operations has significantly increased from Rs. 4,660.41 Lakhs in FY 2022-23 to Rs.\r\n6,944.26 Lakhs in FY 2023-24 resulting in growth of over 49.02% (YOY). Similarly, its revenue from\r\noperations has further increased from Rs. 6,944.26 Lakhs in FY 2023-24 to Rs. 12,493.73 Lakhs in FY\r\n2024-25 leading to growth of 79.91% (YOY). The company revenue from operations from last three Fiscal\r\nYears are increasing by Compounded Annual Growth Rate (CAGR) of 38.92%. If the company is unable to\r\nsustain or manage its revenue acceleration rate in future, the company business operations may be\r\nadversely affected, and this revenue acceleration rate may not be achievable in the future."
+  },
+  {
+   "id": 62,
+   "desc": "The company derived 94.90%, 88.08%, 83.57%, and 89.99% of its total revenue from operations for the\r\nperiod ended on December 31, 2025 and for the fiscal years ended March 31, 2025, 2024 and 2023 respectively from the company top 5 products. Any adverse change in consumer demand, fashion trends,\r\npricing or competitive dynamics relating to these key products could materially impact its \r\nbusiness, financial condition and results of operations."
+  },
+  {
+   "id": 63,
+   "desc": "The company derives a substantial portion of its revenue from B2B sales which accounts for 82.60%, 81.63%,\r\n66.01% and 87.30% of the company total revenue for the period ended on December 31, 2025 and for the\r\nfiscal years ending March 31, 2025, 2024 and 2023 respectively. The company major dependency on B2B\r\nsales may adversely affect its business, results of operations, and financial condition."
+  },
+  {
+   "id": 64,
+   "desc": "Any lapses in quality control or disruptions at the company manufacturing facilities could adversely impact\r\nits business, brand reputation, financial condition and results of operations."
+  },
+  {
+   "id": 65,
+   "desc": "Failures to respond effectively to evolving consumer preferences, shifting market trends, or to\r\nbroaden the company product portfolio could negatively impact its business operations, financial\r\nperformance and overall condition."
+  },
+  {
+   "id": 66,
+   "desc": "Significant fluctuations or sustained increase in the price of gold may adversely affect the company business,\r\noperations and profit margins and financial condition."
+  },
+  {
+   "id": 67,
+   "desc": "The company debt-to-equity ratio has increased from 0.32 in FY 2022-23 to 0.60 in FY 2023-24 and further\r\nincreased to 1.29 in FY 2024-25, reflects rising financial risk which may limit future borrowings and\r\nadversely impact its working capital and financial stability."
+  },
+  {
+   "id": 68,
+   "desc": "The agreements governing the company indebtedness contain conditions and restrictions on its operations,\r\nadditional financing, and capital structure."
+  },
+  {
+   "id": 69,
+   "desc": "The company has entered into certain related party transactions in the ordinary course of its business and\r\nthe company cannot assure you that such transactions will not has an adverse effect on its results of\r\noperations and financial condition."
+  },
+  {
+   "id": 70,
+   "desc": "The company Promoters, directors and certain members of the Promoter Group are engaged in businesses\r\nsimilar to or related to its line of business, and the absence of non-compete arrangements with\r\nmost of such entities may give rise to conflicts of interest and increased competition, which could\r\nadversely affect the company business, financial condition and results of operations."
+  },
+  {
+   "id": 71,
+   "desc": "A major part of the company total revenue from operations is generated from the States of Maharashtra,\r\nRajasthan and Gujarat which accounts for 50.03%, 60.20%, 58.31% and 75.97%, of its total\r\nrevenue from operations for the period ended on December 31, 2025 and for the Fiscal Years ended\r\non March 31, 2025, 2024 and 2023 respectively. Any adverse developments affecting the company\r\noperations in such region, could has an adverse impact on its business, financial condition, results\r\nof operations and cash flows."
+  },
+  {
+   "id": 72,
+   "desc": "The company derives 98.44%, 85.27%, 90.94% and 82.25% of its revenue from the company owned designs for the\r\nperiod ended on December 31, 2025, and for the fiscal years ended on March 31, 2025, 2024 and\r\n2023 respectively. Fluctuations in customer preferences, changing market trends, or a slowdown in\r\ndemand could adversely impact on the company sales and profitability."
+  },
+  {
+   "id": 73,
+   "desc": "The Company, certain Promoters, Directors and Key Managerial Personnel are involved in certain\r\nlegal and regulatory proceedings. Any adverse decision in such proceedings may has a material\r\nadverse effect on its business, financial condition, cash flows, and results of operations."
+  },
+  {
+   "id": 74,
+   "desc": "The company Promoters and Directors are involved in certain criminal, material civil and tax litigations. Any\r\nadverse decision in such proceedings may has a material adverse effect on its reputation and\r\nmay divert management attention."
+  },
+  {
+   "id": 75,
+   "desc": "The company Director, Divyank Bader is a party to criminal proceeding arising out of FIR No. 1044/2024 filed\r\nat Mansarovar, Jaipur. Any adverse outcome in such proceeding may has a material adverse\r\neffect on its business, reputation, and operations."
+  },
+  {
+   "id": 76,
+   "desc": "In the past, the company has obtained the approvals required under environmental laws in relation to its manufacturing unis with certain delay. Any such failures to comply with environmental laws and/or\r\nthe terms and conditions of approvals issued under such environmental laws and regulations could\r\nsubject its to penalties and other regulatory actions, impact the company ability to obtain or renew such\r\napprovals in a timely manner/ at all and may also adversely affect its ability to operates the company units\r\nand consequently affect its results of operations."
+  },
+  {
+   "id": 77,
+   "desc": "The company does not register its jewellery design under the Designs Act, 2000 and the company may suffer a loss of\r\nincome if its designs is duplicated by the company competitors. Moreover, its susceptible to litigation\r\narising out of infringement of copyright of designs. This could materially and adversely affect the company\r\nreputation, results of operations and financial condition."
+  },
+  {
+   "id": 78,
+   "desc": "Under-utilization of the company manufacturing capacity could adversely affect its future financial\r\ncondition and operational performance."
+  },
+  {
+   "id": 79,
+   "desc": "Certain secured loan facilities availed by the Company has been backed by personal and corporate\r\nguarantees from the company Promoters and members of its Promoter Group. Any default in repayment by\r\nthe Company may result in enforcement of such guarantees, which could adversely affect its \r\nPromoters and consequently, the company business and operations."
+  },
+  {
+   "id": 80,
+   "desc": "There has been discrepancies in filings with the Registrar of Companies (RoC) and other noncompliances\r\nunder the Companies Act in the past, which may result in penalties."
+  },
+  {
+   "id": 81,
+   "desc": "Instances of delays in payment of employee-related statutory dues in the past may expose the company to\r\nregulatory action, including imposition of penalties."
+  },
+  {
+   "id": 82,
+   "desc": "The company is required to obtain, renew or maintain certain statutory and regulatory permits and\r\napprovals required to operates its business and if the company fail to does so in a timely manner or at all and\r\nthe company business, financial conditions, results of operations and cash flows may be adversely affected."
+  },
+  {
+   "id": 83,
+   "desc": "If the company is unable to collect its receivables from the company clients, its results of operations and cash flows\r\ncould be adversely affected."
+  },
+  {
+   "id": 84,
+   "desc": "The company management will deploy net proceeds from the Issue pending utilization for Objects to Issue in\r\nscheduled commercial banks and there is no assurance that the objects of the Issue will be achieved\r\nwithin the time frame expected. Any variation in the utilisation of the Net Proceeds in terms as\r\ndisclosed in the Red Herring Prospectus would be subject to certain compliance requirements,\r\nincluding prior shareholders' approval."
+  },
+  {
+   "id": 85,
+   "desc": "The company business strategies and expansion plans may be subject to various unfamiliar risks and may\r\nnot be successful."
+  },
+  {
+   "id": 86,
+   "desc": "Jewellery purchases is discretionary and often perceived as luxury purchases. Any factor\r\nnegatively impacting discretionary spending by end-consumers may adversely affect the company business,\r\nresults of operations, financial condition and prospects."
+  },
+  {
+   "id": 87,
+   "desc": "The insurance coverage is 319.68% of the Net Tangible Assets of the Company for the year ended\r\non December 31, 2025 which may not be adequate to protect against all potential losses arising\r\nfrom its business operations."
+  },
+  {
+   "id": 88,
+   "desc": "Failures to protect credit/debit card data, electronic payment information, or other personal data\r\nthe company collect could significantly harm its reputation and business."
+  },
+  {
+   "id": 89,
+   "desc": "The company dependence on third-party logistics providers subjects its to operational, financial, and legal\r\nrisks that could adversely affect the company business and financial performance."
+  },
+  {
+   "id": 90,
+   "desc": "The company business depends upon the capabilities and performance of its Promoters, Key Managerial\r\nPersonnel and Senior Management that will be crucial to determining the success and growth of\r\nthe company."
+  },
+  {
+   "id": 91,
+   "desc": "The company revenue and earnings depends on an appropriate sales mix across retail, wholesale and job\r\nwork segments, each of which has distinct working capital requirements and any inability to\r\nmaintain this mix or manage segment-wise working capital may adversely affect the company business,\r\nfinancial condition and results of operations."
+  },
+  {
+   "id": 92,
+   "desc": "The company ability to access capital depends on its credit ratings. Non-availability of credit ratings or a\r\npoor rating may restrict the company access to capital and thereby adversely affect its business and results\r\nof operations."
+  },
+  {
+   "id": 93,
+   "desc": "The company may be subject to fraud, theft of raw materials or jewellery, design theft, employee negligence\r\nor other similar incidents, any of which could adversely affect its business, reputation, results of\r\noperations and financial condition."
+  },
+  {
+   "id": 94,
+   "desc": "Most of the company directors does not has prior experience serving as directors of any other listed company\r\nin India, which may affect their ability to meet the governance and compliance requirements\r\napplicable to a listed entity."
+  },
+  {
+   "id": 95,
+   "desc": "The company has issued bonus shares in past in the ratio of 3200:1 share involving utilization of\r\nfree reserves to the tune of Rs. 3,200.00 lakhs. Any substantial issuance of bonus shares in the future\r\nmay requires further capitalisation of reserves and could reduce the level of free reserves available for future corporate actions, contingencies or shareholder distributions, and may adversely affect\r\nthe company capital structure and certain financial ratios such as earnings per share and return on net worth,\r\nwhich could influence investor perception of its Company's financial position."
+  },
+  {
+   "id": 96,
+   "desc": "The company business is dependent on the availability of imported gold in the domestic market and any\r\nchanges in import policies, tariff-rate quotas, allocation mechanisms or preferential access to\r\nlarger industry participants may adversely affect its competitiveness, operations and financial\r\ncondition."
+  },
+  {
+   "id": 97,
+   "desc": "Changes in regulatory requirements relating to hallmarking, certification or quality standards for jewellery may increase the company compliance costs and adversely affect its operations and financial\r\ncondition."
+  },
+  {
+   "id": 98,
+   "desc": "Changes in consumer preferences, including a shift toward alternative jewellery products such as\r\nlightweight jewellery, studded jewellery or lab-grown diamonds, may adversely affect demand for\r\nthe company products and impact its business and financial performance."
+  },
+  {
+   "id": 99,
+   "desc": "Negative publicity related to the company products or industry could harm its business, financial condition,\r\nand results of operations."
+  },
+  {
+   "id": 100,
+   "desc": "The company operates in a competitive business environment, and if its fail to respond effectively to increased\r\ncompetition and pricing pressures from existing and new players, the company may lose market share and\r\nexperience a decline in profits, which could adversely affect its business, results of operations, and\r\nfinancial condition."
+  },
+  {
+   "id": 101,
+   "desc": "Certain sections of this Red Herring Prospectus disclose information from the industry report which\r\nhas been commissioned and paid for by the company exclusively in connection with the Issue and any reliance\r\non such information for making an investment decision in the Issue is subject to inherent risks."
+  },
+  {
+   "id": 102,
+   "desc": "The schedule of the company estimated deployment of Net Proceeds is subject to inherent uncertainties."
+  },
+  {
+   "id": 103,
+   "desc": "The company has included certain non-GAAP financial and operational measures related to its operations\r\nand financial performance that may vary from any standard methodology that may be applicable\r\nacross the industry in which the company operates, and which may not be comparable with financial,\r\noperational or industry-related statistical information of similar nomenclature computed and\r\npresented by similar companies."
+  },
+  {
+   "id": 104,
+   "desc": "If the company fail to maintain an effective system of internal controls, its may not be able to successfully\r\nmanage, or accurately report, the company financial risks."
+  },
+  {
+   "id": 105,
+   "desc": "The company Promoter, also being the Managing Director, and some other Directors and Key Managerial\r\nPersonnel and Senior Managerial Personnel of its Company, hold Equity Shares in the Company\r\nand are therefore interested in the Company's performance in addition to their remuneration and\r\nreimbursement of expenses."
+  },
+  {
+   "id": 106,
+   "desc": "The company has allotted shares in the last one year, which may be at a price below the Issue Price."
+  },
+  {
+   "id": 107,
+   "desc": "The company ability to pay dividends in the future will depends upon its future earnings, financial condition,\r\ncash flows, working capital requirements and capital expenditures and lender consent and the company \r\ncannot assure you that its will be able to pay dividends in the future."
+  }
+ ],
+ "about": "Our company is a manufacturer and seller of handcrafted fine jewellery, specializing in Kundan, Polki, Diamond and Studded pieces. Our brand name \"Rambhajo\" finds its roots in a jewellery business established in 1921 by Late Shri Kishan Gilara in Jaipur.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 100,
+   "amt": 13800
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 14,
+   "shares": 1400,
+   "amt": 193200
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 15,
+   "shares": 1500,
+   "amt": 207000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 72,
+   "shares": 7200,
+   "amt": 993600
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 73,
+   "shares": 7300,
+   "amt": 1007400
+  }
+ ],
+ "slug": "advit-jewels-ltd"
+}

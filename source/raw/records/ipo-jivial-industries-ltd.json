@@ -1,0 +1,334 @@
+{
+ "compDetails": {
+  "ipoId": 93640,
+  "compName": "Jivial Industries Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0V3T01017",
+  "slug": "jivial-industries-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-06-23",
+  "endDt": "2026-06-25",
+  "listedDt": "2026-07-01",
+  "allotDt": "2026-06-29",
+  "creditOfShares": "2026-06-30",
+  "initiationOfRefunds": "2026-06-30",
+  "compCategory": "SME",
+  "lowLt": 196,
+  "uppLt": 196,
+  "lotSize": 600,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 31.99
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 16.2,
+    "totalProfit": 3.75,
+    "totalRevenue": 17.63
+   },
+   {
+    "year": 2025,
+    "totalAssets": 10.26,
+    "totalProfit": 2.96,
+    "totalRevenue": 12.01
+   },
+   {
+    "year": 2024,
+    "totalAssets": 6.94,
+    "totalProfit": 2.41,
+    "totalRevenue": 11.06
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-06-23",
+   "qib": 0,
+   "nii": 1.51750700280112,
+   "employee": 0,
+   "retail": 0.218266253869969,
+   "total": 0.934191176470588
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Strong brand reputation."
+  },
+  {
+   "id": 2,
+   "desc": "Strong financials."
+  },
+  {
+   "id": 3,
+   "desc": "Strong customer base."
+  },
+  {
+   "id": 4,
+   "desc": "Experienced management."
+  }
+ ],
+ "risks": [
+  {
+   "id": 54,
+   "desc": "The Company is dependent on external suppliers for its major raw materials, unfinished extruded aluminium railings and unfinished aluminium castings. The pricing of aluminium can be volatile and could adversely impact financial condition."
+  },
+  {
+   "id": 55,
+   "desc": "The company has not entered into any agreement or contract with its customers. The company work on purchase order basis with them. Its inability to maintain relationships with the company customers could has an adverse effect on its business, prospects, results of operations and financial condition."
+  },
+  {
+   "id": 56,
+   "desc": "The company generate a substantial portion of its revenue from Gujarat, Maharashtra and Chattisgarh, states of the company country. Any adverse developments affecting its operations in these states could has an adverse impact on the company revenues and results of operations."
+  },
+  {
+   "id": 57,
+   "desc": "The company has experienced negative cash flow in the past and may continue to does so in the future, which could has a material adverse effect on its business, prospects, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 58,
+   "desc": "The company product finished Aluminium Railings contributes significantly to its revenues from operation. Any loss of business from such product may adversely affect the company revenues and profitability."
+  },
+  {
+   "id": 59,
+   "desc": "The Company does not has any logo in its name, the company has acquired one logo by one of the promoters of the company through assignment deed any failures to get it renewal of such assignment deed may adversely affect its business."
+  },
+  {
+   "id": 60,
+   "desc": "As on December 31, 2025, the company is utilising almost 66.75% of its manufacturing capacities in certain processes which could limit the company growth and could has an adverse effect on its business, future prospects and future financial performance."
+  },
+  {
+   "id": 61,
+   "desc": "The company Promoters and Directors has extended mortgage over their properties along with personal guarantees with respect to various loan facilities availed by its Company. Revocation of any or all of these personal guarantees may adversely affect the company business operations and financial condition."
+  },
+  {
+   "id": 62,
+   "desc": "There is certain outstanding legal proceeding involving the company Promoter and Promoter Entities which may adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 63,
+   "desc": "The company business is operating under various laws which requires its to obtain approvals from the concerned statutory/regulatory authorities in the ordinary course of business and the company inability to obtain, maintain or renew requisite statutory and regulatory permits and approvals for its business operations could materially and adversely affect the company business, prospects, results of operations and financial condition."
+  },
+  {
+   "id": 64,
+   "desc": "Any disruption in production at, or shutdown of, the company sole functional manufacturing facility could adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 65,
+   "desc": "The Company's business activities is labour intensive and depends on availability of skilled and unskilled labourers. In case of unavailability of such labourers and / or inability to retain such personnel, strikes, work stoppages or increased wages demands by its labours, employees or any other kind of disputes with the company labour and employees could adversely affect its business and results of operations."
+  },
+  {
+   "id": 66,
+   "desc": "There has been certain instances of non-compliances in respect of ROC filing or payments. Any penalty or action taken by any regulatory authorities in future for non-compliance with provisions of all applicable law and other law could impact on the financial position of the Company to that extent."
+  },
+  {
+   "id": 67,
+   "desc": "The company could be harmed by employee misconduct or errors that is difficult to detect and any such incidences could adversely affect its financial condition, results of operations and reputation."
+  },
+  {
+   "id": 68,
+   "desc": "If the company is unable to source business opportunities effectively, its may not achieve the company financial objectives."
+  },
+  {
+   "id": 69,
+   "desc": "The company customers could delay taking supply after placing order, modify their order, cancel their order or not pay in full or part for their order, which may has an adverse effect on its business, financial condition and results of operations."
+  },
+  {
+   "id": 70,
+   "desc": "The company does not own the premises in which its Registered Office-cum-Manufacturing facility-Unit-I and Proposed Manufacturing Facility-Unit-II are located and the same are on lease arrangement. Any termination of such lease/license and/or non-renewal thereof and attachment by Property Owner could adversely affect the company operations."
+  },
+  {
+   "id": 71,
+   "desc": "The company has not yet placed orders in relation to the capital expenditure to be incurred for the proposed purchase of equipment / machineries. In the event of any delay in placing the orders, or in the event the vendors is not able to provide the equipment / machineries in a timely manner, or at all, the same may result in time and cost over-runs."
+  },
+  {
+   "id": 72,
+   "desc": "Change in Statutory Auditors."
+  },
+  {
+   "id": 73,
+   "desc": "The Company is dependent on third party transportation providers for the delivery of raw materials and finished products."
+  },
+  {
+   "id": 74,
+   "desc": "The company inability to collect receivables and default in payment from its customers could result in the reduction of the company profits and affect its cash flows."
+  },
+  {
+   "id": 75,
+   "desc": "Changing laws, rules and regulations and legal uncertainties, including adverse application of corporate and tax laws, may adversely affect the company business, results of operations, financial condition, and prospectus."
+  },
+  {
+   "id": 76,
+   "desc": "The company inability to accurately forecast demand for its products and manage the company inventory may has an adverse effect on its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 77,
+   "desc": "Changes in industry requirements and technology may render the company current technologies obsolete or requires its to make substantial capital investments for upgradation of the machinery."
+  },
+  {
+   "id": 78,
+   "desc": "Any future unusual or infrequent events or transactions may adversely affect the company financial performance."
+  },
+  {
+   "id": 79,
+   "desc": "The company insurance coverage may not adequately protect its against all material hazards, which may adversely affect the company business, results of operations and financial condition."
+  },
+  {
+   "id": 80,
+   "desc": "There is no guarantee that the Equity Shares issued pursuant to the Issue will be listed on the SME Platform of BSE Limited in a timely manner or at all."
+  },
+  {
+   "id": 81,
+   "desc": "The average cost of acquisition of Equity Shares by the company Promoters could be lower than the Issue price."
+  },
+  {
+   "id": 82,
+   "desc": "The company financing agreements contain covenants that limit its flexibility in operating the company business. Its inability to meet the company obligations, including financial and other covenants under its debt financing arrangements could adversely affect the company business, results of operations and financial condition."
+  },
+  {
+   "id": 83,
+   "desc": "Any IT system failures or lapses on part of any of the company employees may lead to operational interruption, liabilities or reputational harm."
+  },
+  {
+   "id": 84,
+   "desc": "The company is subject to quality requirements and are consequently required to incur significant expenses to maintain its product quality. Any failures to comply with such quality standards may lead to cancellation of existing and future orders which may adversely affect the company reputation, financial conditions, cash flows and results of operations."
+  },
+  {
+   "id": 85,
+   "desc": "If the company is subject to any fraud, theft, or embezzlement by its employees or job workers, it could adversely affect the company reputation, results of operations and financial condition. Its could be harmed by employee misconduct or errors that are difficult to detect and any such incidences could adversely affect the company financial condition, results of operations and reputation."
+  },
+  {
+   "id": 86,
+   "desc": "The company faces competition in its business from organized and unorganized players, which may adversely affect the company business operations and financial condition."
+  },
+  {
+   "id": 87,
+   "desc": "Stringent environmental, health and safety laws and regulations or stringent enforcement of existing environmental, health and safety laws and regulations may result in increased liabilities and increased capital expenditures."
+  },
+  {
+   "id": 88,
+   "desc": "The company inability to effectively manage its growth or to successfully implement the company business plan and growth strategies could has an adverse effect on the company business, results of operations and financial condition."
+  },
+  {
+   "id": 89,
+   "desc": "Any failures or significant weakness of the company internal controls system could cause operational errors or incidents of fraud, which would adversely affect its profitability and reputation."
+  },
+  {
+   "id": 90,
+   "desc": "The determination of the Issue Price is based on various factors and assumptions and the Issue Price of the Equity Shares may not be indicative of the market price of the Equity Shares after the Issue."
+  },
+  {
+   "id": 91,
+   "desc": "Any inability to address changing industry standards and consumer trends may adversely affect the company business, results of operations and financial condition."
+  },
+  {
+   "id": 92,
+   "desc": "The company has in the past entered into related party transactions and may continue to does so in the future."
+  },
+  {
+   "id": 93,
+   "desc": "The company funding requirements and the proposed deployment of Net Proceeds is not appraised by any independent agency, which may affect the company business and results of operations."
+  },
+  {
+   "id": 94,
+   "desc": "There may be potential conflicts of interest if its Promoters or Directors get involved in any business activities that compete with or are in the same line of activity as the company business operations."
+  },
+  {
+   "id": 95,
+   "desc": "The company success largely depends upon the knowledge and experience of its Promoters, Directors, the company Key Managerial Personnel and Senior Management as well as its ability to attract and retain personnel with technical expertise. Any loss of the company Promoter, Directors, Key Managerial Personnel, Senior Management or its ability to attract and retain them and other personnel with technical expertise could adversely affect the company business, financial condition and results of operations."
+  },
+  {
+   "id": 96,
+   "desc": "In addition to normal remuneration or benefits and reimbursement of expenses, some of the company directors and key managerial personnel are interested to the extent of their shareholding and dividend entitlement, if any in its Company."
+  },
+  {
+   "id": 97,
+   "desc": "The company may not be successful in implementing its business strategies."
+  },
+  {
+   "id": 98,
+   "desc": "None of the company Directors and KMPs possess experience of being on the board of any listed company."
+  },
+  {
+   "id": 99,
+   "desc": "The company has not made any alternate arrangements for meeting its capital requirements for the Objects of the Issue. Further the company has not identified any alternate source of financing the `Objects of the Issue'."
+  },
+  {
+   "id": 100,
+   "desc": "There is no monitoring agency appointed by the Company and the deployment of funds are at the discretion of its Management and the company Board of Directors, though it shall be monitored by the Audit Committee."
+  },
+  {
+   "id": 101,
+   "desc": "Any variation in the utilization of the Net Proceeds as disclosed in this Prospectus shall be subject to certain compliance requirements, including prior Shareholders' approval."
+  },
+  {
+   "id": 102,
+   "desc": "The requirements of being a public listed company may strain the company resources and impose additional requirements."
+  },
+  {
+   "id": 103,
+   "desc": "The company ability to pay dividends in the future will depends upon its future earnings, financial condition, cash flows, working capital requirements, capital expenditure and restrictive covenants in the company financing arrangements."
+  },
+  {
+   "id": 104,
+   "desc": "Certain key performance indicators for certain listed industry peers included in this Prospectus has been sourced from public sources and there is no assurance that such financial and other industry information is complete."
+  },
+  {
+   "id": 105,
+   "desc": "This Prospectus contains information from an industry report which was prepared by CARE Edge Analytics & Advisory (\"CARE Edge\") pursuant to an engagement with the Company."
+  },
+  {
+   "id": 106,
+   "desc": "Information relating to the company production capacities and the capacity utilization of its Manufacturing Facility included in this Prospectus is based on factual data and proposed capacity is based on certain assumptions and has been subjected to rounding off, and future production and capacity utilization may vary."
+  },
+  {
+   "id": 107,
+   "desc": "The Company may be subject to surveillance measures, such as the Additional Surveillance Measures (ASM) and the Graded Surveillance Measures (GSM) by the Stock Exchanges which may adversely affect the trading price of the Equity Shares."
+  },
+  {
+   "id": 108,
+   "desc": "The company business is operating under various laws which requires its to obtain approvals from the concerned statutory/regulatory authorities in the ordinary course of business and the company inability to obtain, maintain or renew requisite statutory and regulatory permits and approvals for its business operations could materially and adversely affect the company business, prospects, results of operations and financial condition."
+  }
+ ],
+ "about": "Our Company was originally incorporated as a Private Limited Company under the name of \"Jivial Industries Private Limited\" on June 23, 2021 under the provisions of the Companies Act, 2013 with the Registrar of Companies, Ahmedabad. Further our Company was converted into Public Limited pursuant to resolution passed by our shareholders at Extra ordinary general meeting held on December 19, 2023 name of our company was changed from \"Jivial Industries Private Limited\" to \"Jivial Industries Limited\" and a fresh Certificate of Incorporation pursuant to conversion into public limited dated January 01, 2024 issued by the Registrar of Companies, Ahmedabad.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 1200,
+   "amt": 235200
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 1200,
+   "amt": 235200
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 1800,
+   "amt": 352800
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 8,
+   "shares": 4800,
+   "amt": 940800
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 9,
+   "shares": 5400,
+   "amt": 1058400
+  }
+ ],
+ "slug": "jivial-industries-ltd"
+}

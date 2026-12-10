@@ -1,0 +1,393 @@
+{
+ "compDetails": {
+  "ipoId": 71363,
+  "compName": "CSM Technologies Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0ZK601013",
+  "slug": "csm-technologies-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-06-24",
+  "endDt": "2026-06-29",
+  "listedDt": "2026-07-02",
+  "allotDt": "2026-06-30",
+  "creditOfShares": "2026-07-01",
+  "initiationOfRefunds": "2026-07-01",
+  "compCategory": "Mainboard",
+  "lowLt": 107,
+  "uppLt": 113,
+  "lotSize": 132,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 145.78
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 218.04,
+    "totalProfit": 23.59,
+    "totalRevenue": 225.96
+   },
+   {
+    "year": 2025,
+    "totalAssets": 157.89,
+    "totalProfit": 14.1,
+    "totalRevenue": 199.24
+   },
+   {
+    "year": 2024,
+    "totalAssets": 127.67,
+    "totalProfit": 12.55,
+    "totalRevenue": 196.71
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 226.65,
+    "totalProfit": 20.25,
+    "totalRevenue": 212.75
+   },
+   {
+    "year": 2025,
+    "totalAssets": 168.77,
+    "totalProfit": 16.38,
+    "totalRevenue": 197.58
+   },
+   {
+    "year": 2024,
+    "totalAssets": 135.04,
+    "totalProfit": 15.73,
+    "totalRevenue": 192.67
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-06-24",
+   "qib": 1.02027742027742,
+   "nii": 1.54459948320413,
+   "employee": 1.8216,
+   "retail": 1.61579918789221,
+   "total": 1.36
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Deep sectoral expertise across a diversified spectrum of industries."
+  },
+  {
+   "id": 2,
+   "desc": "Proprietary technology driven innovations and patented technology developed in-house."
+  },
+  {
+   "id": 3,
+   "desc": "Extensive geographic footprint with scalable operations across key markets."
+  },
+  {
+   "id": 4,
+   "desc": "Established presence in a high-entry-barrier industry."
+  },
+  {
+   "id": 5,
+   "desc": "Experienced Promoters and Senior Management team, having domain knowledge."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company business is heavily dependent on tenders from government authorities, accounting for approximately 63.45%,\r\n74.15%, 69.17% and 77.13% of its revenue from operations for the nine months period ended December 31, 2025,\r\nFiscal 2025, Fiscal 2024 and Fiscal 2023, respectively. However, delays or a lack of tenders from government entities,\r\nalong with adverse changes in government policies, could materially impact the company business through contract\r\nforeclosures, terminations, restructurings, or renegotiations, affecting its operations and financial performance."
+  },
+  {
+   "id": 2,
+   "desc": "Out of the total projects awarded to the company, 70.59%, 100.00%, 91.67% and 91.30% of such projects in the nine months\r\nperiod ended December 31, 2025, Fiscal 2025, 2024 and 2023, respectively were secured through competitive bidding\r\nprocess from government entities. Failures to complete its projects within contractual time may affect the company future\r\nbusiness prospects and financial performance. Failures to qualify for, complete or win new contracts could negatively\r\nimpact its business, potentially affecting the company financial condition, operational results, growth prospects, and cash flow\r\nstability."
+  },
+  {
+   "id": 3,
+   "desc": "The company operations is geographically concentrated in the eastern region of India, particularly in the State of Odisha\r\nwhich contributed to 62.56%, 72.97%, 76.76% and 83.95% of its revenue from operations for the nine months period\r\nended December 31, 2025, Fiscal 2025, Fiscal 2024 and Fiscal 2023, respectively. Any adverse developments in these\r\nregions could materially affect its business and growth prospects."
+  },
+  {
+   "id": 4,
+   "desc": "A significant portion of the company Order Book and revenue from operations is attributable to certain key customers and to\r\nprojects located in India, and its business and profitability is dependent on the company ability to win projects from such\r\ncustomers. The Order Book value attributable to its top 10 customers has accounted for approximately 78.63%,\r\n84.02%, 89.87% and 85.27% of the company total revenue from operations during the nine months period ended December 31,\r\n2025 and for Fiscal 2025, Fiscal 2024 and Fiscal 2023, respectively. Loss of one or more of its customers or reduction\r\nin their demand for the company offerings could adversely affect its business, results of operations and financial conditions."
+  },
+  {
+   "id": 5,
+   "desc": "Inability to obtain or protect the company intellectual property rights may adversely affect its business."
+  },
+  {
+   "id": 6,
+   "desc": "For the nine months period ended December 31, 2025 and Fiscals 2025, 2024, and 2023, the cost of supplies from the company\r\ntop ten suppliers represented 26.69%, 24.00%, 34.80%, and 32.96%, of its Revenue from Operations, respectively.\r\nThe company relies on its suppliers for various critical aspects of the company information technology infrastructure. If any of its top\r\n10 suppliers ceased supplying products/services to the company and its were unable to find a supplier to replace it, it could has \r\nan adverse effect on the company business, financial condition, results of operations, and cash flows."
+  },
+  {
+   "id": 7,
+   "desc": "Reservations, qualifications, adverse remarks and matters of emphasis has been reported by the company Statutory Auditors\r\nin their examination report on the Restated Consolidated Financial Information, which may adversely affect investor\r\nconfidence and the trading price of its Equity Shares."
+  },
+  {
+   "id": 8,
+   "desc": "The Company has given a performance bank guarantee of Rs. 250.00 lakhs in respect of a loan availed by one of its \r\nSubsidiaries, namely, Kwantify Solutions Private Limited, and the company cannot assure that there will be no default by its \r\nSubsidiary in the future in repaying the company debt obligations which could in turn adversely affect its."
+  },
+  {
+   "id": 9,
+   "desc": "The majority of the company Order Book and its revenues are from industry segments such as government and public services,\r\nmining and allied services and agriculture and allied services sector, which contributed to 21.91%, 27.96% and 30.09%\r\nof its Order Book and 31.52%, 24.65% and 14.56% of the company revenue from operations as of December 31, 2025, respectively. Significant social, political, or economic changes in these sectors could adversely affect its business,\r\nresults of operations, financial condition, and cash flows."
+  },
+  {
+   "id": 10,
+   "desc": "Any online security breach or cyberattack resulting in unauthorized access to the company network, systems, or data may\r\nadversely impact its business operations, financial results, and reputation."
+  },
+  {
+   "id": 11,
+   "desc": "The company contingent liabilities could materially and adversely affect its business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 12,
+   "desc": "The company Order Book may not be indicative of its future operating performance or financial results, as projects in the company \r\nOrder Book are subject to cancellations, modifications, delays, premature terminations and other uncertainties beyond its control."
+  },
+  {
+   "id": 13,
+   "desc": "The company Promoter, Chairman, CEO and Managing Director, Priyadarshi Pany has significant control over its Company\r\nand has the ability to direct the company business and affairs; their interests may conflict with your interests as a shareholder."
+  },
+  {
+   "id": 14,
+   "desc": "Some of the company Subsidiaries has incurred losses in the past or are currently loss-making. These losses may continue in\r\nfuture, which could adversely affect its financial condition and results of operations."
+  },
+  {
+   "id": 15,
+   "desc": "The company enter into related party transactions in the ordinary course of its business and the company cannot assure you that such\r\ntransactions will not has an adverse effect on the company results of operation and financial condition."
+  },
+  {
+   "id": 16,
+   "desc": "The company is required to furnish bank guarantees in the ordinary course of its business, and any inability to arrange such\r\nguarantees or invocation thereof could adversely affect the company cash flows, financial condition, and business operations."
+  },
+  {
+   "id": 17,
+   "desc": "Trade receivables form a substantial part of the company current assets and net worth. Failures to manage the same could has\r\nan adverse effect on its profitability, cash flow and liquidity."
+  },
+  {
+   "id": 18,
+   "desc": "The company has sought exemption from disclosing certain individuals as part of the `Promoter Group' of its Company.\r\nDisclosures in relation to such individuals included in this Red Herring Prospectus may be limited in the context of\r\nthe requirements prescribed under the SEBI ICDR Regulations."
+  },
+  {
+   "id": 19,
+   "desc": "There has been certain instances of non-compliances under the Companies Act, dues to inadvertent errors in the\r\nregulatory filings by the company in the past, and its has filed suo moto compounding applications with the RoC for the\r\ncompounding of these non-compliances. Additionally, one of the company historical corporate and secretarial records is not\r\ntraceable. Its cannot assure you that regulatory proceedings or actions will not be initiated against the company in the future\r\nwhich may impact its financial condition and reputation and the company will not be subject to any penalty imposed by the\r\ncompetent regulatory authority in these regards."
+  },
+  {
+   "id": 20,
+   "desc": "All of the company Subsidiaries are involved in in the same or similar line of activity or business as that of its Company."
+  },
+  {
+   "id": 21,
+   "desc": "For the company business, its relies heavily on the company Promoters namely, Priyadarshi Pany and Lagna Panda, who are the\r\nChairman, CEO and Managing Director and Whole-Time Director and CHRO, respectively as well as the company Key\r\nManagerial and Senior Management, who may has additional interests in its Company other than reimbursement\r\nof expenses incurred or normal remuneration or benefits. Any real or potential conflicts of interest that may arise in\r\nthis regard may materially adversely impact the company business, financial condition, results of operations and cash flows.\r\nIts business performance may also has an adverse effect by their departure, by the company failures to recruit or keep them."
+  },
+  {
+   "id": 22,
+   "desc": "During the nine months period ended December 31, 2025 and Fiscals 2025, 2024 and 2023, the attrition rate of the company\r\nemployees was 11.80%, 23.20%, 16.90% and 24.06%, respectively. If the company is unable to hire, integrate, train and retain\r\nqualified personnel, or if its experience high attrition levels, which are largely out of the company control, its business,\r\nfinancial condition, results of operations and cash flows could suffer."
+  },
+  {
+   "id": 23,
+   "desc": "The company incur significant employee benefits expense. An increase in employee costs, including on account of changes in\r\nregulations, may prevent its from maintaining the company competitive advantage and may reduce its profitability."
+  },
+  {
+   "id": 24,
+   "desc": "The company funding requirements and proposed deployment of the Net Proceeds has not been appraised by a bank or a\r\nfinancial institution, and the proposed utilization of Net Proceeds is based on, amongst others, the company current business\r\nplan and management estimates, and if there are any delays or cost overruns, its business, cash flows, financial\r\ncondition and results of operations may be adversely affected."
+  },
+  {
+   "id": 25,
+   "desc": "As on the date of this RHP, the company has neither identified any specific target entities/ businesses, nor signed any definitive\r\nagreements with any such targets/ entities whose acquisition will be funded from the Net Proceeds."
+  },
+  {
+   "id": 26,
+   "desc": "The company business requires significant working capital, and any variation in key assumptions could result in increased\r\nfinancing needs any inability to meet its working capital requirements or repay financial obligations could adversely\r\naffect the company business, financial condition, results of operations, and cash flows."
+  },
+  {
+   "id": 27,
+   "desc": "The company has experienced negative net cash flow from operating, investing and financing activities in the past years and\r\nmay continue to does so in future, which could has a material adverse effect on the company business, prospects, financial\r\ncondition, cash flows and results of operations."
+  },
+  {
+   "id": 28,
+   "desc": "Significant investment in research and development and client-specific consultations for customised solutions may\r\nnot yield the intended benefits and could adversely affect the company margins and profitability."
+  },
+  {
+   "id": 29,
+   "desc": "Dependence on third-party OEMs for hardware and server infrastructure exposes the company to risks of cost escalation and\r\nprocurement delays, which could adversely impact project timelines and business operations."
+  },
+  {
+   "id": 30,
+   "desc": "The company is exposed to the risk of disqualification, suspension, or blacklisting by government authorities in India or\r\noverseas, which could prevent its from bidding for or executing government projects. Any such action could restrict\r\nthe company access to a substantial part of its revenue base and has a disproportionate adverse impact on the company business,\r\nresults of operations, cash flows, and reputation."
+  },
+  {
+   "id": 31,
+   "desc": "The company business will suffer if its fail to anticipate and develop new services and enhance existing services in order to\r\nkeep pace with rapid changes in technology and in the industries on which the company focus."
+  },
+  {
+   "id": 32,
+   "desc": "The company relies on proprietary and third-party software solutions, and any failures or defect in these systems could adversely\r\naffect its operations and financial condition."
+  },
+  {
+   "id": 33,
+   "desc": "The company faces certain competitive pressures from the existing competitors and new entrants in both public and private sector.\r\nIncreased competition and aggressive bidding by such competitors are expected to make its ability to procure business\r\nin future more uncertain which may adversely affect the company business, financial condition and results of operations."
+  },
+  {
+   "id": 34,
+   "desc": "The company Registered and Corporate Office, from where its operates, as well as the branch offices of the Company is located\r\non land not owned by its and has been leased to the company by third parties. In the event its lose or are unable to renew such\r\nleasehold rights, the company business, financial condition, cash flows and results of operations may be adversely affected."
+  },
+  {
+   "id": 35,
+   "desc": "The company avail benefits under various government schemes and policies, and any reduction, withdrawal, or its inability to\r\ncomply with the eligibility criteria or conditions under such schemes may adversely affect the company business operations,\r\nfinancial condition, results of operations, and growth prospects."
+  },
+  {
+   "id": 36,
+   "desc": "Any failures to obtain, renew and maintain requisite statutory and regulatory permits, licenses and approvals for the company\r\noperations from time to time may adversely affect its business."
+  },
+  {
+   "id": 37,
+   "desc": "The company Promoters, Priyadarshi Pany and Lagna Panda has provided personal guarantees as security for certain facilities\r\navailed by its Company. If these guarantees are revoked, the company may be unable to procure alternative guarantees\r\nsatisfactory to its lenders, which may adversely affect the company business, results of operations, cash flows and financial\r\ncondition."
+  },
+  {
+   "id": 38,
+   "desc": "The company actual project costs and timelines may differ significantly from bid assumptions. Any inability to recover\r\nadditional expenses or manage time overruns could adversely affect its financial condition, results of operations, and\r\ncash flows."
+  },
+  {
+   "id": 39,
+   "desc": "The company growth, in part, depends on its ability to maintain successful relationship with the company technology and business\r\ncollaboration partners and any breakdown of such relationships could adversely affect its business, financial\r\ncondition, results of operations and cash flows."
+  },
+  {
+   "id": 40,
+   "desc": "The company has a subsidiary in the UAE, a subsidiary in the United States, a subsidiary in Canada and 2 subsidiaries in the\r\nAfrican region as well as customers in countries outside India and, as such, are subject to the risks and uncertainties\r\nof conducting business outside India."
+  },
+  {
+   "id": 41,
+   "desc": "Any failures, disruption, or security breach in the company technology systems used for processing high-value transactions\r\ncould adversely impact its business operations, financial condition, and reputation."
+  },
+  {
+   "id": 42,
+   "desc": "The emergence of new and advanced technologies could render the company existing solutions obsolete or irrelevant which\r\ncould adversely impact its results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 43,
+   "desc": "The company use of open-source software may expose its to increased costs, legal risks, or operational challenges if license\r\nterms change or additional compliance obligations arise."
+  },
+  {
+   "id": 44,
+   "desc": "The company does not retain full ownership of certain software developed for government clients, which may restrict its ability\r\nto independently commercialise or monetise such solutions."
+  },
+  {
+   "id": 45,
+   "desc": "There are certain outstanding legal proceeding involving the Company, Directors, and Promoters. Any adverse\r\noutcome in such proceeding may has an adverse impact on its reputation, business, results of operations, cash flows\r\nand financial condition."
+  },
+  {
+   "id": 46,
+   "desc": "The company may faces intellectual property infringement claims that could be time-consuming and costly to defend. If its fail\r\nto defend ourselves against such claims, the company may lose significant intellectual property rights and may be unable to\r\ncontinue providing its existing services."
+  },
+  {
+   "id": 47,
+   "desc": "The company financing agreements contain covenants that limit its flexibility in operating the company business. Further, its \r\nCompany has availed unsecured loans from banks and other financial institutions, which may be recalled on demand.\r\nIf the company is not in compliance with certain of these covenants and are unable to obtain waivers from the respective\r\nlenders, its lenders may accelerate the repayment schedules, and enforce their respective security interests, leading\r\nto a material adverse effect on the company business and financial condition."
+  },
+  {
+   "id": 48,
+   "desc": "Certain unsecured loans has been availed by the company Subsidiaries which may be repayable on demand."
+  },
+  {
+   "id": 49,
+   "desc": "The company may not be able to successfully manage the growth of its business if the company is not able to effectively implement the company \r\ngrowth strategies."
+  },
+  {
+   "id": 50,
+   "desc": "Non-compliance with applicable government IT, cybersecurity, accessibility, and public procurement guidelines may\r\nadversely affect the company business operations, eligibility in government tenders, and reputation."
+  },
+  {
+   "id": 51,
+   "desc": "Any delay in payment of statutory dues by the Company in future, may result in the imposition of penalties and in\r\nturn may has an adverse effect on the Company's business, financial condition, results of operation and cash flows."
+  },
+  {
+   "id": 52,
+   "desc": "Failures to comply with laws and regulations applicable to the company business could subject its to fines and penalties and\r\ncould also cause the company to lose customers or otherwise harm its business."
+  },
+  {
+   "id": 53,
+   "desc": "Exchange rate fluctuations may adversely affect the company results of operations as majority portion of its revenues and is \r\ndenominated in foreign currencies."
+  },
+  {
+   "id": 54,
+   "desc": "An inability to maintain adequate insurance cover in connection with the company business may adversely affect its operations\r\nand profitability."
+  },
+  {
+   "id": 55,
+   "desc": "Except for Bibekananda Satapathy, none of the company Directors has prior experience as directors in any other listed\r\ncompany in India. This may pose certain potential challenges for the Company, and in the event of any material noncompliance\r\nfor which its Directors are held liable, it may become necessary for the company to appoint new directors."
+  },
+  {
+   "id": 56,
+   "desc": "The company has commissioned an industry report from CARE, which has been used for industry related data in this Red\r\nHerring Prospectus and such information is subject to inherent risks."
+  },
+  {
+   "id": 57,
+   "desc": "The company may faces skill gaps in handling specialised functionalities related to Low-Code/No-Code development, which could\r\nimpact project delivery timelines and costs."
+  },
+  {
+   "id": 58,
+   "desc": "The company faces industry-specific operational and adoption challenges in its key sectors, which could adversely impact the\r\nscalability and effectiveness of the company solutions."
+  },
+  {
+   "id": 59,
+   "desc": "Any variation in the utilization of the Net Proceeds would be subject to certain compliance requirements, including\r\nprior shareholders' approval."
+  },
+  {
+   "id": 60,
+   "desc": "The company ability to pay dividends in the future may be affected by any material adverse effect on its future earnings,\r\nfinancial condition or cash flows."
+  },
+  {
+   "id": 61,
+   "desc": "The company has in this Red Herring Prospectus included certain non-GAAP financial measures and certain other industry\r\nmeasures related to its operations and financial performance. These non-GAAP measures and industry measures\r\nmay vary from any standard methodology that is applicable across the Indian IT industry, and therefore may not be comparable with financial or industry related statistical information of similar nomenclature computed and presented\r\nby other companies."
+  },
+  {
+   "id": 62,
+   "desc": "Significant differences exist between Ind AS and other accounting principles, such as US GAAP and International\r\nFinancial Reporting Standards (\"IFRS\"), which may affect investor's assessment of the company financial condition."
+  },
+  {
+   "id": 63,
+   "desc": "The determination of the Price Band is based on various factors and assumptions and the Issue Price of the Equity Shares\r\nmay not be indicative of the market price of the Equity Shares upon listing on the Stock Exchanges."
+  },
+  {
+   "id": 64,
+   "desc": "Pursuant to listing of the Equity Shares, the company may be subject to pre-emptive surveillance measures like Additional\r\nSurveillance Measure (ASM) and Graded Surveillance Measures (GSM) by the Stock Exchanges in order to enhance\r\nmarket integrity and safeguard the interest of investors."
+  }
+ ],
+ "about": "We are amongst the few IT solutions companies, who have delivered first of its kind projects for government as well as\r\nfor the private sector. We also specialise in providing GovTech solutions and digital transformation services. We provide technology solutions across sectors such as mining and allied services, government &amp; public services, agriculture and allied services, industry and trade facilitation, education, healthcare and tourism (Source: CARE Report). Incorporated in 1998, we have twenty-seven years of experience in designing, developing, and implementing e-governance platforms and digital infrastructure and operate as a long-term digital transformation partner to government agencies.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 132,
+   "amt": 14916
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 1716,
+   "amt": 193908
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 1848,
+   "amt": 208824
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 67,
+   "shares": 8844,
+   "amt": 999372
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 68,
+   "shares": 8976,
+   "amt": 1014288
+  }
+ ],
+ "slug": "csm-technologies-ltd"
+}

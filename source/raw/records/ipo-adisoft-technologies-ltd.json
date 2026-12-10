@@ -1,0 +1,425 @@
+{
+ "compDetails": {
+  "ipoId": 95938,
+  "compName": "Adisoft Technologies Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE20PL01012",
+  "slug": "adisoft-technologies-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-04-23",
+  "endDt": "2026-04-27",
+  "listedDt": "2026-04-30",
+  "allotDt": "2026-04-28",
+  "creditOfShares": "2026-04-29",
+  "initiationOfRefunds": "2026-04-29",
+  "compCategory": "SME",
+  "lowLt": 163,
+  "uppLt": 172,
+  "lotSize": 800,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 74.1
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 153.9,
+    "totalProfit": 22.93,
+    "totalRevenue": 166.42
+   },
+   {
+    "year": 2025,
+    "totalAssets": 116.86,
+    "totalProfit": 16.12,
+    "totalRevenue": 130.34
+   },
+   {
+    "year": 2024,
+    "totalAssets": 83.26,
+    "totalProfit": 11.76,
+    "totalRevenue": 103.27
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 153.09,
+    "totalProfit": 22.8,
+    "totalRevenue": 166.42
+   },
+   {
+    "year": 2025,
+    "totalAssets": 116.18,
+    "totalProfit": 15.99,
+    "totalRevenue": 130.34
+   },
+   {
+    "year": 2024,
+    "totalAssets": 86.93,
+    "totalProfit": 11.32,
+    "totalRevenue": 103.32
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-04-23",
+   "qib": 98.2346041055719,
+   "nii": 89.1647398843931,
+   "employee": 0,
+   "retail": 47.2712053571429,
+   "total": 72.0885024656112
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Strategic Capacity Expansion through a New Factory Unit."
+  },
+  {
+   "id": 2,
+   "desc": "Diversification into Non-Automotive Sectors."
+  },
+  {
+   "id": 3,
+   "desc": "Focus on Consistent Adherence to Quality Standards."
+  },
+  {
+   "id": 4,
+   "desc": "To build professional Organisation by recruiting and retaining highly-skilled employees."
+  }
+ ],
+ "risks": [
+  {
+   "id": 73,
+   "desc": "The company's business is dependent on the sale of its services to certain key customers. The loss of any of these customers or loss of\r\nrevenue from sales to these customers could have a material adverse effect on the company's business, financial condition, results of\r\noperations and cash flows. "
+  },
+  {
+   "id": 74,
+   "desc": "The company depends significantly on the performance of automotive sector for sale of its automation solutions. Any adverse change in\r\nperformance of automotive sector could adversely affect the company's business and profitability. "
+  },
+  {
+   "id": 75,
+   "desc": "The Company is dependent on limited number of suppliers, within limited geographical locations for procurement of raw\r\nmaterials. Any delay, interruption or reduction in the supply of raw materials required for its products may adversely affect the company's\r\nbusiness, results of operations, cash flows and financial condition. "
+  },
+  {
+   "id": 76,
+   "desc": "The industry where the Company operates is a highly skilled and technical employee intensive industry and the company's success depends\r\nlargely upon its skilled professionals and its ability to attract and retain these personnel.  "
+  },
+  {
+   "id": 77,
+   "desc": "The company is subject to strict quality requirements and any failures to comply with quality standards may lead to cancellation of existing\r\nand future orders, product recalls, product liability, warranty claims and other disputes and claims. "
+  },
+  {
+   "id": 78,
+   "desc": "If there are delays in setting up the Proposed factory unit or if the costs of setting up and the possible time or cost overruns\r\nrelated to the Proposed factory unit or the purchase of furniture, fixtures and laptops for the Proposed factory unit are higher\r\nthan expected, it could have a material adverse effect on its financial condition, results of operations and growth prospects. "
+  },
+  {
+   "id": 79,
+   "desc": "The Company has not adequately complied with some of the provisions of the Companies Act, 2013. There are certain\r\ndiscrepancies/errors noticed in some of its corporate records and forms filed with the Registrar of Companies and other\r\nprovisions of the Companies Act. Any penalty or action taken by any regulatory authority in future for such non-compliance\r\ncould impact the reputation and financial position of the Company to that extent."
+  },
+  {
+   "id": 80,
+   "desc": "The restated consolidated financial statements have been provided by peer reviewed chartered accountants who is not statutory\r\nauditor of the Company. "
+  },
+  {
+   "id": 81,
+   "desc": "The company does not own its registered office, Assembly unit and Sales & Service Support offices from where the company carry out its business\r\nactivities. "
+  },
+  {
+   "id": 82,
+   "desc": "The company has experienced negative operating cash flows in the past. Any operating losses or negative cash flows in the future could\r\nadversely affect its results of operations and financial conditions. "
+  },
+  {
+   "id": 83,
+   "desc": "Providing advance and performance bank guarantees is an integral part of the company's business operations. Failures to obtain these\r\nguarantees, or their invocation, could adversely affect its cash flow and overall financial position."
+  },
+  {
+   "id": 84,
+   "desc": "Trade receivables and Inventories form a major part of the company's current assets. Failures to manage it inventory and trade receivables\r\ncould have an adverse effect on the company's sales, profitability, cash flow and liquidity."
+  },
+  {
+   "id": 85,
+   "desc": "Any disruptions or shutdown of its business operations at the company's existing Assembly unit could have an adverse effect on its\r\nbusiness, financial condition and results of operations. "
+  },
+  {
+   "id": 86,
+   "desc": "The company's business will suffer if the company fails to anticipate and develop new industrial solutions and enhance existing solutions in order to\r\nkeep pace with rapid changes in technology and the industries on which the company focus. "
+  },
+  {
+   "id": 87,
+   "desc": "The company uses third party software's for our design and developments and lack of support or enhancement of such software could\r\nadversely affect its business and operations."
+  },
+  {
+   "id": 88,
+   "desc": "The company's business operations are majorly concentrated in certain geographical regions and any adverse developments affecting its\r\noperations in these regions could have a significant impact on the company's revenue and results of operations. "
+  },
+  {
+   "id": 89,
+   "desc": "The company's insurance coverage may not be adequate to protect the company against all potential losses to which the company may be subject and this may\r\nhave a material effect on its business and financial condition. "
+  },
+  {
+   "id": 90,
+   "desc": "The company's automation solution is customer specific and a solution designed cannot be used for multiple customers. "
+  },
+  {
+   "id": 91,
+   "desc": "The company's Associate i.e. AIOI Systems India Private Limited may not perform as expected, and any adverse developments relating tot he company's Associate Company may impact its financial results and reputation. "
+  },
+  {
+   "id": 92,
+   "desc": "The company experiences the effects of seasonality, which may result in the company's operating results fluctuating significantly and also, reduce its\r\nsales. "
+  },
+  {
+   "id": 93,
+   "desc": "Any failures to accurately estimate the overall risks, revenues or costs in respect of a project, may adversely affect its profitability\r\nand results of operations. The company's actual cost in executing a contract may vary substantially from the assumptions underlying its\r\ncontract. "
+  },
+  {
+   "id": 94,
+   "desc": "The product trials or testing done by customers may become unsuccessful if any technical issue is identified during such trails.\r\nFurther, after selling, failures to offer client support in a timely and effective manner may adversely affect its relationships with\r\nthe company's clients and have an adverse impact on results of operations and financial conditions. "
+  },
+  {
+   "id": 95,
+   "desc": "The company has in the past entered into related party transactions and may continue to do so in the future. There can be no assurance\r\nthat such transactions, individually or in the aggregate, will not have an adverse effect on the Company's financial condition\r\nand results of operations.  "
+  },
+  {
+   "id": 96,
+   "desc": "Registration of the trademarks which the company is using for its business is under process and is yet to be received. The company may be unable\r\nto protect the company's intellectual property or know how from third party infringement which could harm its brand and services. "
+  },
+  {
+   "id": 97,
+   "desc": "The company's Order Book may not be representative of its future results and the company's actual income may be significantly less than the\r\nestimates reflected in the company's Order Book, which could adversely affect its results of operations. "
+  },
+  {
+   "id": 98,
+   "desc": "The company is also engaged in trading of automation products, which has lower margins compared to customized automation solutions.\r\nAny increase in trading revenues relative to automation solutions may adversely affect its margins."
+  },
+  {
+   "id": 99,
+   "desc": "The company is subject to confidentiality obligations under Non-Disclosure Agreements (NDAs), and any breach or non-compliance\r\nmay result in legal and financial liabilities. "
+  },
+  {
+   "id": 100,
+   "desc": "the company's historical performance is not indicative of our future growth or financial results and the company may not be able to sustain its\r\nhistorical growth rates."
+  },
+  {
+   "id": 101,
+   "desc": "The company's business is dependent on the capital expenditure cycles of client industries, and any slowdown or downturn in such\r\nindustries may reduce demand for its solutions and adversely affect the company's business, revenues, and financial condition. "
+  },
+  {
+   "id": 102,
+   "desc": "A shortage, non-availability or adverse price movement of electricity, power & fuel may affect its business operations and have\r\nan adverse effect on the company's business, results of operations and financial condition. "
+  },
+  {
+   "id": 103,
+   "desc": "Technology failures or Cyber-attacks or other security breaches could have a material adverse effect on its business, results of\r\noperation or financial condition. "
+  },
+  {
+   "id": 104,
+   "desc": "The company is exposed to foreign currency fluctuation risks, particularly in relation to export and import of products, which may affect\r\nits results of operations, financial condition and cash flows. "
+  },
+  {
+   "id": 105,
+   "desc": "Dependence upon transportation services for supply and transportation of its products are subject to various uncertainties and\r\nrisks, and delays in delivery may result in rejection of products by customer. "
+  },
+  {
+   "id": 106,
+   "desc": "The company is dependent on information technology systems in carrying out its business activities and it forms an integral part of the company's\r\nbusiness. "
+  },
+  {
+   "id": 107,
+   "desc": "Any non-compliance with, and changes in, safety, health and environmental laws and labour regulations may adversely affect\r\nits business, prospects, financial condition and results of operations. "
+  },
+  {
+   "id": 108,
+   "desc": "The company's industrial automation products and services may contain programming or configuration errors or other defects that could\r\nharm its reputation, be expensive to correct, delay revenues, and expose the caompany to litigation. "
+  },
+  {
+   "id": 109,
+   "desc": "The Company operates under several statutory and regulatory permits, licenses and approvals.The company's inability to obtain, renew or\r\nretain the statutory and regulatory licenses, permits and approvals required to operate our business may have an adverse effect\r\non its business & operations. "
+  },
+  {
+   "id": 110,
+   "desc": "The company is subject to competition from both organized and unorganized players in the market, which may significantly affect the\r\nfixation and realization of the price for our industrial automation products and services, which may adversely affect its business\r\noperation and financial condition."
+  },
+  {
+   "id": 111,
+   "desc": "The company's Group Company, i.e., Kenmei Automation Private Limited, is been struck off from the register of companies. "
+  },
+  {
+   "id": 112,
+   "desc": "Adverse publicity regarding the company's products could negatively impact the company. "
+  },
+  {
+   "id": 113,
+   "desc": "The company's contingent liabilities as stated in its Restated Consolidated Financial Statements could affect its financial condition."
+  },
+  {
+   "id": 114,
+   "desc": "Certain of the company's investments may be subject to market risk and the company has not made any provisions for a possible decline of the value\r\nof such investments. "
+  },
+  {
+   "id": 115,
+   "desc": "If the company is not able to successfully manage its growth, the company's business and results of operations may be adversely affected. "
+  },
+  {
+   "id": 116,
+   "desc": "The company's directors have no prior experience in managing a listed company, which may pose challenges in complying with regulatory\r\nrequirements. "
+  },
+  {
+   "id": 117,
+   "desc": "The implementation process of Industrial automation solutions may in some cases be time consuming, and any failures to satisfy\r\nits customers or perform as desired could harm the company's business, results of operations, and financial condition. "
+  },
+  {
+   "id": 118,
+   "desc": "The company is heavily dependent on its Promoters and Key Managerial Personnel for the continued success of the company's business through\r\ntheir continuing services and strategic guidance and support. "
+  },
+  {
+   "id": 119,
+   "desc": "The company has incurred indebtedness which exposes the company to various risks which may have an effect on its business and results of\r\noperations ."
+  },
+  {
+   "id": 120,
+   "desc": "Loans availed by the Company has been secured on personal guarantees of its directors.  "
+  },
+  {
+   "id": 121,
+   "desc": "The Company has unsecured loans which are repayable on demand. Any demand from lenders for repayment of such unsecured\r\nloans may adversely affect its cash flows. "
+  },
+  {
+   "id": 122,
+   "desc": "The company is required to comply with certain restrictive covenants under its financing agreements. Any non-compliance may lead to,\r\namongst others, accelerated repayment schedule and suspension of further drawdowns, which may adversely affect the company's business,\r\nresults of operations, financial condition and cash flows. "
+  },
+  {
+   "id": 123,
+   "desc": "The company is subject to the risk of failures of, or a material weakness in, the company's internal control systems. "
+  },
+  {
+   "id": 124,
+   "desc": "The company has issued Equity Shares in the last 12 months at a price which could be lower than the Issue Price. "
+  },
+  {
+   "id": 125,
+   "desc": "The average cost of acquisition of Equity Shares by the company's Promoters, could be lower than the price determined at time of filing\r\nthe Red Herring Prospectus."
+  },
+  {
+   "id": 126,
+   "desc": "The company's lenders have charge over properties in respect of finance availed by the company. "
+  },
+  {
+   "id": 127,
+   "desc": "Any Penalty or demand raised by statutory authorities in future will affect its financial position of the Company. "
+  },
+  {
+   "id": 128,
+   "desc": "Excessive dependence on HDFC Bank in respect of Loan facilities obtained by the Company."
+  },
+  {
+   "id": 129,
+   "desc": "The Objects of the Issue for which funds are being raised have not been appraised by any bank or financial institution. Any\r\nvariation between the estimation and actual expenditure as estimated by the management could result in execution delays or\r\ninfluence its profitability adversely. "
+  },
+  {
+   "id": 130,
+   "desc": "The company has not identified any alternate source of raising the funds required for the object of the Issue and the deployment of funds\r\nis entirely at its discretion and as per the details mentioned in the section titled \"Objects of the Issue\".  "
+  },
+  {
+   "id": 131,
+   "desc": "The company's may not be successful in implementing its business strategies. "
+  },
+  {
+   "id": 132,
+   "desc": "The company's ability to pay dividends in the future will depend upon its future earnings, financial condition, cash flows, working capital\r\nrequirements, capital expenditure and restrictive covenants in the company's financing arrangements."
+  },
+  {
+   "id": 133,
+   "desc": "Any future issuance of Equity Shares, convertible securities or other equity linked securities by the company and any sale of Equity Shares\r\nby its significant shareholders may dilute your shareholding and adversely affect the trading price of the Equity Shares."
+  },
+  {
+   "id": 134,
+   "desc": "Employee misconduct or failures of its internal processes or procedures could harm the company by impairing our ability to attract and\r\nretain customers and subject the company to significant legal liability and reputational harm.  "
+  },
+  {
+   "id": 135,
+   "desc": "The company's Promoter and the Promoter Group will jointly continue to retain majority shareholding in the Company after the issue,\r\nwhich will allow them to determine the outcome of the matters requiring the approval of shareholders ."
+  },
+  {
+   "id": 136,
+   "desc": "In addition to normal remuneration, other benefits and reimbursement of expenses to the company's Promoters, they are interested to the\r\nextent of their shareholding and dividend entitlement thereon in the Company."
+  },
+  {
+   "id": 137,
+   "desc": "The determination of the Price Band is based on various factors and assumptions, and the Issue Price of the company's Equity Shares may\r\nnot be indicative of the market price of its Equity Shares after the Issue. "
+  },
+  {
+   "id": 138,
+   "desc": "Certain key performance indicators for certain listed industry peer included in this Red Herring Prospectus have been sourced\r\nfrom public sources and there is no assurance that such financial and other industry information is complete."
+  },
+  {
+   "id": 139,
+   "desc": "Certain data mentioned in this Red Herring Prospectus has not been independently verified.  "
+  },
+  {
+   "id": 140,
+   "desc": "The Equity Shares have never been publicly traded, and, after the Issue, the Equity Shares may experience price and volume\r\nfluctuations, and an active trading market for the Equity Shares may not develop. Further, the price of the Equity Shares may\r\nbe volatile, and you may be unable to resell the Equity Shares at or above the Issue Price, or at all. "
+  },
+  {
+   "id": 141,
+   "desc": "The company may be subject to surveillance measures, such as the Additional Surveillance Measures (ASM) and the Graded Surveillance\r\nMeasures (GSM) by the Stock Exchanges which may adversely affect trading price of its Equity Shares."
+  },
+  {
+   "id": 142,
+   "desc": "Industry information included in this Red Herring Prospectus has been derived from industry sources. There can be no\r\nassurance that such third-party statistical, financial and other industry information is complete, reliable or accurate. "
+  },
+  {
+   "id": 143,
+   "desc": "There is no guarantee that the Equity Shares issued pursuant to the Issue will be listed on the SME Platform of National Stock\r\nExchange of India Limited in a timely manner or at all. "
+  },
+  {
+   "id": 144,
+   "desc": "Significant differences exist between Indian GAAP and other accounting principles, such as Ind AS, IFRS and U.S. GAAP,\r\nwhich may be material to investors' assessments of its financial condition, result of operations and cash flows. "
+  },
+  {
+   "id": 145,
+   "desc": "Any of the Bidders are not permitted to withdraw or lower their Bids (in terms of quantity of Equity Shares or the Bid Amount)\r\nat any stage after submitting a Bid.  "
+  }
+ ],
+ "about": "We are an Industrial Digital Automation Solutions provider, engaged into the business of Designing, developing, procurement, assembling, testing, installation, commissioning &amp; providing engineering services related to Automated assembly lines, Material handling machines, Robotic work cells (e.g., pick-and-place, sealing applications) and Special Purpose Machinery designed to address client-specific operational requirements. Our services include application of digital technologies and control systems to automate industrial processes, by integrating the shop floor equipments and processes with the IT Layer, thereby, reducing or eliminating human intervention.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 1600,
+   "amt": 275200
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 1600,
+   "amt": 275200
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 2400,
+   "amt": 412800
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 5600,
+   "amt": 963200
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 6400,
+   "amt": 1100800
+  }
+ ],
+ "slug": "adisoft-technologies-ltd"
+}

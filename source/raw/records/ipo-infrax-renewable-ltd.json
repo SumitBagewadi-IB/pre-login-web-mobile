@@ -1,0 +1,370 @@
+{
+ "compDetails": {
+  "ipoId": 97103,
+  "compName": "Infrax Renewable Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1YC401018",
+  "slug": "infrax-renewable-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-09-09",
+  "endDt": "2026-09-11",
+  "listedDt": "2026-09-17",
+  "allotDt": "2026-09-15",
+  "creditOfShares": "2026-09-16",
+  "initiationOfRefunds": "2026-09-16",
+  "compCategory": "SME",
+  "lowLt": 104,
+  "uppLt": 104,
+  "lotSize": 1200,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 40.88
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 31.55,
+    "totalProfit": 10.2,
+    "totalRevenue": 93.21
+   },
+   {
+    "year": 2025,
+    "totalAssets": 8.23,
+    "totalProfit": 2.85,
+    "totalRevenue": 30.47
+   },
+   {
+    "year": 2024,
+    "totalAssets": 4.4,
+    "totalProfit": 0.96,
+    "totalRevenue": 9.65
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-09-09",
+   "qib": 0,
+   "nii": 0,
+   "employee": 0,
+   "retail": 0,
+   "total": 0
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Established track record for execution of solar EPC solutions."
+  },
+  {
+   "id": 2,
+   "desc": "Strong relationship with customers."
+  },
+  {
+   "id": 3,
+   "desc": "Wide range of our products."
+  },
+  {
+   "id": 4,
+   "desc": "Financial Stability Through the PPA Model."
+  },
+  {
+   "id": 5,
+   "desc": "Established relationship with suppliers."
+  },
+  {
+   "id": 6,
+   "desc": "Dealership network and presence in across various states."
+  },
+  {
+   "id": 7,
+   "desc": "Strategic location of our warehouses and branch offices."
+  }
+ ],
+ "risks": [
+  {
+   "id": 66,
+   "desc": "The company's business is dependent on the continued availability of government policies, subsidies, incentives and other support\r\nmechanisms applicable to the solar sector. Any withdrawal, reduction, delay, adverse regulatory development or\r\nunfavourable modification of such policies, subsidies or incentives may adversely affect demand for its products and\r\nservices, impact profitability, and consequently have a material adverse effect on the company's business, results of operations,\r\ncash flows and financial condition."
+  },
+  {
+   "id": 67,
+   "desc": "The company depends on its dealers for a significant portion of the company's revenue, and any decrease in revenues or sales from any one\r\nof its dealers may adversely affect the company's business and results of operations."
+  },
+  {
+   "id": 68,
+   "desc": "The company generates its major portion of turnover from the company operations in certain geographical regions and any adverse\r\ndevelopments affecting its operations in these regions could have an adverse impact on the company's revenue and results of\r\noperations."
+  },
+  {
+   "id": 69,
+   "desc": "The company's business is dependent on the sale of its products and providing rooftop and ground-mounted solar projects services\r\nto certain key customers. The loss of any of these customers or loss of revenue from sales to these customers could have\r\na material adverse effect on the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 70,
+   "desc": "The Company is dependent on limited number of suppliers, within limited geographical locations for procurement of\r\nraw materials and solar products. Any delay, interruption or reduction in the supply of products required for its services\r\nmay adversely affect the company's business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 71,
+   "desc": "The Restated Financial Statements have been provided by Peer Reviewed Chartered Accountants who is not Statutory\r\nAuditor of the Company."
+  },
+  {
+   "id": 72,
+   "desc": "The company does not own the registered office and warehouses from which its carry out the company's business activities. In case of nonrenewal\r\nof rent agreements or dispute in relation to use of the said premises, its business and results of operations can\r\nbe adversely affected."
+  },
+  {
+   "id": 73,
+   "desc": "Any delay in setting up the proposed manufacturing facility may also result in delays in procurement and installation\r\nof machineries and equipments. Further, any cost or time overruns in relation thereto may adversely affect the\r\nimplementation of the company's manufacturing operations and could have a material adverse effect on its business, financial\r\ncondition, results of operations and growth prospects."
+  },
+  {
+   "id": 74,
+   "desc": "The Company is yet to place orders for the machinery from outside India for the setting up the manufacturing facility.\r\nAny delay in placing orders or procurement of such machinery may delay the schedule of implementation and possibly\r\nincrease the cost of commencing operations."
+  },
+  {
+   "id": 75,
+   "desc": "The company is required to obtain certain approvals, licenses, registrations and permissions for operating its business, and any\r\ndelay or failures to obtain, renew or maintain necessary such approvals, licenses, registrations and permissions would\r\nadversely affect the operation of the company's projects."
+  },
+  {
+   "id": 76,
+   "desc": "The company operations may be adversely affected if the long-term lease arrangement for the land on which its machineries\r\nand equipments are proposed to be installed is terminated or not renewed."
+  },
+  {
+   "id": 77,
+   "desc": "The company operations requires a significant amount of working capital. Any inability to meet its working capital requirements\r\nmay adversely affect the company's business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 78,
+   "desc": "The Company had negative cash flows in the past years, details of which are given below. Sustained negative cash flow\r\ncould impact  its growth and business."
+  },
+  {
+   "id": 79,
+   "desc": "The company's inability to protect or use its intellectual property rights may adversely affect the company's business"
+  },
+  {
+   "id": 80,
+   "desc": "The company is exposed to risks associated with fluctuations in the prices and availability of solar products (i.e., Solar PV\r\n(Photovoltaic) Modules, solar panels, Solar PV Inverters and other solar products) procured from third-party suppliers.\r\nAny increase in procurement costs, supply chain disruptions or shortage of components may adversely affect its\r\nbusiness, financial condition and results of operations."
+  },
+  {
+   "id": 81,
+   "desc": "The company's rooftop residential solar projects and ground-mounted solar projects are subject to project execution and\r\noperational risks, including accidents, fire hazards, electrical failures and workforce-related incidents, which may result\r\nin liabilities, penalties, project delays and reputational harm."
+  },
+  {
+   "id": 82,
+   "desc": "Any defects, underperformance, design errors, technical failures, quality issues or improper installations of solar\r\nproducts supplied or installed by the company may expose it to warranty claims, customer complaints, reputational damage and\r\nadditional costs, which could adversely affect the company's business and financial conditions."
+  },
+  {
+   "id": 83,
+   "desc": "The company's business may be affected by seasonal and environmental conditions, and a significant portion of its revenues may\r\nbe generated during certain periods of the year. Any disruption during such periods may adversely affect the company's project\r\nexecution, revenue generation, profitability and results of operations."
+  },
+  {
+   "id": 84,
+   "desc": "The company's business requires significant working capital, a substantial portion of which is invested in inventories and trade\r\nreceivables. Any inability to effectively manage the increased levels of inventories and trade receivables may adversely\r\naffect its liquidity, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 85,
+   "desc": "Certain of the company's lease and leave and licence agreements may be inadequately stamped or not registered, which may affect\r\nits ability to enforce the company's rights under such agreements."
+  },
+  {
+   "id": 86,
+   "desc": "There are certain discrepancies and non-compliances noticed in some of the company's financial reporting and/or records relating\r\nto filing of returns and deposit of statutory dues with the taxation and other statutory authorities."
+  },
+  {
+   "id": 87,
+   "desc": "The company may not be able to sustain the growth in its Revenue from Operations and Profit After Tax, which may adversely\r\naffect the company's financial performance and business prospects."
+  },
+  {
+   "id": 88,
+   "desc": "Independent Power Producer (IPP) activities through execution of Power Purchase Agreements (PPAs) with Paschim\r\nGujarat Vij Company Limited (PGVCL) for generation and sale of electricity to PGVCL have commenced from\r\nFebruary 2026 may or may not generates revenue, which could adversely affect the profitability, financial condition and\r\nbusiness of the Company."
+  },
+  {
+   "id": 89,
+   "desc": "There are certain discrepancies/errors/delay filings noticed in some of the company's corporate records relating to forms filed with\r\nthe Registrar of Companies and other provisions of Companies Act, 2013. Any penalty or action taken by any regulatory\r\nauthorities in future, for non-compliance with provisions of corporate or any other law could impact the financial\r\nposition of the Company to that extent."
+  },
+  {
+   "id": 90,
+   "desc": "The Company may be subject to inspections, detentions or other proceedings by GST authorities, which may adversely\r\naffect its business and cash flows."
+  },
+  {
+   "id": 91,
+   "desc": "The Company has entered into related party transactions in the past and may continue to enters into related party\r\ntransactions in the future, which may potentially involve conflicts of interest with the equity shareholders."
+  },
+  {
+   "id": 92,
+   "desc": "The company's business is significantly dependent on the demand for solar services and solar products. Any reduction in demand\r\ndue to changes in customer preferences, economic slowdown, increased competition or availability of financing may\r\nadversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 93,
+   "desc": "The company has certain outstanding litigation against it, an adverse outcome of which may adversely affect the company's business,\r\nreputation and results of operations."
+  },
+  {
+   "id": 94,
+   "desc": "Orders in the company order book may be delayed, modified, cancelled or may not be executed in full, which could adversely\r\naffect its business, financial condition and results of operations."
+  },
+  {
+   "id": 95,
+   "desc": "The company may experience working capital constraints due to the time gap between procurement of solar products, execution\r\nof projects and receipt of payments from customers. Any inability to effectively manage its working capital requirements\r\nmay adversely affect the company operations and growth prospects."
+  },
+  {
+   "id": 96,
+   "desc": "The company's business is exposed to risks associated with technological advancements in the solar industry. Failures to adopt new\r\ntechnologies, products or evolving industry standards may adversely affect its competitiveness and business prospects."
+  },
+  {
+   "id": 97,
+   "desc": "The company is exposed to risks associated with time and cost overruns, delays or under-estimations of its costs of construction,\r\nwhich may affect the economic viability of the company's solar projects."
+  },
+  {
+   "id": 98,
+   "desc": "The company may incur unforeseen costs, liabilities or obligations when providing O&M services which could materially and\r\nadversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 99,
+   "desc": "The company's success will depends on its ability to attract and retain the company's key managerial personnel (KMP), sales and marketing\r\nteam and technical - maintenance team. Failures to do so may have a material adverse effect on its business, financial\r\ncondition and results of operations."
+  },
+  {
+   "id": 100,
+   "desc": "The company's cash flows can be affected due to fluctuation in the interest rates of the borrowings availed by the company,\r\nimpacting its ability to fund growth initiatives or manage existing debt."
+  },
+  {
+   "id": 101,
+   "desc": "The company is required to comply with certain restrictive covenants under its financing agreements. Any noncompliance may\r\nlead to, amongst others, suspension of further drawdowns, which may adversely affect the company's business, results of\r\noperations, financial condition and cash flows."
+  },
+  {
+   "id": 102,
+   "desc": "One of the company's Promoters,  Bhargv Ashvinbhai Vachhani, does not hold any professional degree or qualification."
+  },
+  {
+   "id": 103,
+   "desc": "The company's business is subject to environmental conditions, seasonal fluctuations and natural calamities that may have an\r\nadverse impact on its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 104,
+   "desc": "Certain of the Company's consultant arrangements may not be fully formalised or may not contain all standard\r\ncontractual provisions."
+  },
+  {
+   "id": 105,
+   "desc": "The company is subject to data privacy and information security requirements, and any failures to protect customers, dealers\r\ninformation or comply with applicable laws may expose it to liabilities and adversely affect the company's business and reputation."
+  },
+  {
+   "id": 106,
+   "desc": "Certain experience details of the Company Secretary and Compliance Officer are not traceable and has not been\r\nincluded in this Prospectus."
+  },
+  {
+   "id": 107,
+   "desc": "The company has not commissioned an industry report for the disclosures made in the chapter titled `Industry Overview' and\r\nmade disclosures on the basis of the data available on the internet and such data has not been independently verified by\r\nthe company."
+  },
+  {
+   "id": 108,
+   "desc": "The company's business and operations would suffer in the event of computer system failures, cyber-attacks or deficiencies in its\r\ncyber-security."
+  },
+  {
+   "id": 109,
+   "desc": "The company operations in the renewable energy industry are subject to numerous environmental, health and safety laws and\r\nregulations. Violations of those laws and regulations may result in fines, ceasing of project operations or even criminal\r\nsanctions and injunctions."
+  },
+  {
+   "id": 110,
+   "desc": "Changing laws, rules and regulations and legal uncertainties, including adverse application of corporate and tax laws,\r\nmay adversely affect the company's business, cash flows, prospects and results of operations."
+  },
+  {
+   "id": 111,
+   "desc": "The company's insurance coverage may not be sufficient or may not adequately protect it against all material hazards, which may\r\nadversely affect the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 112,
+   "desc": "Changing laws, rules and regulations and legal uncertainties, including adverse application of corporate and tax laws,\r\nmay adversely affect the company's business, cash flows, prospects and results of operations."
+  },
+  {
+   "id": 113,
+   "desc": "Significant differences exist between Indian GAAP and other accounting principles, such as US GAAP and IFRS, which\r\nmay be material to investors assessments of the Company's financial condition. Its failures to successfully adopt IFRS\r\nmay have an adverse effect on the price of the company's Equity Shares. The proposed adoption of IFRS could result in its\r\nfinancial condition and results of operations appearing materially different than under Indian GAAP."
+  },
+  {
+   "id": 114,
+   "desc": "In addition to normal remuneration, other benefits and reimbursement of expenses, some of the company's directors (including\r\nits Promoters) are interested in the Company to the extent of their shareholding and dividend entitlement in the\r\nCompany."
+  },
+  {
+   "id": 115,
+   "desc": "Any variation in the utilisation of the Net Proceeds would be subject to certain compliance requirements, including prior\r\nshareholders' approval."
+  },
+  {
+   "id": 116,
+   "desc": "After the completion of the Offer, the company's Promoters along with the Promoter Group will continue to control the Company."
+  },
+  {
+   "id": 117,
+   "desc": "The company operations are human capital intensive and its operations may be materially adversely affected by strikes, work\r\nstoppages or increased salary demands by the company's employees."
+  },
+  {
+   "id": 118,
+   "desc": "The company has issued Equity Shares during the preceding twelve months at a price which may be below the Offer Price."
+  },
+  {
+   "id": 119,
+   "desc": "If the company fails to maintain an effective system of internal controls, its may not be able to successfully manage, or accurately\r\nreport, the company's financial risks. Despite its internal control systems, the company may be exposed to operational risks, including fraud,\r\npetty theft and embezzlement, which may adversely affect its reputation, business, financial condition, results of\r\noperations and cash flows."
+  },
+  {
+   "id": 120,
+   "desc": "The company's ability to pay dividends in the future will depends on its earnings, financial condition, working capital requirements,\r\ncapital expenditures and restrictive covenants of the company's financing arrangements."
+  },
+  {
+   "id": 121,
+   "desc": "The funding requirements and the proposed deployment of Net Proceeds have not been appraised by any bank or\r\nfinancial institution or any other independent agency and the company's management will have broad discretion over the use of\r\nthe Net Proceeds."
+  },
+  {
+   "id": 122,
+   "desc": "The company will not receive any proceeds from the Offer for Sale. The Promoter Selling Shareholders will receive the net\r\nproceeds from the Offer for Sale."
+  },
+  {
+   "id": 123,
+   "desc": "The Company is not having any exact comparable Indian peer which have similar business to the Company."
+  },
+  {
+   "id": 124,
+   "desc": "The company has presented certain supplemental information of its performance and liquidity which is not prepared under or\r\nrequired under AS."
+  },
+  {
+   "id": 125,
+   "desc": "Pursuant to listing of the Equity Shares, its may be subject to pre-emptive surveillance measures like Additional\r\nSurveillance Measure (ASM) and Graded Surveillance Measures (GSM) by the Stock Exchange in order to enhance\r\nmarket integrity and safeguard the interest of investors."
+  },
+  {
+   "id": 126,
+   "desc": "The company's directors does not have experience of being a director of a public listed company."
+  }
+ ],
+ "about": "$2c",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 249600
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 249600
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3600,
+   "amt": 374400
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 8,
+   "shares": 9600,
+   "amt": 998400
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 9,
+   "shares": 10800,
+   "amt": 1123200
+  }
+ ],
+ "slug": "infrax-renewable-ltd"
+}

@@ -1,0 +1,538 @@
+{
+ "compDetails": {
+  "ipoId": 95597,
+  "compName": "Simca Advertising Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1K4J01018",
+  "slug": "simca-advertising-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-05-08",
+  "endDt": "2026-05-12",
+  "listedDt": "2026-05-15",
+  "allotDt": "2026-05-13",
+  "creditOfShares": "2026-05-14",
+  "initiationOfRefunds": "2026-05-14",
+  "compCategory": "SME",
+  "lowLt": 174,
+  "uppLt": 183,
+  "lotSize": 600,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 58.04
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 66.13,
+    "totalProfit": 16.62,
+    "totalRevenue": 127.22
+   },
+   {
+    "year": 2025,
+    "totalAssets": 30.19,
+    "totalProfit": 7.38,
+    "totalRevenue": 72.83
+   },
+   {
+    "year": 2024,
+    "totalAssets": 19.8,
+    "totalProfit": 5.78,
+    "totalRevenue": 49.31
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-05-08",
+   "qib": 81.831308504282,
+   "nii": 137.689927810244,
+   "employee": 0,
+   "retail": 71.003499587447,
+   "total": 76.227931488801
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Established market presence and media network in OOH Advertising."
+  },
+  {
+   "id": 2,
+   "desc": "Comprehensive advertising solutions for brand engagement"
+  },
+  {
+   "id": 3,
+   "desc": "Cost-effectiveness, ROI for advertisers along with brand awareness and consumer recall."
+  },
+  {
+   "id": 4,
+   "desc": "Strong partnerships, industry collaborations and competitive market advantage."
+  },
+  {
+   "id": 5,
+   "desc": "Experienced management team with managerial, creative and technical expertise and industry relationships."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "We are depended on leased media sites including media assets leased from the proprietorship firm of our promoter,\r\nFahim Batliwala and do not own advertising infrastructure, which could adversely impact our business, results of\r\noperations, financial condition and cash flows."
+  },
+  {
+   "id": 2,
+   "desc": "We rely on the reputation of the \"SIMCA\" brand in Mumbai, and any damage to it could adversely affect our business,\r\nresults of operations, financial condition and cash flows."
+  },
+  {
+   "id": 3,
+   "desc": "Our Promoter, Fahim Batliwala is involved into ventures which are in businesses similar to ours through various\r\nproprietorship firms."
+  },
+  {
+   "id": 4,
+   "desc": "Out-of-Home (OOH) Advertising business is dependent on availability of space or sites for publishing of ads. Any\r\nsignificant increase in the prices of such ad space or sites or non-availability of such ad space or sites may adversely\r\naffect our business and results of operations."
+  },
+  {
+   "id": 5,
+   "desc": "Our operations are concentrated in Mumbai Metropolitan Region (\"MMR\"), and any loss of business in such region\r\ncould have an adverse effect on our business, results of operations and financial condition."
+  },
+  {
+   "id": 6,
+   "desc": "We do not have long-term agreements with our customers. Any changes or cancellations to our orders may adversely\r\naffect our business, results of operations and financial condition."
+  },
+  {
+   "id": 7,
+   "desc": "Failure to maintain quality standards in advertising execution may lead to client disputes, legal liabilities, and\r\nreputational impact."
+  },
+  {
+   "id": 8,
+   "desc": "Our business requires us to obtain and renew certain registrations, licenses, and permits from government and\r\nregulatory authorities and failure to obtain and renew them in a timely manner may adversely our business."
+  },
+  {
+   "id": 9,
+   "desc": "Our industry is shifting towards digital OOH formats. Inability to timely invest in or adopt new technologies such as\r\nLED hoardings, programmatic advertising, or analytics tools may affect our competitiveness and relevance."
+  },
+  {
+   "id": 10,
+   "desc": "The Restated Financial Information provided in this Draft Red Herring Prospectus have been provided by the Peer\r\nReviewed Chartered Accountants who are not the Statutory Auditors of our Company."
+  },
+  {
+   "id": 11,
+   "desc": "The OOH advertising sector is fragmented and highly competitive. Pricing pressures from new entrants or larger\r\nincumbents offering bundled services may reduce margins or limit our ability to increase pricing."
+  },
+  {
+   "id": 12,
+   "desc": "Our business is dependent on a third party advertising agencies. Loss of one or more key agencies or a decline in\r\nadvertising spend from them may significantly impact our revenues."
+  },
+  {
+   "id": 13,
+   "desc": "The commercial success of our services depends to a large extent on the success of our end use customers. If there is\r\nany downturn in the industries in which our customers operate, it could have a material adverse effect on our business,\r\nfinancial condition and results of operations."
+  },
+  {
+   "id": 14,
+   "desc": "We may be unable to respond to changes in consumer demands and market trends in a timely manner."
+  },
+  {
+   "id": 15,
+   "desc": "The industry in which we operate possess various risks and challenges as provided in the Industry Report titled \"OOH\r\nIndustry in India\" dated June 24, 2025, which is exclusively prepared for the purposes of the Issue and issued by D&B\r\nand is commissioned and paid for by our Company (\"D&B Report\")."
+  },
+  {
+   "id": 16,
+   "desc": "Our business requires significant amount of working capital. We may not be able to obtain future financing on\r\nfavourable terms or at all. If we experience insufficient cash flows from our operations or are unable to borrow funds\r\nto meet our working capital requirements, it may materially and adversely affect our business and results of operations."
+  },
+  {
+   "id": 17,
+   "desc": "A significant share of our current assets is tied up in trade receivables. Any delay in customer payments may lead to\r\nworking capital mismatches and affect the short-term financial position of our company."
+  },
+  {
+   "id": 18,
+   "desc": "Significant lease payments to the related proprietorship firm of our promoter, Fahim Batliwala may impact our\r\ncompany's financial ratios and may be viewed as a financial dependency, especially in absence of independent asset\r\nownership."
+  },
+  {
+   "id": 19,
+   "desc": "Although the business has historical roots, our company was corporatized recently. Its short standalone financial track\r\nrecord may be considered insufficient for assessing sustained financial performance."
+  },
+  {
+   "id": 20,
+   "desc": "High capital expenditure for conversion of existing static hoardings to LED hoardings and installation of new LED\r\nhoarding sites may impact our financial position and cash flows."
+  },
+  {
+   "id": 21,
+   "desc": "Any future penalties or demands raised by statutory authorities may adversely impact the financial position of the\r\ncompany."
+  },
+  {
+   "id": 22,
+   "desc": "There are outstanding legal proceedings involving our Company, Promoters and Directors. Any adverse decision in\r\nsuch proceedings may have a material adverse effect on our business, results of operations and financial condition."
+  },
+  {
+   "id": 23,
+   "desc": "There has been delay in filing of forms with the Registrar of Companies as per the stipulated timelines prescribed under\r\nthe Companies Act, 2013. Any penalty or action taken by any regulatory authorities in future, for delay in such\r\ncompliances could impact the reputation and financial position of the Company to that extent."
+  },
+  {
+   "id": 24,
+   "desc": "We have applied for registration of our word mark \"SIMCA\" and logo under the Trademarks Act, 1999. However, the\r\nsame has not yet been registered. Failure to protect our intellectual property rights may adversely affect our competitive\r\nbusiness position, financial condition and profitability."
+  },
+  {
+   "id": 25,
+   "desc": "Non-compliance with and changes in any of the applicable laws, rules or regulations may adversely affect our business,\r\nresults of operations and financial condition and cash flows."
+  },
+  {
+   "id": 26,
+   "desc": "We require certain approvals, licenses, registrations and permits for conducting our business and our inability to obtain,\r\nretain or renew them in a timely manner, or at all, may adversely affect our business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 27,
+   "desc": "The Objects of the Issue for which the funds are being raised have not been appraised by any bank or financial\r\ninstitutions. Any variation in the utilization of our Net Proceeds as disclosed in this Draft Red Herring Prospectus would\r\nbe subject to certain compliance requirements, including prior Shareholders' approval."
+  },
+  {
+   "id": 28,
+   "desc": "The objects of the Issue include funding incremental working capital requirements, which is based on certain\r\nassumptions and estimates. Any failure in arranging adequate working capital for our operations may adversely affect\r\nour business, results of operations, cash flows and financial conditions."
+  },
+  {
+   "id": 29,
+   "desc": "We intend to utilise a portion of our Net Proceeds for purchase of LED hoardings. Any delay in placing orders or\r\nprocurement and installation of such LED hoardings may delay the schedule of implementation."
+  },
+  {
+   "id": 30,
+   "desc": "We propose to utilize a certain amount from the Net Proceeds towards a strategic collaboration for monetization of 20\r\nLED digital screens with CWM. Any delay or underperformance in implementation may adversely affect our financial\r\nresults."
+  },
+  {
+   "id": 31,
+   "desc": "Our company's performance depends on our key managerial, senior management, creative and technical teams, and we\r\nmay be unable to attract and retain key managerial, senior management, creative and technical personnel."
+  },
+  {
+   "id": 32,
+   "desc": "Our outdoor media assets are subject to face harsh environmental conditions that can lead to significant deterioration\r\nover time."
+  },
+  {
+   "id": 33,
+   "desc": "Authorised usage of hoardings has been facilitated through contractual arrangements with entities holding the requisite\r\nlicenses or through their respective arrangements with the original license holders, which may have an adverse effect\r\non our business, financial condition and results of operations."
+  },
+  {
+   "id": 34,
+   "desc": "Limited insurance coverage of the media sites and risk of liability on site owners may expose the company to reputational\r\nand operational risks."
+  },
+  {
+   "id": 35,
+   "desc": "We depend on multiple external vendors for critical services such as site fabrication, printing, transport, installation,\r\nand maintenance. Any operational or financial instability at vendor-end may delay campaign execution or degrade\r\nservice quality."
+  },
+  {
+   "id": 36,
+   "desc": "A significant portion of our revenue is driven by short-duration campaigns, often clustered around events, festivals, or\r\nbrand launches. Delays in client approvals or budget cuts may lead to last-minute cancellations or execution bottlenecks,\r\nimpacting our operations and financial results."
+  },
+  {
+   "id": 37,
+   "desc": "Interruption or failure of our company's information technology or data backup systems could impair our ability to\r\nprovide our services effectively and in a timely manner, and could result in loss of work product, customer files or other\r\nvaluable data."
+  },
+  {
+   "id": 38,
+   "desc": "The company could become liable to customers, suffer adverse publicity and incur substantial costs as a result of defects in the company's\r\nservices, which in turn could adversely affect the value of its brand, and the company's sales could be diminished if the company is\r\nassociated with negative publicity."
+  },
+  {
+   "id": 39,
+   "desc": "The company continues to explore the diversification of its business and the implementation of new services. These diversifications\r\nand the company's other strategic initiatives may not be successful, which may adversely affect its business and results of\r\noperations."
+  },
+  {
+   "id": 40,
+   "desc": "Our registered office is owned by our Promoter, Fahim Batliwala. Our inability to continue operating from such\r\npremises, or to seek renewal or extension of such lease may adversely affect our business and results of operations."
+  },
+  {
+   "id": 41,
+   "desc": "Any inability to expand our business into new regions and markets in India or the sub-optimal performance of our new\r\nfacilities could adversely affect our business, prospects, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 42,
+   "desc": "Our insurance coverage may not be adequate to protect us against all potential losses, which may have a material adverse\r\neffect on our business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 43,
+   "desc": "Our company depends on assets and operations in India, which are subject to regulatory, economic, social and political\r\nuncertainties."
+  },
+  {
+   "id": 44,
+   "desc": "We have commissioned an industry report from Dun & Bradstreet Information Services India Private Limited, which\r\nhas been used for industry related data in this Draft Red Herring Prospectus."
+  },
+  {
+   "id": 45,
+   "desc": "Our success depends largely upon the knowledge and experience of our Promoter, Fahim Batliwala."
+  },
+  {
+   "id": 46,
+   "desc": "Our Promoters and Promoter Group will continue to retain a majority shareholding in our Company after the Issue,\r\nwhich will allow them to exercise significant influence over us."
+  },
+  {
+   "id": 47,
+   "desc": "Our Directors and Promoters may enter into ventures which are in businesses similar to ours."
+  },
+  {
+   "id": 48,
+   "desc": "We have entered, and will continue to enter, into related party transactions which may involve conflicts of interest.\r\nFurther, our Promoters, Directors and Key Managerial Personnel may have interests in us other than reimbursement\r\nof expenses incurred and normal remuneration or benefits."
+  },
+  {
+   "id": 49,
+   "desc": "The determination of the Price Band is based on various factors and assumptions and the Issue Price of the Equity\r\nShares may not be indicative of the market price of the Equity Shares upon listing on the Stock Exchange."
+  },
+  {
+   "id": 50,
+   "desc": "We have presented certain supplemental information of our performance and liquidity which is not prepared under or\r\nrequired under AS."
+  },
+  {
+   "id": 51,
+   "desc": "Significant differences exist between Indian GAAP and other accounting principles, such as U.S. GAAP and IFRS,\r\nwhich investors may be more familiar with and may consider material to their assessment of our financial condition."
+  },
+  {
+   "id": 52,
+   "desc": "Pursuant to listing of the Equity Shares, we may be subject to pre-emptive surveillance measures like Additional\r\nSurveillance Measure (ASM) and Graded Surveillance Measures (GSM) by the Stock Exchange in order to enhance\r\nmarket integrity and safeguard the interest of investors."
+  },
+  {
+   "id": 53,
+   "desc": "Non-Transferability of lease/sublease agreements from proprietorship to issuer company and future renewal strategy."
+  },
+  {
+   "id": 54,
+   "desc": "The company is dependeds on leased media sites including media assets leased from the proprietorship firm of its promoter,\r\nFahim Batliwala and do not own advertising infrastructure, which could adversely impact the company's business, results of\r\noperations, financial condition and cash flows."
+  },
+  {
+   "id": 55,
+   "desc": "The company relies on the reputation of the \"SIMCA\" brand in Mumbai, and any damage to it could adversely affect its business,\r\nresults of operations, financial condition and cash flows. Further, the company's trademark application for the \"SIMCA\" brand\r\nis currently pending for approval with the relevant authorities."
+  },
+  {
+   "id": 56,
+   "desc": "A significant share of the company's current assets is tied up in trade receivables. Any delay in customer payments may lead to\r\nworking capital mismatches and affect the short-term financial position of the company."
+  },
+  {
+   "id": 57,
+   "desc": "There are litigation involving the company's Promoter, i.e. Fahim Batliwala related to Direct and Indirect Taxation. Any adverse\r\ndecision in such proceedings may have a material adverse effect on its business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 58,
+   "desc": "The company does not have long-term agreements with a majority of its clients. The company's business is largely dependent on campaignspecific\r\nbookings, and clients may change, defer, or cancel their advertising campaigns at short notice. Further, the company's\r\ninability to accurately forecast demand for advertising inventory may result in underutilization of sites or loss of revenue\r\nopportunities, which could adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 59,
+   "desc": "The company does not have long-term agreements with certain key vendors and media asset owners. If the company is unable to procure\r\nmedia sites, printing, fabrication or related services of the required quality and scale, at competitive prices, the company's business,\r\nresults of operations and financial condition may be adversely affected. A significant portion of the company's requirements are\r\nsourced from a limited number of vendors and site owners. Discontinuation of operations or withdrawal of rights by\r\nsuch parties may adversely impact its ability to secure sites or services on a timely basis and at competitive rates."
+  },
+  {
+   "id": 60,
+   "desc": "The company's Promoter, Fahim Batliwala is involved into ventures which are in businesses similar to ours through various\r\nproprietorship firms."
+  },
+  {
+   "id": 61,
+   "desc": "Out-of-Home (OOH) Advertising business is dependent on availability of space or sites for publishing of ads. Any\r\nsignificant increase in the prices of such ad space or sites or non-availability of such ad space or sites may adversely\r\naffect its business and results of operations."
+  },
+  {
+   "id": 62,
+   "desc": "The Restated Financial Information provided in this Red Herring Prospectus have been provided by the Peer Reviewed\r\nChartered Accountants who are not the Statutory Auditors of the Company."
+  },
+  {
+   "id": 63,
+   "desc": "The company's operations are concentrated in Mumbai Metropolitan Region (\"MMR\"), and any loss of business in such region\r\ncould have an adverse effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 64,
+   "desc": "The company does not have long-term agreements with its customers. Any changes or cancellations to the company's orders may adversely\r\naffect its business, results of operations and financial condition."
+  },
+  {
+   "id": 65,
+   "desc": "Failures to maintain quality standards in advertising execution may lead to client disputes, legal liabilities, and\r\nreputational impact."
+  },
+  {
+   "id": 66,
+   "desc": "The company's business requires us to obtain and renew certain registrations, licenses, and permits from government and\r\nregulatory authorities and failures to obtain and renew them in a timely manner may adversely its business."
+  },
+  {
+   "id": 67,
+   "desc": "Significant lease payments to the related proprietorship firm of its promoter, Fahim Batliwala may impact the company's\r\ncompany's financial ratios and may be viewed as a financial dependency, especially in absence of independent asset\r\nownership."
+  },
+  {
+   "id": 68,
+   "desc": "The company's industry is shifting towards digital OOH formats. Inability to timely invest in or adopt new technologies such as\r\nLED hoardings, programmatic advertising, or analytics tools may affect its competitiveness and relevance."
+  },
+  {
+   "id": 69,
+   "desc": "The company's business is seasonal in nature, which could adversely affect its financial performance."
+  },
+  {
+   "id": 70,
+   "desc": "The OOH advertising sector is fragmented and highly competitive. Pricing pressures from new entrants or larger\r\nincumbents offering bundled services may reduce margins or limit the company's ability to increase pricing."
+  },
+  {
+   "id": 71,
+   "desc": "The company's business is dependent on a third party advertising agencies. Loss of one or more key agencies or a decline in\r\nadvertising spend from them may significantly impact its revenues."
+  },
+  {
+   "id": 72,
+   "desc": "The company has entered, and will continue to enter, into related party transactions which may involve conflicts of interest.\r\nFurther, the company's Promoters, Directors and Key Managerial Personnel may have interests in the company other than reimbursement\r\nof expenses incurred and normal remuneration or benefits."
+  },
+  {
+   "id": 73,
+   "desc": "The company may be unable to respond to changes in consumer demands and market trends in a timely manner."
+  },
+  {
+   "id": 74,
+   "desc": "The industry in which the company operates possess various risks and challenges as provided in the Industry Report titled \"OOH\r\nIndustry in India\" dated June 24, 2025, which is exclusively prepared for the purposes of the Issue and issued by D&B\r\nand is commissioned and paid for by the Company (\"D&B Report\")."
+  },
+  {
+   "id": 75,
+   "desc": "The commercial success of the company's services depends to a large extent on the success of its end use customers. If there is\r\nany downturn in the industries in which its customers operate, it could have a material adverse effect on the company's business,\r\nfinancial condition and results of operations."
+  },
+  {
+   "id": 76,
+   "desc": "Unbilled Revenue recorded in the Restated Financial Information was not recognised in the Audited Financials and\r\nmay lead to perceived differences in Revenue Reporting."
+  },
+  {
+   "id": 77,
+   "desc": "The company's Directors and Promoters may enter into ventures which are in businesses similar to ours."
+  },
+  {
+   "id": 78,
+   "desc": "The company's business requires significant amount of working capital. The company may not be able to obtain future financing on\r\nfavourable terms or at all. If we experience insufficient cash flows from its operations or are unable to borrow funds\r\nto meet the company's working capital requirements, it may materially and adversely affect its business and results of operations."
+  },
+  {
+   "id": 79,
+   "desc": "Although the business has historical roots, the company was corporatized recently. Its short standalone financial track\r\nrecord may be considered insufficient for assessing sustained financial performance."
+  },
+  {
+   "id": 80,
+   "desc": "High capital expenditure for conversion of existing static hoardings to LED hoardings and installation of new LED\r\nhoarding sites may impact our financial position and cash flows."
+  },
+  {
+   "id": 81,
+   "desc": "Any future penalties or demands raised by statutory authorities may adversely impact the financial position of the\r\ncompany."
+  },
+  {
+   "id": 82,
+   "desc": "There are outstanding legal proceedings involving the Company, Promoters and Directors. Any adverse decision in\r\nsuch proceedings may have a material adverse effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 83,
+   "desc": "There has been delay in filing of forms with the Registrar of Companies as per the stipulated timelines prescribed under\r\nthe Companies Act, 2013. Any penalty or action taken by any regulatory authorities in future, for delay in such\r\ncompliances could impact the reputation and financial position of the Company to that extent."
+  },
+  {
+   "id": 84,
+   "desc": "The company has applied for registration of its word mark \"SIMCA\" and logo under the Trademarks Act, 1999. However, the\r\nsame has not yet been registered. Failures to protect the company's intellectual property rights may adversely affect its competitive\r\nbusiness position, financial condition and profitability."
+  },
+  {
+   "id": 85,
+   "desc": "Non-compliance with and changes in any of the applicable laws, rules or regulations may adversely affect its business,\r\nresults of operations and financial condition and cash flows."
+  },
+  {
+   "id": 86,
+   "desc": "The company requires certain approvals, licenses, registrations and permits for conducting our business and its inability to obtain,\r\nretain or renew them in a timely manner, or at all, may adversely affect the company's business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 87,
+   "desc": "The Objects of the Issue for which the funds are being raised have not been appraised by any bank or financial\r\ninstitutions. Any variation in the utilization of the company's Net Proceeds as disclosed in this Red Herring Prospectus would be\r\nsubject to certain compliance requirements, including prior Shareholders' approval."
+  },
+  {
+   "id": 88,
+   "desc": "The Objects of the Issue include funding incremental working capital requirements, which is based on certain\r\nassumptions and estimates. Any failures in arranging adequate working capital for its operations may adversely affect\r\nthe company's business, results of operations, cash flows and financial conditions."
+  },
+  {
+   "id": 89,
+   "desc": "The company intend to utilise a portion of its Net Proceeds for purchase of LED hoardings. Any delay in placing orders or\r\nprocurement and installation of such LED hoardings may delay the schedule of implementation."
+  },
+  {
+   "id": 90,
+   "desc": "The company proposes to utilize a certain amount from the Net Proceeds towards a strategic collaboration for monetization of 20\r\nLED digital screens with CWM. Any delay or underperformance in implementation may adversely affect its financial\r\nresults."
+  },
+  {
+   "id": 91,
+   "desc": "The company's performance depends on its key managerial, senior management, creative and technical teams, and the company\r\nmay be unable to attract and retain key managerial, senior management, creative and technical personnel."
+  },
+  {
+   "id": 92,
+   "desc": "The company's outdoor media assets are subject to face harsh environmental conditions that can lead to significant deterioration\r\nover time."
+  },
+  {
+   "id": 93,
+   "desc": "Authorised usage of hoardings has been facilitated through contractual arrangements with entities holding the requisite\r\nlicenses or through their respective arrangements with the original license holders, which may have an adverse effect\r\non its business, financial condition and results of operations."
+  },
+  {
+   "id": 94,
+   "desc": "Limited insurance coverage of the media sites and risk of liability on site owners may expose the company to reputational\r\nand operational risks."
+  },
+  {
+   "id": 95,
+   "desc": "The company depends on multiple external vendors for critical services such as site fabrication, printing, transport, installation,\r\nand maintenance. Any operational or financial instability at vendor-end may delay campaign execution or degrade\r\nservice quality."
+  },
+  {
+   "id": 96,
+   "desc": "A significant portion of the company's revenue is driven by short-duration campaigns, often clustered around events, festivals, or\r\nbrand launches. Delays in client approvals or budget cuts may lead to last-minute cancellations or execution bottlenecks,\r\nimpacting its operations and financial results."
+  },
+  {
+   "id": 97,
+   "desc": "Interruption or failures of the company's information technology or data backup systems could impair its ability to\r\nprovide the company's services effectively and in a timely manner, and could result in loss of work product, customer files or other\r\nvaluable data."
+  },
+  {
+   "id": 98,
+   "desc": "The company could become liable to customers, suffer adverse publicity and incur substantial costs as a result of defects in the company's\r\nservices, which in turn could adversely affect the value of its brand, and the company's sales could be diminished if the company is\r\nassociated with negative publicity."
+  },
+  {
+   "id": 99,
+   "desc": "The company continues to explore the diversification of its business and the implementation of new services. These diversifications\r\nand the company's other strategic initiatives may not be successful, which may adversely affect its business and results of\r\noperations."
+  },
+  {
+   "id": 100,
+   "desc": "The company's registered office is owned by its Promoter, Fahim Batliwala. The company's inability to continue operating from such\r\npremises, or to seek renewal or extension of such lease may adversely affect its business and results of operations."
+  },
+  {
+   "id": 101,
+   "desc": "Any inability to expand its business into new regions and markets in India or the sub-optimal performance of the company's new\r\nfacilities could adversely affect its business, prospects, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 102,
+   "desc": "The company's insurance coverage may not be adequate to protect the company against all potential losses, which may have a material adverse\r\neffect on its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 103,
+   "desc": "The company depends on assets and operations in India, which are subject to regulatory, economic, social and political\r\nuncertainties."
+  },
+  {
+   "id": 104,
+   "desc": "The company has commissioned an industry report from Dun & Bradstreet Information Services India Private Limited, which\r\nhas been used for industry related data in this Red Herring Prospectus."
+  },
+  {
+   "id": 109,
+   "desc": "Significant differences exist between Indian GAAP and other accounting principles, such as U.S. GAAP and IFRS,\r\nwhich investors may be more familiar with and may consider material to their assessment of its financial condition."
+  }
+ ],
+ "about": "The company is in the business of providing advertising services, with a focus on Out of Home (\"OOH\") media in Mumbai and Maharashtra. We offer a range of OOH advertising solutions that help brands reach people in public spaces. These\r\ninclude hoardings, gantries, bus side and back panels, bus shelters, kiosks, utilities, and vinyl signage. It works across\r\ndifferent advertising formats and locations to help its clients communicate with their target audiences. By understanding\r\ndifferent audience groups and their habits, it plans and execute campaigns that match the client's goals and budgets. Its services include selecting the right locations and creating media plans that aim to deliver value and reach. The Company supports clients with end-to-end OOH campaign execution, helping them use public space as a communication channel to increase awareness and visibility.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 1200,
+   "amt": 219600
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 1200,
+   "amt": 219600
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 1800,
+   "amt": 329400
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 9,
+   "shares": 5400,
+   "amt": 988200
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 10,
+   "shares": 6000,
+   "amt": 1098000
+  }
+ ],
+ "slug": "simca-advertising-ltd"
+}

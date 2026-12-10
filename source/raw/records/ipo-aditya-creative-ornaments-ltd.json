@@ -1,0 +1,338 @@
+{
+ "compDetails": {
+  "ipoId": 97555,
+  "compName": "Aditya Creative Ornaments Ltd",
+  "ind": null,
+  "logoUrl": "http://complogosapi.cmots.com/complogodata/AdityaCreativeOrnamentsLtd_42477043_97555.png",
+  "isin": "INE1V0J01013",
+  "slug": "aditya-creative-ornaments-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-12-09",
+  "endDt": "2026-12-11",
+  "listedDt": "2026-12-16",
+  "allotDt": "2026-12-14",
+  "creditOfShares": "2026-12-15",
+  "initiationOfRefunds": "2026-12-15",
+  "compCategory": "SME",
+  "lowLt": 101,
+  "uppLt": 106,
+  "lotSize": 1200,
+  "exchange": [],
+  "discount": null,
+  "issueSize": 55.08
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 67.9,
+    "totalProfit": 12.66,
+    "totalRevenue": 156.51
+   },
+   {
+    "year": 2025,
+    "totalAssets": 32.72,
+    "totalProfit": 8,
+    "totalRevenue": 70.57
+   }
+  ],
+  "standalone": []
+ },
+ "subscription": [
+  {
+   "date": "2026-12-09",
+   "qib": null,
+   "nii": null,
+   "employee": null,
+   "retail": null,
+   "total": null
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Focus on manufcaturing of Light Weight and Ultra-Light Weight Jewellery."
+  },
+  {
+   "id": 2,
+   "desc": "Experienced Promoter and management team with execution capabilities and Skilled work force."
+  },
+  {
+   "id": 3,
+   "desc": "Established customer (B2B) relationships supported by repeat business."
+  },
+  {
+   "id": 4,
+   "desc": "Inhouse design capacity and innovation focus."
+  },
+  {
+   "id": 5,
+   "desc": "Extensive SKU design portfolio supporting diverse customer requirements across multiple jewellery categories."
+  }
+ ],
+ "risks": [
+  {
+   "id": 57,
+   "desc": "We depend on top ten customers for significant portion of the revenue earned from operations. Also, we depend on the\r\nsuccess of our relationships with our customers and we do not have long term contracts with them. Loss of one or more\r\nof our top customers or reduction in business from these top ten customers or any other major clients or a reduction in\r\ntheir demand for our products could adversely affect our business, results of operations, financial condition and cash\r\nflows."
+  },
+  {
+   "id": 58,
+   "desc": "Our business is dependent on the timely availability and procurement of gold bullion, precious and semi-precious stones\r\nand other raw materials. Any disruption in the supply of or significant fluctuations in the prices of such raw materials\r\nmay adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 59,
+   "desc": "Our business performance is dependent on the market success of our customers' products, and any reduction in endconsumer\r\ndemand may adversely affect our business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 60,
+   "desc": "Our revenues are dependent on our operations in geographical region of state of Gujarat. Any adverse development\r\naffecting our operations in this region could have an adverse impact on our business, financial condition and results of\r\noperations."
+  },
+  {
+   "id": 61,
+   "desc": "Our business is subject to seasonal fluctuations in demand and any decline in sales during peak seasons or any factor\r\nnegatively impacting discretionary spending by consumers may adversely affect our business, results of operations and\r\nfinancial condition."
+  },
+  {
+   "id": 62,
+   "desc": "Our Company had negative cash flow from operating and investing activities in recent fiscals, details of which are given below.\r\nSustained negative cash flow could adversely impact our business, financial condition and results of operations."
+  },
+  {
+   "id": 63,
+   "desc": "Our Company requires significant amounts of working capital for continued growth. Our inability to meet our working\r\ncapital requirements, on commercially acceptable terms, may have an adverse impact on our business, financial\r\ncondition and results of operations."
+  },
+  {
+   "id": 64,
+   "desc": "Our business is dependent on our manufacturing capabilities at our Rajkot Manufacturing Facility. Unplanned\r\nslowdowns, unscheduled shutdowns or prolonged disruptions in our manufacturing operations and an inability to\r\neffectively utilize our production capacity could have an adverse effect on our business, results of operations, cash flows\r\nand financial condition."
+  },
+  {
+   "id": 65,
+   "desc": "Our business is substantially dependent on the availability and pricing of quality gold. Any significant volatility in gold\r\nprices, disruption in the supply of quality gold, or decline in demand for gold jewellery may materially and adversely\r\naffect our business, results of operations, financial condition, cash flows and prospects."
+  },
+  {
+   "id": 66,
+   "desc": "Our ability to retain existing customers, generate repeat orders and acquire new customers is critical to the growth of\r\nour business. Any failure to do so could affect our business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 67,
+   "desc": "Our business is dependent on the continued services of our in house and contractual designers who play a significant\r\nrole in the design and development of our gold jewellery product. Any inability to retain such designers or recruit\r\nsuitable replacements may adversely affect our business, financial condition and results of operations."
+  },
+  {
+   "id": 68,
+   "desc": "Our Registered Office and Manufacturing Facility are situated on leased premises. Any failure to renew, extension on\r\nunfavourable terms, or premature termination of the lease may disrupt our operations and adversely affect our business,\r\nfinancial condition, results of operations and cash flows."
+  },
+  {
+   "id": 69,
+   "desc": "Under-utilization of our existing manufacturing facility and an inability to effectively utilize our manufacturing\r\ncapacities could have an adverse effect on our business, future prospects, and future financial performance."
+  },
+  {
+   "id": 70,
+   "desc": "There have been delays in filing certain forms with the Registrar of Companies under the Companies Act. We cannot\r\nassure you that no legal proceedings or regulatory actions will be initiated against our Company in the future in relation\r\nto these matters, which may impact our financial condition and reputation."
+  },
+  {
+   "id": 71,
+   "desc": "We have not yet placed orders in relation to the capital expenditure we intend to fund through our Net Proceeds. In the\r\nevent of any delay in placing the orders or in the event the vendors are not able to provide the equipment in a timely\r\nmanner, or at all, may result in time and cost over-runs and our business, prospects and results of operations may be\r\nadversely affected."
+  },
+  {
+   "id": 72,
+   "desc": "Our business is significantly dependent on our ability to continuously innovate, engineer and re-engineer lightweight\r\njewellery designs and any failure to do so may adversely affect our business, financial condition and results of\r\noperations."
+  },
+  {
+   "id": 73,
+   "desc": "Our trademarks are pending registration, and any delay, refusal or third-party opposition to such registrations could\r\nadversely affect our brand identity, business and competitive position."
+  },
+  {
+   "id": 74,
+   "desc": "Our success largely depends upon the knowledge and experience of our Promoters, Directors, Key Managerial\r\nPersonnel and Senior Management as well as our ability to attract and retain personnel with technical expertise. Any\r\nloss of our Promoters, Directors, Key Managerial Personnel, Senior Management or our inability to attract and retain\r\nthem and other personnel with technical expertise could adversely affect our business, financial condition and results\r\nof operations."
+  },
+  {
+   "id": 75,
+   "desc": "The nature of our business requires us to maintain sufficient inventories resulting into high inventory costs. If we are\r\nunable to maintain an optimal level of inventory, including due to changes in consumer demands, our business, results\r\nof operations and financial condition may be adversely affected."
+  },
+  {
+   "id": 76,
+   "desc": "We are yet to identify the exact locations or properties for the setting up branch offices, for which we intend to utilise\r\nthe amount from Net Proceeds. Consequently, any delay or inability in identifying and securing suitable premises may\r\nadversely affect the timely implementation of the Objects of the Offer and, consequently, our business, financial\r\ncondition, cash flows and results of operations."
+  },
+  {
+   "id": 77,
+   "desc": "Our wholly owned Subsidiary, Aditya Aabhushanam Private Limited may have conflict of interest in future as it is\r\nengaged in similar line of business."
+  },
+  {
+   "id": 78,
+   "desc": "The company's debt-to-equity ratio has increased from 0.60 in FY 2023-24 to 0.74 in FY 2024-25 and further increased to 1.07 in\r\nFY 2025-26 and 0.96 for six-month period ended September 30, 2026, reflects rising financial risk which may limit\r\nfuture borrowings and adversely impact its working capital cycle, business operations and cash flows."
+  },
+  {
+   "id": 79,
+   "desc": "Any fraud, theft, misappropriation of inventory or other assets, employee misconduct or negligence, or unauthorized\r\nuses of the company's proprietary information and designs could materially and adversely affect its business, reputation, financial\r\ncondition, cash flows and results of operations."
+  },
+  {
+   "id": 80,
+   "desc": "The company's ability to maintain its competitive position depends on the company's capacity to adopt evolving manufacturing technologies,\r\ndesign capabilities and production processes. Failures to do so may adversely affect the company's business, financial condition,\r\nresults of operations and prospects."
+  },
+  {
+   "id": 81,
+   "desc": "Any delay in payment of statutory dues by the Company in future, may result in the imposition of penalties and in turn\r\nmay have an adverse effect on the Company's business, financial condition, results of operation and cash flows."
+  },
+  {
+   "id": 82,
+   "desc": "The company's future growth depends on the successful execution of its business strategies. Failures to implement such strategies\r\neffectively could adversely affect the company's business and results of operations."
+  },
+  {
+   "id": 83,
+   "desc": "The company has entered into, and may continue to enters into, related party transactions that may potentially involve conflicts\r\nof interest and may be subject to additional approvals and compliances under applicable law."
+  },
+  {
+   "id": 84,
+   "desc": "The company has availed unsecured loans from its promoters and directors. These loans may be recalled by the lenders at any\r\ntime and the company may not have adequate funds to make timely payments."
+  },
+  {
+   "id": 85,
+   "desc": "The company's manufacturing operations are manpower-intensive and dependent on the continued availability of skilled\r\nemployees and job workers. Any disruption in workforce availability, labour disputes or non-compliance with labour\r\nlaws could adversely affect its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 86,
+   "desc": "The company's Branch Office, Admin & Marketing office and Design Studio are not owned by the company, and is occupied by it on a\r\nleave and license basis. Any inability to renew such arrangements may adversely affect the company's business, financial condition\r\nand results of operations, and cash flows."
+  },
+  {
+   "id": 87,
+   "desc": "The company has contingent liabilities, which, if materialize, may affect its financial condition."
+  },
+  {
+   "id": 88,
+   "desc": "There are outstanding litigation proceedings involving the Company, Promoters, Directors, Subsidiaries and KMPs and\r\nSMPs. Any adverse outcome in such proceedings may have an adverse impact on the company's reputation, business, financial\r\ncondition, results of operations and cash flows."
+  },
+  {
+   "id": 89,
+   "desc": "The company requires certain approvals, licenses, registrations and permits to operates its business, and failures to obtain or renew\r\nthem in a timely manner or maintain the statutory and regulatory permits and approvals required to operates the company's business\r\nmay adversely affect its operations and financial conditions."
+  },
+  {
+   "id": 90,
+   "desc": "The company's inability to procure and to maintain adequate insurance cover in connection with its business may adversely affect\r\nthe company operations and profitability."
+  },
+  {
+   "id": 91,
+   "desc": "The company's business is dependent on information technology systems, and any failures, disruption, security breach or\r\ninadequacy of such systems could adversely affect the company operations, data integrity and financial condition."
+  },
+  {
+   "id": 92,
+   "desc": "Certain educational qualification records of the company's Promoters and Executive Director Jaswantiben Mukeshbhai Patadia\r\nand its Senior Management Personnel (SMP) could not be traceable, hence not independently verified."
+  },
+  {
+   "id": 93,
+   "desc": "The company's Promoter has extended personal guarantee in connection with some of its debt facilities to the company. There\r\ncan be no assurance that such personal guarantee will be continued to be provided by the company's Promoters in future or can\r\nbe called at any time, affecting the financial arrangements."
+  },
+  {
+   "id": 94,
+   "desc": "The company relies on third-party logistics providers for the transportation of gold bullion and finished jewellery, and any loss,\r\ntheft, damage, delay or failures in such logistics arrangements, notwithstanding insurance coverage, could materially\r\nand adversely affect the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 95,
+   "desc": "The objects of the Issue have not been appraised by any bank or financial institution, and the company cannot assure you that\r\nthe objects of the Issue will be achieved within the expected time frame, or at all, and any variation in the utilisation of\r\nthe Net Proceeds would be subject to certain compliance requirements, including prior shareholders approval."
+  },
+  {
+   "id": 96,
+   "desc": "Any variation in the utilisation of the Net Proceeds would be subject to certain compliance requirements, including\r\nprior shareholders approval."
+  },
+  {
+   "id": 97,
+   "desc": "Any adverse publicity or deficiencies relating to the quality, purity, workmanship, BIS hallmarking of the company's jewellery,\r\ncustomer complaints or its quality control processes could materially and adversely affect the company's business, reputation,\r\nfinancial condition and results of operations."
+  },
+  {
+   "id": 98,
+   "desc": "The company has dues which are outstanding to its creditors. Any failures in payment of these dues may have considerable effect\r\non the company's business and financial condition."
+  },
+  {
+   "id": 99,
+   "desc": "The company relies on financing from banks or financial institutions to carry on its business operations, and inability to obtain\r\nadditional financing on terms favourable to the company or at all could have an adverse impact on its financial condition. If the company\r\nis unable to raise additional capital, its business and future financial performance could be adversely affected."
+  },
+  {
+   "id": 100,
+   "desc": "The company has not identified any alternate source of funding and hence any failures or delay on its part to mobilize the\r\nrequired resources or any shortfall in the Issue proceeds may delay the implementation schedule."
+  },
+  {
+   "id": 101,
+   "desc": "The company is exposed to counterparty credit risk and any delay in receiving payments or non-receipt of payments may adversely\r\nimpact its results of operations."
+  },
+  {
+   "id": 102,
+   "desc": "The company is subject to certain restrictive covenants in debt facilities provided to it by the company's lenders."
+  },
+  {
+   "id": 103,
+   "desc": "The company has significant power requirements and any disruption to power sources could increase its production costs and\r\nadversely affect the company's results of operations and cash flows."
+  },
+  {
+   "id": 104,
+   "desc": "The average cost of acquisition of Equity Shares by the company's Promoters, are lower than the face value of Equity Share."
+  },
+  {
+   "id": 105,
+   "desc": "The company's ability to pay dividends in the future will depends upon its future earnings, financial condition, cash flows, working\r\ncapital requirements, capital expenditure and restrictive covenants in the company's financing arrangements."
+  },
+  {
+   "id": 106,
+   "desc": "Portion of the company's Issue Proceeds are proposed to be utilized for general \r\ncorporate purposes amounting to Rs. [*] lakhs which\r\nconstitute [*]% of the total Issue Proceeds."
+  },
+  {
+   "id": 107,
+   "desc": "The company does not register its jewellery designs under the Designs Act, 2000 and the company may lose income if its designs are\r\nduplicated by competitors."
+  },
+  {
+   "id": 108,
+   "desc": "The company is subject to increasingly stringent environmental, health and safety laws, regulations and standards. Noncompliance\r\nwith and adverse changes in health, safety, labour and environmental laws and other similar regulations to\r\nthe company's manufacturing operations may adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 109,
+   "desc": "The company has not commissioned an industry report for the disclosures made in the section titled `Industry Overview'. These\r\ndisclosures are based on publicly available data from the internet, which has not been independently verified by the company."
+  },
+  {
+   "id": 110,
+   "desc": "The company operates in a competitive business environment. Competition from existing players and new entrants and consequent\r\npricing pressures and the company's inability to compete effectively could have a material adverse effect on its operating margins,\r\nbusiness growth and prospects, financial condition and results of operations and may lead to a lower market share."
+  },
+  {
+   "id": 111,
+   "desc": "Some of the company's Promoters, Directors, and Key Managerial Personnel or senior management have interests other than\r\nreimbursement of expenses incurred and normal remuneration or benefits in the Company."
+  },
+  {
+   "id": 112,
+   "desc": "None of the company's directors have prior experience serving as directors of any other listed company in India, which may affect\r\ntheir ability to meet the governance and compliance requirements applicable to a listed entity."
+  },
+  {
+   "id": 113,
+   "desc": "The company's Promoters will continue to retain a significant shareholding in the Company after this Issue, which will allow them\r\nto exercise significant influence over it and any substantial change in the company's Promoters shareholding may have an impact\r\non the trading price of its Equity Shares which could have an adverse effect on the company's business, results of operations,\r\nfinancial condition and cash flows."
+  }
+ ],
+ "about": "Our Company is engaged in the business of designing, developing and manufacturing a diverse range of contemporary and lightweight gold jewellery on a Business-to-Business (\"B2B\") model. We offer our products across multiple gold purity variants in 14 Carat, 18 Carat, 20 Carat and 22 Carat, catering to the diverse preferences and price points of our B2B clientele.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 254400
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 254400
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3600,
+   "amt": 381600
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 8400,
+   "amt": 890400
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 9600,
+   "amt": 1017600
+  }
+ ],
+ "slug": "aditya-creative-ornaments-ltd"
+}

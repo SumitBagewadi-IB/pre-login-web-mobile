@@ -1,0 +1,518 @@
+{
+ "compDetails": {
+  "ipoId": 96771,
+  "compName": "Dudani Retail Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1DLN01012",
+  "slug": "dudani-retail-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-09-25",
+  "endDt": "2026-09-29",
+  "listedDt": "2026-10-05",
+  "allotDt": "2026-09-30",
+  "creditOfShares": "2026-10-01",
+  "initiationOfRefunds": "2026-10-01",
+  "compCategory": "SME",
+  "lowLt": 29,
+  "uppLt": 29,
+  "lotSize": 4000,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 10.56
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 17.01,
+    "totalProfit": 1.9,
+    "totalRevenue": 24.59
+   },
+   {
+    "year": 2025,
+    "totalAssets": 14.28,
+    "totalProfit": 1.78,
+    "totalRevenue": 25.28
+   },
+   {
+    "year": 2024,
+    "totalAssets": 10.6,
+    "totalProfit": 0.99,
+    "totalRevenue": 25.12
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-09-25",
+   "qib": 0,
+   "nii": 0,
+   "employee": 0,
+   "retail": 0,
+   "total": 0
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Established and proven track record."
+  },
+  {
+   "id": 2,
+   "desc": "Leveraging the experience of our Promoters."
+  },
+  {
+   "id": 3,
+   "desc": "Experienced management team and a motivated and efficient work force."
+  },
+  {
+   "id": 4,
+   "desc": "Cordial relations with our customers."
+  },
+  {
+   "id": 5,
+   "desc": "Quality Assurance & Control."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The Company, Promoter and Director are parties to certain legal proceedings. Any adverse decision in such proceedings may have a material adverse effect on our business, result of operations and financial conditions."
+  },
+  {
+   "id": 2,
+   "desc": "The company does not have long term agreements for supply of its raw materials. If the company is unable to procure raw materials of the required quality and quantity, at competitive prices, the company's business, results of operations and financial condition may be adversely affected. Majority of its raw materials are sourced from few key suppliers. Discontinuation of operations of such suppliers may adversely affect its ability to source raw materials at a competitive price."
+  },
+  {
+   "id": 3,
+   "desc": "Substantial portion of the company's revenues has been dependent upon few customers. The loss of any one or more of its would have a material effect on the company's business operations and profitability."
+  },
+  {
+   "id": 4,
+   "desc": "The company's supply arrangement with a Quick-Commerce Company operates on a sell-or-return and sales-linked settlement model, exposing the company to risks relating to unsold inventory, rejections and timing of payments."
+  },
+  {
+   "id": 5,
+   "desc": "The company has no physical retail store, resulting in dependence on online channels for customer acquisition and sales."
+  },
+  {
+   "id": 6,
+   "desc": "Inaccuracies or discrepancies in certain statutory filings may attract regulatory scrutiny, and there can be no assurance of a favourable outcome if any adverse notice is issued."
+  },
+  {
+   "id": 7,
+   "desc": "There are certain instances of delays in the past with ROC/Statutory Authorities."
+  },
+  {
+   "id": 8,
+   "desc": "There have been some instances of delayed filing of returns and depositing of statutory dues with regulatory authorities."
+  },
+  {
+   "id": 9,
+   "desc": "If the company is unable to manage its growth or execute the company's strategies effectively, the company's business plan and expansion may not be successful, and the company's business and prospects may be adversely affected."
+  },
+  {
+   "id": 10,
+   "desc": "The company generates majority portion of sales from its operations in certain geographical regions and any adverse developments affecting the company's operations in this regions could have an adverse impact on its revenue and results of operations."
+  },
+  {
+   "id": 11,
+   "desc": "Any variation in the utilization of the Net Proceeds as disclosed in this Draft Prospectus shall be subject to certain compliance requirements, including prior Shareholders' approval."
+  },
+  {
+   "id": 12,
+   "desc": "The company's lenders have charge over its movable and immovable properties in respect of finance availed by the company."
+  },
+  {
+   "id": 13,
+   "desc": "Changes in Technology may render the company's current technologies obsolete or require the company to make substantial capital investments."
+  },
+  {
+   "id": 14,
+   "desc": "The company has experienced negative cash flows in the past and may continue to do so in the future and the same may adversely affect its cash flow requirements, which in turn may adversely affect the company's ability to operate its business and implement the company's growth plans, thereby affecting its financial condition."
+  },
+  {
+   "id": 15,
+   "desc": "The average cost of acquisition of Equity Shares by the company's Promoters is lower than the Issue Price."
+  },
+  {
+   "id": 16,
+   "desc": "Dependence on Rented Premises for Business Operations"
+  },
+  {
+   "id": 17,
+   "desc": "The Objects of the Issue for which funds are being raised have not been appraised by any bank or financial institution and are based on management estimates."
+  },
+  {
+   "id": 18,
+   "desc": "The company's business depends upon the user behaviour and continued acceptance of digital platforms."
+  },
+  {
+   "id": 19,
+   "desc": "The Company's manufacturing activities depends on availability of skilled personnel. In case of unavailability of such personnel and / or inability to retain such personnel,the company's business operations could be affected."
+  },
+  {
+   "id": 20,
+   "desc": "The company is highly dependent on  Akshay Dudani and  Charu Dudani, the company's Promoters and Directors for its business. The loss of or the company's inability to attract or retain such persons could have a material adverse effect on its business performance."
+  },
+  {
+   "id": 21,
+   "desc": "The company's Promoters currently hold the almost entire Equity Share capital of the Company and upon completion of this Issue, the company's Promoters will collectively hold 64.99% of the Equity share capital of the Company. Accordingly, the company's Promoters have significant control over the Company and have the ability to direct its business and affairs; their interests may conflict with your interests as a shareholder."
+  },
+  {
+   "id": 22,
+   "desc": "Inability to obtain or protect the company's intellectual property rights may adversely affect its\r\n business."
+  },
+  {
+   "id": 23,
+   "desc": "The company's business is subject to seasonal and other fluctuations that may affect its cash flows and business operations"
+  },
+  {
+   "id": 24,
+   "desc": "The company's lenders have charge over its movable properties, book debts, stocks in respect of finance availed by the company."
+  },
+  {
+   "id": 25,
+   "desc": "Industry information included in this Draft Prospectus has been derived from www.ibef.org. There can be no assurance that such third-party statistical, financial, and other industry information is either complete or accurate."
+  },
+  {
+   "id": 26,
+   "desc": "The Company's insurance coverage may not be adequate to protect the company against all material hazards which may result in disruptions of operations/monetary loss on account of stoppage of work."
+  },
+  {
+   "id": 27,
+   "desc": "Any failures to obtain, renew and maintain requisite statutory and regulatory permits, licenses and approvals for the company's operations from time to time may adversely affect its business."
+  },
+  {
+   "id": 28,
+   "desc": "The company operates in a highly competitive industry and the company's failures to compete effectively could have a negative impact on the success of its business and/or impact the company's margins."
+  },
+  {
+   "id": 29,
+   "desc": "The company's results of operations may be materially adversely affected by its failures to anticipate and respond to changes in fashion trends and consumer preferences in a timely manner."
+  },
+  {
+   "id": 30,
+   "desc": "The company may incur significant advertising and marketing costs to promote its brand and sub-brands in the future."
+  },
+  {
+   "id": 31,
+   "desc": "Any actual or perceived cybersecurity, data or privacy breach could interrupt the company's operations and adversely affect its reputation, brand, business, financial condition and results of operations."
+  },
+  {
+   "id": 32,
+   "desc": "The company's processing facility is located in the state of Rajasthan, which may expose the company to regional risks that could adversely affect its business, results of operations, financial condition, and cash flows."
+  },
+  {
+   "id": 33,
+   "desc": "If the company is subject to any frauds, theft, or embezzlement by its employees, suppliers, contractors or distributors, it could adversely affect the company's reputation, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 34,
+   "desc": "The Company has never paid dividends on its Equity Shares since incorporation. There can be no assurance that the Company will be in a position to pay dividends in the future. The company's ability to pay dividends in the future may be affected by any material adverse effect on its future earnings, financial condition or cash flows."
+  },
+  {
+   "id": 35,
+   "desc": "None of the company's directors have any prior experience of holding a directorship in a company listed on the Stock Exchanges which may subject the company to adverse regulatory actions if the company is not able to comply with applicable laws, resulting in an impact on the price of its Equity Shares."
+  },
+  {
+   "id": 36,
+   "desc": "If the company cannot maintain the company culture and the company's values as the company grows, the company's business and competitive position may be harmed."
+  },
+  {
+   "id": 37,
+   "desc": "The company may requires additional capital to support the growth of its business and this capital might not be available on acceptable terms, if at all."
+  },
+  {
+   "id": 38,
+   "desc": "In the event there is any delay in the completion of the Issue, there would be a corresponding delay in the completion of the objects of this Issue which would in turn affect its revenues and results of operations."
+  },
+  {
+   "id": 39,
+   "desc": "There is no guarantee that the company's Equity Shares will be listed on the SME Platform of BSE Limited in a timely manner or at all."
+  },
+  {
+   "id": 40,
+   "desc": "The Issue Price of the company's Equity Shares may not be indicative of the market price of its Equity Shares after the Issue."
+  },
+  {
+   "id": 41,
+   "desc": "There are restrictions on daily movements in the price of the Equity Shares, which may adversely affect a shareholder's ability to sell, or the price at which it can sell, Equity Shares at a particular point in time."
+  },
+  {
+   "id": 42,
+   "desc": "After this Issue, the price of the company's Equity Shares may be volatile, or an active trading market for its Equity Shares may not be sustained."
+  },
+  {
+   "id": 43,
+   "desc": "The investors will not be able to sell immediately on an Indian stock exchange any of the Equity Shares they purchase in the Issue."
+  },
+  {
+   "id": 44,
+   "desc": "Any future issuance of Equity Shares may dilute the investors' shareholdings or sales of the company's Equity Shares by the company's Promoters or Promoter Group may adversely affect the trading price of its Equity Shares."
+  },
+  {
+   "id": 45,
+   "desc": "You may be subject to Indian taxes arising out of capital gains on sale of Equity Shares."
+  },
+  {
+   "id": 46,
+   "desc": "Applicants to this Issue are not allowed to withdraw their Applications after the Issue Closing Date."
+  },
+  {
+   "id": 47,
+   "desc": "The company's ability to pay dividends in the future will depends on its earnings, financial condition, working capital requirements, capital expenditures and restrictive covenants of the company's financing arrangements."
+  },
+  {
+   "id": 48,
+   "desc": "The investors may be restricted in their ability to exercise pre-emptive rights under Indian law and may be adversely affected by future dilution of their ownership position."
+  },
+  {
+   "id": 49,
+   "desc": "Rights of shareholders under Indian law may be more limited than under the laws of other jurisdictions."
+  },
+  {
+   "id": 50,
+   "desc": "The company's Equity Shares are quoted in Indian Rupees in India, and therefore investors may be subject to potential losses arising out of exchange rate risk on the Indian Rupee and risks associated with the conversion of Indian Rupee proceeds into foreign currency."
+  },
+  {
+   "id": 51,
+   "desc": "The Company, Promoter and Director are parties to certain legal proceedings. Any adverse decision in such proceedings may have a material adverse effect on its business, result of operations and financial conditions."
+  },
+  {
+   "id": 52,
+   "desc": "The company does not have long term agreements for supply of its raw materials. If the company is unable to procure raw materials of the required quality and quantity, at competitive prices, its business, results of operations and financial condition may be adversely affected. Majority of the company's raw materials are sourced from few key suppliers. Discontinuation of operations of such suppliers may adversely affect its ability to source raw materials at a competitive price."
+  },
+  {
+   "id": 53,
+   "desc": "Substantial portion of the company's revenue has been dependent upon few customers. The loss of any one or more of its would have a material effect on the company's business operations and profitability."
+  },
+  {
+   "id": 54,
+   "desc": "The company's business is subject to seasonal and other fluctuations that may affect its cash flows and business operations."
+  },
+  {
+   "id": 55,
+   "desc": "The company's lenders have charge over its movable properties, book debts, stocks in respect of finance availed by the company."
+  },
+  {
+   "id": 56,
+   "desc": "The company's supply arrangement with a Quick-Commerce Company operates on a sell-or-return and sales-linked settlement model, exposing the company to risks relating to unsold inventory, rejections and timing of payments."
+  },
+  {
+   "id": 57,
+   "desc": "The company has no physical retail store, resulting in dependence on online channels for customer acquisition and sales."
+  },
+  {
+   "id": 58,
+   "desc": "Inaccuracies or discrepancies in certain statutory filings may attract regulatory scrutiny, and there can be no assurance of a favourable outcome if any adverse notice is issued."
+  },
+  {
+   "id": 59,
+   "desc": "There are certain instances of delays in the past with ROC/Statutory Authorities."
+  },
+  {
+   "id": 60,
+   "desc": "The Objects of the Issue for which funds are being raised have not been appraised by any bank or financial institution and are based on management estimates."
+  },
+  {
+   "id": 61,
+   "desc": "There have been some instances of delayed filing of returns and depositing of statutory dues with regulatory authorities."
+  },
+  {
+   "id": 62,
+   "desc": "If the company is unable to manage its growth or execute the company's strategies effectively, its business plan and expansion may not be successful, and the company's business and prospects may be adversely affected."
+  },
+  {
+   "id": 63,
+   "desc": "The company's business is substantially dependent on revenues generated from India, and any adverse developments in the domestic market may have a material adverse effect on the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 64,
+   "desc": "The company generates majority portion of sales from its operations in certain geographical regions and any adverse developments affecting the company operations in this regions could have an adverse impact on its revenue and results of operations."
+  },
+  {
+   "id": 65,
+   "desc": "Any variation in the utilization of the Net Proceeds as disclosed in this Prospectus shall be subject to certain compliance requirements, including prior Shareholders approval."
+  },
+  {
+   "id": 66,
+   "desc": "Changes in Technology may render the company's current technologies obsolete or requires it to make substantial capital investments."
+  },
+  {
+   "id": 67,
+   "desc": "The company has experienced negative cash flows in the past and may continue to do so in the future and the same may adversely affect its cash flow requirements, which in turn may adversely affect the company's ability to operates its business and implement the company's growth plans, thereby affecting its financial condition."
+  },
+  {
+   "id": 68,
+   "desc": "The average cost of acquisition of Equity Shares by the company's Promoters is lower than the Issue Price."
+  },
+  {
+   "id": 69,
+   "desc": "Dependence on Rented Premises for Business Operations."
+  },
+  {
+   "id": 70,
+   "desc": "The company's business depends upon the user behaviour and continued acceptance of digital platforms."
+  },
+  {
+   "id": 71,
+   "desc": "The Company's manufacturing activities depends on availability of skilled personnel. In case of unavailability of such personnel and / or inability to retain such personnel, its business operations could be affected."
+  },
+  {
+   "id": 72,
+   "desc": "The company is highly dependent on  Akshay Dudani and  Charu Dudani, its Promoters and Directors for the company's business. The loss of or its inability to attract or retain such persons could have a material adverse effect on the company's business performance."
+  },
+  {
+   "id": 73,
+   "desc": "The company's Promoters currently hold the almost entire Equity Share capital of the Company and upon completion of this Issue, its Promoters will collectively hold 64.99% of the Equity share capital of the Company. Accordingly, its Promoters have significant control over the Company and have the ability to direct its business and affairs; their interests may conflict with your interests as a shareholder."
+  },
+  {
+   "id": 74,
+   "desc": "Inability to obtain or protect the company's intellectual property rights may adversely affect its business."
+  },
+  {
+   "id": 75,
+   "desc": "Industry information included in this Prospectus has been derived from www.ibef.org. There can be no assurance that such third-party statistical, financial, and other industry information is either complete or accurate."
+  },
+  {
+   "id": 76,
+   "desc": "The Company's insurance coverage may not be adequate to protect it against all material hazards which may result in disruptions of operations/monetary loss on account of stoppage of work."
+  },
+  {
+   "id": 77,
+   "desc": "Any failures to obtain, renew and maintain requisite statutory and regulatory permits, licenses and approvals for the company operations from time to time may adversely affect its business."
+  },
+  {
+   "id": 78,
+   "desc": "The company operates in a highly competitive industry and its failures to compete effectively could have a negative impact on the success of the company's business and/or impact its margins."
+  },
+  {
+   "id": 79,
+   "desc": "The company's results of operations may be materially adversely affected by its failures to anticipate and respond to changes in fashion trends and consumer preferences in a timely manner."
+  },
+  {
+   "id": 80,
+   "desc": "The company may incur significant advertising and marketing costs to promote its brand and sub-brands in the future."
+  },
+  {
+   "id": 81,
+   "desc": "Any actual or perceived cybersecurity, data or privacy breach could interrupt the company operations and adversely affect its reputation, brand, business, financial condition and results of operations."
+  },
+  {
+   "id": 82,
+   "desc": "The company's processing facility is located in the state of Rajasthan, which may expose it to regional risks that could adversely affect the company's business, results of operations, financial condition, and cash flows."
+  },
+  {
+   "id": 83,
+   "desc": "If the company is subject to any frauds, theft, or embezzlement by its employees, suppliers, contractors or distributors, it could adversely affect the company's reputation, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 84,
+   "desc": "The Company has never paid dividends on its Equity Shares since incorporation. There can be no assurance that the Company will be in a position to pay dividends in the future. The company's ability to pay dividends in the future may be affected by any material adverse effect on its future earnings, financial condition or cash flows."
+  },
+  {
+   "id": 85,
+   "desc": "None of the company's directors have any prior experience of holding a directorship in a company listed on the Stock Exchanges which may subject it to adverse regulatory actions if the company is not able to comply with applicable laws, resulting in an impact on the price of its Equity Shares."
+  },
+  {
+   "id": 86,
+   "desc": "If its cannot maintain the company culture and its values as the company grow, its business and competitive position may be harmed."
+  },
+  {
+   "id": 87,
+   "desc": "The company may requires additional capital to support the growth of its business and this capital might not be available on acceptable terms, if at all."
+  },
+  {
+   "id": 88,
+   "desc": "In the event there is any delay in the completion of the Issue, there would be a corresponding delay in the completion of the objects of this Issue which would in turn affect the company's revenue and results of operations."
+  },
+  {
+   "id": 89,
+   "desc": "There is no guarantee that the company's Equity Shares will be listed on the SME Platform of BSE Limited in a timely manner or at all."
+  },
+  {
+   "id": 90,
+   "desc": "The Issue Price of the company's Equity Shares may not be indicative of the market price of its Equity Shares after the Issue."
+  },
+  {
+   "id": 91,
+   "desc": "There are restrictions on daily movements in the price of the Equity Shares, which may adversely affect a shareholder's ability to sell, or the price at which it can sell, Equity Shares at a particular point in time."
+  },
+  {
+   "id": 92,
+   "desc": "After this Issue, the price of the company's Equity Shares may be volatile, or an active trading market for its Equity Shares may not be sustained."
+  },
+  {
+   "id": 93,
+   "desc": "The investors will not be able to sell immediately on an Indian stock exchange any of the Equity Shares they purchase in the Issue."
+  },
+  {
+   "id": 94,
+   "desc": "Any future issuance of Equity Shares may dilute the investors shareholdings or sales of the company's Equity Shares by its Promoters or Promoter Group may adversely affect the trading price of the company's Equity Shares."
+  },
+  {
+   "id": 95,
+   "desc": "You may be subject to Indian taxes arising out of capital gains on sale of Equity Shares."
+  },
+  {
+   "id": 96,
+   "desc": "None of the applicants can withdrew their applications at any stage."
+  },
+  {
+   "id": 97,
+   "desc": "The company's ability to pay dividends in the future will depends on its earnings, financial condition, working capital requirements, capital expenditures and restrictive covenants of the company's financing arrangements."
+  },
+  {
+   "id": 98,
+   "desc": "The investors may be restricted in their ability to exercise pre-emptive rights under Indian law and may be adversely affected by future dilution of their ownership position."
+  },
+  {
+   "id": 99,
+   "desc": "Rights of shareholders under Indian law may be more limited than under the laws of other jurisdictions."
+  },
+  {
+   "id": 100,
+   "desc": "The company's Equity Shares are quoted in Indian Rupees in India, and therefore investors may be subject to potential losses arising out of exchange rate risk on the Indian Rupee and risks associated with the conversion of Indian Rupee proceeds into foreign currency."
+  }
+ ],
+ "about": "Our Company is a fashion and lifestyle company engaged in the design, manufacturing, and selling of a wide range of apparel and trading of a few cosmetic products. Established in 2015 and headquartered in Jaipur, Rajasthan.\r\n\r\nWe specialize in providing a diverse range of apparel for both women and men. Our women's clothing is marketed and sold under the brand \"Divena,\" which focuses on ethnic and fusion wear, offering products such as kurtas, kurta set, ethnic dresses, and co-ord sets. For men's fashion, we operate under the \"Millennial Men\" brand, which caters to the demand for contemporary and versatile styles.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 8000,
+   "amt": 232000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 8000,
+   "amt": 232000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 12000,
+   "amt": 348000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 8,
+   "shares": 32000,
+   "amt": 928000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 9,
+   "shares": 36000,
+   "amt": 1044000
+  }
+ ],
+ "slug": "dudani-retail-ltd"
+}

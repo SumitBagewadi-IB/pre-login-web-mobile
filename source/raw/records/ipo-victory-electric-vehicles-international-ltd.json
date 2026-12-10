@@ -1,0 +1,598 @@
+{
+ "compDetails": {
+  "ipoId": 94189,
+  "compName": "Victory Electric Vehicles International Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0F8901022",
+  "slug": "victory-electric-vehicles-international-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-01-07",
+  "endDt": "2026-01-09",
+  "listedDt": "2026-01-14",
+  "allotDt": "2026-01-12",
+  "creditOfShares": "2026-01-13",
+  "initiationOfRefunds": "2026-01-13",
+  "compCategory": "SME",
+  "lowLt": 41,
+  "uppLt": 41,
+  "lotSize": 3000,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 34.56
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 54.58,
+    "totalProfit": 2.15,
+    "totalRevenue": 32.08
+   },
+   {
+    "year": 2025,
+    "totalAssets": 31.29,
+    "totalProfit": 5.17,
+    "totalRevenue": 50.86
+   },
+   {
+    "year": 2024,
+    "totalAssets": 21.95,
+    "totalProfit": 4.89,
+    "totalRevenue": 48.44
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-01-07",
+   "qib": 0,
+   "nii": 0.346440677966102,
+   "employee": 0,
+   "retail": 1.00973782771536,
+   "total": 0.965124555160142
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Geographical presence in 12 states with dealers in all 12 states."
+  },
+  {
+   "id": 2,
+   "desc": "Experienced Leadership Backed by a Skilled Professional Team."
+  },
+  {
+   "id": 3,
+   "desc": "Robust Financial Performance: Maintaining Profitability through COVID-19 Challenges."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "Its success depends on the company ability to successfully develop, introduce, manufacture, market and deliver new electric vehicle models of high quality on schedule and on a large scale, which may expose it to new and increased challenges and risks."
+  },
+  {
+   "id": 2,
+   "desc": "If the company electric vehicles contain defects, does not perform as per industry standards and/or fail to meet the performance levels advertised, its brand and reputation and the company ability to develop, market and sell its electric vehicles could be adversely impacted, and its may be compelled to undertake product recalls or similar corrective actions and have legal actions taken against the company."
+  },
+  {
+   "id": 3,
+   "desc": "The company depends on third parties for the supply of raw materials and does not have firm commitments for supply or exclusive arrangements with any of its suppliers. Loss of suppliers may have an adverse effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 4,
+   "desc": "If the company is not able to provide regular repair services, attract and retain customers, its business, prospects, financial condition, results of operations, and cash flows would be materially harmed."
+  },
+  {
+   "id": 5,
+   "desc": "The Company, its Promoters and its Directors have pending litigations against them. Any adverse order on such pending litigations may adversely impact its business operations and financial statements."
+  },
+  {
+   "id": 6,
+   "desc": "The company receives customer complaints related to its product. There are pending unresolved customer complaints as on December 31, 2024."
+  },
+  {
+   "id": 7,
+   "desc": "The company could experience defects, quality issues or disruptions in the supply or increase in prices of components used in its electric vehicles thus increasing material costs and the price of its electric vehicles and impacting its projected manufacturing and delivery timelines."
+  },
+  {
+   "id": 8,
+   "desc": "Its may not be able to accurately estimate the supply and demand for its electric vehicles leading to either a shortage or excess in inventory, which in turn could prevent the company from effectively managing its manufacturing requirements, resulting in additional costs, production delays. Low demand for its vehicles and low-capacity utilization of its factory may limit the company ability to leverage economies of scale."
+  },
+  {
+   "id": 9,
+   "desc": "The company's success depends on its ability to successfully develop, introduce, manufacture, market and deliver new electric vehicle models of high quality on schedule and on a large scale, which may expose it to new and increased challenges and risks."
+  },
+  {
+   "id": 10,
+   "desc": "Some of its Promoters Group Entities/Group Companies have objects which would allow them to engage in the line of business similar to the Company. There are no non- compete agreements between the Company and such Promoter Group/Group Companies. This exposes it to the risk of bidding for similar projects in which the Company is interested."
+  },
+  {
+   "id": 11,
+   "desc": "The company operates in a competitive environment, cheap substitutions, faces fair competition and absence of entry barriers into electric vehicle industry from organized and unorganized players, which may adversely affect its business operations and financial condition."
+  },
+  {
+   "id": 12,
+   "desc": "The objects of the Issue include funding working capital requirements of the Company, which is based on certain assumptions and estimates."
+  },
+  {
+   "id": 13,
+   "desc": "Its Promoters have provided personal guarantees for loan facilities obtained by the Company and any failures or default to repay such loans in accordance with the terms and conditions of the financing documents could trigger repayment obligations on them, which may impact their ability to effectively to effectively service their role as a promoter and directors and thereby, impact its business and operations."
+  },
+  {
+   "id": 14,
+   "desc": "Its electric vehicles make use of batteries which are made up of lithium-ion cells, and if such cells catch fire or vent smoke and flames, the company could be subject to adverse publicity and its brand, business, financial condition, results of operations and prospects could be harmed."
+  },
+  {
+   "id": 15,
+   "desc": "Its business depends substantially on the continued efforts of its Key Managerial Personnel and other qualified personnel, and its operations may be disrupted if the company lose their services."
+  },
+  {
+   "id": 16,
+   "desc": "If the company is unable to anticipate, identify, understand and respond timely to rapidly evolving technological and market trends and preferences and develop new products to meet its customers' demands and to adapt to major changes and shifts in the automotive market, its business may be materially adversely affected."
+  },
+  {
+   "id": 17,
+   "desc": "The company depends on its distributors and dealers for its revenue, and any decrease in revenues or sales from any one of its key intermediaries may adversely affect its business and results of operations."
+  },
+  {
+   "id": 18,
+   "desc": "Pricing pressure from its customers may adversely affect its gross margin and profitability. Inability to increase its prices, which may have a material adverse effect on its results of operations and financial condition."
+  },
+  {
+   "id": 19,
+   "desc": "The company is dependent on few international suppliers for purchase of raw materials. Loss of any of these suppliers may affect its business operations."
+  },
+  {
+   "id": 20,
+   "desc": "Its may not be able to compete successfully in the highly competitive and fast evolving automotive market."
+  },
+  {
+   "id": 21,
+   "desc": "The company currently derive its revenue majorly from the sale of few electric vehicle rickshaws and scooter models. If its electric vehicle rickshaws and scooters are not well-received by the market, its business could be adversely affected."
+  },
+  {
+   "id": 22,
+   "desc": "Inadequate access to public charger stations for consumers could materially and adversely affect demand for its electric vehicles."
+  },
+  {
+   "id": 23,
+   "desc": "The company does not own its Registered Office and Manufacturing Unit which have been taken on leave and license basis from its Promoter Ms. Seema and Promoter Group Entity M/s Victory Electric International respectively. Any revocation or adverse changes in the terms of the leave and license may have an adverse effect on its business, prospects, results of operations and financial condition."
+  },
+  {
+   "id": 24,
+   "desc": "The company is subject to counter party credit risk and any delay in receiving payments or non-receipt of payments may adversely impact its results of operations."
+  },
+  {
+   "id": 25,
+   "desc": "The company does not have proof of payment of stamp duty on issuance/allotment of securities."
+  },
+  {
+   "id": 26,
+   "desc": "Non-Compliance of procedural requirements of the provisions of Companies Act, 2013 on rights issue."
+  },
+  {
+   "id": 27,
+   "desc": "The Company may face issue of bad debts due to dealing with many small dealers."
+  },
+  {
+   "id": 28,
+   "desc": "Significant security breaches in its computer systems and network infrastructure, fraud, systems failures and calamities would adversely impact its business."
+  },
+  {
+   "id": 29,
+   "desc": "Its may not succeed in continuing to establish, maintain and strengthen the Victory brand and its reputation and brand could be harmed by complaints and negative publicity which could materially and adversely affect customer acceptance of its electric vehicles and the company business revenue and prospects."
+  },
+  {
+   "id": 30,
+   "desc": "Its funding requirements and the proposed deployment of Net Proceeds are based on management estimates and the company has not entered into any definitive arrangements to utilize certain portions of the Net Proceeds of the Issue."
+  },
+  {
+   "id": 31,
+   "desc": "The range of its electric vehicles on a single charge declines over time which may negatively influence potential customers' decisions whether to purchase its electric vehicles."
+  },
+  {
+   "id": 32,
+   "desc": "If electric vehicle owners customize its electric vehicles or change the charging infrastructure with aftermarket products, the electric vehicle may not operate properly which could harm its business."
+  },
+  {
+   "id": 33,
+   "desc": "The company is dependent on third party logistics for the transportation and timely delivery of its raw materials and finished products to customers."
+  },
+  {
+   "id": 34,
+   "desc": "The company requires a number of approvals, NOCs, licenses, registrations and permits in the ordinary course of its business. Some of these approvals are required to be transferred in the name of \"Victory Electric Vehicles International Limited\" from \"Victory Electric Vehicles International Private Limited\" pursuant to conversion and name change of the company and any failures or delay in obtaining such approvals or renewal of the same in a timely manner may adversely affect its operations."
+  },
+  {
+   "id": 35,
+   "desc": "The company is subject to various environmental, health and safety laws and regulations that could impose substantial costs upon it."
+  },
+  {
+   "id": 36,
+   "desc": "There are pending litigations against the Company, and group companies. Any adverse decision in such proceedings may render it/them liable to liabilities/penalties and may adversely affect its business, cash flows and reputation."
+  },
+  {
+   "id": 37,
+   "desc": "If the company has contingent liabilities in the future, and they materialize, it may affect its results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 38,
+   "desc": "Breaches in data security, failures of information security systems and privacy concerns could adversely impact its financial condition, subject us to penalties, damage its reputation and brand, and harm its business, prospects, results of operations and cash flows."
+  },
+  {
+   "id": 39,
+   "desc": "Breaches in data security, failures of information security systems and privacy concerns could adversely impact its financial condition, subject it to penalties, damage its reputation and brand, and harm its business, prospects, results of operations and cash flows."
+  },
+  {
+   "id": 40,
+   "desc": "The company has entered into, and will continue to enter into, related party transactions that may involve conflicts of interest."
+  },
+  {
+   "id": 41,
+   "desc": "Its Promoter, Directors and Key Managerial Personnel have interests in the Company in addition to their remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 42,
+   "desc": "The company relies primarily on third-party insurance policies to insure its operations-related risks. If its insurance coverage is inadequate, it may have an adverse effect on its business, financial condition and results of operations."
+  },
+  {
+   "id": 43,
+   "desc": "Its may need to seek additional financing in the future to support its growth strategies. Any failures to raise additional financing could have an adverse effect on its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 44,
+   "desc": "The activities carried out at factory can cause injury to people or property in certain circumstances."
+  },
+  {
+   "id": 45,
+   "desc": "Its results of operations may vary significantly from period to period due to the seasonality of its business and fluctuations in the company operating costs."
+  },
+  {
+   "id": 46,
+   "desc": "If the company cannot maintain its culture as the company grow, its could lose the innovation, teamwork, and passion that the company believe contribute to its success and the company business may be harmed."
+  },
+  {
+   "id": 47,
+   "desc": "Its business may be adversely affected by labour unrest and union activities."
+  },
+  {
+   "id": 48,
+   "desc": "Its ability to pay dividends in the future will depends on its earnings, financial condition, working capital requirements, capital expenditures and restrictive covenants of its financing arrangements."
+  },
+  {
+   "id": 49,
+   "desc": "The company has issued Equity Shares during the preceding 12 months at prices that may be lower than the Issue Price."
+  },
+  {
+   "id": 50,
+   "desc": "If the company is unable to manage its growth effectively or if its estimates or assumptions used in developing its strategic plan are inaccurate or the company is unable to execute its strategic plan effectively, its business and prospects may be materially and adversely affected."
+  },
+  {
+   "id": 51,
+   "desc": "Its electric vehicles are subject to motor vehicle standards as laid down by the Automotive Research Association of India and any changes in such standards or failures to satisfy such standards could materially and adversely affect its business and results of operations."
+  },
+  {
+   "id": 52,
+   "desc": "Its may not be able to protect its intellectual property rights and prevent the unauthorized use of its intellectual property, which could harm its business and competitive position."
+  },
+  {
+   "id": 53,
+   "desc": "Its may not be able to protect the company intellectual property rights and prevent the unauthorized use of its intellectual property, which could harm its business and competitive position."
+  },
+  {
+   "id": 54,
+   "desc": "Upon completion of the Issue, its Promoter / Promoter Group may continue to retain significant control, which will allow them to influence the outcome of matters submitted to the shareholders for approval."
+  },
+  {
+   "id": 55,
+   "desc": "Employee misconduct, errors or fraud could expose it to business risks or losses that could adversely affect its business prospects, results of operations and financial condition."
+  },
+  {
+   "id": 56,
+   "desc": "The deployment of funds raised through this Issue shall not be subject to any Monitoring Agency and shall be purely dependent on the discretion of the management of the Company."
+  },
+  {
+   "id": 57,
+   "desc": "Its ability to pay dividends in the future will depends upon its future earnings, financial condition, cash flows, working capital requirements, capital expenditure and restrictive covenants in its financing arrangements."
+  },
+  {
+   "id": 58,
+   "desc": "The requirements of being a public listed company may strain its resources and impose additional requirements."
+  },
+  {
+   "id": 59,
+   "desc": "Its Promoters and the Promoter Group will jointly continue to retain majority shareholding in the Company after the Issue, which will allow them to determine the outcome of the matters requiring the approval of shareholders."
+  },
+  {
+   "id": 60,
+   "desc": "Its business is substantially affected by prevailing economic, political and other prevailing conditions in India."
+  },
+  {
+   "id": 61,
+   "desc": "Presently the company does not have any access to third party funding, NBFCs who can provide loans for purchase of unregistered vehicles."
+  },
+  {
+   "id": 62,
+   "desc": "If the company's electric vehicles contain defects, do not perform as per industry standards and/or fails to meet the performance levels advertised, the company's brand and reputation and its ability to develop, market and sell the company's electric vehicles could be adversely impacted, and the company may be compelled to undertake product recalls or similar corrective actions and have legal actions taken against it."
+  },
+  {
+   "id": 63,
+   "desc": "The company depends on third parties for the supply of raw materials and do not have firm commitments for supply or exclusive arrangements with any of its suppliers. Loss of suppliers may have an adverse effect on the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 64,
+   "desc": "If the company is not able to provide regular repair services, attract and retain customers, the company's business, prospects, financial condition, results of operations, and cash flows would be materially harmed."
+  },
+  {
+   "id": 65,
+   "desc": "The impact of past NCLT Proceedings on the Company's Business and Growth Plans."
+  },
+  {
+   "id": 66,
+   "desc": "The Company, the company's Promoters and its Directors have pending litigation against them. Any adverse order on such pending litigations may adversely impact its business operations and financial statements."
+  },
+  {
+   "id": 67,
+   "desc": "The company receives customer complaints related to its product. There are pending unresolved customer complaints as on September 30, 2025."
+  },
+  {
+   "id": 68,
+   "desc": "The company could experience defects, quality issues or disruptions in the supply or increase in prices of components used in the company's electric vehicles thus increasing material costs and the price of its electric vehicles and impacting the company's projected manufacturing and delivery timelines."
+  },
+  {
+   "id": 69,
+   "desc": "The company may not be able to accurately estimate the supply and demand for its electric vehicles leading to either a shortage or excess in inventory, which in turn could prevent it from effectively managing the company's manufacturing requirements, resulting in additional costs, production delays. Low demand for our vehicles and low-capacity utilization of its factory may limit the company's ability to leverage economies of scale."
+  },
+  {
+   "id": 70,
+   "desc": "The Company earns majority of revenue from few states like Uttar Pradesh, Haryana, Bihar, Delhi and Madhya Pradesh. Change in customer preference or any adverse regulation from the state governments in these states will have a major impact on its revenue from operations."
+  },
+  {
+   "id": 71,
+   "desc": "Some of the company's Promoters Group Entities/Group Companies have objects which would allow them to engage in the line of business similar to the Company. There are no non- compete agreements between the Company and such Promoter Group/Group Companies. This exposes it to the risk of bidding for similar projects in which the Company is interested."
+  },
+  {
+   "id": 72,
+   "desc": "The company operates in a competitive environment, cheap substitutions, face fair competition and absence of entry barriers into electric vehicle industry from organized and unorganized players, which may adversely affect the company's business operations and financial condition"
+  },
+  {
+   "id": 73,
+   "desc": "The objects of the Issue include funding working capital requirements of the Company, which is based on certain assumptions and estimates."
+  },
+  {
+   "id": 74,
+   "desc": "The company's Promoters have provided personal guarantees for loan facilities obtained by the Company and any failures or default to repay such loans in accordance with the terms and conditions of the financing documents could trigger repayment obligations on them, which may impact their ability to effectively to effectively service their role as a promoter and directors and thereby, impact the company's business and operations"
+  },
+  {
+   "id": 75,
+   "desc": "The company's electric vehicles make use of batteries which are made up of lithium-ion cells, and if such cells catch fire or vent smoke and flames, the company could be subject to adverse publicity and its brand, business, financial condition, results of operations and prospects could be harmed."
+  },
+  {
+   "id": 76,
+   "desc": "The company's business depends substantially on the continued efforts of its Key Managerial Personnel and other qualified personnel, and the company's operations may be disrupted if the company lose their services."
+  },
+  {
+   "id": 77,
+   "desc": "If the company is unable to anticipate, identify, understand and respond timely to rapidly evolving technological and market trends and preferences and develop new products to meet its customers' demands and to adapt to major changes and shifts in the automotive market, the company's business may be materially adversely affected."
+  },
+  {
+   "id": 78,
+   "desc": "The company depends on its distributors and dealers for the company's revenue, and any decrease in revenues or sales from any one of our key intermediaries may adversely affect the company's business and results of operations."
+  },
+  {
+   "id": 79,
+   "desc": "Pricing pressure from the company's customers may adversely affect its gross margin and profitability. Inability to increase the company's prices, which may have a material adverse effect on its results of operations and financial condition."
+  },
+  {
+   "id": 80,
+   "desc": "The company is dependent on few international suppliers for purchase of raw materials. Loss of any of these suppliers may affect its business operations."
+  },
+  {
+   "id": 81,
+   "desc": "The company may not be able to compete successfully in the highly competitive and fast evolving automotive market."
+  },
+  {
+   "id": 82,
+   "desc": "The company currently derive our revenue majorly from the sale of few electric vehicle rickshaws and scooter models. If the company's electric vehicle rickshaws and scooters are not well-received by the market, the company's business could be adversely affected."
+  },
+  {
+   "id": 83,
+   "desc": "Inadequate access to public charger stations for consumers could materially and adversely affect demand for its  electric vehicles."
+  },
+  {
+   "id": 84,
+   "desc": "The company does not own its Registered Office and Manufacturing Unit which have been taken on leave and license basis from the company's Promoter Ms. Seema and Promoter Group Entity M/s Victory Electric International respectively. Any revocation or adverse changes in the terms of the leave and license may have an adverse effect on its business, prospects, results of operations and financial condition"
+  },
+  {
+   "id": 85,
+   "desc": "The company is subject to counterparty credit risk and any delay in receiving payments or non-receipt of payments may adversely impact its results of operations"
+  },
+  {
+   "id": 86,
+   "desc": "The company does not have proof of payment of stamp duty on issuance/allotment of securities"
+  },
+  {
+   "id": 87,
+   "desc": "Non-Compliance of procedural requirements of the provisions of Companies Act, 2013 on rights issue."
+  },
+  {
+   "id": 88,
+   "desc": "The Company may face issue of bad debts due to dealing with many small dealers."
+  },
+  {
+   "id": 89,
+   "desc": "Significant security breaches in the company's computer systems and network infrastructure, fraud, systems failures and calamities would adversely impact its business."
+  },
+  {
+   "id": 90,
+   "desc": "The company may not succeed in continuing to establish, maintain and strengthen the Victory brand and its reputation and brand could be harmed by complaints and negative publicity which could materially and adversely affect customer acceptance of the company's electric vehicles and its business revenue and prospects."
+  },
+  {
+   "id": 91,
+   "desc": "The company's funding requirements and the proposed deployment of Net Proceeds are based on management estimates and the company has not entered into any definitive arrangements to utilize certain portions of the Net Proceeds of the Issue."
+  },
+  {
+   "id": 92,
+   "desc": "The range of its electric vehicles on a single charge declines over time which may negatively influence potential customers' decisions whether to purchase the company's electric vehicles."
+  },
+  {
+   "id": 93,
+   "desc": "If electric vehicle owners customize our electric vehicles or change the charging infrastructure with aftermarket products, the electric vehicle may not operate properly which could harm the company's business."
+  },
+  {
+   "id": 94,
+   "desc": "The company is dependents on third party logistics for the transportation and timely delivery of its raw materials and finished products to customers."
+  },
+  {
+   "id": 95,
+   "desc": "The company requires a number of approvals, NOCs, licenses, registrations and permits in the ordinary course of its business. Some of these approvals are required to be transferred in the name of \"Victory Electric Vehicles International Limited\" from \"Victory Electric Vehicles International Private Limited\" pursuant to conversion and name change of the company and any failures or delay in obtaining such approvals or renewal of the same in a timely manner may adversely affect its operations."
+  },
+  {
+   "id": 96,
+   "desc": "The company is subject to various environmental, health and safety laws and regulations that could impose substantial costs upon it."
+  },
+  {
+   "id": 97,
+   "desc": "There are pending litigations against the Company, and group companies. Any adverse decision in such proceedings may render it/them liable to liabilities/penalties and may adversely affect the company's business, cash flows and reputation."
+  },
+  {
+   "id": 98,
+   "desc": "If the company contingent liabilities in the future, and they materialize, it may affect its results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 99,
+   "desc": "Breaches in data security, failures of information security systems and privacy concerns could adversely impact the company's financial condition, subject us to penalties, damage its reputation and brand, and harm the company's business, prospects, results of operations and cash flows."
+  },
+  {
+   "id": 100,
+   "desc": "Any failures to protect or enforce our rights to own or use the company's trademark could have an adverse effect on its business and competitive position."
+  },
+  {
+   "id": 101,
+   "desc": "The company has entered into, and will continue to enter into, related party transactions that may involve conflicts of interest"
+  },
+  {
+   "id": 102,
+   "desc": "The company's Promoter, Directors and Key Managerial Personnel have interests in the Company in addition to their remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 103,
+   "desc": "The company rely primarily on third-party insurance policies to insure its operations-related risks. If the company's  insurance coverage is inadequate, it may have an adverse effect on its business, financial condition and results of operations."
+  },
+  {
+   "id": 104,
+   "desc": "The company may need to seek additional financing in the future to support its growth strategies. Any failures to raise additional financing could have an adverse effect on the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 105,
+   "desc": "The activities carried out at factory can cause injury to people or property in certain circumstances."
+  },
+  {
+   "id": 106,
+   "desc": "The company results of operations may vary significantly from period to period due to the seasonality of its business and fluctuations in the company's operating costs."
+  },
+  {
+   "id": 107,
+   "desc": "If the company cannot maintain its culture as the company grow, the company could lose the innovation, teamwork, and passion that the company believe contribute to our success and its  business may be harmed."
+  },
+  {
+   "id": 108,
+   "desc": "The company's business may be adversely affected by labour unrest and union activities."
+  },
+  {
+   "id": 109,
+   "desc": "The company'sability to pay dividends in the future will depend on its earnings, financial condition, working capital requirements, capital expenditures and restrictive covenants of its financing arrangements."
+  },
+  {
+   "id": 110,
+   "desc": "The company has issued Equity Shares during the preceding 12 months at prices that may be lower than the Issue Price."
+  },
+  {
+   "id": 111,
+   "desc": "If the company is unable to manage its growth effectively or if the company's estimates or assumptions used in developing its strategic plan are inaccurate or the company is unable to execute its strategic plan effectively, the company's business and prospects may be materially and adversely affected."
+  },
+  {
+   "id": 112,
+   "desc": "The company's electric vehicles are subject to motor vehicle standards as laid down by the Automotive Research Association of India and any changes in such standards or failures to satisfy such standards could materially and adversely affect its business and results of operations."
+  },
+  {
+   "id": 113,
+   "desc": "The company may not be able to protect the company's intellectual property rights and prevent the unauthorized use of its ntellectual property, which could harm our business and competitive positiz."
+  },
+  {
+   "id": 114,
+   "desc": "The company faces risks associated with potential international operations, including unfavourable regulatory, political, currency, tax, and labour conditions, which could harm our business, prospects, financial condition, results of operations, and cash flows."
+  },
+  {
+   "id": 115,
+   "desc": "Upon completion of the Issue, the company's Promoter / Promoter Group may continue to retain significant control, which will allow them to influence the outcome of matters submitted to the shareholders for approval."
+  },
+  {
+   "id": 116,
+   "desc": "Employee misconduct, errors or fraud could expose it to business risks or losses that could adversely affect the company's business prospects, results of operations and financial condition."
+  },
+  {
+   "id": 117,
+   "desc": "The deployment of funds raised through this Issue shall not be subject to any Monitoring Agency and shall be purely dependent on the discretion of the management of the Company."
+  },
+  {
+   "id": 118,
+   "desc": "The company's ability to pay dividends in the future will depend upon its future earnings, financial condition, cash flows, working capital requirements, capital expenditure and restrictive covenants in the company's financing arrangements."
+  },
+  {
+   "id": 119,
+   "desc": "The requirements of being a public listed company may strain the company's resources and impose additional requirements."
+  },
+  {
+   "id": 120,
+   "desc": "The company's Promoters and the Promoter Group will jointly continue to retain majority shareholding in the Company after the Issue, which will allow them to determine the outcome of the matters requiring the approval of shareholders."
+  },
+  {
+   "id": 121,
+   "desc": "The company's business is substantially affected by prevailing economic, political and other prevailing conditions in India."
+  },
+  {
+   "id": 122,
+   "desc": "Presently the company does not have any access to third party funding, NBFCs who can provide loans for purchase of unregistered vehicles."
+  }
+ ],
+ "about": "The Company is in the business of manufacturing Electric Vehicles which includes Electric Rickshaws, Passenger Rickshaws, E-Loaders, Cargo Rickshaws and Electric Scooters. Its portfolio extends beyond conventional offerings to include customized E-Three Wheelers, catering to specific needs such as Food Three Wheelers and Ice Cream Three Wheelers.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 6000,
+   "amt": 246000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 6000,
+   "amt": 246000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 9000,
+   "amt": 369000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 8,
+   "shares": 24000,
+   "amt": 984000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 9,
+   "shares": 27000,
+   "amt": 1107000
+  }
+ ],
+ "slug": "victory-electric-vehicles-international-ltd"
+}

@@ -1,0 +1,390 @@
+{
+ "compDetails": {
+  "ipoId": 95751,
+  "compName": "Kanishk Aluminium India Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE163401016",
+  "slug": "kanishk-aluminium-india-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-01-28",
+  "endDt": "2026-01-30",
+  "listedDt": "2026-02-04",
+  "allotDt": "2026-02-02",
+  "creditOfShares": "2026-02-03",
+  "initiationOfRefunds": "2026-02-03",
+  "compCategory": "SME",
+  "lowLt": 73,
+  "uppLt": null,
+  "lotSize": 1600,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 29.2
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 99.73,
+    "totalProfit": 4.12,
+    "totalRevenue": 78.65
+   },
+   {
+    "year": 2025,
+    "totalAssets": 50.28,
+    "totalProfit": 3.04,
+    "totalRevenue": 59.78
+   },
+   {
+    "year": 2024,
+    "totalAssets": 41.11,
+    "totalProfit": 1.52,
+    "totalRevenue": 59.3
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-01-28",
+   "qib": 0,
+   "nii": 0,
+   "employee": 0,
+   "retail": 0,
+   "total": 0
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Diverse Product Portfolio."
+  },
+  {
+   "id": 2,
+   "desc": "Ability to provide customized solutions tailored to client specifications."
+  },
+  {
+   "id": 3,
+   "desc": "Stringent quality control mechanism ensuring standardized product quality."
+  },
+  {
+   "id": 4,
+   "desc": "Strong knowledge and expertise of Senior management team."
+  },
+  {
+   "id": 5,
+   "desc": "Strong existing client relationship."
+  },
+  {
+   "id": 6,
+   "desc": "Prepared to grow and reap benefit of available huge potentials available in aluminum product end-users sectors."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "A significant portion of  revenue comes from key customers, and losing one or more of them, experiencing a decline in their financial health or business outlook, or facing a reduction in their demand for the company's products could negatively impact its business, operating results, financial condition, and cash flows."
+  },
+  {
+   "id": 2,
+   "desc": "The Company is dependents on few suppliers for purchase of raw materials. Loss of any of these large suppliers may affect its business operations adversely."
+  },
+  {
+   "id": 3,
+   "desc": "The company's Promoter Group entities have some common business interest or pursuits among themselves, which may create potential conflict of interest and can adversely affect the interest of the Company."
+  },
+  {
+   "id": 4,
+   "desc": "There have been instances of delayed filings in the past with certain Regulatory Authorities. If the Regulatory Authorities impose any monitory penalties on the company or take any punitive actions against the Company in relation to the same,the company's business, financial condition and results of operations could be adversely affected."
+  },
+  {
+   "id": 5,
+   "desc": "In the past, there have been discrepancies in filings with the Registrar of Companies (RoC) and other non-compliances under the Companies Act, which may result in penalties."
+  },
+  {
+   "id": 6,
+   "desc": "The company's operations are highly dependent on the availability and price volatility of aluminium, which constitutes its primary raw material. Any disruption in the procurement or significant fluctuations in aluminium prices whether due to global supply-demand dynamics, import/export restrictions, or geopolitical tensions may adversely affect its profitability and operations."
+  },
+  {
+   "id": 7,
+   "desc": "The company has a limited operating history under its current business model and brand identity, which may affect the company's ability to attract customers and investors."
+  },
+  {
+   "id": 8,
+   "desc": "The Company derives a significant portion of revenue from aluminum extrusion products which is used in for sale of Architectural Products, Engineering Products, Automobile Products, Electronics & Electrical Products and Solar Products etc. and any reduction in the sale of such products could have an adverse effect on the business, results of operations and financial condition."
+  },
+  {
+   "id": 9,
+   "desc": "The Company had negative operating cash flow in recent fiscals, details of which are given below. Sustained negative cash flow could adversely impact its business, financial condition and results of operations."
+  },
+  {
+   "id": 10,
+   "desc": "The company's past performance may not be indicative of its future growth. An inability to effectively manage the company's growth and expansion may have a material adverse effect on its business prospects and future financial performance."
+  },
+  {
+   "id": 11,
+   "desc": "The Company is significantly dependent on Revenues from the Operations from the states - Rajasthan, Uttar Pradesh and Delhi, and any adverse developments in these regions could materially and adversely affect its business, results of operations, and financial condition."
+  },
+  {
+   "id": 12,
+   "desc": "Few of its Promoter/Directors have provided personal guarantees for loan facilities obtained by the Company, and any failures or default by the Company to repay such loans in accordance with the terms and conditions of the financing documents could trigger repayment obligations on them, which may impact their ability to effectively service their obligations as the company's Promoters/Directors and thereby, impact its business and operations."
+  },
+  {
+   "id": 13,
+   "desc": "The company has in the past entered into related party transactions and may continue to does so in the future. Any such significant dependence on Related Party Transactions may adversely affect its Business, financial condition and results of operations."
+  },
+  {
+   "id": 14,
+   "desc": "The company has a high debt equity ratio which may have an adverse impact on its debt servicing obligations."
+  },
+  {
+   "id": 15,
+   "desc": "While the company performs extrusion manufacturing in-house, certain surface treatments such as anodizing, polishing, and powder coating are undertaken by third-party vendors. Any failures, quality lapse, or delay from these vendors may impact its ability to meet client specifications and delivery schedules."
+  },
+  {
+   "id": 16,
+   "desc": "The company relies on exclusive partnerships with local fabricators to expand the company's 'Baari by Kanishk' brand; any non-compliance, disputes, or termination of these arrangements could adversely impact its operations, revenues, and brand reputation."
+  },
+  {
+   "id": 17,
+   "desc": "The company is dependents on its manufacturing unit and any disruption, slowdown or shutdown of the company's manufacturing units may restrict the company's operations and adversely affect its business and financial condition."
+  },
+  {
+   "id": 18,
+   "desc": "Failures to comply with environmental laws and regulations by the company could lead to unforeseen environmental litigation which could impact its business and the company's future net earnings."
+  },
+  {
+   "id": 19,
+   "desc": "If the company is unable to recruit and retain senior management, qualified and skilled personnel, the company's business and its ability to operate or grow the company's business may be adversely affected."
+  },
+  {
+   "id": 20,
+   "desc": "There is no guarantee that its Equity Shares will be listed on SME Platform of BSE Limited in a timely manner or at all.\r\n"
+  },
+  {
+   "id": 21,
+   "desc": "The company is subject to restrictive covenants under its financing agreements that could limit the company's flexibility in managing its business or to use bank balance or other assets. Any defaults may adversely affect the company's cash flows, business, results of operations and financial condition."
+  },
+  {
+   "id": 22,
+   "desc": "The Company operates under certain statutory and regulatory approvals for the operations. Failures to obtain or maintain licenses, registrations, permits and approvals may affect its business and results of operations. "
+  },
+  {
+   "id": 23,
+   "desc": "The company's contingent liabilities as stated in its Restated Financial Statements could affect the company's financial condition."
+  },
+  {
+   "id": 24,
+   "desc": "The company may not be sufficiently protected or insured for certain losses that the company may incur or claims that the company may faces against the company."
+  },
+  {
+   "id": 25,
+   "desc": "The Company has availed unsecured loans which are repayable on demand. Any demand from lender(s) for repayment of such unsecured loans, may adversely affect its cash flows."
+  },
+  {
+   "id": 26,
+   "desc": "The company operates in a segment where customers demand customized aluminium profiles and superior finishes; failures to meet these expectations may result in order cancellations, reputational damage, or potential legal liabilities."
+  },
+  {
+   "id": 27,
+   "desc": "The company does not have long-term agreements/contract with its customers. If a significant number of the company's customers choose not to place long-term purchase orders with the Company or may choose to terminate its contracts if market price drops drastically, the company's business, financial condition and results of operations may be adversely affected."
+  },
+  {
+   "id": 28,
+   "desc": "The company's inability to accurately forecast demand for its products and manage the company's finished goods inventory may have an adverse effect on its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 29,
+   "desc": "The company's business operations may be materially & adversely affected by strikes, work stoppages or increased wage demands by its employees or those of the company's suppliers."
+  },
+  {
+   "id": 30,
+   "desc": "The Company has significant power and fuel requirements and any disruption to power or fuel sources could increase production costs and adversely affect business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 31,
+   "desc": "The Company needs high working capital requirements and may require additional capital and financing in the future and operations could be curtailed if the Company are unable to obtain the required additional capital and financing when needed."
+  },
+  {
+   "id": 32,
+   "desc": "Funding requirements and proposed deployment of the Net Proceeds of the Issue have not been appraised by a bank or a financial institution and if there are any delays or cost overruns, business, cash flows, financial condition and results of operations may be adversely affected."
+  },
+  {
+   "id": 33,
+   "desc": "The Company is exposed to counterparty credit risk and any delay in receiving payments or non-receipt of payments may adversely impact business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 34,
+   "desc": "The company's manufacturing facilities is located in Jodhpur, Rajasthan which exposes operations to potential risks arising from local and regional factors such as adverse social and political events, weather conditions and natural disasters."
+  },
+  {
+   "id": 35,
+   "desc": "Fraud, theft, employee negligence or similar incidents may adversely affect results of operations and cash flows."
+  },
+  {
+   "id": 36,
+   "desc": "Technology failures could disrupt operations and adversely affect business operations and financial performance."
+  },
+  {
+   "id": 37,
+   "desc": "The Company may undertake acquisitions, investments, joint ventures or other strategic alliances, which may have a material adverse effect on ability to manage business, and such undertakings may be unsuccessful."
+  },
+  {
+   "id": 38,
+   "desc": "Uncertain and lengthy vendor selection process may have an adverse impact on business, cash flows, financial conditions and results of operations."
+  },
+  {
+   "id": 39,
+   "desc": "Promoters and Directors hold Equity Shares in Company and are therefore interested in Company\"s performance in addition to their remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 40,
+   "desc": "Most of Directors does not have any prior experience of being a director in any other listed company in India."
+  },
+  {
+   "id": 41,
+   "desc": "Inability to collect receivables from customers or default in payment by them could result in the reduction of profits and affect cash flows."
+  },
+  {
+   "id": 42,
+   "desc": "The Company may not be able to identify or effectively respond to evolving preferences, expectations or trends in a timely manner and a failures to derive the desired benefits from product development efforts may impact competitiveness and profitability."
+  },
+  {
+   "id": 43,
+   "desc": "Safety issues could result in significant disruption at the company's manufacturing facilities which may adversely affect production schedules, costs, sales and ability to meet customer demand."
+  },
+  {
+   "id": 44,
+   "desc": "If the Company is unable to establish and maintain an effective system of internal controls and compliances business and reputation could be adversely affected."
+  },
+  {
+   "id": 45,
+   "desc": "The Company may requires additional equity or debt in the future in order to continue to grow business, which may not be available on favorable terms or at all."
+  },
+  {
+   "id": 46,
+   "desc": "Reliance on third-party transportation providers for procurement of raw materials and transportation of the company's finished products and the potential impact of transportation disruption."
+  },
+  {
+   "id": 47,
+   "desc": "Failures to successfully implement its business strategies may materially and adversely affect its business, prospects, financial condition and results of operations."
+  },
+  {
+   "id": 48,
+   "desc": "Any adverse change in regulations governing its products and the products of the company's customers, may adversely impact its business prospects and results of operations."
+  },
+  {
+   "id": 49,
+   "desc": "The company's lenders have charge over its movable and immovable properties in respect of finance availed by the company."
+  },
+  {
+   "id": 50,
+   "desc": "If the company is unable to manage its growth or execute the company's strategies effectively, the company's business plan and expansion may not be successful, and its business and prospects may be adversely affected."
+  },
+  {
+   "id": 51,
+   "desc": "The company operates in a highly competitive industry and the company's failures to compete effectively could have a negative impact on the success of its business and/or impact the company's margin."
+  },
+  {
+   "id": 52,
+   "desc": "The average cost of acquisition of Equity Shares by its Promoter is lower than the Issue Price."
+  },
+  {
+   "id": 53,
+   "desc": "Promoter and the Promoter Group will jointly continue to retain majority shareholding in the Company after the Issue, which will allow them to determine the outcome of the matters requiring the approval of shareholders."
+  },
+  {
+   "id": 54,
+   "desc": "Information relating to the installed capacity, actual production and capacity utilization of its assembling and manufacturing facilities included in this Prospectus is based on various assumptions and estimates, and future production and capacity may vary."
+  },
+  {
+   "id": 55,
+   "desc": "Any variation in the utilization of Net Proceeds would be subject to certain compliance requirements, including prior shareholders\" approval."
+  },
+  {
+   "id": 56,
+   "desc": "The company has not made any alternate arrangements in order to meet its capital requirements for the Objects of the Issue."
+  },
+  {
+   "id": 57,
+   "desc": "The company's success depends heavily upon its Promoters, Directors and Key Managerial Personnel for their continuing services, strategic guidance and financial support who are also the natural person in control of the Company."
+  },
+  {
+   "id": 58,
+   "desc": "There is an excessive dependence on one lender in respect of loan facilities obtained by the Company."
+  },
+  {
+   "id": 59,
+   "desc": "If the company is unable to maintain and enhance the value and reputation of its brand and/or counter any negative publicity, the company's business, results of operations and financial condition could be materially adversely affected."
+  },
+  {
+   "id": 60,
+   "desc": "Two of its promoter group individuals do not file income Tax Returns."
+  },
+  {
+   "id": 61,
+   "desc": "Certain data mentioned in this Prospectus has not been independently verified."
+  },
+  {
+   "id": 62,
+   "desc": "The requirements of being a public listed company may strain its resources and impose additional requirements."
+  },
+  {
+   "id": 63,
+   "desc": "The company's ability to pay dividends in the future will depend upon its future earnings, financial condition, cash flows, working capital requirements, capital expenditure and restrictive covenants in the company's financing arrangements."
+  },
+  {
+   "id": 64,
+   "desc": "Any future issuance of Equity Shares may dilute your shareholdings, and sale of the Equity Shares by its major shareholders may adversely affect the trading price of the company's Equity Shares."
+  },
+  {
+   "id": 65,
+   "desc": "The company encounters competition from both domestic and international markets, and its inability to compete effectively could materially and adversely affect the company's business and results of operations."
+  },
+  {
+   "id": 66,
+   "desc": "Rights of shareholders under Indian law may be more limited than under the laws of other jurisdictions."
+  },
+  {
+   "id": 67,
+   "desc": "There is no monitoring agency appointed by the Company to monitor the utilization of the Issue proceeds in accordance with the SEBI (ICDR) Regulations and the that deployment of the issue proceeds is entirely at the discretion of the Company."
+  }
+ ],
+ "about": "We specialize in manufacturing a comprehensive range of aluminium extrusion products, including solid &amp; hollow section profiles, solar profiles, railings, heatsinks and sliding/ fixed windows and doors. Our products serve a diverse array of industries, such as electronics, automotive, mechanical, solar, furniture, transport, electrical, and architecture. Our mission is to consistently deliver exceptional value to our customers by offering superior-quality products and services at optimal costs. We achieve this through continuous improvement, integrity, and excellence in every aspect of our operations. In 2024, we have proudly launched our brand, Baari by Kanishk\", which specializes in premium aluminium system doors and windows. At Baari, we design and manufacture a wide range of high-quality door and window systems, including sliding doors, casement series, slide-and-fold doors, lift-and-slide doors, fixed panels etc.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 3200,
+   "amt": 0
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 3200,
+   "amt": 0
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 4800,
+   "amt": 0
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 0,
+   "shares": 0,
+   "amt": 0
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 1,
+   "shares": 1600,
+   "amt": 0
+  }
+ ],
+ "slug": "kanishk-aluminium-india-ltd"
+}

@@ -1,0 +1,358 @@
+{
+ "compDetails": {
+  "ipoId": 96358,
+  "compName": "Aureate Tradde Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1KVL01010",
+  "slug": "aureate-tradde-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-05-29",
+  "endDt": "2026-06-02",
+  "listedDt": "2026-06-05",
+  "allotDt": "2026-06-03",
+  "creditOfShares": "2026-06-04",
+  "initiationOfRefunds": "2026-06-04",
+  "compCategory": "SME",
+  "lowLt": 70,
+  "uppLt": 70,
+  "lotSize": 2000,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 27.29
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 79.02,
+    "totalProfit": 5.26,
+    "totalRevenue": 150.3
+   },
+   {
+    "year": 2025,
+    "totalAssets": 83.11,
+    "totalProfit": 2.57,
+    "totalRevenue": 174.41
+   },
+   {
+    "year": 2024,
+    "totalAssets": 64.17,
+    "totalProfit": 1.45,
+    "totalRevenue": 170.75
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-05-29",
+   "qib": 0,
+   "nii": 0,
+   "employee": 0,
+   "retail": 0,
+   "total": 0
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Diversified products."
+  },
+  {
+   "id": 2,
+   "desc": "Established relationship with suppliers and customers."
+  },
+  {
+   "id": 3,
+   "desc": "Adaptability and flexibility."
+  },
+  {
+   "id": 4,
+   "desc": "Experienced management."
+  }
+ ],
+ "risks": [
+  {
+   "id": 61,
+   "desc": "The company derives its revenue from trading of polymers, Lithium-ion and Sodium-ion Cells and Electric Vehicle Chargers for which the company is dependent on certain suppliers for its operations and an increase in the cost of, or a shortfall in the availability or quality of such products could has an adverse effect on its business, financial condition and results of operations."
+  },
+  {
+   "id": 62,
+   "desc": "Termination or non-renewal of the distribution agreements by Jiangsu Highstar Battery Manufacturing Co., Ltd. or any material modification to the existing terms under such agreements adverse to the company interest will materially and adversely affect its ability to continue the company business and operations and its futures financial performance."
+  },
+  {
+   "id": 63,
+   "desc": "There is certain discrepancies and non-compliances noticed in some of the company financial reporting and/or records relating to filing of returns and deposit of statutory dues with the taxation and other statutory authorities."
+  },
+  {
+   "id": 64,
+   "desc": "The Company has delayed in complying with certain statutory filings with Registrar of Companies, Mumbai. Such delayed compliance /lapses may attract certain penalties"
+  },
+  {
+   "id": 65,
+   "desc": "If the company commit any default in payment of monthly instalment of borrowings availed or to be availed by the Company for its business purpose, the company business, results of operations and financial condition may be adversely affected."
+  },
+  {
+   "id": 66,
+   "desc": "The company derives its revenue from the domestic market and substantial portion of revenue from the north region of India and Maharasthra. Any adverse developments affecting the company operations in Northern region and Maharashtra could has an adverse impact on the company revenue and results of operations."
+  },
+  {
+   "id": 67,
+   "desc": "The Company had negative cash flows in the past years, details of which is given below. Sustained negative cash flow could impact its growth and business."
+  },
+  {
+   "id": 68,
+   "desc": "A dispute has been raised by Jinlian (Hong Kong) Trading Limited (Supplier) against the Company in relation to supply of goods, and any adverse outcome in relation thereto may affect its business operations, reputation and financial condition."
+  },
+  {
+   "id": 69,
+   "desc": "There is an increased awareness towards controlling plastic pollution and many economies including India has joined in the efforts to ban certain types of plastic products. In case any key plastic material traded by its or end-use consumer product that is packaged using raw material of the company supplier is banned in India, it could has a material and adverse effect on the company business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 70,
+   "desc": "The company warehouse facility is currently operating under an extended arrangement following expiry of the rent agreement, and inability to secure an alternate premises may materially and adversely affect its business operations."
+  },
+  {
+   "id": 71,
+   "desc": "Prices fluctuate every day in line with market changes. However, during periods of sharp price increases, there may be a lag before these adjustments take effect, which could negatively impact its profitability in the interim duration. This exposure to price volatility may result in reduced margins and affect the company short-term financial performance."
+  },
+  {
+   "id": 72,
+   "desc": "Restrictions on import may adversely impact the company business, cash flows and results of operations."
+  },
+  {
+   "id": 73,
+   "desc": "There is certain outstanding legal proceeding involving Company and its Promoter which may adversely affect the company business, financial condition and results of operations."
+  },
+  {
+   "id": 74,
+   "desc": "Any disruption at the ports in western region of India may adversely affect the company business and operational performance."
+  },
+  {
+   "id": 75,
+   "desc": "Inventories and trade receivables form a major part of the company current assets. Failures to manage its inventory and trade receivables could has an adverse effect on the company sales, profitability, cash flow and liquidity."
+  },
+  {
+   "id": 76,
+   "desc": "Th company product polymers contributes significantly to its revenues from operation. Any loss of business from such product may adversely affect the company revenues and profitability."
+  },
+  {
+   "id": 77,
+   "desc": "The company requires working capital for its smooth day-to-day operations of business and any discontinuance or the company inability to acquire adequate working capital timely and on favourable terms may has an adverse effect on its operations, profitability and growth prospects."
+  },
+  {
+   "id": 78,
+   "desc": "The company does not own some of the premises from where its operates. The company registered office and warehouses is not owned by its and are taken on rental basis. If the company is unable to renew existing rental agreements or relocate its operations on commercially reasonable terms, there may be a material adverse effect on the company business, financial condition, results of operations and cash flows could be adversely affected."
+  },
+  {
+   "id": 79,
+   "desc": "The Company is subject to foreign exchange control regulations which can pose a risk of currency fluctuation."
+  },
+  {
+   "id": 80,
+   "desc": "The Company and certain of its Directors has been subject to proceedings before the Hon'ble National Company Law Tribunal (\"NCLT\") in connection with compounding application filed by the Company for violation of Section 185 of the Companies Act, 2013, which may result in monetary penalties and could adversely affect its financial condition and reputation."
+  },
+  {
+   "id": 81,
+   "desc": "The company does not has long-term agreements for the sale of its products with a majority of the company customers. If its customers choose not to source their requirements from the company, or its is unable to procure new orders on a regular basis or at all, this may adversely affect the company business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 82,
+   "desc": "As on March 31, 2025, the company had contingent liabilities which has not been provided for in its financial statements and could adversely affect the company financial condition."
+  },
+  {
+   "id": 83,
+   "desc": "The polymer trading business operates on a high-volume, low-margin model, where price competitiveness is crucial for retaining key customers. Pricing pressure from customers may adversely affect the company gross margin, profitability and ability to increase its prices."
+  },
+  {
+   "id": 84,
+   "desc": "The company Promoters and Directors has extended mortgage over their properties along with personal guarantees with respect to various loan facilities availed by its Company. Revocation of any or all of these personal guarantees may adversely affect the company business operations and financial condition."
+  },
+  {
+   "id": 85,
+   "desc": "Improper storage, processing and handling of the company products could damage its inventories and, as a result, has an adverse effect on the company business, results of operations and cash flows."
+  },
+  {
+   "id": 86,
+   "desc": "The company success largely depends upon the knowledge and experience of its Promoters, Directors, the company Key Managerial Personnel and Senior Management as well as its ability to attract and retain them. Any loss of the company Promoters, Directors, Key Managerial Personnel, Senior Management or its ability to attract and retain them could adversely affect the company business, financial condition and results of operations."
+  },
+  {
+   "id": 87,
+   "desc": "The Company is not having any exact comparable Indian peer which have similar business to its Company."
+  },
+  {
+   "id": 88,
+   "desc": "Any inability on supplier part to maintain quality standards could adversely impact the company business, results of operations and financial condition."
+  },
+  {
+   "id": 89,
+   "desc": "If the company is unable to source business opportunities effectively, its may not achieve the company financial objectives."
+  },
+  {
+   "id": 90,
+   "desc": "The company customers could delay taking supply after placing order, modify their order, cancel their order or not pay in full or part for their order, which may has an adverse effect on the company business, financial condition and results of operations."
+  },
+  {
+   "id": 91,
+   "desc": "The company inability to collect receivables and default in payment from its customers could result in the reduction of the company profits and affect its cash flows."
+  },
+  {
+   "id": 92,
+   "desc": "The company inability to identify customer demand accurately and maintain an optimal level of inventory could adversely affect its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 93,
+   "desc": "The company is dependent on third party transportation providers for the supply of products. Accordingly, continuing increases in transportation costs or unavailability of transportation services for them, as well the extent and reliability of Indian infrastructure may has an adverse effect on its business, financial condition, results of operations and prospects."
+  },
+  {
+   "id": 94,
+   "desc": "The Company's customers operates in various industry segments/verticals and fluctuations in the performance of the industries in which the customers operates may result in a loss of customers, a decrease in the volume of work undertake or the price at which the company offer its products."
+  },
+  {
+   "id": 95,
+   "desc": "The company insurance coverage may not adequately protect its against all material hazards, which may adversely affect the company business, results of operations and financial condition."
+  },
+  {
+   "id": 96,
+   "desc": "The company operates in a highly competitive industry. Any inability to compete effectively may lead to a lower market share or reduced operating margins."
+  },
+  {
+   "id": 97,
+   "desc": "The company has issued Equity Shares at prices that may be lower than the Issue Price in the last 12 months."
+  },
+  {
+   "id": 98,
+   "desc": "The average cost of acquisition of Equity Shares by the company Promoters could be lower than the Offer price."
+  },
+  {
+   "id": 99,
+   "desc": "The company financing agreements contain covenants that limit its flexibility in operating the company business. Its inability to meet the company obligations, including financial and other covenants under its debt financing arrangements could adversely affect the company business, results of operations and financial condition."
+  },
+  {
+   "id": 100,
+   "desc": "Any IT system failures or lapses on part of any of the company employees may lead to operational interruption, liabilities or reputational harm."
+  },
+  {
+   "id": 101,
+   "desc": "Unsecured loans taken by the company can be recalled at any time."
+  },
+  {
+   "id": 102,
+   "desc": "The company faces competition in its business from organized and unorganized players, which may adversely affect the company business operations and financial condition."
+  },
+  {
+   "id": 103,
+   "desc": "The company inability to effectively manage its growth or to successfully implement the company business plan and growth strategies could has an adverse effect on the company business, results of operations and financial condition."
+  },
+  {
+   "id": 104,
+   "desc": "If the company is subject to any fraud, theft, or embezzlement by its employees or job workers, it could adversely affect the company reputation, results of operations and financial condition. Its could be harmed by employee misconduct or errors that is difficult to detect and any such incidences could adversely affect the company financial condition, results of operations and reputation."
+  },
+  {
+   "id": 105,
+   "desc": "Any failures or significant weakness of the company internal controls system could cause operational errors or incidents of fraud, which would adversely affect its profitability and reputation."
+  },
+  {
+   "id": 106,
+   "desc": "The determination of the Issue Price is based on various factors and assumptions and the Issue Price of the Equity Shares may not be indicative of the market price of the Equity Shares after the Issue."
+  },
+  {
+   "id": 107,
+   "desc": "Any inability to address changing industry standards and consumer trends may adversely affect the company business, results of operations and financial condition."
+  },
+  {
+   "id": 108,
+   "desc": "The company funding requirements and the proposed deployment of Net Proceeds is not appraised by any independent agency, which may affect its business and results of operations."
+  },
+  {
+   "id": 109,
+   "desc": "There may be potential conflicts of interest if the company Promoters or Directors get involved in any business activities that compete with or is in the same line of activity as its business operations."
+  },
+  {
+   "id": 110,
+   "desc": "The company success largely depends upon the knowledge and experience of its Promoters, Directors, the company Key Managerial Personnel and Senior Management as well as its ability to attract and retain personnel with technical expertise. Any loss of the company Promoter, Directors, Key Managerial Personnel, Senior Management or its ability to attract and retain them and other personnel with technical expertise could adversely affect the company business, financial condition and results of operations."
+  },
+  {
+   "id": 111,
+   "desc": "In addition to normal remuneration or benefits and reimbursement of expenses, some of the company directors and key managerial personnel are interested to the extent of their shareholding and dividend entitlement, if any in its Company."
+  },
+  {
+   "id": 112,
+   "desc": "The company may not be successful in implementing its business strategies."
+  },
+  {
+   "id": 113,
+   "desc": "None of the company Directors and KMPs possess experience of being on the board of any listed company."
+  },
+  {
+   "id": 114,
+   "desc": "The company has not made any alternate arrangements for meeting its capital requirements for the Objects of the Issue. Further the company has not identified any alternate source of financing the `Objects of the Issue'."
+  },
+  {
+   "id": 115,
+   "desc": "There is no monitoring agency appointed by the Company and the deployment of funds are at the discretion of its Management and the company Board of Directors, though it shall be monitored by the Audit Committee."
+  },
+  {
+   "id": 116,
+   "desc": "Any variation in the utilization of the Net Proceeds as disclosed in this Prospectus shall be subject to certain compliance requirements, including prior Shareholders' approval."
+  },
+  {
+   "id": 117,
+   "desc": "The requirements of being a public listed company may strain its resources and impose additional requirements."
+  },
+  {
+   "id": 118,
+   "desc": "The company ability to pay dividends in the future will depends upon its future earnings, financial condition, cash flows, working capital requirements, capital expenditure and restrictive covenants in the company financing arrangements."
+  },
+  {
+   "id": 119,
+   "desc": "Certain key performance indicators for certain listed industry peers included in this Prospectus has been sourced from public sources and there is no assurance that such financial and other industry information is complete."
+  },
+  {
+   "id": 120,
+   "desc": "The company cannot guarantee the accuracy or completeness of facts and other statistics with respect to India, the Indian economy and industry in which its operates contained in the Prospectus."
+  },
+  {
+   "id": 121,
+   "desc": "The Company may be subject to surveillance measures, such as the Additional Surveillance Measures (ASM) and the Graded Surveillance Measures (GSM) by the Stock Exchanges which may adversely affect the trading price of the Equity Shares."
+  }
+ ],
+ "about": "We are engaged in trading, distribution, and supply of industrial and technological materials across three key business verticals:\r\n\r\n(i) Polymers and Petrochemicals;\r\n(ii) Lithium-ion and Sodium-ion Cells, and;\r\n(iii) Electric Vehicle Chargers",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 4000,
+   "amt": 280000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 4000,
+   "amt": 280000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 6000,
+   "amt": 420000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 14000,
+   "amt": 980000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 16000,
+   "amt": 1120000
+  }
+ ],
+ "slug": "aureate-tradde-ltd"
+}

@@ -1,0 +1,326 @@
+{
+ "compDetails": {
+  "ipoId": 78953,
+  "compName": "Jio Platforms Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0BJO01010",
+  "slug": "jio-platforms-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-10-21",
+  "endDt": "2026-10-23",
+  "listedDt": "2026-10-28",
+  "allotDt": "2026-10-26",
+  "creditOfShares": "2026-10-27",
+  "initiationOfRefunds": "2026-10-27",
+  "compCategory": "Mainboard",
+  "lowLt": 1065,
+  "uppLt": 1119,
+  "lotSize": 12,
+  "exchange": [
+   "NSE",
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 30187.6
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 633723.5,
+    "totalProfit": 30064.3,
+    "totalRevenue": 172317.2
+   },
+   {
+    "year": 2025,
+    "totalAssets": 603919.4,
+    "totalProfit": 26110.2,
+    "totalRevenue": 150270.2
+   },
+   {
+    "year": 2024,
+    "totalAssets": 562447.7,
+    "totalProfit": 21421.8,
+    "totalRevenue": 128521.3
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 222277,
+    "totalProfit": 1281,
+    "totalRevenue": 19077
+   },
+   {
+    "year": 2025,
+    "totalAssets": 219565,
+    "totalProfit": 946,
+    "totalRevenue": 14004
+   },
+   {
+    "year": 2024,
+    "totalAssets": 216112,
+    "totalProfit": 772,
+    "totalRevenue": 8933
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-10-21",
+   "qib": 70.55,
+   "nii": 14,
+   "employee": 2.93,
+   "retail": 2.72,
+   "total": 22.19
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "A technology company with deep-rooted engineering capabilities and full-stack proprietary capabilities."
+  },
+  {
+   "id": 2,
+   "desc": "Transforming digital connectivity and digital services in India."
+  },
+  {
+   "id": 3,
+   "desc": "Culture of pioneering and innovation driving execution engine excellence."
+  },
+  {
+   "id": 4,
+   "desc": "The nation scale, digital gateway to India."
+  },
+  {
+   "id": 7,
+   "desc": "Future-ready network infrastructure."
+  },
+  {
+   "id": 8,
+   "desc": "Proven track record of scale, growth and profitability with strong balance sheet."
+  }
+ ],
+ "risks": [
+  {
+   "id": 42,
+   "desc": "Reliance Jio Infocomm Limited (\"RJIL\") holds telecommunication licence and spectrum across different bands which are critical for its operations. Any inability to maintain or renew such licences or to successfully bid for any spectrum required for the company operations, could have a material adverse impact on its business, financial condition and results of operations."
+  },
+  {
+   "id": 43,
+   "desc": "The company has entered into various agreements with the Promoter, Reliance Retail Limited and other Reliance Group entities for various aspects of its business. Any disruption in the services under these agreements could have an adverse impact on the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 44,
+   "desc": "Reliance Retail Limited (\"RRL\") is the sole distributor of the company's pre-paid connectivity services and provides channel distribution, marketing and promotional activities services to the company. Any disruption in its arrangement with RRL would adversely impact the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 45,
+   "desc": "The company's Material Subsidiary, RJIL, contributes significantly to its Revenue from Operations, EBITDA and PAT. For instance, in Fiscal 2026 and the three months ended June 30, 2026, RJIL contributed 87.74%, 94.88% and 93.76%, and 87.34%, 93.89% and 92.31%, respectively, of the company's consolidated Revenue from Operations, EBITDA and PAT. Accordingly, any deterioration in the business, financial condition and results of operations of RJIL would adversely impact its consolidated financial condition and consolidated results of operations. Further, while the company operates as a technology platform, its key operational indicators (\"KPIs\") are primarily pertaining to the company's digital connectivity services provided by RJIL and does not reflect the technology platform specific metrics."
+  },
+  {
+   "id": 46,
+   "desc": "Any disruption to the company's network, passive infrastructure and technology could impair its ability to ensure consistent performance and deliver uninterrupted customer experience, which could have a material adverse impact on the company's business, financial condition and results of operations, and could lead to increased churn in its customer base."
+  },
+  {
+   "id": 47,
+   "desc": "If the company is unable to respond to changes in technologies, including for instance, more competitive satellite-based broadband services and the evolving demands of its customers, the company may faces technological obsolescence, which would have a material adverse impact on its business, financial condition and results of operations."
+  },
+  {
+   "id": 48,
+   "desc": "The company does not control the use of the \"Jio\" trademark by other companies in the Reliance Group. Such shared use of the \"Jio\" brand exposes it to risks related to negative publicity resulting from actions beyond the company's control. Further, its may be unable to adequately protect the company's intellectual property rights, and its may also be subject to risks of infringement claims. Any of these events may have a material adverse impact on the company's reputation, business, financial condition and results of operations."
+  },
+  {
+   "id": 49,
+   "desc": "The company depends on a limited group of passive infrastructure service providers for a substantial portion of its telecommunication towers and optic fibre network. Any disruption in the availability of these passive infrastructure assets could have an adverse impact on the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 50,
+   "desc": "Any cybersecurity, data or privacy breach could interrupt the company operations and have an adverse effect on its reputation, brand, business, financial condition and results of operations."
+  },
+  {
+   "id": 51,
+   "desc": "The deployment of artificial intelligence (\"AI\") and machine learning (\"ML\") technologies across the company operations may not yield the desired results. Further, reliance on AI/ML technologies may expose it to inherent risks pertaining to algorithmic bias and model errors leading to inaccurate or biased outputs, which may cause reputational harm and adversely impact the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 52,
+   "desc": "The company has incurred significant indebtedness. The company's inability to meet its obligations, including financial and other covenants, under the company's debt financing arrangements could adversely affect its business, financial condition, results of operations and cash flows. Further, the company may not be able to fund its capital expenditures and expansion efforts, which could have an adverse impact on the company's business."
+  },
+  {
+   "id": 53,
+   "desc": "The company's telecommunications business is highly regulated and subject to evolving laws, regulations, and government policies. The company's inability to comply with such laws, regulations, government policies, and the terms and conditions of its licences required to operates the company's businesses may lead to modification, suspension, non-renewal or additional payments."
+  },
+  {
+   "id": 54,
+   "desc": "The company's success depends on its ability to attract and retain customers on the company's platform. Further, its revenue growth is dependent on the company's ability to sustain and increase ARPU. Any failures to do so may have an adverse effect on the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 55,
+   "desc": "The company's capital-intensive business requires significant capex, and its may not realise the expected benefits."
+  },
+  {
+   "id": 56,
+   "desc": "The company may implement new lines of business, offer new services within existing lines of business or expand into international markets. Such investments may not meet the changing needs of its customers and could have an adverse effect on the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 57,
+   "desc": "The company relies on a limited number of vendors, including related parties for network infrastructure. Any disruptions in the company's relationship with vendors or any failures by them or the related parties to continue supplying equipment required to maintain and build its network infrastructure could have an adverse effect on the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 58,
+   "desc": "The company may be subject to additional regulations regarding net neutrality, which could adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 59,
+   "desc": "Regulatory, legislative or self-regulatory/ standard developments regarding privacy and data security matters could have an adverse effect on the company's ability to conduct its business, reputation and financial condition."
+  },
+  {
+   "id": 60,
+   "desc": "There are outstanding legal proceedings involving the Company, Subsidiaries, Promoter, Directors and Key Managerial Personnel. Any adverse outcome in any of these proceedings may have an adverse effect on the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 61,
+   "desc": "The preparation of the Company's consolidated financial statements including the Restated Consolidated Financial Information requires management to make judgments, estimates and assumptions that may affect the reported amount of revenue, expenses, assets and liabilities and the accompanying disclosures. Any changes in assumptions and estimates in the preparation of the company's consolidated financial statements could adversely impact the results of its operations."
+  },
+  {
+   "id": 62,
+   "desc": "The company operates in a highly competitive market in India, and its market share, profitability and overall financial condition may be adversely affected if the company is unable to remain competitive both in terms of its product and service offerings as well as in terms of technological adoption to meet evolving customer preferences."
+  },
+  {
+   "id": 63,
+   "desc": "Environmental and health regulations may increase costs and affect the company's business, financial condition and results of operations. Further, concerns about health risks associated with mobile telecommunications equipment may reduce the demand for the company's services."
+  },
+  {
+   "id": 64,
+   "desc": "The company's business operations relies on the delivery of adequate and uninterrupted supply of electrical power and fuel at a reasonable cost. Any shortage, interruption or increase in the cost of such supplies will have an adverse effect on the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 65,
+   "desc": "The company's insurance coverage may be inadequate and may not protect it against all material risks, which could adversely affect the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 66,
+   "desc": "The company's growth depends on securing and maintaining sufficient quality spectrum allocations, and any such failures could have an adverse impact on the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 67,
+   "desc": "The company is required to obtain, renew or maintain statutory and regulatory permits, licences and approvals to operates its business and the company's facilities, and any delay or inability in obtaining, renewing or maintaining such permits, licences and approvals could result in an adverse effect on its business, financial condition and results of operations."
+  },
+  {
+   "id": 68,
+   "desc": "The company's partner with third parties, including global technology providers, service providers and contractors in connection with its business operations. These collaborations and partnerships are strategically important as the company expand its digital service offerings to the company's customers across cloud computing, cloud gaming, entertainment and AI services. If these collaborations are not successful or if the company is unable to maintain, expand or renew such partnerships on acceptable terms, or if its third-party providers fails to provide the required services, the company's reputation, business, financial condition and results of operations could be adversely affected."
+  },
+  {
+   "id": 69,
+   "desc": "The company depends on the performance of KMPs, Senior Management and other qualified and skilled personnel, and if the company is unable to attract, retain, and motivate its skilled personnel, the company's business could be harmed."
+  },
+  {
+   "id": 70,
+   "desc": "The company relies on automated billing, credit control and customer verification systems, any failures of such systems could lead to a loss of income and customers."
+  },
+  {
+   "id": 71,
+   "desc": "Any failures or delay in payment of statutory dues in the future may expose the company to statutory and regulatory action, as well as significant penalties, and may adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 72,
+   "desc": "The company does not own the premises where the Registered Office and Corporate Office are located. The company has access to these premises pursuant to no-objection certificates provided by the Promoter and Reliance Corporate IT Park Limited, a Reliance Group company. Any withdrawal of the no-objection certificate or any restrictions placed on its access to these premises could have an adverse effect on the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 73,
+   "desc": "The company has entered into, and may continue to enters into, related party transactions with the Reliance Group or the Directors, Key Managerial Personnel, Senior Management, including entities associated with them which may potentially involve, or be perceived as conflicts of interest. There is no assurance that such transactions could not have been concluded on more favourable terms with unrelated third parties."
+  },
+  {
+   "id": 74,
+   "desc": "Entities within the Reliance Group compete, or may in the future compete, with the company's business. Any business overlaps may adversely affect its growth, customer acquisition and retention, and business prospects."
+  },
+  {
+   "id": 75,
+   "desc": "Some of the company's Subsidiaries have incurred losses during the three months ended June 30, 2026, and Fiscals 2026, 2025 and 2024. While these losses are not material when compared to its restated consolidated statement of profit and loss, there is no assurance that these Subsidiaries will become profitable in the future or that these losses will remain non-material to the company's overall financial condition."
+  },
+  {
+   "id": 76,
+   "desc": "The company has certain contingent liabilities which have been disclosed in its Restated Consolidated Financial Information, which if they materialise, may adversely affect the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 77,
+   "desc": "The company has paid for and commissioned from Analysys Mason an industry report (\"Analysys Mason Report\"). Information relating to the digital connectivity and services industry in this Red Herring Prospectus has been obtained from this Analysys Mason Report. There can be no assurance that such third-party statistical, financial and other industry information is either complete or accurate."
+  },
+  {
+   "id": 78,
+   "desc": "In this Red Herring Prospectus, the company's present certain non-GAAP and other industry measures that may not be comparable across its industry and should not be considered in isolation."
+  },
+  {
+   "id": 79,
+   "desc": "The company's business and reputation could be adversely affected if the company fails to maintain effective internal control systems."
+  },
+  {
+   "id": 80,
+   "desc": "Internal or external fraud or misconduct by the company's employees, contractors and service providers could adversely affect its reputation, business, financial condition and results of operations."
+  },
+  {
+   "id": 81,
+   "desc": "The Promoter will continue to hold substantial shareholding in the Company at the completion of the Issue."
+  },
+  {
+   "id": 82,
+   "desc": "Any future grant of employee stock options under the Jio Platforms Limited Employees Stock Option Scheme 2020 or any stock option plans that the company may implement in the future may result in a charge to its profit and loss account and, to that extent, affect the company's results of operations."
+  },
+  {
+   "id": 83,
+   "desc": "The company cannot assure you that the deployment of the Net Proceeds will take place as planned and as described in this Red Herring Prospectus. Further, the company cannot guarantee that its will achieve the intended results or outcomes from such deployment of Net Proceeds."
+  },
+  {
+   "id": 84,
+   "desc": "The company may not be able to declare and pay dividends in the future."
+  },
+  {
+   "id": 85,
+   "desc": "Access to capital and its cost depends on the company's credit ratings. Absence of ratings or adverse ratings may limit financing options and have an adverse effect on its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 86,
+   "desc": "The company may not realise the anticipated benefits of existing or future strategic mergers, acquisitions, joint ventures, divestitures, or business strategies."
+  },
+  {
+   "id": 87,
+   "desc": "An impairment in goodwill would adversely impact the financial condition and results of operations of the Company."
+  }
+ ],
+ "about": "Jio Platforms Ltd is a technology platform, built on proprietary digital technology and pan-India digital connectivity as the foundational layer, driving digital transformation in India. Since its inception, the company has played a pivotal role in democratising access to digital connectivity and digital services in India. Jio Platforms' digital connectivity forms one of the fundamental pillars of India's growing digital economy, which is expected to reach $1.4 trillion (Rs.125.8 trillion) by Fiscal 2031, as per the Analysys Mason Report. Its Subsidiary, Reliance Jio Infocomm Limited (\"RJIL\"), served 533.3 million customers in India, as of June 30, 2026. A combination of mobile, fixed broadband and digital services across a unified platform, together with data and customer personalisation, positions the company as a comprehensive digital gateway for accessing the internet, digital services and emerging technologies, including artificial intelligence (\"AI\").",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 12,
+   "amt": 13428
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 14,
+   "shares": 168,
+   "amt": 187992
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 15,
+   "shares": 180,
+   "amt": 201420
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 74,
+   "shares": 888,
+   "amt": 993672
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 75,
+   "shares": 900,
+   "amt": 1007100
+  }
+ ],
+ "slug": "jio-platforms-ltd"
+}

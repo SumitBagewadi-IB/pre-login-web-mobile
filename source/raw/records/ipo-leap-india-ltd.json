@@ -1,0 +1,337 @@
+{
+ "compDetails": {
+  "ipoId": 78745,
+  "compName": "Leap India Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE00GO01025",
+  "slug": "leap-india-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-08-07",
+  "endDt": "2026-08-11",
+  "listedDt": "2026-08-14",
+  "allotDt": "2026-08-12",
+  "creditOfShares": "2026-08-13",
+  "initiationOfRefunds": "2026-08-13",
+  "compCategory": "Mainboard",
+  "lowLt": 151,
+  "uppLt": 159,
+  "lotSize": 94,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 2480
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 2463.52,
+    "totalProfit": 62.34,
+    "totalRevenue": 729.53
+   },
+   {
+    "year": 2025,
+    "totalAssets": 2100.32,
+    "totalProfit": 37.56,
+    "totalRevenue": 466.47
+   },
+   {
+    "year": 2024,
+    "totalAssets": 1400.27,
+    "totalProfit": 37.17,
+    "totalRevenue": 364.97
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 2272.62,
+    "totalProfit": 60.52,
+    "totalRevenue": 614.55
+   },
+   {
+    "year": 2025,
+    "totalAssets": 1962.47,
+    "totalProfit": 39.61,
+    "totalRevenue": 378.14
+   },
+   {
+    "year": 2024,
+    "totalAssets": 1302.17,
+    "totalProfit": 40.9,
+    "totalRevenue": 297.58
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-08-07",
+   "qib": 16.8390710672289,
+   "nii": 12.6377551059777,
+   "employee": 10.9850811176478,
+   "retail": 1.71129839486295,
+   "total": 8.38
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Industry with multi-decadal and rapid growth story."
+  },
+  {
+   "id": 2,
+   "desc": "Largest on-demand supply chain asset pooling company, in an industry with high barriers to entry."
+  },
+  {
+   "id": 3,
+   "desc": "Trusted supply chain partner equipped to meet evolving customer needs with a focus on quality and sustainability."
+  },
+  {
+   "id": 4,
+   "desc": "Highly resilient business model with a blue-chip customer base across high growth sectors."
+  },
+  {
+   "id": 5,
+   "desc": "Efficient asset management capabilities led by technology and a focus on customer service leading to supply chain efficiency."
+  },
+  {
+   "id": 6,
+   "desc": "Strong performance reflecting rapid growth and an attractive financial profile."
+  },
+  {
+   "id": 7,
+   "desc": "Founder-led company supported by an experienced professional management team and reputed investors"
+  }
+ ],
+ "risks": [
+  {
+   "id": 47,
+   "desc": "The company's business has grown rapidly in recent years, and its may not be able to sustain the company's rate of growth and\r\nprofitability in the future."
+  },
+  {
+   "id": 48,
+   "desc": "A majority of the company's revenue from operations is derived from its pallets (the company's pallets contributed to 62.17%, 67.90%\r\nand 72.23% of its revenue from operations in Fiscals 2026, 2025 and 2024, respectively). Any adverse impact on\r\nthe company's pallet pooling business would adversely affect its business, results of operations and profitability."
+  },
+  {
+   "id": 49,
+   "desc": "The company is dependent on its suppliers and service providers (the company's top ten suppliers and service providers contributed\r\n63.27%, 60.00% and 77.00% of its total purchases in Fiscals 2026, 2025 and 2024, respectively) in relation to the company's \r\noperations. Any loss of suppliers or interruptions in the timely delivery of supplies and services could have an\r\nadverse impact on its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 50,
+   "desc": "The company's success depends in large part upon its Key Managerial Personnel (\"KMPs\"), Senior Management and certain\r\nother employees and the company's inability to attract, train and retain such persons could adversely affect its business,\r\nfinancial condition, cash flows and results of operations."
+  },
+  {
+   "id": 51,
+   "desc": "Pooling asset loss and inadequate controls and processes on the pooling equipment may result in additional\r\nexpenses and could negatively affect the company's financial performance."
+  },
+  {
+   "id": 52,
+   "desc": "The company typically enter into long-term, recurring contracts with customers and if its customers does not renew their\r\nagreements with it, or expand the scope of services, the company provides to them, its business, financial condition, results\r\nof operations and cash flows could be adversely impacted. In particular, if the company's relationships with its top customers\r\nare impaired or terminated, the company's business, financial condition, results of operations and cash flows could be\r\nadversely impacted."
+  },
+  {
+   "id": 53,
+   "desc": "The company is reliant on its technology infrastructure in the company's business operations, and any disruption or failures of its \r\ntechnology infrastructure could materially affect the company's growth prospects, reputation, business, results of operations,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 54,
+   "desc": "The company is exposed to counterparty credit risk. Its inability to collect receivables on time or at all and defaults in\r\npayment from the company's customers could reduce its profits and affect the company's cash flows."
+  },
+  {
+   "id": 55,
+   "desc": "The company is subject to volatility in the supply and pricing of raw materials such as timber and plastic which are used in\r\nthe manufacture of its Assets as well as the supply and pricing of Assets, which the company purchases from third parties."
+  },
+  {
+   "id": 56,
+   "desc": "A total of 19,889,503 Equity Shares held by Sunu Mathew, one of the company's Promoters, and Matyas Possessiones Private Limited\r\n(\"Matyas\"), a member of its Promoter Group, amounting in aggregate to 4.83% of the pre-Offer equity share capital of the \r\nCompany on a fully diluted basis, had been pledged in favour of Catalyst Trusteeship Limited in relation to the unlisted nonconvertible\r\ndebentures bearing face value of Rs. 1,000,000 each, issued by Matyas. Upon re-creation of such pledge to the extent\r\npermitted under SEBI ICDR Regulations, any invocation of such pledge could dilute the shareholding of such persons in the \r\nCompany, which may adversely affect its business and financial condition."
+  },
+  {
+   "id": 57,
+   "desc": "Failures to set and/or meet quality standards in relation to the company's  Assets may adversely affect its business, results of\r\noperations and financial condition."
+  },
+  {
+   "id": 58,
+   "desc": "Increases in maintenance may result in additional expenses and could negatively affect the company's financial performance."
+  },
+  {
+   "id": 59,
+   "desc": "The company holds 90.00% of the market share in the pallet pooling business in India with the largest pallet fleet, according\r\nto the F&S Report. Competition in the industry in which its operates could result in a reduction in the company's market share\r\nwhich could adversely affect its business, results of operations and financial conditions."
+  },
+  {
+   "id": 60,
+   "desc": "The company's financing arrangements contain certain restrictive covenants. Any non-compliance may lead to, amongst\r\nothers, accelerated repayment schedule, enforcement of security and suspension of further drawdowns, which in\r\nturn may limit its ability to pursue the company's business and limit its flexibility in planning for, or reacting to the changes\r\nin the company's business or industry including its plans for expansion and diversification, which may adversely affect the company's \r\nbusiness, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 61,
+   "desc": "The company's operations requires a significant amount of working capital. Any inability to meet its working capital\r\nrequirements may adversely affect the company's business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 62,
+   "desc": "An inability to establish and maintain effective internal controls could lead to an adverse effect on the company's business,\r\nresults of operations, cash flows and financial condition."
+  },
+  {
+   "id": 63,
+   "desc": "The company has in the past entered into related party transactions and will continue to do so in the future and its cannot\r\nassure you that the company could not have achieved more favorable terms if such transactions has not been entered into\r\nwith related parties."
+  },
+  {
+   "id": 64,
+   "desc": "The company's insurance coverage may not be sufficient or may not adequately protect it against risks and unexpected events,\r\nwhich may adversely affect its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 65,
+   "desc": "The company's operations is subject to volatility in the supply and pricing of pallets required for its pallet pooling business."
+  },
+  {
+   "id": 66,
+   "desc": "Any downgrade of the company's credit ratings may restrict its access to capital and thereby adversely affect the company's business,\r\ncash flows and results of operations."
+  },
+  {
+   "id": 67,
+   "desc": "New technologies in pallets, container or Material Handling Equipment (\"MHE\") design or components may\r\nreduce the competitiveness of the company's pallets, containers or MHEs."
+  },
+  {
+   "id": 68,
+   "desc": "The Company has availed loans from banks and other financial institutions, which may be recalled on demand."
+  },
+  {
+   "id": 69,
+   "desc": "The company's Promoter will continue to retain significant shareholding in the Company after the Offer, which will allow\r\nthem to exercise significant influence over it."
+  },
+  {
+   "id": 70,
+   "desc": "The company has certain contingent liabilities that have not been provided for in the company's financial statements, which if they\r\nmaterialize, may adversely affect its financial condition."
+  },
+  {
+   "id": 71,
+   "desc": "Non-availability of contract workers at reasonable cost or any strikes, work stoppages or increased wages demands\r\ncould lead to disruption in the company's operations, which could adversely impact its business, financial condition, cash\r\nflows and results of operations."
+  },
+  {
+   "id": 72,
+   "desc": "The company may evaluate opportunities for inorganic growth. Its efforts at integrating acquired businesses may not yield\r\ntimely or effective results, which may affect the company's financial condition and results of operations."
+  },
+  {
+   "id": 73,
+   "desc": "Contamination of pallets and containers may adversely affect the company's business, reputation and financial condition."
+  },
+  {
+   "id": 74,
+   "desc": "The company faces risk related to the provision and use of Material Handling Equipment (\"MHEs\")."
+  },
+  {
+   "id": 75,
+   "desc": "The company's fulfilment centers and offices is situated on leased premises. In the event that its lose such rights or are\r\nrequired to renegotiate arrangements for such rights or are unable to obtain consent under the company's leasehold/licensing\r\narrangements, the company's business, financial condition, cash flows and results of operations may be adversely affected."
+  },
+  {
+   "id": 76,
+   "desc": "Increased societal and customer focus on natural capital and biodiversity issues, may adversely affect the company's business,\r\nreputation and financial condition."
+  },
+  {
+   "id": 77,
+   "desc": "The company is exposed to losses due to fraud, negligence, theft or similar incidents by employees or executives, which may\r\nhave an adverse impact on its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 78,
+   "desc": "There are outstanding litigation against the Company, Director, Promoter and members of Senior Management.\r\nAn adverse outcome in any of these proceedings may affect its reputation and standing and impact the company's future\r\nbusiness and could have a material adverse effect on its business, financial condition, cash flows and results of\r\noperations."
+  },
+  {
+   "id": 79,
+   "desc": "The company's business and prospects may be adversely affected if the company is unable to maintain, protect and grow its brand\r\nimage."
+  },
+  {
+   "id": 80,
+   "desc": "The company cannot assure payment of dividends on the Equity Shares in the future and its ability to pay dividends in the\r\nfuture will depends on the company's earnings, financial condition, cash flows, working capital requirements, capital\r\nexpenditures and restrictive covenants of its financing arrangements and the company may not be able to pay dividends in\r\nfuture."
+  },
+  {
+   "id": 81,
+   "desc": "There have been certain instances of delays in payment of statutory dues by the company in the past. Any delay in payment of\r\nstatutory dues by the company in future, may result in the imposition of penalties and in turn may have an adverse effect on\r\nits business, financial condition, results of operation and cash flows."
+  },
+  {
+   "id": 82,
+   "desc": "There may be delays in filing of e-forms by the Company in compliance with the Companies Act, 2013.\r\nConsequently, its may be subject to regulatory actions and penalties for such delays which may adversely impact\r\nthe company's business and financial condition."
+  },
+  {
+   "id": 83,
+   "desc": "As a publicly listed company, the company will be subject to additional compliance requirements and increased scrutiny.\r\nSome of the company's Directors does not has any prior experience in directorship of listed entities, which may affect its \r\nability to meet such additional compliance requirements."
+  },
+  {
+   "id": 84,
+   "desc": "There are no listed comparable peers of the Company and potential investors may not have a peer to draw a\r\ncomparison with the Company."
+  },
+  {
+   "id": 85,
+   "desc": "The company has a limited history operating as a public company, which may make it difficult to evaluate its future\r\nprospects and results of operations."
+  },
+  {
+   "id": 86,
+   "desc": "Certain sections of this Red Herring Prospectus disclose information from the F&S Report which has been\r\nprepared exclusively for the Offer and commissioned and paid for by it exclusively in connection with the Offer\r\nand any reliance on such information for making an investment decision in the Offer is subject to inherent risks."
+  },
+  {
+   "id": 87,
+   "desc": "The company's Statutory Auditors has included certain comments which does not requires corrective adjustments and certain\r\nmatters prescribed under the Companies (Auditor's Report) Order, 2020, in the Restated Consolidated Financial\r\nInformation of the Company."
+  },
+  {
+   "id": 88,
+   "desc": "If the company does not obtain, renew, or maintain the statutory and regulatory permits and approvals required to operates its \r\nbusiness, it could have a material adverse effect on the company's business."
+  },
+  {
+   "id": 89,
+   "desc": "The company has in this Red Herring Prospectus included certain non-GAAP financial measures and certain other industry\r\nmeasures related to its operations and financial performance that may vary from any standard methodology that\r\nis applicable across the industry the company operates."
+  },
+  {
+   "id": 90,
+   "desc": "The Company will not receive any proceeds from the Offer for Sale portion."
+  },
+  {
+   "id": 91,
+   "desc": "The company may be unable to adequately obtain, maintain, protect and enforce its intellectual property rights. the company may also\r\nbe subject to intellectual property infringement claims, which may be expensive to defend and may disrupt its \r\nbusiness and operations."
+  },
+  {
+   "id": 92,
+   "desc": "Any variation in the utilization of the Net Proceeds would be subject to certain compliance requirements, including\r\nprior Shareholders' approval."
+  },
+  {
+   "id": 93,
+   "desc": "The company's Promoters, certain of its Directors, Key Managerial Personnel, Senior Management Personnel and members\r\nof its Promoter Group has interests in the Company beyond their remuneration and reimbursement of any\r\nexpenses."
+  },
+  {
+   "id": 94,
+   "desc": "The company has issued specified securities during the preceding 12 months from the date of this Red Herring Prospectus\r\nat a price which may be below the Offer Price."
+  }
+ ],
+ "about": "Utilizing a `share and reuse' business model, referred to as pooling, we offer pallets (which are flat carrier structures, that support goods in a stable manner while being handled by forklifts, pallet jacks, or conveyors), containers and material handling equipment (which are equipment used in managing a warehouse) to customers for their supply chain needs. We are the largest on-demand asset pooling provider in India's supply chain management sector (based on the number of pooled assets), according to the F&amp;S Report.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 94,
+   "amt": 14946
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 1222,
+   "amt": 194298
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 1316,
+   "amt": 209244
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 66,
+   "shares": 6204,
+   "amt": 986436
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 67,
+   "shares": 6298,
+   "amt": 1001382
+  }
+ ],
+ "slug": "leap-india-ltd"
+}

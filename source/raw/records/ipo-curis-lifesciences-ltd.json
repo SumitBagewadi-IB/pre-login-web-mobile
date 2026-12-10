@@ -1,0 +1,578 @@
+{
+ "compDetails": {
+  "ipoId": 94348,
+  "compName": "Curis Lifesciences Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1BZN01016",
+  "slug": "curis-lifesciences-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2025-11-07",
+  "endDt": "2025-11-11",
+  "listedDt": "2025-11-14",
+  "allotDt": "2025-11-12",
+  "creditOfShares": "2025-11-13",
+  "initiationOfRefunds": "2025-11-13",
+  "compCategory": "SME",
+  "lowLt": 120,
+  "uppLt": 128,
+  "lotSize": null,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 27.52
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 81.53,
+    "totalProfit": 6.92,
+    "totalRevenue": 60.63
+   },
+   {
+    "year": 2025,
+    "totalAssets": 42.61,
+    "totalProfit": 6.21,
+    "totalRevenue": 50.26
+   },
+   {
+    "year": 2024,
+    "totalAssets": 33.88,
+    "totalProfit": 4.87,
+    "totalRevenue": 35.56
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2025-11-07",
+   "qib": 96.4093137254902,
+   "nii": 85.7475961538462,
+   "employee": 0,
+   "retail": 44.2821229050279,
+   "total": 69.2485399091499
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Experienced Promoters and Management Team."
+  },
+  {
+   "id": 2,
+   "desc": "Wide range of Products."
+  },
+  {
+   "id": 3,
+   "desc": "Strategic Location of Manufacturing Facility."
+  },
+  {
+   "id": 4,
+   "desc": "Scalable Business Model."
+  },
+  {
+   "id": 5,
+   "desc": "Quality assurance."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "Our manufacturing facility is concentrated in Sanand, Ahmedabad, Gujarat, exposing us to risks from economic, regulatory, political, and other regional changes, including natural disasters, which could negatively impact our business operations, financial performance, and overall condition."
+  },
+  {
+   "id": 2,
+   "desc": "As a pharmaceutical company, we operate in a highly regulated industry where our business relies on obtaining approvals from relevant regulatory and health authorities. Delays or failures in securing or renewing these essential approvals, registrations, or changes in the regulatory environment for marketing our products in regulated markets could have a significant impact on our business and strategy, ultimately affecting our overall profitability."
+  },
+  {
+   "id": 3,
+   "desc": "Our business operations are subject to fluctuations in raw material prices."
+  },
+  {
+   "id": 4,
+   "desc": "The company relies on a limited number of customers for its sales, and the loss of any major customer could adversely impact our revenue and profitability."
+  },
+  {
+   "id": 5,
+   "desc": "The company relies on a limited number of suppliers for product procurement, and the loss of any key supplier could impact our business operations."
+  },
+  {
+   "id": 6,
+   "desc": "We depend on a limited number of States for a significant portion of our revenue from operations. The loss of any of our major customer in this States due to any adverse development or significant reduction in business from our major customer may adversely affect our business, financial condition, results of operations and future prospects."
+  },
+  {
+   "id": 7,
+   "desc": "Our Company is dependent on a few countries. Loss of any of these large countries may affect our business operations."
+  },
+  {
+   "id": 8,
+   "desc": "Our Company depends on some of our Products which contributes 100% of the total revenue of the company. The\r\nloss of any of this major Products due to any adverse development or significant reduction in business from our major customer may adversely affect our business, financial condition, results of operations and future prospects."
+  },
+  {
+   "id": 9,
+   "desc": "The Statutory Auditor and the Peer Review Auditor of the company are not same."
+  },
+  {
+   "id": 10,
+   "desc": "There are certain discrepancies/errors which have occurred in some of our corporate secretarial records relating to forms filed with the RoC and other provisions of Companies Act, 2013. Any penalty or action taken by any regulatory authorities in future."
+  },
+  {
+   "id": 11,
+   "desc": "As a pharmaceutical company, we operate in a highly regulated industry. Our business relies on obtaining approvals from relevant regulatory and health authorities. Any delay or failure to secure or renew the necessary regulatory approvals and registrations, or any changes in the regulatory environment affecting the marketing of our products in regulated markets, could have a significant impact on our business, strategy, and overall profitability."
+  },
+  {
+   "id": 12,
+   "desc": "The Company is yet to place orders for 100% of the plant & machineries for our proposed object, as specified in the Objects of the Issue. Any delay in placing orders, procurement of plant & machineries may delay our implementation schedule and may also lead to increase in price of these plant & machineries, further affecting our revenue and profitability."
+  },
+  {
+   "id": 13,
+   "desc": "Our Company, Promoter, Directors and Group Company are involved in certain legal proceedings. Any adverse decision in such proceedings may render us/them liable to liabilities/penalties and may adversely affect our business and results of operations."
+  },
+  {
+   "id": 14,
+   "desc": "Our manufacturing facility undergo periodic inspections and audits by regulatory authorities and clients. Any regulatory action taken against us could harm our reputation and negatively impact our business, operational results, financial condition, and cash flows."
+  },
+  {
+   "id": 15,
+   "desc": "Our business heavily relies on the performance of other pharmaceutical marketing companies, and any\r\nunderperformance on their part could negatively impact our operations, profitability, and cash flow."
+  },
+  {
+   "id": 16,
+   "desc": "If we are unable to effectively address the increased competition we anticipate, we may lose market share and experience a decline in profits, which could negatively impact our business, operational results, and financial condition."
+  },
+  {
+   "id": 17,
+   "desc": "If our Company is unable to protect its intellectual property, or if our Company infringes on the intellectual property rights of others, our business may be adversely affected."
+  },
+  {
+   "id": 18,
+   "desc": "Our failure to accurately forecast and manage inventory could result in an unexpected shortfall and/or surplus of products, which could harm our business."
+  },
+  {
+   "id": 19,
+   "desc": "Our Company has allotted Equity Shares during the preceding one year from the date of the Draft Red Herring Prospectus which are lower than the Issue Price."
+  },
+  {
+   "id": 20,
+   "desc": "Failure to effectively execute our business and growth strategy could negatively impact our operations and hinder our growth."
+  },
+  {
+   "id": 21,
+   "desc": "The industry information presented in this Draft Red Herring Prospectus is sourced from industry reports or publically available data. However, there is no guarantee that the statistical, financial, or other industry data provided by these third parties is complete or accurate."
+  },
+  {
+   "id": 22,
+   "desc": "There is no monitoring agency appointed by Our Company to monitor the utilization of the Issue proceeds."
+  },
+  {
+   "id": 23,
+   "desc": "Our insurance coverage may not be adequate to protect us against all potential losses to which we may be subject to, and this may have a material adverse effect on our business."
+  },
+  {
+   "id": 24,
+   "desc": "Our Promoters and members of the Promoter Group will continue jointly to retain majority control over our Company after the Issue, which will allow them to determine the outcome of matters submitted to shareholders for approval."
+  },
+  {
+   "id": 25,
+   "desc": "Employee misconduct or errors, which can be difficult to detect, could negatively impact our financial condition, operational results, and reputation."
+  },
+  {
+   "id": 26,
+   "desc": "Our Company has entered into certain related party transactions and may continue to do so in the future."
+  },
+  {
+   "id": 27,
+   "desc": "Our success depends heavily upon our Promoters, Directors and Key Managerial Personnel for their continuing services, strategic guidance and financial support. Our success depends heavily upon the continuing services of Promoters, Directors and Key Managerial Personnel who are the natural person in control of our Company."
+  },
+  {
+   "id": 28,
+   "desc": "The average cost of acquisition of Equity shares by our Promoters is lower than the Issue price."
+  },
+  {
+   "id": 29,
+   "desc": "Our Company relies on third-party transportation for product delivery, and any disruption in their operations or decline in the quality of their services could impact our reputation and operational performance."
+  },
+  {
+   "id": 30,
+   "desc": "Fluctuations in foreign currency exchange rates could materially and adversely affect our financial condition and operational results."
+  },
+  {
+   "id": 31,
+   "desc": "Failure to maintain product quality standards or keep up with technological advancements could negatively affect our business, financial performance, and operational results."
+  },
+  {
+   "id": 32,
+   "desc": "In addition to receiving regular remuneration, other benefits, and expense reimbursements, our Promoters and Directors have interests in the Company through their shareholding and entitlement to dividends. They are also interested in transactions conducted between the Company and themselves, as well as those between the Company and our Group Companies or Entities."
+  },
+  {
+   "id": 33,
+   "desc": "The products we commercialize may not perform as anticipated, which could negatively impact our business, financial condition, and operational results."
+  },
+  {
+   "id": 34,
+   "desc": "Our manufacturing process involves the use of hazardous and flammable industrial chemicals which entails significant risks and could also result in enhanced compliance obligations."
+  },
+  {
+   "id": 35,
+   "desc": "We have working capital requirements. If we experience insufficient cash flows to make required payments on our debt or fund working capital requirements, there may be an adverse effect on our results of operations."
+  },
+  {
+   "id": 36,
+   "desc": "A shortage or non-availability of electricity or water may adversely affect our manufacturing operations and have an adverse effect on our business, results of operations and financial condition."
+  },
+  {
+   "id": 37,
+   "desc": "Dependence on debt and outflow of finance cost leads to outflow of cash flows and reduce overall profitability."
+  },
+  {
+   "id": 38,
+   "desc": "Majority of our Directors do not have any prior experience of being a director in any other listed company in India."
+  },
+  {
+   "id": 39,
+   "desc": "There are certain discrepancies and non-compliances noticed in some of our corporate records relating to forms filed with taxation authorities and other public authorities."
+  },
+  {
+   "id": 40,
+   "desc": "Compliance with and changes in safety, health and environmental laws and various labour, workplace and related laws and regulations impose additional costs and may increase our compliance costs and a such adversely affect our results of operations and our financial condition."
+  },
+  {
+   "id": 41,
+   "desc": "If we are unable to service our debt obligations in a timely manner or to comply with various financial and other covenants and other terms and conditions of our financing agreements, it may adversely affect our business, prospects, results of operations and financial condition."
+  },
+  {
+   "id": 42,
+   "desc": "Our lenders have charge over our movable and immovable properties in respect of finance availed by us and our group company, promoters, Directors and member of promoters group have provided their personal guarantee for such debt facility availed by us."
+  },
+  {
+   "id": 43,
+   "desc": "Changes in technology may render our current technologies obsolete or require us to make substantial investments."
+  },
+  {
+   "id": 44,
+   "desc": "Our ability to pay any dividends will depend upon future earnings, financial condition, cash flows, working capital requirements and capital expenditures."
+  },
+  {
+   "id": 45,
+   "desc": "Any variation in the utilization of the Net Proceeds as disclosed in this Draft Red Herring Prospectus shall be subject to certain compliance requirements, including prior approval of the shareholders of our Company."
+  },
+  {
+   "id": 46,
+   "desc": "The Issue price of our Equity Shares may not be indicative of the market price of our Equity Shares after the Issue and the market price of our Equity Shares may decline below the Issue Price and you may not be able to sell your Equity Shares at or above the Issue Price."
+  },
+  {
+   "id": 47,
+   "desc": "The Objects of the Issue for which funds are being raised, are based on our management estimates and the same have not been appraised by any bank or financial institution or any independent agency. The deployment of funds in the project is entirely at our discretion, based on the parameters as mentioned in the chapter titled as \"Objects of the Issue\"."
+  },
+  {
+   "id": 48,
+   "desc": "In the event there is any delay in the completion of the Issue, or delay in schedule of implementation, there would be a corresponding delay in the completion of the objects of this Issue which would in turn affect our revenues and results of operations."
+  },
+  {
+   "id": 49,
+   "desc": "Its manufacturing facility is concentrated in Sanand, Ahmedabad, Gujarat, exposing it to risks from economic,\r\nregulatory, political, and other regional changes, including natural disasters, which could negatively impact the company\r\nbusiness operations, financial performance, and overall condition."
+  },
+  {
+   "id": 50,
+   "desc": "The requirements of being a public listed company may strain our resources and impose additional requirements."
+  },
+  {
+   "id": 51,
+   "desc": "As a pharmaceutical company, the company operates in a highly regulated industry where its business relies on obtaining\r\napprovals from relevant regulatory and health authorities. Delays or failures in securing or renewing these essential\r\napprovals, registrations, or changes in the regulatory environment for marketing the company products in regulated markets\r\ncould have a significant impact on its business and strategy, ultimately affecting the company overall profitability."
+  },
+  {
+   "id": 52,
+   "desc": "The company's business operations are subject to fluctuations in raw material prices."
+  },
+  {
+   "id": 53,
+   "desc": "Any non-compliance or delays in Instalments of Outstanding loan may expose it to penalties from the Bank."
+  },
+  {
+   "id": 54,
+   "desc": "The company relies on a limited number of customers for its sales, and the loss of any major customer could\r\nadversely impact its revenue and profitability."
+  },
+  {
+   "id": 55,
+   "desc": "The company relies on a limited number of suppliers for product procurement, and the loss of any key supplier could\r\nimpact business operations."
+  },
+  {
+   "id": 56,
+   "desc": "The company depends on a limited number of States for a significant portion of its revenue from operations. The loss of any\r\nof the company major customer in these States due to any adverse development or significant reduction in business from its\r\nmajor customer may adversely affect the company business, financial condition, results of operations and future prospects."
+  },
+  {
+   "id": 57,
+   "desc": "Its Company is dependent on few countries. Loss of any of these large countries may affect the company business operations."
+  },
+  {
+   "id": 58,
+   "desc": "A disclosure remark on compliance of Companies (Auditor's Report) Order, 2020 towards non payment of statutory\r\ndues in financial year ended March 31, 2020, March 31, 2021, March 31, 2022, March 31, 2023 and March 31, 2024\r\nhave been noted by its Statutory Auditors in their reports."
+  },
+  {
+   "id": 59,
+   "desc": "The Company depends on some of its Products which contributes more than 90% of the total revenue of the\r\ncompany. The loss of any of this major Products due to any adverse development or significant reduction in business\r\nfrom its major customer may adversely affect the company business, financial condition, results of operations and future\r\nprospects."
+  },
+  {
+   "id": 60,
+   "desc": "Its Restated Financial Statements are reviewed and signed by the Peer Review Auditor who is not the Statutory\r\nAuditor of the Company as required under the provisions of ICDR."
+  },
+  {
+   "id": 61,
+   "desc": "There are certain discrepancies/errors which have occurred in some of its corporate secretarial records relating to\r\nforms filed with the RoC and other provisions of Companies Act, 2013. Any penalty or action taken by any regulatory\r\nauthorities in future."
+  },
+  {
+   "id": 62,
+   "desc": "The Company is yet to place orders for 100% of the plant & machineries for its proposed object, as specified in the\r\nObjects of the Issue. Any delay in placing orders, procurement of plant & machineries may delay the company implementation\r\nschedule and may also lead to increase in price of these plant & machineries, further affecting its revenue and\r\nprofitability."
+  },
+  {
+   "id": 63,
+   "desc": "The Company, Promoter, Directors and Group Company are involved in certain legal proceedings. Any adverse\r\ndecision in such proceedings may render it/them liable to liabilities/penalties and may adversely affect its business\r\nand results of operations."
+  },
+  {
+   "id": 64,
+   "desc": "There are certain discrepancies and non-compliances noticed in some of its corporate records relating to forms\r\nfiled with taxation authorities and other public authorities."
+  },
+  {
+   "id": 65,
+   "desc": "The company manufacturing facility undergoes periodic inspections and audits by regulatory authorities and clients. Any\r\nregulatory action taken against it could harm its reputation and negatively impact the company business, operational\r\nresults, financial condition, and cash flows."
+  },
+  {
+   "id": 66,
+   "desc": "Strikes, work stoppages or increased wage demands by its employees or any other kind of disputes with the company\r\nemployees/workmen in future could adversely affect its business and results of operations."
+  },
+  {
+   "id": 67,
+   "desc": "Its Registered Office is not owned by it. In the event, the company lose such rights, it  Business, Financial Condition and\r\nResults of Operations and Cash Flows could be adversely affected."
+  },
+  {
+   "id": 68,
+   "desc": "The restated financial statements have been provided by peer reviewed chartered accountants who is not statutory\r\nauditor of the Company."
+  },
+  {
+   "id": 69,
+   "desc": "The company's business majorly relies on the performance of other pharmaceutical marketing companies, and any\r\nunder performance on their part could negatively impact the company operations, profitability, and cash flow."
+  },
+  {
+   "id": 70,
+   "desc": "The company has working capital requirements. If its experience insufficient cash flows to make required payments on the company\r\ndebt or fund working capital requirements, there may be an adverse effect on its results of operations."
+  },
+  {
+   "id": 71,
+   "desc": "If the company is unable to effectively address the increased competition its anticipate, the company may lose market share and\r\nexperience a decline in profits, which could negatively impact its business, operational results, and financial\r\ncondition."
+  },
+  {
+   "id": 72,
+   "desc": "If the Company is unable to protect its intellectual property, or if its Company infringes on the intellectual property\r\nrights of others, the business may be adversely affected."
+  },
+  {
+   "id": 73,
+   "desc": "The Company has reported certain negative cash flows from its investing activity and financing activity, details of\r\nwhich are given below. Sustained negative cash flows could impact the company growth and business."
+  },
+  {
+   "id": 74,
+   "desc": "The business requires it to obtain and renew certain registrations, licenses and permits from government and\r\nregulatory authorities and the failures to obtain and renew them in a timely manner may adversely affect its business\r\noperations. The company requires a number of approvals, NOCs, licenses, registrations and permits in the ordinary course of\r\nits business. Some of the approvals are required to be obtained by the company Issuer Company and any failures or delay in\r\nobtaining the same in a timely manner may adversely affect its operations."
+  },
+  {
+   "id": 75,
+   "desc": "Its current Order Book does not guarantee full realization of future income. Some orders may be subject to\r\nmodifications, cancellations, delays, holds, or partial payments by customers, which could have adverse effects on\r\nthe company operational results."
+  },
+  {
+   "id": 76,
+   "desc": "Product Contamination, Quality Issues, and Recalls could have a material adverse effect on its Business, Financial\r\nCondition, and Results of Operations."
+  },
+  {
+   "id": 77,
+   "desc": "Imposition of liquidated damages by customers could impact results of operations and may face potential liabilities\r\nfrom lawsuits and claims by customers in the futures."
+  },
+  {
+   "id": 78,
+   "desc": "Its failures to accurately forecast and manage inventory could result in an unexpected shortfall and/or surplus of\r\nproducts, which could harm its business."
+  },
+  {
+   "id": 79,
+   "desc": "The futures operating results are difficult to predict and may fluctuate or adversely vary from the past performance."
+  },
+  {
+   "id": 80,
+   "desc": "The Company has allotted Equity Shares during the preceding one year from the date of the Red Herring Prospectus\r\nwhich are lower than the Issue Price."
+  },
+  {
+   "id": 81,
+   "desc": "Failures to effectively execute its business and growth strategy could negatively impact the company operations and hinder\r\nits growth."
+  },
+  {
+   "id": 82,
+   "desc": "Industry information included in this Prospectus has been deriveds from an industry sources. There can be no\r\nassurance that such third-party statistical, financial and other industry information is complete, reliable or accurate."
+  },
+  {
+   "id": 83,
+   "desc": "There is no monitoring agency appointed by the Company to monitor the utilization of the Issue proceeds."
+  },
+  {
+   "id": 84,
+   "desc": "Its insurance coverage may not be adequate to protect it against all potential losses to which the company may be subject to,\r\nand this may have a material adverse effect on its business."
+  },
+  {
+   "id": 85,
+   "desc": "Its Promoter and the Promoter Group will jointly continue to retain majority shareholding in the Company after\r\nthe Issue, which will allow them to determine the outcome of the matters requiring the approval of shareholders."
+  },
+  {
+   "id": 86,
+   "desc": "Employee misconduct or errors, which can be difficult to detect, could negatively impact its financial condition,\r\noperational results, and reputation."
+  },
+  {
+   "id": 87,
+   "desc": "The Company has entered into certain related party transactions and may continue to do so in the future."
+  },
+  {
+   "id": 88,
+   "desc": "The company is dependents on its Promoters, Directors and Key Managerial Personnel for their continuing services, strategic\r\nguidance and financial support. The company is success depends upon the continuing services of Promoters, Directors and Key\r\nManagerial Personnel who are the natural person in control of its Company."
+  },
+  {
+   "id": 89,
+   "desc": "The average cost of acquisition of Equity shares by its Promoters is lower than the Issue price."
+  },
+  {
+   "id": 90,
+   "desc": "Its certain members of the company promoter group have not filed Income Tax Returns (\"ITR\")."
+  },
+  {
+   "id": 91,
+   "desc": "The capacity of its current plant unit is not fully utilized. Consequently, if there is also any under-utilization of the company\r\ncapacities in futures, it could affect its ability to fully absorb fixed costs and thus may adversely impact the company financial\r\nperformance."
+  },
+  {
+   "id": 92,
+   "desc": "The Company relies on third-party transportation for product delivery, and any disruption in their operations or\r\ndecline in the quality of their services could impact its reputation and operational performance."
+  },
+  {
+   "id": 93,
+   "desc": "If the company is unable to establish and maintain an effective system of internal controls and compliances, its business\r\nand reputation could be adversely affected."
+  },
+  {
+   "id": 94,
+   "desc": "Fluctuations in foreign currency exchange rates could materially and adversely affect its financial condition and\r\noperational results."
+  },
+  {
+   "id": 95,
+   "desc": "Failures to maintain product quality standards or keep up with technological advancements could negatively affect\r\nits business, financial performance, and operational results."
+  },
+  {
+   "id": 96,
+   "desc": "In addition to receiving regular remuneration, other benefits, and expense reimbursements, its Promoters and\r\nDirectors have interests in the Company through their shareholding and entitlement to dividends. They are also\r\ninterested in transactions conducted between the Company and themselves, as well as those between the Company\r\nand its Group Companies or Entities."
+  },
+  {
+   "id": 97,
+   "desc": "The products the company commercialize may not perform as anticipated, which could negatively impact its business,\r\nfinancial condition, and operational results."
+  },
+  {
+   "id": 98,
+   "desc": "Its manufacturing process involves the use of hazardous and flammable industrial chemicals which entails\r\nsignificant risks and could also result in enhanced compliance obligations."
+  },
+  {
+   "id": 99,
+   "desc": "A shortage or non-availability of electricity or water may adversely affect its manufacturing operations and have\r\nan adverse effect on the company business, results of operations and financial condition."
+  },
+  {
+   "id": 100,
+   "desc": "Dependence on debt and outflow of finance cost leads to outflow of cash flows and reduce overall profitability."
+  },
+  {
+   "id": 101,
+   "desc": "Majority of its Directors do not have any prior experience of being a director in any other listed company in India."
+  },
+  {
+   "id": 102,
+   "desc": "Compliance with and changes in safety, health and environmental laws and various labour, workplace and related\r\nlaws and regulations impose additional costs and may increase its compliance costs and a such adversely affect\r\nThe company results of operations and its financial condition."
+  },
+  {
+   "id": 103,
+   "desc": "If the company is unable to service its debt obligations in a timely manner or to comply with various financial and other\r\ncovenants and other terms and conditions of the company financing agreements, it may adversely affect its business,\r\nprospects, results of operations and financial condition."
+  },
+  {
+   "id": 104,
+   "desc": "The company has certain contingent liabilities which have been disclosed in the company's Restated Financial Information, which if\r\nthey materialize, may adversely affect its results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 105,
+   "desc": "Its lenders have charge over the company movable and immovable properties in respect of finance availed by it and its\r\ngroup company, promoters, Directors and member of promoters group have provided their personal guarantee for\r\nsuch debt facility availed by it."
+  },
+  {
+   "id": 106,
+   "desc": "Changes in technology may render the company current technologies obsolete or requires it to make substantial investments."
+  },
+  {
+   "id": 107,
+   "desc": "Its ability to pay any dividends will depends upon future earnings, financial condition, cash flows, working capital\r\nrequirements and capital expenditures."
+  },
+  {
+   "id": 108,
+   "desc": "Any variation in the utilization of the Net Proceeds as disclosed in this Red Herring Prospectus shall be subject to\r\ncertain compliance requirements, including prior approval of the shareholders of the Company."
+  },
+  {
+   "id": 109,
+   "desc": "The Issue price of its Equity Shares may not be indicative of the market price of the company Equity Shares after the Issue\r\nand the market price of its Equity Shares may decline below the Issue Price and you may not be able to sell your\r\nEquity Shares at or above the Issue Price."
+  },
+  {
+   "id": 110,
+   "desc": "The Objects of the Issue for which funds are being raised, are based on its management estimates and the same\r\nhave not been appraised by any bank or financial institution or any independent agency. The deployment of funds\r\nin the project is entirely at the company discretion, based on the parameters as mentioned in the chapter titled as \"Objects\r\nof the Issue\"."
+  },
+  {
+   "id": 111,
+   "desc": "In the event there is any delay in the completion of the Issue, or delay in schedule of implementation, there would\r\nbe a corresponding delay in the completion of the objects of this Issue which would in turn affect its revenues\r\nand results of operations."
+  },
+  {
+   "id": 112,
+   "desc": "The company is not identified any alternate source of raising the funds required for the object of the Issue and the\r\ndeployment of funds is entirely at its discretion and as per the details mentioned in the chapter titled \"Objects of\r\nthe Issue\"."
+  },
+  {
+   "id": 113,
+   "desc": "The requirements of being a public listed company may strain its resources and impose additional requirements."
+  },
+  {
+   "id": 114,
+   "desc": "There is no guarantee that its Equity Shares will be listed on the relevant stock exchange in a timely manner or\r\nat all."
+  },
+  {
+   "id": 115,
+   "desc": "Estimates and forward-looking statement may proves to be inaccurate."
+  }
+ ],
+ "about": "Curis Lifesciences is the pharma manufacturer, specializing in manufacturing of a wide range of pharmaceutical products\r\nsuch as Tablets, Capsules, External Preparations, Oral Liquid, Sterile Ophthalmic Ointments. We operate in global as well as domestic markets. We undertake manufacturing activities on loan license, Contract Manufacturing and Direct Export basis/Own Brand Marketing basis. In terms of the nature of manufacturing and business activities,",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 256000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 256000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3000,
+   "amt": 384000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 7000,
+   "amt": 896000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 8000,
+   "amt": 1024000
+  }
+ ],
+ "slug": "curis-lifesciences-ltd"
+}

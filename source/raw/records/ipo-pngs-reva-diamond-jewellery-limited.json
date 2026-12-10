@@ -1,0 +1,527 @@
+{
+ "compDetails": {
+  "ipoId": 95536,
+  "compName": "PNGS Reva Diamond Jewellery Limited",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1RDG01013",
+  "slug": "pngs-reva-diamond-jewellery-limited"
+ },
+ "ipoDetails": {
+  "startDt": "2026-02-24",
+  "endDt": "2026-02-26",
+  "listedDt": "2026-03-04",
+  "allotDt": "2026-02-27",
+  "creditOfShares": "2026-03-02",
+  "initiationOfRefunds": "2026-03-02",
+  "compCategory": "Mainboard",
+  "lowLt": 367,
+  "uppLt": 386,
+  "lotSize": 32,
+  "exchange": [
+   "NSE",
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 379.52
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 715.39,
+    "totalProfit": 64.66,
+    "totalRevenue": 460.58
+   },
+   {
+    "year": 2025,
+    "totalAssets": 226.84,
+    "totalProfit": 6.59,
+    "totalRevenue": 66.77
+   },
+   {
+    "year": 2024,
+    "totalAssets": 158.33,
+    "totalProfit": 42.41,
+    "totalRevenue": 195.63
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-02-24",
+   "qib": 1.04261087474311,
+   "nii": 1.53924546664475,
+   "employee": 6.7365218218123,
+   "retail": 1.28619352842793,
+   "total": 1.23
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Regional expertise across Tier-1, Tier-2 and Tier-3 cities in Maharashtra, Gujarat and Karnataka contributes to overall\r\noperational efficiency while also building community trust and loyalty."
+  },
+  {
+   "id": 2,
+   "desc": "Our experienced Board of Directors provides diverse expertise across finance, business, retail and jewellery, which\r\ncontributes to decision-making and long-term value creation."
+  },
+  {
+   "id": 3,
+   "desc": "Our brand value and the legacy of our Promoters contribute to our market position, customer trust, and operational\r\nstability."
+  },
+  {
+   "id": 4,
+   "desc": "Diversified product portfolio across categories and price points helps us to stay ahead of changing consumer preferences."
+  },
+  {
+   "id": 5,
+   "desc": "Our expertise in customised jeweller and high-value bridal jewellery enhances revenue and brand prestige."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The success of its business is closely tied to the strength and reputation of the company's flagship brand, \"Reva\".\r\nHowever, there is no guarantee that the company will be able to effectively maintain or enhance the awareness and\r\nperception of the \"Reva\" brand in the market. Any reputational damage to the brand, name or logo could have\r\nan adverse effect on its financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 2,
+   "desc": "The company is dependents on the brand reputation of its Corporate Promoter, P.N. Gadgil & Sons Limited and any\r\nreputational damage to their brand will also have an impact on the company's footfall and subsequently its sales and\r\nrevenue."
+  },
+  {
+   "id": 3,
+   "desc": "The company's inability to effectively market its products could affect consumer footfall and consequently adversely impact the company's business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 4,
+   "desc": "Products such as lab-grown or synthetic diamonds are gaining popularity and become more easily available, which\r\nmay cause a decrease in demand for natural diamonds or gemstones from customers. The lower cost and growing\r\nacceptance of these diamonds is a potential threat to the natural diamond industry, and its pricing strategies may\r\nnot be successful in competing with cost-efficient synthetic alternative products."
+  },
+  {
+   "id": 5,
+   "desc": "The company's ability to sustain revenue growth and profitability is dependent on converting existing customers into repeat\r\ncustomers and acquiring new customers in a cost-effective manner. If the company fails to achieve this, the company's business, financial\r\ncondition, results of operations, and cash flows could be adversely affected."
+  },
+  {
+   "id": 6,
+   "desc": "The company's ability to introduce new designs and update its collections in line with evolving customer preferences is\r\ncritical to the company's business success. If the company fails to anticipate or respond effectively to changing trends, the company's business\r\nprospects, results of operations, and cash flows could be adversely affected."
+  },
+  {
+   "id": 7,
+   "desc": "The company's inability to maintain an optimal level of inventory in its Stores may impact the company's operations adversely."
+  },
+  {
+   "id": 8,
+   "desc": "The company's revenue is influenced by seasonal trends and any dip in earnings during peak periods could\r\ndisproportionately affect its overall performance."
+  },
+  {
+   "id": 9,
+   "desc": "A significant portion of its revenue comes from its Stores in Maharashtra, where the company's operations are heavily\r\nfocused. If this region or these key locations face any negative developments, it could harm its business\r\nperformance, growth potential, financial health, and overall profitability."
+  },
+  {
+   "id": 10,
+   "desc": "The company's business depends on adequate working capital to support its continues growth. If the company is unable to\r\nmaintain the working capital requirements, on favorable terms, it may harm its operations, financial stability,\r\nand profitability"
+  },
+  {
+   "id": 11,
+   "desc": "The company's business model is centered on physical retail stores. Given the competitive and fragmented nature of its\r\nmarkets, where success depends on keeping pace with trends, pricing strategies, and shifting consumer\r\ndemands, there is no guarantee that the company will maintain our competitive edge. If the company fails to adapt effectively, it\r\ncould significantly harm its financial performance, operational results, and future growth prospects."
+  },
+  {
+   "id": 12,
+   "desc": "Failures or disruption of its information technology systems or enterprise resource planning systems may\r\nadversely affect the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 13,
+   "desc": "The non-availability or high cost of quality gold and diamonds may adversely affect its business, results of\r\noperations, financial condition, and prospects."
+  },
+  {
+   "id": 14,
+   "desc": "Volatility in the market price of gold and diamonds has a bearing on the value of the company's inventory and may\r\naffect its income, profitability and scale of operations."
+  },
+  {
+   "id": 15,
+   "desc": "Absence of standardized pricing for precious and semi-precious stones may adversely impact its cost structure\r\nand profit margins"
+  },
+  {
+   "id": 16,
+   "desc": "The company's business is highly susceptible to the availability and price stability of essential raw materials used by its\r\nmanufacturing partners. Any disruptions in supply or significant fluctuations in the costs of these materials\r\ncould negatively affect its operations, financial performance, cash flows, and overall financial health."
+  },
+  {
+   "id": 17,
+   "desc": "The Objects of the Issue for which the funds are being raised have not been appraised by any bank or financial\r\ninstitutions. Any variation in the utilization of the Net Proceeds would be subject to certain compliance\r\nrequirements, including prior shareholders' approval."
+  },
+  {
+   "id": 18,
+   "desc": "Successful operations of its New Stores are dependent on a number of factors. The company's inability to successfully\r\nestablish and operate its New Stores may adversely affect the company's business, financial condition and results of\r\noperation"
+  },
+  {
+   "id": 19,
+   "desc": "All of its revenue is derived from direct sales through our physical Stores, and any adverse developments\r\nimpacting these operations could negatively affect the company's revenue and results of operations."
+  },
+  {
+   "id": 20,
+   "desc": "A significant portion of the company's revenue comes from its Stores in Maharashtra, where the company's operations are heavily focused. In six-months period ended September 30, 2025 and Fiscal 2025, 2024, 2023, the company has derived Rs.1,528.70 million, Rs.2,503.83 million, Rs.1,892.61 million and Rs.1,923.42 million contributing to 97.54%, 96.97%, 96.75% and 96.73% of the company's revenue from operations from its Stores in Maharashtra. If this region or these key locations face any negative developments, it could harm its business performance, growth potential, financial health, and overall profitability."
+  },
+  {
+   "id": 21,
+   "desc": "The company is dependent on third party manufacturers and Karigars for the production and manufacturing of all of\r\nits products. Any disruptions at such third-party production or manufacturing facilities, or failures of such\r\nthird parties to adhere to the relevant quality standards may have a negative effect on its reputation, business\r\nand financial condition"
+  },
+  {
+   "id": 22,
+   "desc": "The company relies entirely on third party product manufacturers for the production of its jewellery, none of whom work\r\nexclusively for the company, leaving the company vulnerable to disruptions in their operations."
+  },
+  {
+   "id": 23,
+   "desc": "The company's business operates through a franchise agreement pursuant to which the company has acquired inventory and\r\nlogistical support from its Corporate Promoter, P.N. Gadgil & Sons Limited. The use of these is governed by a franchise agreement dated February 1, 2025, which grants the Company an exclusive right over inventory\r\nand the use of logistical support and physical store infrastructure. This dependency creates potential\r\noperational risks and its growth and brand management remain subject to ongoing coordination with the company's\r\nCorporate Promoter."
+  },
+  {
+   "id": 24,
+   "desc": "The company engages in various transactions with related parties. Such dealings with related parties, may give rise to\r\nconflicts of interest. There is no guarantee that the terms negotiated in these transactions are as favourable as\r\nthose the company may have secured with independent, third-party entities."
+  },
+  {
+   "id": 25,
+   "desc": "The company's Promoters, the company's Directors, Key Managerial Personnel and members of Senior Management have interests\r\nin its business other than the reimbursement of expenses incurred or normal remuneration or benefits.\r\nFurther, conflicts of interest may arise out of business ventures in which certain of the company's Directors are interested."
+  },
+  {
+   "id": 26,
+   "desc": "Delay/ default in payment of statutory dues may attract penalties and in turn have an adverse impact on its\r\nfinancial condition."
+  },
+  {
+   "id": 27,
+   "desc": "The company's Stores operated in premises which are leased by its Corporate Promoter, P.N. Gadgil & Sons Limited\r\nand any issues related to lease renewals, unfavourable lease terms, or property title disputes could negatively\r\nimpact the company's business operations and financial performance."
+  },
+  {
+   "id": 28,
+   "desc": "The company's insurance policies may not adequately cover the company against certain risks and hazards, which may have an\r\nadverse effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 29,
+   "desc": "The company requires certain approvals, permits and licenses in the ordinary course of business, and any failures or\r\ndelay to obtain or renew them or to comply with their conditions in the future may adversely affect its\r\noperations."
+  },
+  {
+   "id": 30,
+   "desc": "dependent on its key management personnel and senior management personnel. The company's failures to attract,\r\nmotivate, retain and train sufficient designers and sales personnel may adversely affect its business, results\r\nof operations, financial condition and prospects. The company's business and prospects may be adversely affected."
+  },
+  {
+   "id": 31,
+   "desc": "The company's operations could be adversely affected by strikes or increased wage demands by its employees or any\r\nother kind of disputes with the company's employees."
+  },
+  {
+   "id": 32,
+   "desc": "The company has a trademark application pending for its name and corporate logo. If the company is unable to protect its\r\nintellectual property rights, the company's business, results of operations and financial condition may be adversely\r\naffected. The company mights infringe upon the intellectual property rights of others and any misappropriation of its\r\nintellectual property could harm the company's competitive position"
+  },
+  {
+   "id": 33,
+   "desc": "The company has incurred indebtedness, and an inability to comply with repayment and other covenants in the company's\r\nfinancing agreements could adversely affect its business and financial condition."
+  },
+  {
+   "id": 34,
+   "desc": "Jewellery purchases are discretionary and often perceived as luxury purchases. Any factor negatively\r\nimpacting discretionary spending by consumers may adversely affect its business, results of operations,\r\nfinancial condition and prospects."
+  },
+  {
+   "id": 35,
+   "desc": "The company's ability to access capital depends on its credit ratings. Non availability of credit ratings or a poor rating\r\nmay restrict the company's access to capital and thereby adversely affect its business and results of operations."
+  },
+  {
+   "id": 36,
+   "desc": "The company could faces customer complaints or negative publicity about its customer service. This could materially\r\nand adversely affect the company's reputation, results of operations and financial condition."
+  },
+  {
+   "id": 37,
+   "desc": "If the company fails to retain existing customers, the company may not be able to sustain its revenue base and margins, which\r\nwould have a material adverse effect on the company's business and results of operations"
+  },
+  {
+   "id": 38,
+   "desc": "The company purchases inventory in anticipation of sales. The company's ability to manage inventory effectively and accurately\r\nforecast demand is crucial to maintaining operational efficiency and financial stability. Any failures in these\r\nareas could significantly harm its business and results of operations."
+  },
+  {
+   "id": 39,
+   "desc": "The company's business is highly susceptible to the availability and price stability of essential raw materials used by its\r\nmanufacturing partners. Any disruptions in supply or significant fluctuations in the costs of these materials\r\ncould negatively affect its operations, financial performance, cash flows, and overall financial health."
+  },
+  {
+   "id": 40,
+   "desc": "The company's business operates in a competitive environment, and its inability to effectively compete could negatively\r\nimpact the company's operations, financial performance, cash flows, and overall financial health. The Indian jewellery\r\nmarket is characterized by intense rivalry among both domestic and international players, with competition\r\nspanning pricing, product diversity, quality, and marketing strategies."
+  },
+  {
+   "id": 41,
+   "desc": "There are outstanding litigation proceedings against its Promoter and Directors. Any adverse outcome in such\r\nproceedings may have an adverse impact on the company's reputation, business, financial condition, results of operations\r\nand cash flows"
+  },
+  {
+   "id": 42,
+   "desc": "Some of its Directors on its Board have no experience of being directors in any other listed entity within\r\nIndia, therefore, they will be able to provide limited guidance in relation to affairs of the Company post listing."
+  },
+  {
+   "id": 43,
+   "desc": "The company cannot assure the payment of dividends on the Equity Shares in the future."
+  },
+  {
+   "id": 44,
+   "desc": "In this Draft Red Herring Prospectus, the company has included certain non-GAAP (\"Generally Accepted Accounting\r\nPrinciples\") financial measures and certain other industry measures related to its operations and financial\r\nperformance. These non-GAAP measures and industry measures may vary from any standard methodology\r\napplicable across the Indian retailing industry and therefore may not be comparable with financial or industry\r\nrelated statistical information of similar nomenclature computed and presented by other companies."
+  },
+  {
+   "id": 45,
+   "desc": "Extracts of industry information included in this Draft Red Herring Prospectus has been derived from an\r\nindustry report prepared by CARE Analytics and Advisory Private Limited exclusively commissioned and paid\r\nfor by the company exclusively in connection with the Issue. Any reliance on such information for making an investment\r\ndecision in the Issue is subject to inherent risks."
+  },
+  {
+   "id": 46,
+   "desc": "After the completion of the Issue, the company's Promoters along with the members of its Promoter Group will continue\r\nto collectively hold majority of the shareholding in the Company, which will allow them to influence the\r\noutcome of matters requiring shareholder approval."
+  },
+  {
+   "id": 47,
+   "desc": "The success of the company's business is closely tied to the strength and reputation of its flagship brand, \"Reva\". However, there is no guarantee that the company will be able to effectively maintain or enhance the awareness and perception of the \"Reva\" brand in the market. Any reputational damage to the brand, name or logo could have an adverse effect on the company's financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 48,
+   "desc": "The company is dependents on the brand reputation of its Corporate Promoter, P. N. Gadgil & Sons Limited and any reputational damage to their brand will also have an impact on the company's footfall and subsequently its sales and revenue"
+  },
+  {
+   "id": 49,
+   "desc": "The company's inability to effectively market its products could affect consumer footfall and consequently adversely impact the company's business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 50,
+   "desc": "Products such as lab-grown or synthetic diamonds are gaining popularity and become more easily available, which may cause a decrease in demand for natural diamonds or gemstones from customers. The lower cost and growing acceptance of these diamonds is a potential threat to the natural diamond industry, and  the company's  pricing strategies may not be successful in competing with cost-efficient synthetic alternative products."
+  },
+  {
+   "id": 51,
+   "desc": "The company's ability to sustain revenue growth and profitability is dependent on converting existing customers into repeat customers and acquiring new customers in a cost-effective manner. If the company fails to achieve this, the company's business, financial condition, results of operations, and cash flows could be adversely affected."
+  },
+  {
+   "id": 52,
+   "desc": "The company's ability to introduce new designs and update its collections in line with evolving customer preferences is critical to the company's business success. If the company fails to anticipate or respond effectively to changing trends, the company's business prospects, results of operations, and cash flows could be adversely affected."
+  },
+  {
+   "id": 53,
+   "desc": "The company's inability to maintain an optimal level of inventory in the company's Stores may impact its operations adversely. Also, the company is dependent on our top 3 third-party suppliers from whom the company has purchased materials worth Rs.657.47 million, Rs.594.19 million, Rs.511.47 million, and Rs.427.61 million in six-months period ended September 30, 2025, Fiscals 2025, 2024, and 2023, respectively contributing to 26.45%, 30.14%, 30.74% and 30.70% of its total of purchases of stock in trade. Any delay on their part may adversely impact the company's inventory levels."
+  },
+  {
+   "id": 54,
+   "desc": "Successful operations of the company's New Stores are dependent on a number of factors. The company's inability to successfully establish and operate the company's New Stores may adversely affect its business, financial condition and results of operation"
+  },
+  {
+   "id": 55,
+   "desc": "The Objects of the Issue for which the funds are being raised have not been appraised by any bank or financial institutions. Any variation in the utilization of the Net Proceeds would be subject to certain compliance requirements, including prior shareholders' approval."
+  },
+  {
+   "id": 56,
+   "desc": "Majority of the ompany's business operates through a franchise agreement pursuant to which the company has acquired inventory and logistical support from its Corporate Promoter, P. N. Gadgil & Sons Limited. The use of these is governed by a franchise agreement dated February 1, 2025, as amended pursuant to the amendment agreement dated June 26, 2025, which grants the Company an exclusive right over inventory and the use of logistical support and physical store infrastructure. This dependency creates potential operational risks and the company's growth and brand management remain subject to ongoing coordination with its Corporate Promoter."
+  },
+  {
+   "id": 57,
+   "desc": "The company's revenue is influenced by seasonal trends and any dip in earnings during peak periods could disproportionately affect its overall performance."
+  },
+  {
+   "id": 58,
+   "desc": "The company's business depends on adequate working capital to support its continues growth. If the company is unable to maintain the working capital requirements, on favorable terms, it may harm its operations, financial stability, and profitability."
+  },
+  {
+   "id": 59,
+   "desc": "The company's business model is centered on physical retail stores. Given the competitive and fragmented nature of its markets, where success depends on keeping pace with trends, pricing strategies, and shifting consumer demands, there is no guarantee that the company will maintain its competitive edge. If the company fails to adapt effectively, it could significantly harm the company's financial performance, operational results, and future growth prospects."
+  },
+  {
+   "id": 60,
+   "desc": "The company engages in various transactions with related parties. Such dealings with related parties, may give rise to conflicts of interest. There is no guarantee that the terms negotiated in these transactions are as favourable as those the company may have secured with independent, third-party entities."
+  },
+  {
+   "id": 61,
+   "desc": "Failures or disruption of the company's information technology systems or enterprise resource planning systems may adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 62,
+   "desc": "The non-availability or high cost of quality gold and diamonds may adversely affect its business, results of operations, financial condition, and prospects."
+  },
+  {
+   "id": 63,
+   "desc": "Volatility in the market price of gold and diamonds has a bearing on the value of the company's inventory and may affect its income, profitability and scale of operations."
+  },
+  {
+   "id": 64,
+   "desc": "Absence of standardized pricing for precious and semi-precious stones may adversely impact the company's cost structure and profit margins"
+  },
+  {
+   "id": 65,
+   "desc": "The company's business is highly susceptible to the availability and price stability of essential raw materials used by its manufacturing partners. Any disruptions in supply or significant fluctuations in the costs of these materials could negatively affect the company's operations, financial performance, cash flows, and overall financial health."
+  },
+  {
+   "id": 66,
+   "desc": "All of the company's revenue is derived from direct sales through its physical Stores, and any adverse developments impacting these operations could negatively affect its revenue and results of operations."
+  },
+  {
+   "id": 67,
+   "desc": "Fraud, theft, employee negligence or similar incidents may adversely affect its results of operations and financial condition."
+  },
+  {
+   "id": 68,
+   "desc": "There are outstanding litigation proceedings against the company's Promoter and Directors. Any adverse outcome in such proceedings may have an adverse impact on the company's reputation, business, financial condition, results of operations and cash flows"
+  },
+  {
+   "id": 69,
+   "desc": "The company relies entirely on third party product manufacturers for the production of its jewellery, none of whom work exclusively for the company, leaving the company vulnerable to disruptions in their operations."
+  },
+  {
+   "id": 70,
+   "desc": "The company could faces customer complaints or negative publicity about its customer service. This could materially and adversely affect its reputation, results of operations and financial condition."
+  },
+  {
+   "id": 71,
+   "desc": "The company is dependents on third party manufacturers and Karigars for the production and manufacturing of all of its products. Any disruptions at such third-party production or manufacturing facilities, or failures of such third parties to adhere to the relevant quality standards may have a negative effect on the company's reputation, business and financial condition"
+  },
+  {
+   "id": 72,
+   "desc": "The company's Promoters, the company's Directors, Key Managerial Personnel and members of Senior Management have interests in the company's business other than the reimbursement of expenses incurred or normal remuneration or benefits. Further, conflicts of interest may arise out of business ventures in which certain of its Directors are interested."
+  },
+  {
+   "id": 73,
+   "desc": "Delay/ default in payment of statutory dues may attract penalties and in turn have an adverse impact on the company's financial condition."
+  },
+  {
+   "id": 74,
+   "desc": "Majority of the company's Stores operated in premises which are leased by its Corporate Promoter, P. N. Gadgil & Sons Limited and any issues related to lease renewals, unfavourable lease terms, or property title disputes could negatively impact the company'sbusiness operations and financial performance."
+  },
+  {
+   "id": 75,
+   "desc": "The company's insurance policies may not adequately cover the company against certain risks and hazards, which may have an adverse effect on the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 76,
+   "desc": "The company requires certain approvals, permits and licenses in the ordinary course of business, and any failures or delay to obtain or renew them or to comply with their conditions in the future may adversely affect its operations."
+  },
+  {
+   "id": 77,
+   "desc": "The company is dependents on the company's key management personnel and senior management.The company's failures to attract, motivate, retain and train sufficient designers and sales personnel may adversely affect its business, results of operations, financial condition and prospects may be adversely affected."
+  },
+  {
+   "id": 78,
+   "desc": "The company's operations could be adversely affected by strikes or increased wage demands by its employees or any other kind of disputes with the company's employees."
+  },
+  {
+   "id": 79,
+   "desc": "The company has trademarks application pending for its name and corporate logo. If the company is unable to protect its intellectual property rights, the company's business, results of operations and financial condition may be adversely affected. The comany might infringe upon the intellectual property rights of others and any misappropriation of its intellectual property could harm the company's competitive position"
+  },
+  {
+   "id": 80,
+   "desc": "The company's ability to access capital depends on the company's credit ratings. Non availability of credit ratings or a poor rating may restrict its access to capital and thereby adversely affect its business and results of operations."
+  },
+  {
+   "id": 81,
+   "desc": "The company  has incurred indebtedness, and an inability to comply with repayment and other covenants in the company's financing agreements could adversely affect its business and financial condition."
+  },
+  {
+   "id": 82,
+   "desc": "Jewellery purchases are discretionary and often perceived as luxury purchases. Any factor negatively impacting discretionary spending by consumers may adversely affect its business, results of operations, financial condition and prospects."
+  },
+  {
+   "id": 83,
+   "desc": "If the company fails to retain existing customers, the company may not be able to sustain its revenue base and margins, which would have a material adverse effect on the company's business and results of operations."
+  },
+  {
+   "id": 84,
+   "desc": "The company's operating margins are moderate, partly due to a higher share of sales from lower-margin gold jewellery as compared to the company's core higher-margin diamond jewellery collections. Any inability to optimize its product mix towards diamond jewellery may adversely affect its profitability."
+  },
+  {
+   "id": 85,
+   "desc": "The company has recently commenced operating its own brand-exclusive store, a business model in which the company does not have prior experience, and there can be no assurance that the company will be successful in this format."
+  },
+  {
+   "id": 86,
+   "desc": "The company purchases inventory in anticipation of sales. The company's ability to manage inventory effectively and accurately forecast demand is crucial to maintaining operational efficiency and financial stability. Any failures in these areas could significantly harm the company's business and results of operations."
+  },
+  {
+   "id": 87,
+   "desc": "The company relies on borrowings from banks and financial institutions to fund its operational and inventory requirements, and any increase in interest rates or repayment pressures may adversely affect the company's financial condition and solvency."
+  },
+  {
+   "id": 88,
+   "desc": "The Company has not yet identified specific locations for the proposed new stores and may be unable to do so in a timely or cost-effective manner."
+  },
+  {
+   "id": 89,
+   "desc": "The company's business is highly susceptible to the availability and price stability of essential raw materials used by  the company's  manufacturing partners. Any disruptions in supply or significant fluctuations in the costs of these materials could negatively affect its operations, financial performance, cash flows, and overall financial health."
+  },
+  {
+   "id": 90,
+   "desc": "Failures to protect customer payment data or personal information collected at the company's retail showrooms may result in operational disruptions, regulatory action, and damage to the company's reputation."
+  },
+  {
+   "id": 91,
+   "desc": "The company's business is susceptible to risks arising from internal fraud, employee misconduct, or staff-related issues. Any failures to maintain strict internal controls, background verification, or ethical compliance could adversely affect its operations, reputation, and financial performance."
+  },
+  {
+   "id": 92,
+   "desc": "Any actual or perceived compromise in customer safety at the company's Stores or issues relating to the quality of its products may adversely affect the company's reputation, brand, and financial performance."
+  },
+  {
+   "id": 93,
+   "desc": "The company's business operates in a competitive environment, and the company's inability to effectively compete could negatively impact its operations, financial performance, cash flows, and overall financial health. The Indian jewellery market is characterized by intense rivalry among both domestic and international players, with competition spanning pricing, product diversity, quality, and marketing strategies."
+  },
+  {
+   "id": 94,
+   "desc": "Some of the company's Directors on the company's Board have no experience of being directors in any other listed entity within India, therefore, they will be able to provide limited guidance in relation to affairs of the Company post listing."
+  },
+  {
+   "id": 95,
+   "desc": "The company's business is subject to risks arising from changes in the regulatory environment applicable to the jewellery sector, and any adverse changes may impact customer demand, increase compliance costs, or otherwise adversely affect its operations."
+  },
+  {
+   "id": 96,
+   "desc": "Any actual or perceived non-compliance with Environmental, Social and Governance (ESG) standards, particularly in relation to the sourcing of precious metals and diamonds, could adversely affect the Company's reputation, investor perception, and business operations."
+  },
+  {
+   "id": 97,
+   "desc": "The company cannot's assure the payment of dividends on the Equity Shares in the future."
+  },
+  {
+   "id": 98,
+   "desc": "The company is subject to statutory and regulatory requirements and supervision and any non-compliance by the Company or significant change in the applicable regulatory environment or an increase in compliance costs could adversely impact its profitability and growth prospects."
+  },
+  {
+   "id": 99,
+   "desc": "Failures to protect its jewellery designs, which are not registered under the Designs Act, 2000, may result in imitation by competitors and adversely affect the company's brand value and competitive position."
+  },
+  {
+   "id": 100,
+   "desc": "In this Red Herring Prospectus, we have included certain non-GAAP (\"Generally Accepted Accounting Principles\") financial measures and certain other industry measures related to the company's operations and financial performance. These non-GAAP measures and industry measures may vary from any standard methodology applicable across the Indian retailing industry and therefore may not be comparable with financial or industry related statistical information of similar nomenclature computed and presented by other companies."
+  },
+  {
+   "id": 101,
+   "desc": "Extracts of industry information included in this Red Herring Prospectus has been derived from an industry report prepared by CARE Analytics and Advisory Private Limited exclusively commissioned and paid for by the company exclusively in connection with the Issue. Any reliance on such information for making an investment decision in the Issue is subject to inherent risks."
+  },
+  {
+   "id": 102,
+   "desc": "After the completion of the Issue,the company's Promoters along with the members of its Promoter Group will continue to collectively hold majority of the shareholding in the Company, which will allow them to influence the outcome of matters requiring shareholder approval."
+  }
+ ],
+ "about": "$2c",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 32,
+   "amt": 12352
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 16,
+   "shares": 512,
+   "amt": 197632
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 17,
+   "shares": 544,
+   "amt": 209984
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 80,
+   "shares": 2560,
+   "amt": 988160
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 81,
+   "shares": 2592,
+   "amt": 1000512
+  }
+ ],
+ "slug": "pngs-reva-diamond-jewellery-limited"
+}

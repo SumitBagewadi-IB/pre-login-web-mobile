@@ -1,0 +1,735 @@
+{
+ "compDetails": {
+  "ipoId": 96420,
+  "compName": "RaajMarg Infra Investment Trust",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE2PB023011",
+  "slug": "raajmarg-infra-investment-trust"
+ },
+ "ipoDetails": {
+  "startDt": "2026-03-11",
+  "endDt": "2026-03-13",
+  "listedDt": "2026-03-24",
+  "allotDt": "2026-03-18",
+  "creditOfShares": "2026-03-20",
+  "initiationOfRefunds": "2026-03-20",
+  "compCategory": "Mainboard",
+  "lowLt": 99,
+  "uppLt": 100,
+  "lotSize": 150,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 6000
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 9736.88,
+    "totalProfit": -0.39,
+    "totalRevenue": 0
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 9747.56,
+    "totalProfit": 10.31,
+    "totalRevenue": 10.67
+   },
+   {
+    "year": 2025,
+    "totalAssets": 0,
+    "totalProfit": 0,
+    "totalRevenue": 0
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-03-11",
+   "qib": 11.6081254930674,
+   "nii": 2.55247074474256,
+   "employee": 0,
+   "retail": 0,
+   "total": 7.49
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Attractive industry sector with strong underlying fundamentals and favourable government policies."
+  },
+  {
+   "id": 2,
+   "desc": "Experienced Sponsor with consistent track record in operating and maintaining projects in the roads and\r\nhighways sector in India."
+  },
+  {
+   "id": 3,
+   "desc": "Sizeable portfolio of diversified long-term revenue generating Toll Road assets"
+  },
+  {
+   "id": 4,
+   "desc": "Portfolio of strategically located assets catering to key economic corridors of the country"
+  },
+  {
+   "id": 5,
+   "desc": "Significant growth visibility through a defined pipeline of future assets"
+  },
+  {
+   "id": 6,
+   "desc": "Concession Agreements terms with low counterparty risk"
+  },
+  {
+   "id": 7,
+   "desc": "Long term transitional support from NHAI ensuring operational continuity"
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The Trust is a newly settled trust with no operating history and limited historical financial information\r\nand, as a result, investors may not be able to assess its prospects on the basis of past records and the\r\nfinancial information disclosed in this Draft Offer Document."
+  },
+  {
+   "id": 2,
+   "desc": "The company has not executed any binding agreements with respect to the proposed acquisition of the InvIT\r\nAssets including any concession agreement or any binding agreement of Issue Proceeds including the\r\nFacility Agreement, and the company's ability to enter into the Concession Agreements and other binding\r\nagreements will impact the ability of the Investment Manager to complete this Issue."
+  },
+  {
+   "id": 3,
+   "desc": "The company has sought exemptions from the strict application of certain requirements under the InvIT\r\nRegulations including in relation to the preparation of the combined financial statements of the Trust,\r\nProject SPV and the InvIT Assets. There can be no guarantee that SEBI will grant such exemptions, in\r\na timely manner or at all."
+  },
+  {
+   "id": 4,
+   "desc": "The company has must maintain certain investment ratios, which may present additional risks to the company."
+  },
+  {
+   "id": 5,
+   "desc": "The ability of the Trust to make or maintain consistency in distributions to Unitholders depends on the\r\nfinancial performance of the Project SPV and their profitability."
+  },
+  {
+   "id": 6,
+   "desc": "The company depends on the Investment Manager, the Project Manager and the Trustee to manage its business\r\nand assets, and the company's financial condition, results of operations and cash flows and its ability to make\r\ndistributions may be harmed if the Investment Manager, Project Manager or the Trustee fails to perform\r\nsatisfactorily. The rights of the Trust and the rights of the Unitholders to recover claims against the\r\nProject Manager, the Investment Manager or the Trustee may be limited."
+  },
+  {
+   "id": 7,
+   "desc": "The company's success depends in large part upon the Investment Manager and Project Manager, the management\r\nand personnel that they employ, and their ability to attract and retain such persons."
+  },
+  {
+   "id": 8,
+   "desc": "The company is governed by the provisions of, amongst others, the InvIT Regulations and the SCRA, the\r\nimplementation and interpretation of which, is evolving. The evolving regulatory framework governing\r\ninfrastructure investment trusts in India may have a material adverse effect on the ability of certain\r\ncategories of investors to invest in the Units, our business, financial condition and results of operations\r\nand its ability to make distributions to the Unitholders."
+  },
+  {
+   "id": 9,
+   "desc": "Any payment by the Project SPV, including in the event of the termination of the Concession Agreements,\r\nis subject to a mandatory escrow arrangement which restricts its flexibility to utilise the available funds."
+  },
+  {
+   "id": 10,
+   "desc": "Upon completion of the Issue, the Sponsor may be able to exercise significant influence over activities\r\nof the Trust on which Unitholders are entitled to vote. The Sponsor and Sponsor Group's interests may\r\nbe different from the other Unitholders."
+  },
+  {
+   "id": 11,
+   "desc": "The cost of implementing new technologies for collection of tolls and monitoring the company's projects could\r\nmaterially and adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 12,
+   "desc": "The company may faces limitations and risks associated with debt financing and refinancing, which may adversely\r\naffect its operations and the company's ability to make distributions to Unitholders."
+  },
+  {
+   "id": 13,
+   "desc": "The company may be required to pay additional stamp duty if the Concession Agreements are subject to payment\r\nof stamp duty as a deed creating leasehold rights, or as a development agreement."
+  },
+  {
+   "id": 14,
+   "desc": "Certain actions of the Project SPV requires the prior approval of NHAI, and no assurance can be given\r\nthat NHAI will approve such actions in a timely manner or at all."
+  },
+  {
+   "id": 15,
+   "desc": "The Project SPV's toll-road concessions may be terminated prematurely under certain circumstances,\r\nwhich could materially affect its business, operating results, financial condition and cash flows."
+  },
+  {
+   "id": 16,
+   "desc": "Toll collections and Toll Road traffic volumes may be affected by existing or new competing roads and\r\nbridges and other modes of transportation, and any improvements to, or construction of, such roads,\r\nbridges and other modes of transportation."
+  },
+  {
+   "id": 17,
+   "desc": "The company's business will be subject to seasonal fluctuations and business and economic cycles that may affect\r\nits cash flows."
+  },
+  {
+   "id": 18,
+   "desc": "Toll rates and collections and Toll Road traffic volumes depend on regulatory limitations and number of\r\npeople using the company's roads, which in turn are dependent on factors beyond its control and are subject to\r\nsignificant fluctuations."
+  },
+  {
+   "id": 19,
+   "desc": "Leakage of the tolls collected on the toll roads may adversely affect toll collections."
+  },
+  {
+   "id": 20,
+   "desc": "The termination payment due to the company upon termination of the Concession Agreements may not adequately\r\ncompensate the company for the actual costs and investments associated with the toll roads in a timely manner or\r\nat all and thus may not provide the company with sufficient funds to repay the Units."
+  },
+  {
+   "id": 21,
+   "desc": "Toll collections are affected by applicable toll rates and revisions to such rates and the number of road\r\nusers subject to such rates."
+  },
+  {
+   "id": 22,
+   "desc": "Changes in the policies adopted by governmental entities or in the relationships of any member of the\r\nTrust with the Government or State Governments could materially and adversely affect its business,\r\nfinancial condition, results of operations and ability to make distribution to the company's Unitholders."
+  },
+  {
+   "id": 23,
+   "desc": "The company's revenues under the Transitional Support Agreement are dependent on successful continuation of\r\nunderlying tolling contracts."
+  },
+  {
+   "id": 24,
+   "desc": "The Valuation Report by RBSA Valuation Advisors LLP (the \"Valuer\"), and any underlying reports, are\r\nnot opinions on the commercial merits of the Trust or the InvIT Assets, nor are they opinions, expressed\r\nor implied, as to the future trading price of the Units or the financial condition of the Trust upon listing,\r\nand the valuation contained therein may not be indicative of the true value of the InvIT assets."
+  },
+  {
+   "id": 25,
+   "desc": "The company has referred to the data derived from (i) Technical Consultant Report commissioned from the\r\nTechnical Consultant, (ii) Traffic Reports commissioned from the Traffic Consultants and (ii) CARE\r\nIndustry Report which are based on certain bases, estimates and assumptions that are subjective in\r\nnature and may not be accurate."
+  },
+  {
+   "id": 26,
+   "desc": "Certain provisions of the standard form of Concession Agreements may be untested, and the Concession\r\nAgreements may contain certain restrictive terms and conditions which may be subject to varying\r\ninterpretations."
+  },
+  {
+   "id": 27,
+   "desc": "The company may be subject to increases in costs, including operation and maintenance costs, which the company cannot\r\nrecover by increasing toll fees under the Concession Agreements."
+  },
+  {
+   "id": 28,
+   "desc": "The company will depend on certain directors, executive officers and key employees of the Investment Manager,\r\nthe Project Manager and the Project SPV, and such entities may be unable to appoint, retain such\r\npersonnel or to replace them with similarly qualified personnel, which could have a material, adverse\r\neffect on the business, financial condition, results of operations and prospects of the Trust."
+  },
+  {
+   "id": 29,
+   "desc": "There can be no assurance that the company will be able to successfully undertake future acquisitions of road\r\nassets or efficiently manage the infrastructure road assets the company has acquired or may acquire in the future."
+  },
+  {
+   "id": 30,
+   "desc": "The Project SPV may not be able to comply with its maintenance obligations under the Concession\r\nAgreements, which may result in the termination of the Concession Agreements, the suspension of the\r\nProject SPV's rights to collect tolls or the requirement that the Project SPV pay compensation or\r\ndamages to the concessioning authority."
+  },
+  {
+   "id": 31,
+   "desc": "The company's InvIT Assets are presently uninsured and any loss or damage to such assets may materially and\r\nadversely affect its operations."
+  },
+  {
+   "id": 32,
+   "desc": "The company's InvIT Assets, the Sponsor and the Trustee are or may, from time to time, be involved in certain legal\r\nproceedings, which if determined against such parties, may have an adverse effect on the reputation,\r\nbusiness and results of operations of the Trust."
+  },
+  {
+   "id": 33,
+   "desc": "The Trust does not own the trademark \"Raajmarg Infra Investment Trust\" and the associated logo to be\r\nused by it for its business and its ability to use their respective trademark or logo may be impaired."
+  },
+  {
+   "id": 34,
+   "desc": "The company will depends on NHAI to undertake certain activities in relation to the operation and maintenance of\r\nthe InvIT Assets. Any delay, default or unsatisfactory performance by these third parties could materially\r\nand adversely affect its ability to effectively operate or maintain the InvIT Assets."
+  },
+  {
+   "id": 35,
+   "desc": "The provisional completion certificate in respect of one of the InvIT Assets has not been granted and\r\naccordingly, alternate documents have been relied upon in relation to certain disclosures made in this\r\nDraft Offer Document."
+  },
+  {
+   "id": 36,
+   "desc": "The Project SPV may be held liable for the payment of wages to the contract labourers engaged indirectly\r\nin the company's  operations."
+  },
+  {
+   "id": 37,
+   "desc": "The company may be unable to renew or maintain the statutory and regulatory permits and approvals required to\r\noperate the transport sector assets, including roads which may have an adverse effect on its business,\r\nresults of operation, financial condition and cash flows."
+  },
+  {
+   "id": 38,
+   "desc": "The results of operations of the Project SPV could be adversely affected by strikes, work stoppages or\r\nincreased wage demands by the employees of the Project SPV, and independent contracts or other\r\nsubcontractors."
+  },
+  {
+   "id": 39,
+   "desc": "Failures to comply with and changes in, safety, health and environmental laws and regulations in India\r\nmay adversely affect the business, prospects, financial condition and results of operations of the Project\r\nSPV."
+  },
+  {
+   "id": 40,
+   "desc": "The company has entered into material related party transactions and may continue to do so in the future, which\r\nmay potentially involve conflict of interests with the Unitholders."
+  },
+  {
+   "id": 41,
+   "desc": "Significant differences exist between Indian GAAP used to prepare the Sponsor's Audited Financial\r\nStatements and other accounting principles, such as Ind-AS and IFRS, with which investors may be\r\nmore familiar."
+  },
+  {
+   "id": 42,
+   "desc": "The company has received provisional credit ratings from credit rating agencies."
+  },
+  {
+   "id": 43,
+   "desc": "The Investment Manager has no experience in investment management activities for an InvIT and may\r\nnot be able to implement its investment or corporate strategies and the fees payable to the Project\r\nManager are dependent on various factors."
+  },
+  {
+   "id": 44,
+   "desc": "The Sponsor is under no obligation to provide the Trust with access to future assets, and the Trust may\r\nbe unable to bid effectively for them."
+  },
+  {
+   "id": 45,
+   "desc": "Parties to the Trust are required to maintain the eligibility conditions specified under Regulation 4 of\r\nthe InvIT Regulations on an ongoing basis. The Trust may not be able to ensure such ongoing compliance by the Sponsor, the Investment Manager, the Project Manager and the Trustee, which could\r\nresult in the cancellation of the registration of the Trust."
+  },
+  {
+   "id": 46,
+   "desc": "The Investment Manager is required to comply with certain ongoing reporting and management\r\nobligations in relation to the Trust. There can be no assurance that the Investment Manager will be able\r\nto comply with such requirements."
+  },
+  {
+   "id": 47,
+   "desc": "It may be difficult for the Unitholders to remove the Trustee or the Investment Manager."
+  },
+  {
+   "id": 48,
+   "desc": "Unitholders will have no vote in the election or removal of Directors in the Investment Manager."
+  },
+  {
+   "id": 49,
+   "desc": "The company has not been able to obtain degree certificates of the educational qualification for some of its\r\nDirectors and the company's Key Managerial Personnel and have relied on alternate documents for details of their\r\nprofile included in this Draft Offer Document."
+  },
+  {
+   "id": 50,
+   "desc": "The company is exposed to risks associated with the road sector in India."
+  },
+  {
+   "id": 51,
+   "desc": "Changing laws, rules and regulations, legal uncertainties and political situation in India may materially\r\nand adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 52,
+   "desc": "Significant increases in the price or shortages in the supply of crude oil and products derived therefrom,\r\nincluding petrol and diesel fuel, could materially and adversely affect the volume of traffic at the projects\r\noperated by the Project SPV and the Indian economy in general, including the infrastructure sector."
+  },
+  {
+   "id": 53,
+   "desc": "The company may be affected by competition law in India and any adverse application or interpretation of the\r\nCompetition Act could materially and adversely affect its business."
+  },
+  {
+   "id": 54,
+   "desc": "Social, economic and political conditions and natural disasters could have a negative effect on the company's \r\nbusiness."
+  },
+  {
+   "id": 55,
+   "desc": "Any adverse revision to India's sovereign credit rating may have a negative impact on its business."
+  },
+  {
+   "id": 56,
+   "desc": "Unitholders may not be able to enforce a judgment of a foreign court against the Trust or the Investment\r\nManager."
+  },
+  {
+   "id": 57,
+   "desc": "The Trust may be dissolved, and the proceeds from the dissolution thereof may be less than the amount\r\ninvested by the Unitholders."
+  },
+  {
+   "id": 58,
+   "desc": "The reporting requirements and other obligations of infrastructure investment trusts post-listing are still\r\nevolving. Accordingly, the level of ongoing disclosures made to and the protection granted to Unitholders\r\nmay be more limited than those made to or available to the shareholders of a company that has listed its\r\nequity shares upon a recognized stock exchange in India."
+  },
+  {
+   "id": 59,
+   "desc": "The sale or possible sale of a substantial number of Units by the Sponsor or Sponsor Group (if\r\napplicable) in the public market following the end of its lock-in requirement as prescribed under the\r\nInvIT Regulations could adversely affect the price of the Units."
+  },
+  {
+   "id": 60,
+   "desc": "Any additional debt financing or issuance of additional Units may have a material, adverse effect on the\r\nTrust's distributions, and your ability to participate in future rights offerings may be limited."
+  },
+  {
+   "id": 61,
+   "desc": "The Trust may be unable to dispose of its non-performing assets in a timely manner."
+  },
+  {
+   "id": 62,
+   "desc": "Fluctuations in the exchange rate of the Indian Rupee with respect to the U.S. Dollar or other currencies\r\nwill affect the foreign currency equivalent of the value of the Units and any distributions."
+  },
+  {
+   "id": 63,
+   "desc": "Unitholders are unable to require the redemption of their Units."
+  },
+  {
+   "id": 64,
+   "desc": "The Units have never been publicly traded and the listing of the Units on the Stock Exchanges may not\r\nresult in an active or liquid market for the Units."
+  },
+  {
+   "id": 65,
+   "desc": "Investors will not be able to sell immediately on an Indian stock exchange any of the Units purchased\r\nin the Issue until the Issue receives the appropriate trading approvals."
+  },
+  {
+   "id": 66,
+   "desc": "There is no assurance that our Units will remain listed on the Stock Exchanges."
+  },
+  {
+   "id": 67,
+   "desc": "Any future issuance of Units by us or sales of Units by the Sponsor or any of other significant\r\nUnitholders may materially and adversely affect the trading price of the Units."
+  },
+  {
+   "id": 68,
+   "desc": "Our rights and the rights of the Unitholders to recover claims against the Investment Manager or the\r\nTrustee are limited."
+  },
+  {
+   "id": 69,
+   "desc": "Information and the other rights of Unitholders under Indian law may differ from such rights available\r\nto equity shareholders of an Indian company or under the laws of other jurisdictions."
+  },
+  {
+   "id": 70,
+   "desc": "No Investor are permitted to withdraw or lower their bids) in terms of quantity of Units or the bid\r\namount) at any stage after submitting a bid."
+  },
+  {
+   "id": 71,
+   "desc": "The price of the Units may decline after the Listing Date."
+  },
+  {
+   "id": 72,
+   "desc": "Some of the company's road's assets enjoy certain benefits under Section 80-IA of the Income Tax Act and any\r\nchange in these tax benefits applicable to us may materially and adversely affect its results of\r\noperations."
+  },
+  {
+   "id": 73,
+   "desc": "Change in ownership of Project SPV may result in the inability to carry forward and set off accumulated\r\nlosses and unabsorbed depreciation, which could adversely affect cash flows and distributions to\r\nUnitholders."
+  },
+  {
+   "id": 74,
+   "desc": "Entities operating in India are subject to a variety of Government and state government tax regimes and\r\nsurcharges and changes in legislation or the rules relating to such tax regimes and surcharges could\r\nmaterially and adversely affect the company's business, prospects, cash flows and results of operations."
+  },
+  {
+   "id": 75,
+   "desc": "Tax laws are subject to changes and differing interpretations, which may materially and adversely affect\r\nits operations."
+  },
+  {
+   "id": 76,
+   "desc": "Investors may be subject to Indian taxes arising out of capital gains on the sale of Units and on any\r\ndividend or interest component of any returns from the Units."
+  },
+  {
+   "id": 77,
+   "desc": "The Trust is a newly settled trust with no operating history and limited historical financial information\r\nand, as a result, investors may not be able to assess its prospects on the basis of past records and the\r\nfinancial information disclosed in this Offer Document."
+  },
+  {
+   "id": 78,
+   "desc": "The Project SPV has not executed the concession agreements for InvIT Assets with the concessioning\r\nauthority."
+  },
+  {
+   "id": 79,
+   "desc": "The company has sought exemptions from the strict application of certain requirements under the InvIT\r\nRegulations including in relation to the preparation of the combined financial statements of the Trust,\r\nProject SPV and the InvIT Assets."
+  },
+  {
+   "id": 80,
+   "desc": "The company musts maintain certain investment ratios, which may present additional risks to the company."
+  },
+  {
+   "id": 81,
+   "desc": "The ability of the Trust to make or maintain consistency in distributions to Unitholders depends on the\r\nfinancial performance of the Project SPV and their profitability."
+  },
+  {
+   "id": 82,
+   "desc": "The company depends on the Investment Manager, the Project Manager and the Trustee to manage its business\r\nand assets, and the company's financial condition, results of operations and cash flows and the company's ability to make\r\ndistributions may be harmed if the Investment Manager, Project Manager or the Trustee fails to perform\r\nsatisfactorily. The rights of the Trust and the rights of the Unitholders to recover claims against the\r\nProject Manager, the Investment Manager or the Trustee may be limited."
+  },
+  {
+   "id": 83,
+   "desc": "The company's success depends in large part upon the Investment Manager and Project Manager, the management\r\nand personnel that they employ, and their ability to attract and retain such persons."
+  },
+  {
+   "id": 84,
+   "desc": "The company is governeds by the provisions of, amongst others, the InvIT Regulations and the SCRA, the\r\nimplementation and interpretation of which, is evolving. The evolving regulatory framework governing\r\ninfrastructure investment trusts in India may have a material adverse effect on the ability of certain\r\ncategories of investors to invest in the Units, the company's business, financial condition and results of operations\r\nand the company's ability to make distributions to the Unitholders."
+  },
+  {
+   "id": 85,
+   "desc": "Any payment by the Project SPV, including in the event of the termination of the Concession Agreements,\r\nis subject to a mandatory escrow arrangement which restricts its flexibility to utilise the available funds."
+  },
+  {
+   "id": 86,
+   "desc": "Upon completion of the Issue, the Sponsor may be able to exercise significant influence over activities\r\nof the Trust on which Unitholders are entitled to vote. The Sponsor and Sponsor Group's interests may\r\nbe different from the other Unitholders."
+  },
+  {
+   "id": 87,
+   "desc": "The cost of implementing new technologies for collection of tolls and monitoring its projects could\r\nmaterially and adversely affect the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 88,
+   "desc": "The company may faces limitations and risks associated with debt financing and refinancing, which may adversely\r\naffect its operations and the company's ability to make distributions to Unitholders."
+  },
+  {
+   "id": 89,
+   "desc": "The company may be required to pay additional stamp duty if the Concession Agreements are subject to payment\r\nof stamp duty as a deed creating leasehold rights, or as a development agreement."
+  },
+  {
+   "id": 90,
+   "desc": "Certain actions of the Project SPV requires the prior approval of NHAI, and no assurance can be given\r\nthat NHAI will approve such actions in a timely manner or at all."
+  },
+  {
+   "id": 91,
+   "desc": "The Project SPV's toll-road concessions may be terminated prematurely under certain circumstances,\r\nwhich could materially affect its business, operating results, financial condition and cash flows."
+  },
+  {
+   "id": 92,
+   "desc": "Toll collections and Toll Road traffic volumes may be affected by existing or new competing roads and\r\nbridges and other modes of transportation, and any improvements to, or construction of, such roads,\r\nbridges and other modes of transportation."
+  },
+  {
+   "id": 93,
+   "desc": "The company's business will be subject to seasonal fluctuations and business and economic cycles that may affect\r\nits cash flows."
+  },
+  {
+   "id": 94,
+   "desc": "Toll rates and collections and Toll Road traffic volumes depends on regulatory limitations and number of\r\npeople using the company's roads, which in turn are dependent on factors beyond its control and are subject to\r\nsignificant fluctuations."
+  },
+  {
+   "id": 95,
+   "desc": "Leakage of the tolls collected on the toll roads may adversely affect toll collections."
+  },
+  {
+   "id": 96,
+   "desc": "The termination payment due to the company upon termination of the Concession Agreements may not adequately\r\ncompensate the company for the actual costs and investments associated with the toll roads in a timely manner or\r\nat all and thus may not provide the company with sufficient funds to repay the Units."
+  },
+  {
+   "id": 97,
+   "desc": "Toll collections are affected by applicable toll rates and revisions to such rates and the number of road\r\nusers subject to such rates."
+  },
+  {
+   "id": 98,
+   "desc": "Changes in the policies adopted by governmental entities or in the relationships of any member of the\r\nTrust with the Government or State Governments could materially and adversely affect its business,\r\nfinancial condition, results of operations and ability to make distribution to the company's Unitholders."
+  },
+  {
+   "id": 99,
+   "desc": "The company's revenues under the Transitional Support Agreement are dependent on successful continuation of\r\nunderlying tolling contracts."
+  },
+  {
+   "id": 100,
+   "desc": "The Valuation Report by RBSA Valuation Advisors LLP (the \"Valuer\"), and any underlying reports, are\r\nnot opinions on the commercial merits of the Trust or the InvIT Assets, nor are they opinions, expressed\r\nor implied, as to the future trading price of the Units or the financial condition of the Trust upon listing,\r\nand the valuation contained therein may not be indicative of the true value of the InvIT assets."
+  },
+  {
+   "id": 101,
+   "desc": "The company has referred to the data derived from (i) Technical Consultant Report commissioned from the\r\nTechnical Consultant, (ii) Traffic Reports commissioned from the Traffic Consultants and (ii) CARE\r\nIndustry Report which are based on certain bases, estimates and assumptions that are subjective in\r\nnature and may not be accurate."
+  },
+  {
+   "id": 102,
+   "desc": "Certain provisions of the standard form of Concession Agreements may be untested, and the Concession\r\nAgreements may contain certain restrictive terms and conditions which may be subject to varying\r\ninterpretations."
+  },
+  {
+   "id": 103,
+   "desc": "The company's may be subject to increases in costs, including operation and maintenance costs, which the company cannot\r\nrecover by increasing toll fees under the Concession Agreements."
+  },
+  {
+   "id": 104,
+   "desc": "The company will depends on certain directors, executive officers and key employees of the Investment Manager,\r\nthe Project Manager and the Project SPV, and such entities may be unable to appoint, retain such\r\npersonnel or to replace them with similarly qualified personnel, which could have a material, adverse\r\neffect on the business, financial condition, results of operations and prospects of the Trust."
+  },
+  {
+   "id": 105,
+   "desc": "There can be no assurance that the company will be able to successfully undertake future acquisitions of road\r\nassets or efficiently manage the infrastructure road assets the company has acquired or may acquire in the future."
+  },
+  {
+   "id": 106,
+   "desc": "The Project SPV may not be able to comply with its maintenance obligations under the Concession\r\nAgreements, which may result in the termination of the Concession Agreements, the suspension of the\r\nProject SPV's rights to collect tolls or the requirement that the Project SPV pay compensation or\r\ndamages to the concessioning authority."
+  },
+  {
+   "id": 107,
+   "desc": "The company's InvIT Assets are presently uninsured and any loss or damage to such assets may materially and\r\nadversely affect its operations."
+  },
+  {
+   "id": 108,
+   "desc": "The company's InvIT Assets, the Sponsor and the Trustee are or may, from time to time, be involved in certain legal\r\nproceedings, which if determined against such parties, may have an adverse effect on the reputation,\r\nbusiness and results of operations of the Trust."
+  },
+  {
+   "id": 109,
+   "desc": "The Trust does not own the trademark \"Raajmarg Infra Investment Trust\" and the associated logo to be\r\nused by it for its business and its ability to use their respective trademark or logo may be impaired."
+  },
+  {
+   "id": 110,
+   "desc": "The company will depends on NHAI to undertake certain activities in relation to the operation and maintenance of\r\nthe InvIT Assets. Any delay, default or unsatisfactory performance by these third parties could materially\r\nand adversely affect its ability to effectively operate or maintain the InvIT Assets."
+  },
+  {
+   "id": 111,
+   "desc": "The provisional completion certificate in respect of one of the InvIT Assets has not been granted and\r\naccordingly, alternate documents have been relied upon in relation to certain disclosures made in this\r\nOffer Document."
+  },
+  {
+   "id": 112,
+   "desc": "The Project SPV may be held liable for the payment of wages to the contract labourers engaged indirectly\r\nin the company's operations."
+  },
+  {
+   "id": 113,
+   "desc": "The company may be unable to renew or maintain the statutory and regulatory permits and approvals required to\r\noperate the transport sector assets, including roads which may have an adverse effect on the company's business,\r\nresults of operation, financial condition and cash flows."
+  },
+  {
+   "id": 114,
+   "desc": "The results of operations of the Project SPV could be adversely affected by strikes, work stoppages or\r\nincreased wage demands by the employees of the Project SPV, and independent contracts or other\r\nsubcontractors."
+  },
+  {
+   "id": 115,
+   "desc": "Failures to comply with and changes in, safety, health and environmental laws and regulations in India\r\nmay adversely affect the business, prospects, financial condition and results of operations of the Project\r\nSPV."
+  },
+  {
+   "id": 116,
+   "desc": "The company's has entered into material related party transactions and may continue to do so in the future, which\r\nmay potentially involve conflict of interests with the Unitholders."
+  },
+  {
+   "id": 117,
+   "desc": "Significant differences exist between Indian GAAP used to prepare the Sponsor's Audited Financial\r\nStatements and other accounting principles, such as Ind-AS and IFRS, with which investors may be\r\nmore familiar."
+  },
+  {
+   "id": 118,
+   "desc": "The company's has received provisional credit ratings from credit rating agencies."
+  },
+  {
+   "id": 119,
+   "desc": "The Investment Manager has no experience in investment management activities for an InvIT and may\r\nnot be able to implement its investment or corporate strategies and the fees payable to the Project\r\nManager are dependent on various factors."
+  },
+  {
+   "id": 120,
+   "desc": "The Sponsor is under no obligation to provide the Trust with access to future assets, and the Trust may\r\nbe unable to bid effectively for them."
+  },
+  {
+   "id": 121,
+   "desc": "Parties to the Trust are required to maintain the eligibility conditions specified under Regulation 4 of\r\nthe InvIT Regulations on an ongoing basis. The Trust may not be able to ensure such ongoing compliance by the Sponsor, the Investment Manager, the Project Manager and the Trustee, which could\r\nresult in the cancellation of the registration of the Trust."
+  },
+  {
+   "id": 122,
+   "desc": "The Investment Manager is required to comply with certain ongoing reporting and management\r\nobligations in relation to the Trust. There can be no assurance that the Investment Manager will be able\r\nto comply with such requirements."
+  },
+  {
+   "id": 123,
+   "desc": "It may be difficult for the Unitholders to remove the Trustee or the Investment Manager."
+  },
+  {
+   "id": 124,
+   "desc": "Unitholders will have no vote in the election or removal of Directors in the Investment Manager."
+  },
+  {
+   "id": 125,
+   "desc": "The company has not been able to obtain degree certificates of the educational qualification for some of the company's\r\nDirectors and the company's Key Managerial Personnel and have relied on alternate documents for details of their\r\nprofile included in this Offer Document."
+  },
+  {
+   "id": 126,
+   "desc": "The company is exposed to risks associated with the road sector in India."
+  },
+  {
+   "id": 127,
+   "desc": "Changing laws, rules and regulations, legal uncertainties and political situation in India may materially\r\nand adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 128,
+   "desc": "Significant increases in the price or shortages in the supply of crude oil and products derived therefrom,\r\nincluding petrol and diesel fuel, could materially and adversely affect the volume of traffic at the projects\r\noperated by the Project SPV and the Indian economy in general, including the infrastructure sector."
+  },
+  {
+   "id": 129,
+   "desc": "The company's may be affected by competition law in India and any adverse application or interpretation of the\r\nCompetition Act could materially and adversely affect its business."
+  },
+  {
+   "id": 130,
+   "desc": "Social, economic and political conditions and natural disasters could have a negative effect on the company's\r\nbusiness."
+  },
+  {
+   "id": 131,
+   "desc": "Any adverse revision to India's sovereign credit rating may have a negative impact on the company's business."
+  },
+  {
+   "id": 132,
+   "desc": "Unitholders may not be able to enforce a judgment of a foreign court against the Trust or the Investment\r\nManager."
+  },
+  {
+   "id": 133,
+   "desc": "The Trust may be dissolved, and the proceeds from the dissolution thereof may be less than the amount\r\ninvested by the Unitholders."
+  },
+  {
+   "id": 134,
+   "desc": "The reporting requirements and other obligations of infrastructure investment trusts post-listing are still\r\nevolving. Accordingly, the level of ongoing disclosures made to and the protection granted to Unitholders\r\nmay be more limited than those made to or available to the shareholders of a company that has listed its\r\nequity shares upon a recognized stock exchange in India."
+  },
+  {
+   "id": 135,
+   "desc": "The sale or possible sale of a substantial number of Units by the Sponsor or Sponsor Group (if\r\napplicable) in the public market following the end of its lock-in requirement as prescribed under the\r\nInvIT Regulations could adversely affect the price of the Units."
+  },
+  {
+   "id": 136,
+   "desc": "Any additional debt financing or issuance of additional Units may have a material, adverse effect on the\r\nTrust's distributions, and your ability to participate in future rights offerings may be limited."
+  },
+  {
+   "id": 137,
+   "desc": "The Trust may be unable to dispose of its non-performing assets in a timely manner."
+  },
+  {
+   "id": 138,
+   "desc": "Fluctuations in the exchange rate of the Indian Rupee with respect to the U.S. Dollar or other currencies\r\nwill affect the foreign currency equivalent of the value of the Units and any distributions."
+  },
+  {
+   "id": 139,
+   "desc": "Unitholders are unable to require the redemption of their Units."
+  },
+  {
+   "id": 140,
+   "desc": "The Units have never been publicly traded and the listing of the Units on the Stock Exchanges may not\r\nresult in an active or liquid market for the Units."
+  },
+  {
+   "id": 141,
+   "desc": "Investors will not be able to sell immediately on an Indian stock exchange any of the Units purchased\r\nin the Issue until the Issue receives the appropriate trading approvals."
+  },
+  {
+   "id": 142,
+   "desc": "There is no assurance that the company's Units will remain listed on the Stock Exchanges."
+  },
+  {
+   "id": 143,
+   "desc": "Any future issuance of Units by the company or sales of Units by the Sponsor or any of other significant\r\nUnitholders may materially and adversely affect the trading price of the Units."
+  },
+  {
+   "id": 144,
+   "desc": "The company's rights and the rights of the Unitholders to recover claims against the Investment Manager or the\r\nTrustee are limited."
+  },
+  {
+   "id": 145,
+   "desc": "Information and the other rights of Unitholders under Indian law may differ from such rights available\r\nto equity shareholders of an Indian company or under the laws of other jurisdictions."
+  },
+  {
+   "id": 146,
+   "desc": "No Investor are permitted to withdraw or lower their bids) in terms of quantity of Units or the bid\r\namount) at any stage after submitting a bid."
+  },
+  {
+   "id": 147,
+   "desc": "The price of the Units may decline after the Listing Date."
+  },
+  {
+   "id": 148,
+   "desc": "Some of the company's road's assets enjoy certain benefits under Section 80-IA of the Income Tax Act and any\r\nchange in these tax benefits applicable to us may materially and adversely affect its results of\r\noperations."
+  },
+  {
+   "id": 149,
+   "desc": "Change in ownership of Project SPV may result in the inability to carry forward and set off accumulated\r\nlosses and unabsorbed depreciation, which could adversely affect cash flows and distributions to\r\nUnitholders."
+  },
+  {
+   "id": 150,
+   "desc": "Entities operating in India are subject to a variety of Government and state government tax regimes and\r\nsurcharges and changes in legislation or the rules relating to such tax regimes and surcharges could\r\nmaterially and adversely affect its business, prospects, cash flows and results of operations."
+  },
+  {
+   "id": 151,
+   "desc": "Tax laws are subject to changes and differing interpretations, which may materially and adversely affect\r\nits operations."
+  },
+  {
+   "id": 152,
+   "desc": "Investors may be subject to Indian taxes arising out of capital gains on the sale of Units and on any\r\ndividend or interest component of any returns from the Units."
+  }
+ ],
+ "about": "",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 150,
+   "amt": 15000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 1950,
+   "amt": 195000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 2100,
+   "amt": 210000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 66,
+   "shares": 9900,
+   "amt": 990000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 67,
+   "shares": 10050,
+   "amt": 1005000
+  }
+ ],
+ "slug": "raajmarg-infra-investment-trust"
+}

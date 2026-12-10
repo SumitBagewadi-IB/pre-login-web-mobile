@@ -1,0 +1,362 @@
+{
+ "compDetails": {
+  "ipoId": 94649,
+  "compName": "Gujarat Kidney & Super Speciality Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0V0W01025",
+  "slug": "gujarat-kidney-super-speciality-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2025-12-22",
+  "endDt": "2025-12-24",
+  "listedDt": "2025-12-30",
+  "allotDt": "2025-12-26",
+  "creditOfShares": "2025-12-29",
+  "initiationOfRefunds": "2025-12-29",
+  "compCategory": "Mainboard",
+  "lowLt": 108,
+  "uppLt": 114,
+  "lotSize": 128,
+  "exchange": [
+   "NSE",
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 250.8
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 297.75,
+    "totalProfit": 15.5,
+    "totalRevenue": 82.01
+   },
+   {
+    "year": 2025,
+    "totalAssets": 55.37,
+    "totalProfit": 9.41,
+    "totalRevenue": 40.24
+   },
+   {
+    "year": 2024,
+    "totalAssets": 20.53,
+    "totalProfit": 1.71,
+    "totalRevenue": 4.77
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 266.14,
+    "totalProfit": 9.9,
+    "totalRevenue": 40.1
+   },
+   {
+    "year": 2025,
+    "totalAssets": 49.11,
+    "totalProfit": 9.11,
+    "totalRevenue": 35.17
+   },
+   {
+    "year": 2024,
+    "totalAssets": 16.82,
+    "totalProfit": 1.45,
+    "totalRevenue": 4.98
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2025-12-22",
+   "qib": 1.05979748617812,
+   "nii": 5.72722424242424,
+   "employee": 0,
+   "retail": 19.0362763636364,
+   "total": 5.21
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Pre-eminence in renal sciences, with established sub-superspecialties in urology and strong capabilities in other\r\nspecialties."
+  },
+  {
+   "id": 2,
+   "desc": "`Right-sized', full service and strategically located hospitals leading to high return on capital."
+  },
+  {
+   "id": 3,
+   "desc": "Ability to attract, train and retain quality medical professionals."
+  },
+  {
+   "id": 4,
+   "desc": "Investment in infrastructure, processes and clinical excellence driving affordability, and a strong value proposition for\r\nstakeholders."
+  },
+  {
+   "id": 5,
+   "desc": "Track record of operating and financial performance and growth."
+  },
+  {
+   "id": 6,
+   "desc": "Professional management and experienced leadership."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company proposes to use a portion of the Net Proceeds from the Issue for acquisition of Parekhs Hospital Private Limited, following which the Company will be responsible for overseeing and managing the Parekhs Hospital. Its may faces difficulties in completing the acquisition within the terms mentioned in term sheet, affecting the company future plans and prospects."
+  },
+  {
+   "id": 2,
+   "desc": "The Company proposes to utilise a portion of the Net Proceeds from the Issue towards making part-payment of\r\npurchase consideration for the acquisition of Ashwini Medical Centre, pursuant to the Acquisition Agreement. In\r\ncase of delay in raising funds from the Issue, its may face challenges in paying the consideration to sellers of\r\nAshwini Medical Centre."
+  },
+  {
+   "id": 3,
+   "desc": "$2c"
+  },
+  {
+   "id": 4,
+   "desc": "The Company has acquired Harmony Medicare Private Limited, subsequent to the three month period ended June\r\n30, 2025. As its Company and Harmony Medicare Private Limited were separate entities operating independently\r\nfrom each other prior to June 30, 2025, the Restated Financial Statements does not include the financial information\r\npertaining the said acquisition. Hence, the company Restated Financial Statements for the three month period ended June\r\n30, 2025 and the Financial Years ended March 31, 2025, March 31, 2024 and March 31, 2023, are not analogous\r\nand comparable to any future financial results/statements that its may prepare."
+  },
+  {
+   "id": 22,
+   "desc": "The company is dependent on availability of nurses to provide quality healthcare services. A decline in the number of trained\r\nand available nurses may lead to a decline in its ability to provide required patient care and consequently adversely\r\naffect the company operations and performance."
+  },
+  {
+   "id": 29,
+   "desc": "If the company are unable to keep pace with technological changes, new equipment and service introductions, changes in\r\npatients' needs and evolving industry standards as well as failures or malfunction of its medical or other equipment,\r\nthe company business and financial condition may be adversely affected."
+  },
+  {
+   "id": 30,
+   "desc": "Any failures to maintain and enhance the company brand and reputation, and any negative publicity and allegations in the\r\nmedia against its, may adversely affect the level of trust in the company services and market recognition, which could further\r\nresult in an adverse impact on its business, financial condition and results of operations."
+  },
+  {
+   "id": 31,
+   "desc": "The company has assumed customary liabilities pursuant to its recent acquisitions. Any liabilities beyond the company estimates may\r\nmaterially and adversely impact its business, financial condition, cash flows, results of operations and the trading\r\nprice of the company Equity Shares."
+  },
+  {
+   "id": 32,
+   "desc": "The company hospitals faces potential reputational damage and financial consequences from any failures to provide Quality\r\nmedical treatment or service. Additionally, its are exposed to operational, reputational, and legal risks, including\r\nmalpractice or medical negligence claims, which could adversely impact the company reputation, operations, and\r\nfinancial stability."
+  },
+  {
+   "id": 33,
+   "desc": "Any variation in the utilisation of the Net Proceeds would be subject to certain compliance requirements, including\r\nprior shareholders' approval"
+  },
+  {
+   "id": 34,
+   "desc": "If the company fail to achieve favourable pricing on medical consumables, pharmacy items, drugs, and surgical instruments\r\nfrom its suppliers or are unable to pass on any cost increases to the company payers, its profitability could be materially\r\nand adversely affected."
+  },
+  {
+   "id": 35,
+   "desc": "The company Promoters have extended personal guarantees with respect to loan facilities availed by its Company.\r\nRevocation of these personal guarantees may adversely affect the company business operations and financial condition."
+  },
+  {
+   "id": 36,
+   "desc": "Some of the company doctors are not its employees. If such doctors discontinue their association with the company or are unable to\r\nprovide their services at its centres or hospitals for any reason or if the company are unable to attract or retain such doctors\r\nand other healthcare professionals, its business and results of operations may be materially and adversely affected."
+  },
+  {
+   "id": 37,
+   "desc": "The company Directors does not have any prior experience of being a director in any other listed company in India and this\r\nmay present certain potential challenges for the Company and in the event of any material non-compliance where\r\nits Directors are held liable and responsible, the company may have to appoint new directors."
+  },
+  {
+   "id": 38,
+   "desc": "Various challenges currently faced by the healthcare industry in India may adversely affect the company business, results of\r\noperations and financial condition."
+  },
+  {
+   "id": 39,
+   "desc": "The company faces competition from other healthcare service providers. If its are unable to compete effectively, the company business,\r\nresults of operations and cash flows may be materially and adversely affected."
+  },
+  {
+   "id": 40,
+   "desc": "There may have been certain instances of irregularities, discrepancies and non-compliances with respect to certain\r\ncorporate actions taken by our Company in the past. Consequently, we may be subject to regulatory actions and\r\npenalties."
+  },
+  {
+   "id": 41,
+   "desc": "The company subsidiary Raj Palmland Hospital Private Limited has experienced negative cash flow in the past and may\r\ncontinue to does so in the future, which could have a material adverse effect on the company business, prospects, financial\r\ncondition, cash flows and results of operations."
+  },
+  {
+   "id": 42,
+   "desc": "The Company has applied for registration of trademark in its name. Until such registration is granted, its Company\r\nmay not be able to prevent unauthorised use of such trademark by third parties, which may lead to the dilution of\r\nthe company goodwill."
+  },
+  {
+   "id": 43,
+   "desc": "There have been certain instances of delays and delay in filings of statutory returns in payment of statutory dues by\r\nthe Company in the past. Any failures or delay in payment of such statutory dues may expose its to statutory and\r\nregulatory action, as well as significant penalties, and may adversely impact the company business, results of operations,\r\ncash flows and financial condition."
+  },
+  {
+   "id": 44,
+   "desc": "There are outstanding litigations involving the Company, Promoters and Directors, if determined adversely, may\r\nadversely affect its business and financial condition."
+  },
+  {
+   "id": 45,
+   "desc": "The company utilize a portion of the Net Proceeds to undertake inorganic growth for which the target may not be identified.\r\nIn the event that its Net Proceeds to be utilized towards inorganic growth initiatives are insufficient for the cost of\r\nthe company proposed inorganic acquisition, its may have to seek alternative forms of funding."
+  },
+  {
+   "id": 46,
+   "desc": "Acquisitions, strategic investments, partnerships or alliances may be difficult to integrate, and may adversely affect\r\nthe company business, financial condition and results of operations."
+  },
+  {
+   "id": 47,
+   "desc": "In addition to the company existing indebtedness for its existing operations, the company may incur further indebtedness during the\r\ncourse of business. Its cannot assure that the company would be able to service its existing and/ or additional indebtedness."
+  },
+  {
+   "id": 48,
+   "desc": "A downgrade in ratings of the Company, may affect the trading price of the Equity Shares."
+  },
+  {
+   "id": 49,
+   "desc": "The company are vulnerable to failures of its information technology system, which could adversely affect the company business."
+  },
+  {
+   "id": 50,
+   "desc": "The company inability to meet its obligations, including financial and other covenants under the company debt financing\r\narrangements could adversely affect its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 51,
+   "desc": "The Company has issued Equity Shares in the last one year at a price which may be lower that of the Issue Price."
+  },
+  {
+   "id": 52,
+   "desc": "The company ability to pay dividends in the future will depends on the company earnings, financial condition, working capital\r\nrequirements, capital expenditures and restrictive covenants of its financing arrangements."
+  },
+  {
+   "id": 53,
+   "desc": "The company Promoters, Directors, Key Managerial Personnel and Senior Management have interests in its Company other\r\nthan reimbursement of expenses incurred or normal remuneration or benefits."
+  },
+  {
+   "id": 54,
+   "desc": "Fraud or misconduct by the company employees could adversely affect its reputation, business, results of operations and\r\nfinancial condition."
+  },
+  {
+   "id": 55,
+   "desc": "The company Promoters and members of the Promoter Group have significant control over the Company and have the ability\r\nto direct its business and affairs; their interests may conflict with your interests as a shareholder."
+  },
+  {
+   "id": 56,
+   "desc": "The company have certain contingent liabilities and its financial condition and profitability may be adversely affected if any\r\nof these contingent liabilities materialize."
+  },
+  {
+   "id": 57,
+   "desc": "Some of the company Promoters and Directors may have interest in entities or one or more ventures. Such ventures and its \r\nSubsidiaries, and entities controlled by the company he care engaged in a similar line of business as its Company and this may\r\nresult in conflict of interest with the company."
+  },
+  {
+   "id": 58,
+   "desc": "The company may requires additional funding to finance its operations, which may not be available on terms acceptable to\r\nthe company, or at all, and if its are unable to raise funds, the value of your investment in the company may be negatively impacted."
+  },
+  {
+   "id": 59,
+   "desc": "If the company is unable to establish and maintain an effective internal control, its business and reputation could be\r\nadversely affected."
+  },
+  {
+   "id": 60,
+   "desc": "The company funding requirements and proposed deployment of the Net Proceeds of the Issue is based on management\r\ndiscretion and has not been appraised by a bank or a financial institution and if there are any delays or cost\r\noverruns, its business, cash flows, financial condition and results of operations may be adversely affected."
+  },
+  {
+   "id": 61,
+   "desc": "Significant differences exist between Ind AS used to prepare the company financial information and other accounting\r\nprinciples, such as U.S. GAAP and IFRS, which may affect investors' assessments of its Company's financial\r\ncondition."
+  },
+  {
+   "id": 62,
+   "desc": "The average cost of acquisition of Equity Shares held by the company Promoters could be lower than the Issue Price."
+  },
+  {
+   "id": 63,
+   "desc": "There have been instances in the past, wherein insufficient stamp duty was paid while executing certain agreements\r\nduring its ordinary course of operations. Any insufficient stamp duty may impact the enforceability of agreements\r\nexecuted by the Company."
+  },
+  {
+   "id": 64,
+   "desc": "The company may not be able to maintain profitability in the future due to unforeseen reasons, market fluctuations and other\r\nexternal factors beyond its control."
+  },
+  {
+   "id": 65,
+   "desc": "The company are exposed to risks relating to the recovery of Business Transfer Collectables arising pursuant to the acquisition\r\nof M/s. Gujarat Kidney and Superspeciality Hospital."
+  },
+  {
+   "id": 66,
+   "desc": "This Red Herring Prospectus contains information from an industry report prepared by D&B India, commissioned\r\nby the company for the purpose of the Issue for an agreed fee."
+  },
+  {
+   "id": 67,
+   "desc": "The company Equity Shares have never been publicly traded, and after the Issue, the Equity Shares may experience price\r\nand volume fluctuations, and an active trading market for the Equity Shares may not develop. Further, the Issue\r\nPrice may not be indicative of the market price of the Equity Shares after the Issue."
+  },
+  {
+   "id": 68,
+   "desc": "QIBs and Non-Institutional Bidders are not permitted to withdraw or lower their Bids (in terms of quantity of Equity\r\nShares or the Bid Amount) at any stage after submitting a Bid, and Retail Individual Bidders are not permitted to\r\nwithdraw their Bids after Bid/Issue Closing Date."
+  },
+  {
+   "id": 69,
+   "desc": "Fluctuations in the exchange rate between the Indian Rupee and foreign currencies may have an adverse effect on\r\nthe value of the company Equity Shares, independent of its operating results."
+  },
+  {
+   "id": 70,
+   "desc": "There is no guarantee that the company Equity Shares will be listed on BSE and NSE in a timely manner or at all."
+  },
+  {
+   "id": 71,
+   "desc": "The requirements of being a listed company may strain its resources."
+  },
+  {
+   "id": 72,
+   "desc": "Holders of Equity Shares may be restricted in their ability to exercise pre-emptive rights under Indian law and\r\nthereby may suffer future dilution of their ownership position."
+  },
+  {
+   "id": 73,
+   "desc": "Any future issuance of Equity Shares or convertible securities or other equity linked securities by the Company\r\nmay dilute your shareholding and sales of the Equity Shares by its major shareholders may adversely affect the\r\ntrading price of the Equity Shares."
+  },
+  {
+   "id": 74,
+   "desc": "Foreign investors are subject to foreign investment restrictions under Indian laws that may limit the company ability to attract\r\nforeign investors, which may have a material adverse impact on the market price of the Equity Shares."
+  },
+  {
+   "id": 75,
+   "desc": "Rights of shareholders of companies under Indian law may be more limited than under the laws of other\r\njurisdictions."
+  },
+  {
+   "id": 76,
+   "desc": "Investors may be subject to Indian taxes arising out of capital gains on the sale of the Equity Shares."
+  },
+  {
+   "id": 77,
+   "desc": "A third party could be prevented from acquiring control of the Company because of anti-takeover provisions under\r\nIndian law."
+  },
+  {
+   "id": 78,
+   "desc": "Subsequent to the listing of the Equity Shares, the company may be subject to pre-emptive surveillance measures, such as the\r\nAdditional Surveillance Measures and the Graded Surveillance Measures by the Stock Exchanges in order to\r\nenhance the integrity of the market and safeguard the interest of investors."
+  }
+ ],
+ "about": "The Company is one of the regional healthcare companies located in the central region of state of Gujarat and operate a chain of midsized multispeciality hospitals, providing integrated healthcare services, with a focus on secondary and tertiary care. The Company, on a consolidated basis, operates seven (07) multispeciality hospitals and four (04) pharmacies operating within its Hospitals, Gujarat Kidney and Superspeciality Hospital (Vadodara), Gujarat Multispeciality Hospital (Godhra), Raj Palmland Hospital Private Limited (Bharuch), Surya Hospital and ICU (Borsad), Gujarat Surgical Hospital (Vadodara), Ashwini Medical Centre (Anand), Ashwini Medical Store (Anand) and Apex Multispeciality &amp; Trauma Center (Bharuch) with a total bed capacity of 490 beds, approved bed capacity of 445 beds and operational bed capacity of 340 beds.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 128,
+   "amt": 14592
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 1664,
+   "amt": 189696
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 1792,
+   "amt": 204288
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 68,
+   "shares": 8704,
+   "amt": 992256
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 69,
+   "shares": 8832,
+   "amt": 1006848
+  }
+ ],
+ "slug": "gujarat-kidney-super-speciality-ltd"
+}

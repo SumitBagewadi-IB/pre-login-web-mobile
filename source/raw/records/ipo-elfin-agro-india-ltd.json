@@ -1,0 +1,394 @@
+{
+ "compDetails": {
+  "ipoId": 95997,
+  "compName": "Elfin Agro India Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1FEW01013",
+  "slug": "elfin-agro-india-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-03-05",
+  "endDt": "2026-03-09",
+  "listedDt": "2026-03-12",
+  "allotDt": "2026-03-10",
+  "creditOfShares": "2026-03-11",
+  "initiationOfRefunds": "2026-03-11",
+  "compCategory": "SME",
+  "lowLt": 47,
+  "uppLt": 47,
+  "lotSize": 3000,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 25.03
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 52.35,
+    "totalProfit": 5.77,
+    "totalRevenue": 176.78
+   },
+   {
+    "year": 2025,
+    "totalAssets": 33.45,
+    "totalProfit": 5.03,
+    "totalRevenue": 145.86
+   },
+   {
+    "year": 2024,
+    "totalAssets": 24.7,
+    "totalProfit": 3.68,
+    "totalRevenue": 124.46
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-03-05",
+   "qib": 0,
+   "nii": 2.00861141011841,
+   "employee": 0,
+   "retail": 0.58628841607565,
+   "total": 1.33521126760563
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Established and proven track record."
+  },
+  {
+   "id": 2,
+   "desc": "Leveraging the experience of its Promoters."
+  },
+  {
+   "id": 3,
+   "desc": "Experienced management team and a motivated and efficient work force."
+  },
+  {
+   "id": 4,
+   "desc": "Cordial relations with our customers."
+  },
+  {
+   "id": 5,
+   "desc": "Quality Assurance & Control."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": " The company's Directors, Promoters and Group Companies are parties to certain legal proceedings. Any adverse decision in such proceedings may have a material adverse effect on  the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 2,
+   "desc": " The company's operations are dependent on the supply of raw materials. Inadequate or interrupted supply and price fluctuation of  the company's  raw materials and packaging materials could adversely affect its business, results of operations, cash flows, profitability and financial condition. Any change in guidelines by Government of India or any other governmental nodal agencies for procurement or stocking of wheat and mustard seeds can also impact prices of raw materials. Any increase in the cost of, or a shortfall in the availability of, such raw materials could have an adverse effect on  the company's business and results of operations, and seasonable variations could also result in fluctuations in  the company's  results of operations."
+  },
+  {
+   "id": 3,
+   "desc": "The company derives significant portion of  the company's revenue from sale of limited variety of  the company's products. An inability to adapt to evolving consumer preferences, anticipate regulatory requirements, and industry trends and demand for particular products, or ensure product quality may adversely impact demand for its products and consequently  the company's  business, results of operations, financial condition and cash flows and competitive position in the agro-processing industry."
+  },
+  {
+   "id": 4,
+   "desc": " The company's revenue contribution from its trading operations is subject to volatile and uncontrollable market conditions, which may materially and adversely affect its profitability, financial condition and results of operations."
+  },
+  {
+   "id": 5,
+   "desc": "The company derives significant portion of  the company's  revenues from Maida, any reduction in demand or in the production of such product could have an adverse effect on  the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 6,
+   "desc": "Substantial portion of  the company's  revenues has been dependent upon few customers. The loss of any one or more of  the company's  major customers would have a material effect on  the company's business operations and profitability."
+  },
+  {
+   "id": 7,
+   "desc": "The company's  business operations are majorly concentrated in certain geographical regions and any adverse developments affecting its operations in these regions could have a significant impact on  the company's revenue and results of operations."
+  },
+  {
+   "id": 8,
+   "desc": " The company's dependence on procurement of mustard seeds from the state of Rajasthan exposes the company to risks associated with regional concentration."
+  },
+  {
+   "id": 9,
+   "desc": " The company's  business is dependent on  the company's  Processing Units/Facilities. Any shutdown of operations of  the company's  Processing Units may have an adverse effect on  the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 10,
+   "desc": "The Company has negative cash flow in recent fiscals, details of which are given below. Sustained negative cash flow could adversely impact its business, financial condition and results of operations."
+  },
+  {
+   "id": 11,
+   "desc": "The average cost of acquisition of Equity Shares by  the company's Promoters is lower than the Issue Price."
+  },
+  {
+   "id": 12,
+   "desc": "There are certain instances of delays in the past with ROC/Statutory Authorities."
+  },
+  {
+   "id": 13,
+   "desc": "There have been some instances of delayed filing of returns and depositing of statutory dues with regulatory authorities\"."
+  },
+  {
+   "id": 14,
+   "desc": "The Company maintains high level of inventory for uninterrupted production activities."
+  },
+  {
+   "id": 15,
+   "desc": " The company's godowns are located on rental premises. If the company is unable to renew such rent agreements or relocate on commercially suitable terms, it may have a material adverse effect on  the company's business, results of operation and financial condition."
+  },
+  {
+   "id": 16,
+   "desc": "Conflicts of interest may arise out of common business objects shared by the Company and  the company's Promoter Group Entity."
+  },
+  {
+   "id": 17,
+   "desc": "The Company has entered into certain related party transactions and may continue to do so in the future."
+  },
+  {
+   "id": 18,
+   "desc": "If the company is unable to source business opportunities effectively, the company may not achieve its financial objectives."
+  },
+  {
+   "id": 19,
+   "desc": "The company may faces significant competition in  the company's business from both organized and unorganized players in the market. An inability to compete effectively may lead to a lower market share or reduced operating margins."
+  },
+  {
+   "id": 20,
+   "desc": "The company coulds be harmed by employee misconduct or errors that are difficult to detect and any such incidences could adversely affect its financial condition, results of operations and reputation."
+  },
+  {
+   "id": 21,
+   "desc": "Labour-Intensive Operations and the Potential Risks of Workforce Disruptions."
+  },
+  {
+   "id": 22,
+   "desc": "Certain initial period records of the company since incorporation are not traceable."
+  },
+  {
+   "id": 23,
+   "desc": "Certain relevant copies of experience certificates of  the company's Directors/KMP/SMP are not traceable and the company has relied on notarised undertakings for building up their profile."
+  },
+  {
+   "id": 24,
+   "desc": "As the company continues to grow,the company may not be able to effectively manage its growth and the increased complexity of  the company's business, which could negatively impact its brand and financial performance."
+  },
+  {
+   "id": 25,
+   "desc": "The company may not be successful in implementing its business strategies."
+  },
+  {
+   "id": 26,
+   "desc": " The company's continued success is dependent on  the company's senior management and skilled manpower.  The company's  inability to attract and retain key personnel may have an adverse effect on  the company's business prospects."
+  },
+  {
+   "id": 27,
+   "desc": "Any failures on  the company's  part to effectively manage its inventory may result in an adverse effect on  the company's  business, revenue from manufacturing operations and financial condition."
+  },
+  {
+   "id": 28,
+   "desc": "Delays or defaults in customer payments could adversely affect its financial condition."
+  },
+  {
+   "id": 29,
+   "desc": "Orders placed by customers may be delayed, modified, cancelled or not fully paid for by  the company's customers, which may have an adverse effect on  the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 30,
+   "desc": "General economic and market conditions in India and globally could have a material adverse effect on  the company's business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 31,
+   "desc": " The company's business requires the company to obtain and renew certain licenses and permits from government, regulatory authorities and other national/ international corporations and the failures to obtain or renew them in a timely manner may adversely affect its business operations."
+  },
+  {
+   "id": 32,
+   "desc": "The intellectual Property Rights used by the company are registered in the name of the company, but any infringement of third-party intellectual property rights or failures to protect its intellectual property rights may adversely affect  the company's business."
+  },
+  {
+   "id": 33,
+   "desc": " The company's  insurance coverage may not be adequate to protect the company against certain operating hazards and this may have a material adverse effect on  the company's business."
+  },
+  {
+   "id": 34,
+   "desc": "The company coulds become liable to customers, suffer adverse publicity and incur substantial costs as a result of defects in  the company's  products/services, which in turn could adversely affect the value of  the company's brand, and  the company's sales could be diminished if the company is associated with negative publicity."
+  },
+  {
+   "id": 35,
+   "desc": "Brand recognition is important to the success of the company's  business, and  the company's inability to build and maintain its brand names will harm the company's business, financial condition and results of operation."
+  },
+  {
+   "id": 36,
+   "desc": "Negative publicity could adversely affect its revenue model and profitability of the Company."
+  },
+  {
+   "id": 37,
+   "desc": "Some of the company's Directors and certain Key Management Personnel hold Equity Shares in the Company and are therefore interested in the Company's performance in addition to their remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 38,
+   "desc": " The company's management will have broad discretion in how the company applies the Net Proceeds of the Issue and there is no assurance that the Objects of the Offer will be achieved within the time frame expected, or at all, or that the deployment of Net Proceeds in the manner intended by the company will result in an increase in the value of your investment.  The company's Objects of the Issue have not been appraised by any bank, financial institution or other independent agency."
+  },
+  {
+   "id": 39,
+   "desc": "Portion of  the company's  Issue Proceeds are proposed to be utilized for general corporate purposes amounting to Rs. 350.00 lakhs which constitute 13.98% of the total Issue Proceeds."
+  },
+  {
+   "id": 40,
+   "desc": "The company is subject to risks arising from interest rate fluctuations, which could adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 41,
+   "desc": "The Promoter and Promoter Group will continue to exercise control post completion of the Issue and will have considerable influence over the outcome of matters."
+  },
+  {
+   "id": 42,
+   "desc": "The future operating results are difficult to predict and may fluctuate or adversely vary from the past performance."
+  },
+  {
+   "id": 43,
+   "desc": "The company has not made any alternate arrangements for meeting its regular working capital requirements. If the company is unable to manage/arrange funds (including at short notice) to meet its working capital requirements, there may be an adverse effect on the company's results of operations and financial performance."
+  },
+  {
+   "id": 44,
+   "desc": "In addition to  the company's existing indebtedness for its operations, the company may be required to obtain further loan during the course of business. There can be no assurance that the company would be able to service its existing and/or additional indebtedness."
+  },
+  {
+   "id": 45,
+   "desc": " The company's debt financing agreements contain certain restrictive covenants that may adversely affect the Company's business, credit ratings, prospects, results of operations and financial condition."
+  },
+  {
+   "id": 46,
+   "desc": " The company's operations are subject to high working capital requirements. If the company is unable to generate sufficient cash flows to allow the company to make required payments, there may be an adverse effect on  the company's results of operations."
+  },
+  {
+   "id": 47,
+   "desc": "The company's Promoters have provided personal guarantees for loans availed by the Company.  The company's  business, financial condition, results of operations, cash flows and prospects may be adversely affected by the invocation of all or any personal guarantees provided by  the company's  Promoter."
+  },
+  {
+   "id": 48,
+   "desc": " The company's lenders have charge over its movable properties, book debts, stocks in respect of finance availed by the company."
+  },
+  {
+   "id": 49,
+   "desc": "Industry information included in this prospectus has been derived from industry reports. There can be no assurance that such third-party statistical, financial and other industry information is either complete or accurate."
+  },
+  {
+   "id": 50,
+   "desc": "Information in relation to  the company's installed capacity and capacity utilization of its manufacturing facility included in this Prospectus is based on various assumptions and estimates, and future production and capacity utilization may vary."
+  },
+  {
+   "id": 51,
+   "desc": "The company relies primarily on third-party transportation providers for procurement of raw materials from its suppliers and delivery of finished products to  the company's clients. The company's  business operations, financial condition, and results of operations may be adversely affected in the event of any failures or inadequacy on the part of such service providers to fulfill their obligations."
+  },
+  {
+   "id": 52,
+   "desc": "Major fraud, lapses of internal control or system failures could adversely impact the company's business."
+  },
+  {
+   "id": 53,
+   "desc": "One of the company's  KMPs is associated with the Company for less than one year."
+  },
+  {
+   "id": 54,
+   "desc": "Any reduction in the demand for  the company's  products could lead to underutilisation of its processing units."
+  },
+  {
+   "id": 55,
+   "desc": "An inability to renew quality accreditations in a timely manner or at all, or any deficiencies in the quality of  the company's products may adversely affect its business prospects and financial performance."
+  },
+  {
+   "id": 56,
+   "desc": "The deployment of funds raised through this Issue shall not be subject to any Monitoring Agency and shall be purely dependent on the discretion of the management of the Company."
+  },
+  {
+   "id": 57,
+   "desc": "In the event there is any delay in the completion of the Issue, there would be a corresponding delay in the completion of the objects of this Issue which would in turn affect its revenues and results of operations."
+  },
+  {
+   "id": 58,
+   "desc": "There is no guarantee that  the company's Equity Shares will be listed on the SME Platform of BSE Limited in a timely manner or at all."
+  },
+  {
+   "id": 59,
+   "desc": "The Issue Price of  the company's Equity Shares may not be indicative of the market price of  the company's Equity Shares after the Issue."
+  },
+  {
+   "id": 60,
+   "desc": "After this Issue, the price of  the company's Equity Shares may be volatile, or an active trading market for  the company's  Equity Shares may not be sustained."
+  },
+  {
+   "id": 61,
+   "desc": "The investors will not be able to sell immediately on an Indian stock exchange any of the Equity Shares they purchase in the Issue."
+  },
+  {
+   "id": 62,
+   "desc": "There are restrictions on daily movements in the price of the Equity Shares, which may adversely affect a shareholder's ability to sell, or the price at which it can sell, Equity Shares at a particular point in time."
+  },
+  {
+   "id": 63,
+   "desc": "Any future issuance of Equity Shares may dilute the investors' shareholdings or sales of  the company's Equity Shares by  the company's  Promoters or Promoter Group may adversely affect the trading price of  the company's  Equity Shares."
+  },
+  {
+   "id": 64,
+   "desc": "You may be subject to Indian taxes arising out of capital gains on sale of Equity Shares."
+  },
+  {
+   "id": 65,
+   "desc": "Applicants to this Issue are not allowed to withdraw their Applications after the Issue Closing Date."
+  },
+  {
+   "id": 66,
+   "desc": " The company's ability to pay dividends in the future will depends on  the company's earnings, financial condition, working capital requirements, capital expenditures and restrictive covenants of  the company's financing arrangements."
+  },
+  {
+   "id": 67,
+   "desc": "The investors may be restricted in their ability to exercise pre-emptive rights under Indian law and may be adversely affected by future dilution of their ownership position."
+  },
+  {
+   "id": 68,
+   "desc": "Rights of shareholders under Indian law may be more limited than under the laws of other jurisdictions."
+  },
+  {
+   "id": 69,
+   "desc": " The company's Equity Shares are quoted in Indian Rupees in India, and therefore investors may be subject to potential losses arising out of exchange rate risk on the Indian Rupee and risks associated with the conversion of Indian Rupee proceeds into foreign currency."
+  }
+ ],
+ "about": "The Company is primarily engaged in the business of manufacturing of Chakki Atta (High fibre whole wheat flour), R Atta (Refined whole wheat flour), Tandoori Atta (Specialized flour), Sooji (Semolina flour), Maida (Refined Flour) and yellow mustard oil. As on the date of this prospectus, the Company has two manufacturing units that are situated at Bhilwara, Rajasthan, viz., (i) Flour Processing Unit and (ii) Mustard oil Processing Unit. The Company also engage in the trading of certain agro products, including Chana, Maize, Soyabean Refined Oil, Wheat, Groundnut Oil, etc based on the prevailing market conditions. The Company has a well-diversified customer base catering to various segments like B2B Clients, Wholesalers, Traders, Retailers and Individual consumers.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 6000,
+   "amt": 282000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 6000,
+   "amt": 282000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 9000,
+   "amt": 423000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 21000,
+   "amt": 987000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 24000,
+   "amt": 1128000
+  }
+ ],
+ "slug": "elfin-agro-india-ltd"
+}

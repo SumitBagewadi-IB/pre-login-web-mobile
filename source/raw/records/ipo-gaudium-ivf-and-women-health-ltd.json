@@ -1,0 +1,514 @@
+{
+ "compDetails": {
+  "ipoId": 94485,
+  "compName": "Gaudium IVF and Women Health Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0P8B01020",
+  "slug": "gaudium-ivf-and-women-health-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-02-20",
+  "endDt": "2026-02-24",
+  "listedDt": "2026-02-27",
+  "allotDt": "2026-02-25",
+  "creditOfShares": "2026-02-26",
+  "initiationOfRefunds": "2026-02-25",
+  "compCategory": "Mainboard",
+  "lowLt": 75,
+  "uppLt": 79,
+  "lotSize": 189,
+  "exchange": [
+   "NSE",
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 165
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 193.1,
+    "totalProfit": 24.46,
+    "totalRevenue": 104.36
+   },
+   {
+    "year": 2025,
+    "totalAssets": 88.52,
+    "totalProfit": 19.17,
+    "totalRevenue": 70.72
+   },
+   {
+    "year": 2024,
+    "totalAssets": 51.24,
+    "totalProfit": 10.32,
+    "totalRevenue": 47.89
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 178.58,
+    "totalProfit": 22.29,
+    "totalRevenue": 71.58
+   },
+   {
+    "year": 2025,
+    "totalAssets": 74.98,
+    "totalProfit": 18.63,
+    "totalRevenue": 59
+   },
+   {
+    "year": 2024,
+    "totalAssets": 51.04,
+    "totalProfit": 9.93,
+    "totalRevenue": 45.94
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-02-20",
+   "qib": 1.62439266118298,
+   "nii": 14.031678333062,
+   "employee": 0,
+   "retail": 7.55201616378278,
+   "total": 7.25
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Clinical excellence and advanced medical technologies to deliver quality healthcare."
+  },
+  {
+   "id": 2,
+   "desc": "Ability to attract, train and retain high-quality doctors and staff."
+  },
+  {
+   "id": 3,
+   "desc": "Scalable model and disciplined approach for growth."
+  },
+  {
+   "id": 4,
+   "desc": "Stable and robust financial performance."
+  },
+  {
+   "id": 5,
+   "desc": "Professional management and experienced leadership of our Promoters i.e.,  Manika Khanna and  Peeyush Khanna."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The Company is in engaged in the business of providing healthcare services mainly rendering various fertility treatments such as In Vitro Fertilization (IVF), intrauterine insemination (IUI), intracytoplasmic sperm injection (ICSI), Egg Freezing, laser assisted embryo implantation amongst others and is subject to various operational, reputational, medical and legal risks associated with the operations of healthcare services. An inability to provide quality healthcare catering to the needs of the customers could adversely affect the reputation, business prospects and financial performance of the Company."
+  },
+  {
+   "id": 2,
+   "desc": "The Company may highly dependent on doctors, nurses and other healthcare professionals and the\r\nbusiness will be impacted significantly if the Company is unable to attract / retain such professionals."
+  },
+  {
+   "id": 3,
+   "desc": "The business of the Company depends on the strength of the brand and reputation of the Company. Failure to maintain and enhance the brand and reputation, and any negative publicity and allegations in the media against the Company, even if untrue, may adversely affect the brand, reputation and trust in, services of the Company, which could result in a material adverse impact on business, financial condition, results of operations and prospects of the Company."
+  },
+  {
+   "id": 4,
+   "desc": "The Company may face challenges in further expanding operations in cities where the Company currently operate in or in other cities that the Company strategically intend to commence operations, which could have an adverse effect on the business prospects and future financial performance."
+  },
+  {
+   "id": 5,
+   "desc": "Our Company has experienced negative cash flows in the past. We cannot assure you that we will achieve or sustain profitability and not continue to incur losses going forward."
+  },
+  {
+   "id": 6,
+   "desc": "The failure to identify, understand and adapt to rapidly evolving technological advancements related to our medical equipment and technology could adversely affect our business prospects and financial performance."
+  },
+  {
+   "id": 7,
+   "desc": "If the Company fails to achieve favourable pricing from its suppliers or vendors, fail to negotiate favourable terms with its doctors, or fail to pass on any cost increases to the customers, its business, financial condition and profitability may be adversely impacted."
+  },
+  {
+   "id": 8,
+   "desc": "Failure or malfunction of our medical or other equipment, could adversely affect our ability to conduct our operations."
+  },
+  {
+   "id": 9,
+   "desc": "Proposed New IVF Centres of the Company may experience delays in construction, development and\r\ncompletion. Any delays in New IVF Center setup, due to unforeseen events, may lead to cost overruns and implementation delays, impacting our business growth."
+  },
+  {
+   "id": 10,
+   "desc": "For our business, we rely heavily on our Promoters namely, Dr. Manika Khanna and Dr. Peeyush Khanna.\r\nOur business performance may have an adverse effect by their departure or by our failure to recruit or keep them."
+  },
+  {
+   "id": 11,
+   "desc": "We do not own the business premises where our centers are located. Our Registered office and our all IVF centres are located on leased premises. Any termination, or inability to renew or inability to terminate our agreements, or breach of our agreements by the counterparty, for our Registered office or IVF centres may lead to disruptions in our operations and affect our business operations."
+  },
+  {
+   "id": 12,
+   "desc": "We are subject to risks associated to rolling out new offerings and may not successfully implement our new business models."
+  },
+  {
+   "id": 13,
+   "desc": "Compliance with applicable safety, health and environmental regulations may be costly and adversely affect the competitive position and results of operations of the Company. Regulatory reforms in the healthcare industry and associated uncertainty may adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 14,
+   "desc": "Intellectual property rights are important to our business. We may be unable to protect them from being infringed by others, including our current and / or future competitors/employees which may adversely affect our business value, financial condition and results of operations."
+  },
+  {
+   "id": 15,
+   "desc": "Operations of the Company could be impaired by failure of its third- party technology service providers."
+  },
+  {
+   "id": 16,
+   "desc": "The industry in which the Company operates is fairly competitive and our results of operations and financial condition are sensitive to, and may be materially adversely affected by competitive pricing and other factors."
+  },
+  {
+   "id": 17,
+   "desc": "In the event we fail to obtain, maintain or renew our statutory and regulatory licenses, permits and\r\napprovals required to operate our business, including due to any default on the part of the owners of the properties we lease and manage, our business, cash flows and results of operations may be adversely affected."
+  },
+  {
+   "id": 18,
+   "desc": "Our insurance coverage may not be adequate to protect us against all potential losses, which may have a material adverse effect on our business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 19,
+   "desc": "IVF Centers of the Company are susceptible to risks arising on account of fire, natural disasters or other incidents."
+  },
+  {
+   "id": 20,
+   "desc": "The Company could be exposed to risks relating to the handling of personal information, including medical data."
+  },
+  {
+   "id": 21,
+   "desc": "Our Company, one of its Promoter/Directors are parties to certain legal proceedings. Any adverse decision in such proceedings may have a material adverse effect on our business, results of operations and financial condition."
+  },
+  {
+   "id": 22,
+   "desc": "The objects of the Offer for which the funds are being raised have not been appraised by any bank or financial institutions. Any variation in the utilization of our Net Proceeds as disclosed in this Draft Red Herring Prospectus would be subject to certain compliance requirements, including prior Shareholders' approval."
+  },
+  {
+   "id": 23,
+   "desc": "Capital expenditure to the amount of Rs. 9,469.92 lakhs required towards the setting up of various IVF centres would be funded out of the Net Proceeds of the Offer. Hence, we have not made any alternate arrangements for the same. Any shortfall in raising / meeting the same could adversely affect our growth plans, operations and financial performance."
+  },
+  {
+   "id": 24,
+   "desc": "We have contingent liabilities that have not been provided for and commitments in our financial\r\nstatements, which if materialize, may adversely affect our financial condition."
+  },
+  {
+   "id": 25,
+   "desc": "Our inability to meet our obligations, including financial and other covenants under our debt financing arrangements could adversely affect our business, results of operations and financial condition."
+  },
+  {
+   "id": 26,
+   "desc": "We have availed unsecured loans that may be recalled at any time."
+  },
+  {
+   "id": 27,
+   "desc": "There are certain defaults/ delay in payment of statutory dues by us. Any further default/ delay in payment of statutory dues may attract financial penalties from the respective government authorities and in turn may have a material adverse impact on our financial condition and cash flows."
+  },
+  {
+   "id": 28,
+   "desc": "If we fail to maintain an effective system of internal controls, we may not be able to successfully manage, or accurately report, our financial risks. Despite our internal control systems, we may be exposed to operational risks, including fraud, petty theft and embezzlement, which may adversely affect our reputation, business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 29,
+   "desc": "Our operations could be adversely affected by strikes, work stoppages or increased wage demands by our employees or any other kind of disputes with our employees."
+  },
+  {
+   "id": 30,
+   "desc": "Our Company has issued Equity Shares during the preceding one year at a price that may be below the Offer Price."
+  },
+  {
+   "id": 31,
+   "desc": "Our Promoters will continue to retain significant shareholding in our Company after the Offer, which will allow them to exercise influence over us."
+  },
+  {
+   "id": 32,
+   "desc": "The Offer includes Fresh Issue and Offer for Sale by the Promoter. The proceeds from the Offer for Sale component of the Offer shall be received directly by the Promoter Selling Shareholder."
+  },
+  {
+   "id": 33,
+   "desc": "Our Directors and Promoters may enter into ventures which are in businesses similar to ours."
+  },
+  {
+   "id": 34,
+   "desc": "Our Promoters, Directors and Promoter Group hold 6,13,85,084 Equity Shares in our Company comprising 99.99% of the total issued, subscribed and paid-up equity share capital of the Company and are therefore, interested in our Company's performance in addition to reimbursement of expenses incurred and normal remuneration or benefits."
+  },
+  {
+   "id": 35,
+   "desc": "We cannot assure payment of dividends on the Equity Shares in the future."
+  },
+  {
+   "id": 36,
+   "desc": "We have entered, and will continue to enter, into related party transactions which may potentially involve conflicts of interest."
+  },
+  {
+   "id": 37,
+   "desc": "Our performance depends to a large extent on the efforts and abilities of our individual Promoters,\r\nDirectors, Key Managerial Personnel. The loss of or diminution in the services of our individual Promoter, Directors or Key Managerial Personnel could have a material adverse effect on our business, financial condition and results of operations."
+  },
+  {
+   "id": 38,
+   "desc": "The determination of the Price Band is based on various factors and assumptions and the Offer Price of the Equity Shares may not be indicative of the market price of the Equity Shares upon listing on the Stock Exchanges."
+  },
+  {
+   "id": 39,
+   "desc": "We have presented certain supplemental information of our performance and liquidity which is not\r\nprepared under or required under Ind AS."
+  },
+  {
+   "id": 40,
+   "desc": "Significant differences exist between IND AS and other accounting principles, such as US GAAP and\r\nInternational Financial Reporting Standards (\"IFRS\"), which investors may be more familiar with and consider material to their assessment of our financial condition."
+  },
+  {
+   "id": 41,
+   "desc": "Pursuant to listing of the Equity Shares, we may be subject to pre-emptive surveillance measures like Additional Surveillance Measure (ASM) and Graded Surveillance Measures (GSM) by the Stock\r\nExchanges in order to enhance market integrity and safeguard the interest of investors."
+  },
+  {
+   "id": 42,
+   "desc": "We have used information from the CARE Report, which we have commissioned and paid for purposes of confirming our understanding of the industry exclusively in connection with the Offer and any reliance on such information is subject to inherent risk."
+  },
+  {
+   "id": 43,
+   "desc": "As on date the company has contingent liabilities of Rs.4,499.34 lakhs (including interest thereon) on vis-a-vis net\r\nworth of Rs.5,885.47 lakhs for the period ended September 30, 2025 that have not been provided for and\r\ncommitments in the company's financial statements, which if materialize, may adversely affect its financial\r\ncondition."
+  },
+  {
+   "id": 44,
+   "desc": "The Company is in engaged in the business of providing healthcare services mainly rendering various\r\nfertility treatments such as In Vitro Fertilization (IVF), intrauterine insemination (IUI), intracytoplasmic\r\nsperm injection (ICSI), Egg Freezing, laser assisted embryo implantation amongst others and is subject to\r\nvarious operational, reputational, medical and legal risks associated with the operations of healthcare\r\nservices. An inability to provide quality healthcare catering to the needs of the customers could adversely\r\naffect the reputation, business prospects and financial performance of the Company."
+  },
+  {
+   "id": 45,
+   "desc": "The Company is highly dependent on doctors, nurses and other healthcare professionals and the business\r\nwill be impacted significantly if the Company is unable to attract / retain such professionals. The attrition\r\nrate of the employees during the period ended September 30, 2025, Fiscal 2025, Fiscal 2024 and Fiscal 2023\r\nwas 31%, 63%, 51% and 51%. Further, the Professional and Consultation fees paid to doctors as a\r\npercentage of the company's total expenses were 6.08% 8.28%, 12.23% and 13.78%, for the period ended September\r\n30, 2025 and for Fiscal 2025, Fiscals 2024 and Fiscal 2023."
+  },
+  {
+   "id": 46,
+   "desc": "The company has entered, and will continue to enter, into related party transactions which may potentially involve\r\nconflicts of interest."
+  },
+  {
+   "id": 47,
+   "desc": "The company is dependent on limited embryologists and the loss of or the company's inability to attract or retain such\r\npersonnels could adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 48,
+   "desc": "The business of the Company depends on the strength of the brand and reputation of the Company. Failures\r\nto maintain and enhance the brand and reputation, and any negative publicity and allegations in the media\r\nagainst the Company, even if untrue, may adversely affect the brand, reputation and trust in, services of\r\nthe Company, which could result in a material adverse impact on business, financial condition, results of\r\noperations and prospects of the Company."
+  },
+  {
+   "id": 49,
+   "desc": "The Company may faces challenges in further expanding operations in cities where the Company currently\r\noperate in or in other cities that the Company intend to commence operations, which could have an adverse\r\neffect on the business prospects and future financial performance."
+  },
+  {
+   "id": 50,
+   "desc": "The Company has experienced negative cash flows in the past. The company cannot assure that business will achieve\r\npositive cash flow and would not continue to incur losses going forward."
+  },
+  {
+   "id": 51,
+   "desc": "The company failures to identify, understand and adapt to rapidly evolving technological advancements related to\r\nthe company's medical equipment and technology could adversely affect its business prospects and financial\r\nperformance."
+  },
+  {
+   "id": 52,
+   "desc": "For the company's business, the company relies heavily on the company's Promoters namely, Manika Khanna and Peeyush Khanna.\r\nthe company's business performance may have an adverse effect by their departure or by the company's failures to recruit or\r\nkeep them."
+  },
+  {
+   "id": 53,
+   "desc": "The Company has a IVF success rates of 58.74%, 58.23%, 58.03% and 57.01% for the period ended\r\nSeptember 30,2025 and in Fiscal 2025, Fiscal 2024 and Fiscal 2023, respectively, however, the success rates\r\nin In-Vitro Fertilization (IVF) procedures may fluctuate and are subject to factors beyond direct control,\r\nwhich could negatively impact reputation and business."
+  },
+  {
+   "id": 54,
+   "desc": "If the Company fails to achieve favourable pricing from its suppliers or vendors, fails to negotiate favourable\r\nterms with its doctors, or fails to pass on any cost increases to the customers, its business, financial condition\r\nand profitability may be adversely impacted.  The company's key expenses as a percentage of  the company's total expenses were\r\n55.29%, 69.76%, 51.00% and 62.71%, during period ended September 30, 2025 and for Fiscal 2025, Fiscals\r\n2024 and Fiscal 2023."
+  },
+  {
+   "id": 55,
+   "desc": "Failures or malfunction of the company's medical or other equipment, could adversely affect its ability to conduct\r\nthe company's operations."
+  },
+  {
+   "id": 56,
+   "desc": "The Company, one of its Promoter/Directors are parties to certain legal proceedings. Any adverse decision\r\nin such proceedings may have a material adverse effect on the company's business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 57,
+   "desc": "Proposed New IVF Centres of the Company may experience delays in construction, development and\r\ncompletion. Any delays in New IVF Center setup, due to unforeseen events, may lead to cost overruns and\r\nimplementation delays, impacting its business growth."
+  },
+  {
+   "id": 58,
+   "desc": "The company's proposed expansion for setting up of 19 new centers could rely on leased or agreement-based premises,\r\nand termination of these arrangements could materially and adversely affect its business and future\r\ngrowth."
+  },
+  {
+   "id": 59,
+   "desc": "The company's dependence on the consultant Agreement with the company's Promoter i.e.Manika Khanna, along with\r\nvariability in fees and related party risks, may adversely affect its business operations and financial\r\nperformance."
+  },
+  {
+   "id": 60,
+   "desc": "The company has limited historical experience in the pharmaceutical business, with pharmacy services contributing\r\n28.85%, 16.57%, 4.08% and 0.50% of the company's revenue from operations during period ended September 30,\r\n2025 and in Fiscal 2025, 2024 and 2023, respectively. Any failures to effectively manage or expand this\r\nbusiness could adversely affect its financial condition and results of operations"
+  },
+  {
+   "id": 61,
+   "desc": "The company's operating results, including EBITDA and Profit After Tax (\"PAT\"), have experienced fluctuations in\r\nthe past and may continue to remain volatile in the future. Any decline or variability in the company's operating\r\nperformance could adversely affect its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 62,
+   "desc": "The company's Promoters will continue to retain significant shareholding in the Company after the Offer, which will\r\nallow them to exercise influence over the company."
+  },
+  {
+   "id": 63,
+   "desc": "A pending civil litigation disclosed as a contingent liability may affect the issuer's financial position."
+  },
+  {
+   "id": 64,
+   "desc": "The company's revenues are dependent on the number of new and existing patients undergoing for ovum pick-up\r\n(\"OPU\"), embryo transfer (\"ET\") procedures and the total number of cycles performed. Any fluctuation\r\nin patient inflow, conversion of consultations into procedures, or repeat cycles by existing patients may\r\nmaterially impact its operating performance and financial condition."
+  },
+  {
+   "id": 65,
+   "desc": "Failures to arrange donor, and to procure regulatory approvals and any other related permissions by the\r\npatients could adversely affect its ability to conduct surrogacy arrangement."
+  },
+  {
+   "id": 66,
+   "desc": "The company relies on centralized medical and clinical expertise for the company's service delivery model, and any disruption\r\ntherein may adversely affect its business and financial performance"
+  },
+  {
+   "id": 67,
+   "desc": "The company does not own the business premises where its centers are located. The company's Registered office and the company's all IVF\r\ncentres are located on leased premises. Any termination, or inability to renew or inability to terminate its\r\nagreements, or breach of the company's agreements by the counterparty, for the company's Registered office or IVF centres may\r\nlead to disruptions in the company's operations and affect its business operations."
+  },
+  {
+   "id": 68,
+   "desc": "Compliance with applicable safety, health and environmental regulations may be costly and adversely\r\naffect the competitive position and results of operations of the Company. Regulatory reforms in the\r\nhealthcare industry and associated uncertainty may adversely affect its business, results of operations and\r\nfinancial condition."
+  },
+  {
+   "id": 69,
+   "desc": "Intellectual property rights are important to the company's business. The company may be unable to protect them from being\r\ninfringed by others, including the company's current and / or future competitors/employees which may adversely\r\naffect its business value, financial condition and results of operations."
+  },
+  {
+   "id": 70,
+   "desc": "Operations of the Company could be impaired by failures of its third- party technology service providers."
+  },
+  {
+   "id": 71,
+   "desc": "The industry in which the Company operates is fairly competitive and the company's results of operations and\r\nfinancial condition are sensitive to, and may be materially adversely affected by competitive pricing and\r\nother factors."
+  },
+  {
+   "id": 72,
+   "desc": "The IVF industry faces structural, regulatory, and operational challenges that may affect growth. High\r\ncosts, competition, and patient sensitivities could impact demand and margins. Disruptions in technology,\r\nskilled professionals, or regulations may affect business performance."
+  },
+  {
+   "id": 73,
+   "desc": "In the event the company fails to obtain, maintain or renew the company's statutory and regulatory licenses, permits and\r\napprovals required to operate its business, including due to any default on the part of the owners of the\r\nproperties the company leases and manage, the company's business, cash flows and results of operations may be adversely\r\naffected."
+  },
+  {
+   "id": 74,
+   "desc": "The company's insurance coverage may not be adequate to protect the company against all potential losses, which may have a\r\nmaterial adverse effect on the company's business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 75,
+   "desc": "IVF Centers of the Company are susceptible to risks arising on account of fire, natural disasters or other\r\nincidents."
+  },
+  {
+   "id": 76,
+   "desc": "The Company could be exposed to risks relating to the handling of personal information, including medical\r\ndata."
+  },
+  {
+   "id": 77,
+   "desc": "The objects of the Offer for which the funds are being raised have not been appraised by any bank or\r\nfinancial institutions. Any variation in the utilization of  the company's Net Proceeds as disclosed in this Red Herring\r\nProspectus would be subject to certain compliance requirements, including prior Shareholders' approval."
+  },
+  {
+   "id": 78,
+   "desc": "Capital expenditure to the amount of Rs. 5,000.00 lakhs required towards the setting up of various IVF\r\ncentres would be funded out of the Net Proceeds of the Offer. Hence, the company has not made any alternate\r\narrangements for the same. Any shortfall in raising / meeting the same could adversely affect its growth\r\nplans, operations and financial performance."
+  },
+  {
+   "id": 79,
+   "desc": "The company's inability to meet its obligations, including financial and other covenants under the company's debt financing\r\narrangements could adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 80,
+   "desc": "There are certain defaults/ delay in payment of statutory dues by the company. Any further default/ delay in payment\r\nof statutory dues may attract financial penalties from the respective government authorities and in turn\r\nmay have a material adverse impact on the company's financial condition and cash flows."
+  },
+  {
+   "id": 81,
+   "desc": "Any change in the company's statutory auditors, including resignations, may be viewed adversely by investors and\r\nregulatory authorities as it relates to continuity in financial reporting and audit quality. Such changes could\r\nlead to increased scrutiny of its financial statements and internal controls."
+  },
+  {
+   "id": 82,
+   "desc": "The company's performance depends to a large extent on the efforts and abilities of its individual Promoters,\r\nDirectors, Key Managerial Personnel. The loss of or diminution in the services of the company's individual Promoter,\r\nDirectors or Key Managerial Personnel could have a material adverse effect on the company's business, financial\r\ncondition and results of operations."
+  },
+  {
+   "id": 83,
+   "desc": "If the company fails to maintain an effective system of internal controls, the company may not be able to successfully manage,\r\nor accurately report, the company's financial risks. Despite its internal control systems, the company may be exposed to\r\noperational risks, including fraud, petty theft and embezzlement, which may adversely affect its\r\nreputation, business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 84,
+   "desc": "The company's operations could be adversely affected by strikes, work stoppages or increased wage demands by the company's\r\nemployees or any other kind of disputes with its employees."
+  },
+  {
+   "id": 85,
+   "desc": "The Offer includes Fresh Issue and Offer for Sale by the Promoter. The proceeds from the Offer for Sale\r\ncomponent of the Offer shall be received directly by the Promoter Selling Shareholder."
+  },
+  {
+   "id": 86,
+   "desc": "The company's Directors and Promoters may enter into ventures which are in businesses similar to the company's."
+  },
+  {
+   "id": 87,
+   "desc": "The company's Promoters, Directors and Promoter Group hold 6,13,85,084 Equity Shares in the Company\r\ncomprising 99.98% of the total issued, subscribed and paid-up equity share capital of the Company and\r\nare therefore, interested in the Company's performance in addition to reimbursement of expenses\r\nincurred and normal remuneration or benefits."
+  },
+  {
+   "id": 88,
+   "desc": "The company cannot assure payment of dividends on the Equity Shares in the future."
+  },
+  {
+   "id": 89,
+   "desc": "The determination of the Price Band is based on various factors and assumptions and the Offer Price of\r\nthe Equity Shares may not be indicative of the market price of the Equity Shares upon listing on the Stock\r\nExchanges."
+  },
+  {
+   "id": 90,
+   "desc": "The company has presented certain supplemental information of the company's performance and liquidity which is not\r\nprepared under or required under Ind AS."
+  },
+  {
+   "id": 91,
+   "desc": "Significant differences exist between IND AS and other accounting principles, such as US GAAP and\r\nInternational Financial Reporting Standards (\"IFRS\"), which investors may be more familiar with and\r\nconsider material to their assessment of the company's financial condition."
+  },
+  {
+   "id": 92,
+   "desc": "Pursuant to listing of the Equity Shares, the company may be subject to pre-emptive surveillance measures like\r\nAdditional Surveillance Measure (ASM) and Graded Surveillance Measures (GSM) by the Stock\r\nExchanges in order to enhance market integrity and safeguard the interest of investors."
+  },
+  {
+   "id": 93,
+   "desc": "The company has used information from the Infomerics Research Report, which the company has commissioned and paid\r\nfor purposes of confirming its understanding of the industry exclusively in connection with the Offer and\r\nany reliance on such information is subject to inherent risk."
+  },
+  {
+   "id": 94,
+   "desc": "The average cost of acquisition of Equity Shares of face value of Rs. 5 each held by the company's Promoters could be\r\nlower than the Offer Price."
+  }
+ ],
+ "about": "The company is engaged in IVF (In vitro fertilization) treatment in India and has grown into several states with Hub\r\nand spoke model over the years. Gaudium IVF is founded by our Promoter Dr. Manika Khanna, a specialist with advanced training in gynecological endoscopic surgery from Kiel, Germany, and in Gynaec Endoscopy from Melbourne IVF Gujarat Private Limited. The company operates 30+ locations, which comprises of 7 hubs (centers) and 28 spokes (company has entered into a strategic alliance with Spokes i.e Infertility Expert to achieve the mutual goal of spreading awareness about ART and IVF treatment). Its treatments include In Vitro Fertilization (IVF), Intracytoplasmic Sperm Injection (ICSI), Intrauterine Insemination (IUI) and ovulation induction, all its treatment is carefully designed to address a variety of infertility challenges for both male and female.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 189,
+   "amt": 14931
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 2457,
+   "amt": 194103
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 2646,
+   "amt": 209034
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 66,
+   "shares": 12474,
+   "amt": 985446
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 67,
+   "shares": 12663,
+   "amt": 1000377
+  }
+ ],
+ "slug": "gaudium-ivf-and-women-health-ltd"
+}

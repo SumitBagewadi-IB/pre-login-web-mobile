@@ -1,0 +1,401 @@
+{
+ "compDetails": {
+  "ipoId": 74748,
+  "compName": "Augmont Enterprises Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE16W401027",
+  "slug": "augmont-enterprises-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-08-21",
+  "endDt": "2026-08-25",
+  "listedDt": "2026-08-31",
+  "allotDt": "2026-08-27",
+  "creditOfShares": "2026-08-28",
+  "initiationOfRefunds": "2026-08-28",
+  "compCategory": "Mainboard",
+  "lowLt": 750,
+  "uppLt": 788,
+  "lotSize": 19,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 825
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 1257.14,
+    "totalProfit": 333.92,
+    "totalRevenue": 94186.21
+   },
+   {
+    "year": 2025,
+    "totalAssets": 1857.7,
+    "totalProfit": 217.81,
+    "totalRevenue": 66230.78
+   },
+   {
+    "year": 2024,
+    "totalAssets": 760.77,
+    "totalProfit": 73.54,
+    "totalRevenue": 34921.49
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2025,
+    "totalAssets": 556.85,
+    "totalProfit": 111.04,
+    "totalRevenue": 56241.56
+   },
+   {
+    "year": 2024,
+    "totalAssets": 512.17,
+    "totalProfit": 57.02,
+    "totalRevenue": 32505.78
+   },
+   {
+    "year": 2023,
+    "totalAssets": 527.64,
+    "totalProfit": 38.6,
+    "totalRevenue": 30017.79
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-08-21",
+   "qib": 226.95952420212,
+   "nii": 121.474926309379,
+   "employee": 21.1432133950837,
+   "retail": 30.983157559001,
+   "total": 105.78
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Deep domain knowledge of the gold and silver industry with an integrated model and a well-established\r\nbrand."
+  },
+  {
+   "id": 2,
+   "desc": "Diversified business model with synergies in operations."
+  },
+  {
+   "id": 3,
+   "desc": "Efficient procurement operations and a wide distribution network."
+  },
+  {
+   "id": 4,
+   "desc": "Scalable technology enabled ecosystem with robust price discovery mechanism."
+  },
+  {
+   "id": 5,
+   "desc": "Track record of improved profit after tax of ?759.66 million in Fiscal 2024 to ?3,483.00 million in Fiscal\r\n2026."
+  },
+  {
+   "id": 6,
+   "desc": "Experienced Promoter and senior management team."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company primarily conduct its business through the company's two online platforms `Augmont SPOT' and `Augmont Gold\r\nFor All', which are owned and operated by it, and any significant disruptions in the company's information technology\r\nsystems or breaches of data security could adversely affect its business and reputation."
+  },
+  {
+   "id": 2,
+   "desc": "Volatility in the market price of gold and silver affects the demand for the company's products and the valuation of its \r\ninventory, and such volatility may adversely affect the company's business, results of operations, financial condition and\r\ncash flows."
+  },
+  {
+   "id": 3,
+   "desc": "The company derives a substantial portion of its revenues from enterprise sales through the company's `Augmont SPOT' platform\r\nand international sales (representing 92.90%, 95.72% and 95.88% of its revenue from operations for Fiscals\r\n2026, 2025 and 2024, respectively) and any decline in revenues generated from this business could adversely\r\naffect the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 4,
+   "desc": "The company's business is dependent on the continuous and cost-effective procurement of gold and silver bullion. The\r\ncountries or regions its currently import bullion from, may become subject to sanctions, import duties or export\r\ncontrols and the company's inability to procure sufficient quantities of bullion may have an adverse effect on its business,\r\nresults of operations and financial condition."
+  },
+  {
+   "id": 5,
+   "desc": "The company has issued Equity Shares during the preceding 12 months at prices that may be lower than the Offer Price."
+  },
+  {
+   "id": 6,
+   "desc": "The company depends on its price discovery capabilities to set competitive benchmark prices for gold and silver products\r\nand inaccuracies in pricing the company's products or disruptions in the technology driving it, could have an adverse\r\neffect on its business and reputation."
+  },
+  {
+   "id": 7,
+   "desc": "The company depends on certain key customers for a significant portion of its revenues with the company's top 10 customers\r\naccounting for 52.09%, 35.72% and 36.63%, of the company's revenue from operations for Fiscals 2026, 2025 and 2024,\r\nrespectively. The company does not execute any long-term agreements with any of its customers. Consequently, any\r\ninability to procure new orders on a regular basis or the company's inability to diversify its customer base could have an\r\nadverse effect on the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 8,
+   "desc": "The company is exposed to risks associated with its hedging activities, and any failures in the company's hedging strategy or\r\nexecution may adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 9,
+   "desc": "The company cannot access debt financing to finance its working capital requirements. If the company is unable to access\r\nadequate and cost-effective funding in a timely manner due to these restrictions, it may have an adverse effect\r\non the company's business operations, liquidity position and overall financial performance."
+  },
+  {
+   "id": 10,
+   "desc": "The company has entered into certain transactions with related parties in the past and may continue to do so in the\r\nfuture. These transactions or any future transactions with its related parties could potentially involve conflicts\r\nof interest."
+  },
+  {
+   "id": 11,
+   "desc": "The company derives a portion of its revenues from franchise/partner/associate/other channels (representing 3.05%,\r\n1.84% and 2.05% of the company's revenue from operations for Fiscals 2026, 2025 and 2024, respectively), any decline in\r\nrevenues generated from franchise/partner/associate/other channels operations could adversely affect its \r\nbusiness, results of operations and financial condition."
+  },
+  {
+   "id": 12,
+   "desc": "The company's refining and jewellery manufacturing operations involve activities and materials which are hazardous in\r\nnature and are subject to operating risks, and any accident, equipment failures, interruption in such operations\r\nmay adversely affect the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 13,
+   "desc": "There have been certain instances of delays, or errors in the past in relation to form filings with the Registrar\r\nof Companies, Maharashtra at Mumbai and instances of delays of filing of Forms GSTR3B with the tax\r\nauthorities. The company may be subject to regulatory actions and penalties for any such past or future delays or errors\r\nand its business, financial condition and reputation may be adversely affected."
+  },
+  {
+   "id": 14,
+   "desc": "The company requires sizeable amounts of working capital for its continued operation and growth. The company's inability to meet\r\nits working capital requirements could have an adverse effect on the company's business, results of operations and\r\nfinancial condition."
+  },
+  {
+   "id": 15,
+   "desc": "The company is exposed to risks relating to theft and fraud in the company's operations, including the potential for\r\nmisappropriation of gold and silver, fraudulent transactions, and cyber theft. Any incidents of theft or fraud,\r\nwhether internal or external, could adversely affect its business, results of operations, and financial condition."
+  },
+  {
+   "id": 16,
+   "desc": "The company is required to adhere to stringent quality management processes to ensure that the gold and silver its sell\r\nmeet specific quality requirements. Any failures to comply with these quality standards could adversely affect\r\nthe company's business and reputation."
+  },
+  {
+   "id": 17,
+   "desc": "The Company, Subsidiaries, Promoters, Group Companies, Directors, Key Managerial Personnel and Senior\r\nManagement Personnel are involved in certain legal and regulatory proceedings. Any adverse decision in such\r\nproceedings may have an adverse effect on the company's business, financial condition, cash flows and results of\r\noperations."
+  },
+  {
+   "id": 18,
+   "desc": "The company's inability to maintain or enhance the popularity of its `Augmont' brand may adversely affect the company's business,\r\nresults of operations and financial condition and any negative publicity, customer complaints, or adverse media\r\ncoverage could also damage its brand reputation and impact customer perception."
+  },
+  {
+   "id": 19,
+   "desc": "The company is required to comply with a stringent regulatory framework for operations and maintain several licenses\r\nand permits. Its failures to comply with applicable rules and regulations or maintain the licenses required for\r\nthe company's business, or any changes to the existing legal framework or the introduction of new regulations, could have\r\nan adverse effect on its business and reputation."
+  },
+  {
+   "id": 20,
+   "desc": "Government measures and public appeals discouraging gold purchases may adversely impact demand for gold\r\nand the company's business."
+  },
+  {
+   "id": 21,
+   "desc": "One of the company's Material Subsidiaries, Augmont Goldtech Private Limited, operates a digital gold business in an\r\nevolving regulatory environment, and any future regulatory framework, including potential convergence with\r\nelectronic gold receipts and bullion exchange norms, may impose significant compliance requirements and\r\nadversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 22,
+   "desc": "Under-utilization of the company's manufacturing and refining facilities could have an adverse effect on its business,\r\nresults of operations and financial condition."
+  },
+  {
+   "id": 23,
+   "desc": "The company's insurance coverage may not adequately protect it against all losses or the insurance cover may not be\r\navailable for all the losses as per the insurance policy, which could adversely affect business, results of\r\noperations and financial condition."
+  },
+  {
+   "id": 24,
+   "desc": "Riddisiddhi Bullions Limited, one of the company's promoter group entities, was in the past restrained from buying, selling\r\nor dealing in the securities markets from August 20, 2015 to April 5, 2018 in a matter involving trading in illiquid stock options. Further, the Company has also voluntarily availed benefit of a settlement scheme\r\ninitiated by SEBI and settled the matter by paying the applicable settlement amount."
+  },
+  {
+   "id": 25,
+   "desc": "The company depends on third-party logistics providers to enable the doorstep delivery of its products and any disruption\r\nin the services provided by these logistics providers, or security breaches during transportation could have an\r\nadverse effect on the company's business and reputation."
+  },
+  {
+   "id": 26,
+   "desc": "The company is exposed to the industry-wide threats and challenges inherent to its operations, and any failures in\r\neffectively managing such threats and challenges may have an adverse impact on its business, results of\r\noperations, financial condition and cash flows."
+  },
+  {
+   "id": 27,
+   "desc": "A decline in gold or silver prices could reduce the company's revenue and, given its thin operating margins, may\r\nmaterially impact the company's profitability and net worth."
+  },
+  {
+   "id": 28,
+   "desc": "The company's inability to effectively manage or grow its delivery network may adversely affect the company's business, results of\r\noperations and financial condition."
+  },
+  {
+   "id": 29,
+   "desc": "The company's revenue and working capital requirements are sensitive to movements in gold and silver prices."
+  },
+  {
+   "id": 30,
+   "desc": "The company depends on strategic arrangements for its current operations and to grow the company's business and the termination\r\nof such arrangements may have an adverse effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 31,
+   "desc": "The company exports its products to various countries and the company's revenue from outside India represented 6.05%, 12.16%\r\nand 4.67% of its revenue from operations for Fiscals 2026, 2025 and 2024, respectively. As such, the company's \r\ninternational operations expose it to complex management, legal, tax and economic risks, which could\r\nadversely affect the company's business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 32,
+   "desc": "Refining dorÃ© bars involves inherent costs, time delays and risk of metal losses that could adversely affect the company's \r\noperational efficiency, inventory valuation and profitability."
+  },
+  {
+   "id": 33,
+   "desc": "The company's business operates on thin operating margins, and even minor disruptions, hedging, liquidity or execution\r\ncould materially impact its profitability."
+  },
+  {
+   "id": 34,
+   "desc": "The company's past performance may not be indicative of its future growth, primarily since the company's business is characterized\r\nby high transaction volumes and low operating margins, which exposes it to significant operational, financial\r\nand market risks. The company may not be able to effectively sustain or manage its growth or execute the company's growth\r\nstrategies, which could have an adverse effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 35,
+   "desc": "If the company fails to integrate or manage acquired companies or businesses efficiently, its overall profitability and\r\ngrowth plans could be adversely affected."
+  },
+  {
+   "id": 36,
+   "desc": "The company operates in a competitive business environment and if the company is unable to compete effectively, its may lose\r\nmarket share and the company's profits may decline, which may adversely affect its business, results of operations and\r\nfinancial condition."
+  },
+  {
+   "id": 37,
+   "desc": "The company's refining units are located in Rudrapur, Uttarakhand and Mumbai, Maharashtra, and its jewellery\r\nmanufacturing unit is located in Sitapur SEZ, Jaipur, Rajasthan. Further, 101 of the company's `Gold for All' centers are\r\nlocated in the states of Andhra Pradesh, Telangana and Karnataka, and 5 `Gold for All' centres are located in Tamil Nadu in the Southern region of India. Any adverse developments affecting these regions could have an\r\nadverse effect on its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 38,
+   "desc": "The company's business depends upon maintaining high levels of customer trust and satisfaction for its operations. Any\r\nnegative incidents, such as disputes over quality and standard of gold and silver provided, and trading\r\ndiscrepancies, could have an adverse effect on the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 39,
+   "desc": "The company's Group Company and member of its Promoter Group, including Riddisiddhi Bullions Limited and the \r\nCompany has common pursuits and any conflicts of interest may affect its business, results of operations and\r\nfinancial condition."
+  },
+  {
+   "id": 40,
+   "desc": "For its jewellery business, if the company is unable to provide new designs or update its collections in accordance\r\nwith customer preferences, it could adversely affect the company's business prospects, results of operations and cash flows."
+  },
+  {
+   "id": 41,
+   "desc": "The company does not have significant experience in facilitating the trading of lab grown diamonds on its platform. The company's \r\ninability to compete successfully against other companies that are well established may adversely affect its \r\nbusiness and results of operations."
+  },
+  {
+   "id": 42,
+   "desc": "The company's inability to accurately forecast demand for its products and manage the company's inventory may have an adverse\r\neffect on its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 43,
+   "desc": "The company's continued success is dependent on its Directors, senior management and skilled manpower. The company's inability\r\nto attract and retain key personnel or the loss of services of such personnel may have an adverse effect on its \r\nbusiness prospects."
+  },
+  {
+   "id": 44,
+   "desc": "Certain of the company's Promoters and Senior Management Personnel does not have formal educational qualifications\r\nand/or prior work experience, which may affect their ability to contribute effectively to the company's business."
+  },
+  {
+   "id": 45,
+   "desc": "The company's contingent liabilities could adversely affect its financial condition if they materialise."
+  },
+  {
+   "id": 46,
+   "desc": "The company has incurred negative cash flows from operating activities in the past and may incur negative cash flows\r\nin the future."
+  },
+  {
+   "id": 47,
+   "desc": "There have been certain instances of non-payments or delays in payment of statutory dues by the company in the past.\r\nAny non-payment or delay in payment of statutory dues by the company in the future, may result in the imposition of\r\npenalties and in turn may have an adverse effect on the company's business, financial condition, results of operation and\r\ncash flows."
+  },
+  {
+   "id": 48,
+   "desc": "The company is subject to various Indian laws and regulations regarding privacy and data security, and the company or its \r\ncustomers may be subject to regulations related to the handling and transfer of certain types of sensitive and\r\nconfidential information. Any failures to comply with these laws and regulations could impose significant penal\r\nburden and could adversely impact the company's business and results of operations."
+  },
+  {
+   "id": 49,
+   "desc": "Failures in internal control systems could cause operational errors which may have an adverse effect on the company's \r\nreputation, business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 50,
+   "desc": "Any failures to protect the company's intellectual property rights could adversely affect its competitive position, business,\r\nfinancial condition and results of operations."
+  },
+  {
+   "id": 51,
+   "desc": "If the company inadvertently infringe on the intellectual property rights of others, its business and results of operations\r\nmay be adversely affected."
+  },
+  {
+   "id": 52,
+   "desc": "Certain sections of this Red Herring Prospectus disclose information from the Technopak Report which has\r\nbeen prepared exclusively for the Offer and commissioned and paid for by it exclusively in connection with the\r\nOffer and any reliance on such information for making an investment decision in the Offer is subject to inherent\r\nrisks."
+  },
+  {
+   "id": 53,
+   "desc": "The company's Promoters, members of its Promoter Group and Priyank Rakesh Kothari, nephew of Dimple Mukesh\r\nKothari and grandson of Manakchand Saremal Kothari and Devkumari Manekchand Kothari will continue to\r\nhold a significant equity stake in the Company after the Offer and their interests may differ from those of the\r\nother shareholders."
+  },
+  {
+   "id": 54,
+   "desc": "Certain non-GAAP financial measures relating to the company's operations and financial performance have been\r\nincluded in this Red Herring Prospectus. These non-GAAP financial measures are not measures of operating\r\nperformance or liquidity defined by Ind AS and may not be comparable."
+  },
+  {
+   "id": 55,
+   "desc": "The company's funding requirements and proposed deployment of the Net Proceeds of the Offer are proposed to be utilised\r\nto fulfil its working capital requirements and have not been appraised by a bank or a financial institution and\r\nif there are any delays or cost overruns, the company's business, cash flows, financial condition and results of operations\r\nmay be adversely affected."
+  },
+  {
+   "id": 56,
+   "desc": "Any variation in the utilization of the Net Proceeds as disclosed in this Red Herring Prospectus shall be subject\r\nto certain compliance requirements, including prior approval of the shareholders of the Company."
+  },
+  {
+   "id": 57,
+   "desc": "The Company does not have any comparable listed peers and, therefore, investors must rely on their own\r\nexamination of the Company."
+  },
+  {
+   "id": 58,
+   "desc": "The company's ability to pay dividends in the future will depends upon its future earnings, financial condition, cash flows,\r\nworking capital requirements and capital expenditures and the terms of the company's financing arrangements."
+  },
+  {
+   "id": 59,
+   "desc": "The company's Registered and Corporate Office, and key operational centers including manufacturing facilities are\r\nlocated on premises that is held by it on a leave and license basis. If these leases and license agreements are\r\nterminated or not renewed and the company is not able to identify alternative premises on terms acceptable to the company, it could\r\nadversely affect its business, financial condition, results of operations, and cash flows."
+  },
+  {
+   "id": 60,
+   "desc": "The lease agreements with the company's landlords are required to be stamped in accordance with the relevant state stamp\r\nduty legislation and registered under the Registration Act, 1908. Any failures to register and/or appropriately\r\npay stamp duty on such agreements may affect its ability to enforce such agreements."
+  },
+  {
+   "id": 61,
+   "desc": "Acquisitions of certain of its Subsidiaries by the Company, were undertaken without obtaining valuation\r\nreports."
+  },
+  {
+   "id": 62,
+   "desc": "The company has incurred indebtedness and an inability to comply with repayment and other covenants in the company's financing\r\nagreements could adversely affect its business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 63,
+   "desc": "The transfer price at which the Equity Shares have been transferred by Mohinidevi Bhawarlal Kothari,\r\nKalawati Prithviraj Kothari and Manakchand Saremal Kothari, the company's Promoters to Mahendra Kumar\r\nNemichand Bafna, one of its Whole-time Directors and Sachin Kothari, one of the company's Non-executive Directors\r\nduring the preceding 12 months may be lower than the Offer Price."
+  },
+  {
+   "id": 64,
+   "desc": "The company has relied on affidavits for evidencing past work experience or educational qualifications for one of its \r\nPromoters and one of the company's Senior Management Personnel, and its cannot independently verify the accuracy of\r\nsuch information."
+  },
+  {
+   "id": 65,
+   "desc": "The Offer Price, market capitalization to total revenue multiple and price to earnings ratio based on the Offer\r\nPrice of the Company, may not be indicative of the market price of the Equity Shares on listing."
+  }
+ ],
+ "about": "We are an integrated gold and silver platform in India serving businesses and consumers, with a presence across 24 states, as of March 31, 2026. Our operations span across multiple segments of the gold and silver value chain including procurement and refining, bullion trading, digital gold offerings, jewellery manufacturing, international sales and facilitating gold-backed financial services. We have been recognised as India's `Number 1 Gold Platform of the year 2024-2025' by the India Gold Conference. We are one of the few companies in India with a presence across both, online and offline channels for the purchase of gold and silver.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 19,
+   "amt": 14972
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 247,
+   "amt": 194636
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 266,
+   "amt": 209608
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 66,
+   "shares": 1254,
+   "amt": 988152
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 67,
+   "shares": 1273,
+   "amt": 1003124
+  }
+ ],
+ "slug": "augmont-enterprises-ltd"
+}

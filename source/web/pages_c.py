@@ -260,4 +260,4 @@ def index_detail(d=None):
         {'@type': 'ListItem', 'position': 3, 'name': name, 'item': f'{SITE}/indices/{d["slug"]}'}]}]
     return page('index-' + d['slug'], f'{name} Today: Live Level, Day Range & 52-Week High/Low | Indiabulls Securities',
                 f'{name} ({sym}) at {num(ltp)}, {pct:+.2f}% today. See open, high, low, previous close and 52-week range, and invest through index funds, ETFs or F&O.',
-                body, '/stock/market-movers', ld)
+                body, '/stock/market-movers', ld, robots='noindex, follow, max-image-preview:large')

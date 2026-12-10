@@ -1,0 +1,356 @@
+{
+ "compDetails": {
+  "ipoId": 71574,
+  "compName": "Veritas Finance Ltd",
+  "ind": null,
+  "logoUrl": "http://complogosapi.cmots.com/complogodata/VERITASFINANCELIMITED_38251966_71574.png",
+  "isin": "INE448U01011",
+  "slug": "veritas-finance-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-12-09",
+  "endDt": "2026-12-11",
+  "listedDt": "2026-12-16",
+  "allotDt": "2026-12-14",
+  "creditOfShares": "2026-12-15",
+  "initiationOfRefunds": "2026-12-15",
+  "compCategory": "Mainboard",
+  "lowLt": 333,
+  "uppLt": 351,
+  "lotSize": 42,
+  "exchange": [],
+  "discount": null,
+  "issueSize": 1183.57
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 1720.33,
+    "totalProfit": 330.39,
+    "totalRevenue": 1844.21
+   },
+   {
+    "year": 2025,
+    "totalAssets": 1348.15,
+    "totalProfit": 295.11,
+    "totalRevenue": 1550.7
+   },
+   {
+    "year": 2024,
+    "totalAssets": 808.57,
+    "totalProfit": 245.05,
+    "totalRevenue": 1111.2
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-12-09",
+   "qib": null,
+   "nii": null,
+   "employee": null,
+   "retail": null,
+   "total": null
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Fast growing, diversified, granular and largely secured portfolio."
+  },
+  {
+   "id": 2,
+   "desc": "Widespread, deep and largely in-house distribution network serving borrowers in rural and semi-urban markets with multiple new businesses using our existing distribution footprint."
+  },
+  {
+   "id": 3,
+   "desc": "Data-driven credit assessment and robust risk management framework with a multilayered collection ecosystem."
+  },
+  {
+   "id": 4,
+   "desc": "Technology-enabled scalable and resilient operating model resulting in short turnaround times and control over operational metrics."
+  },
+  {
+   "id": 5,
+   "desc": "Access to diversified and cost-effective sources of funding backed by a broad lender base."
+  },
+  {
+   "id": 6,
+   "desc": "Professional and experienced management team with deep domain expertise, backed by marquee investors and guided and supported by a distinguished Board."
+  }
+ ],
+ "risks": [
+  {
+   "id": 60,
+   "desc": "Our business involves exposure to high credit risk, first-time borrowers in under-served households and businesses in\r\nIndia (with such loans constituting 19.35% of our Loans (AUM) as of September 30, 2026). These borrowers may be\r\nadversely affected by economic and other factors that affect their income-earning capacity. Such factors could lead to\r\nincreased customer defaults which could adversely affect our business, financial condition, results of operations and cash\r\nflows."
+  },
+  {
+   "id": 61,
+   "desc": "Non-payment or defaults by our borrowers may lead to increased levels of Gross Carrying Amount - Loans - Stage\r\n3 (which aggregated to Rs.2,464.24 million, Rs.2,325.07 million, Rs.2,264.00 million, Rs.1,620.78 million and Rs.1,025.97\r\nmillion as of September 30, 2026, September 30, 2025, March 31, 2026, March 31, 2025 and March 31, 2024,\r\nrespectively) and related provisioning and write-offs on our balance sheet, which could adversely affect our\r\nbusiness, financial condition, results of operations and cash flows.\r\n\r\n"
+  },
+  {
+   "id": 62,
+   "desc": "We require substantial funds for our business (our total borrowings as of September 30, 2026 were ?89,089.69\r\nmillion) and any disruption in our sources of funds could adversely affect our business, financial condition, results\r\nof operations and cash flows."
+  },
+  {
+   "id": 63,
+   "desc": "Changes in our loan-mix may adversely affect our financial metrics and asset quality, which could adversely affect\r\nour business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 64,
+   "desc": "We operate in a highly regulated industry and changes in the applicable regulatory environment or our inability to\r\ncomply with applicable regulations may adversely affect our business, financial condition, results of operations and\r\ncash flows."
+  },
+  {
+   "id": 65,
+   "desc": "We are affected by volatility in interest rates for both our lending and treasury operations, which could cause our\r\nnet interest income, net interest margin and other key financial ratios to vary and adversely affect our business,\r\nfinancial condition, results of operations and cash flows."
+  },
+  {
+   "id": 66,
+   "desc": "Our Working Capital Loans (Unsecured) business (constituting 5.94% of our Loans (AUM) as of September 30,\r\n2026) comprise unsecured loans and are susceptible to credit risks which may result in increased levels of Gross\r\nCarrying Amount - Loans - Stage 3, which could adversely affect our business, financial condition, results of\r\noperations and cash flows."
+  },
+  {
+   "id": 67,
+   "desc": "We are subject to periodic inspections by the Reserve Bank of India and a failure to address observations made by\r\nthe Reserve Bank of India during such inspections could expose us to penalties and regulatory action, which could\r\nhave an adverse effect on our reputation, business, results of operations, financial condition, and cash flows."
+  },
+  {
+   "id": 68,
+   "desc": "There are outstanding criminal proceedings initiated against our Company, and any adverse outcome in such\r\ncriminal proceedings may adversely affect our business, reputation, financial condition, results of operations and\r\ncash flows."
+  },
+  {
+   "id": 69,
+   "desc": "We have recently expanded into affordable home loans and used commercial vehicle loans as new lines of business\r\nand if we are unable to grow these new businesses successfully or develop new businesses to address changing\r\nborrower needs, our business, reputation, financial condition, results of operations and cash flows may be adversely\r\naffected."
+  },
+  {
+   "id": 70,
+   "desc": "An inability to recover outstanding amounts due under defaulted loans within our secured loan portfolio\r\n(aggregating to 94.06% of our Loans (AUM) as of September 30, 2026) from the sale of collateral, in a timely\r\nmanner or at all, could adversely affect our business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 71,
+   "desc": "Our non-convertible debentures are listed on the BSE Limited and the National Stock Exchange of India Limited\r\nand we are subject to regulatory requirements with respect to such non-convertible debentures. Any instances of\r\nnon-compliance may have an adverse effect on our business, financial condition, results of operations and cash\r\nflows. In addition, trading in our listed non-convertible debentures may be limited or sporadic, which could affect\r\nour ability to raise debt financing in the future."
+  },
+  {
+   "id": 72,
+   "desc": "An inability to meet our obligations, including financial and other covenants under our financing arrangements,\r\ncould adversely affect our business, results of operations and cash flows."
+  },
+  {
+   "id": 73,
+   "desc": "We may face asset and liability mismatches, which could affect our liquidity and consequently adversely affect our\r\nbusiness, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 74,
+   "desc": "An inability to sustain our growth or manage our growth effectively could have an adverse effect on our business,\r\nfinancial condition, results of operations and cash flows."
+  },
+  {
+   "id": 75,
+   "desc": "We depend on the accuracy and completeness of information submitted by our borrowers. Any misrepresentation,\r\nfraud, errors in or incompleteness of such information could adversely affect the quality of our credit assessment\r\nand adversely affect our asset quality, business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 76,
+   "desc": "An inability to maintain required capital adequacy ratios or other mandatory regulatory criteria prescribed by the\r\nRBI could adversely affect our business and financial condition."
+  },
+  {
+   "id": 77,
+   "desc": "We rely on our proprietary credit and risk score-card model to assist with determining credit risks in our Rural\r\nBusiness Loans and Home Construction Loans and Working Capital Loans (Unsecured) businesses, and any\r\ninaccuracies or deficiencies in this model could adversely affect our business, financial condition, results of\r\noperations and cash flows."
+  },
+  {
+   "id": 78,
+   "desc": "We lease all our branches and service centres. Any termination or failure by us to renew the lease arrangements\r\nfor such branches or service centres in a timely manner and on acceptable terms, or at all, could adversely affect\r\nour business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 79,
+   "desc": "Our Statutory Auditors have included certain modifications and qualifications in their audit report on our financial\r\nstatements as of and for the Financial Years 2026 and 2025, which if unaddressed, could adversely affect our\r\nbusiness, reputation and the trading price of our Equity Shares."
+  },
+  {
+   "id": 80,
+   "desc": "84.33% of our branches, 94.19% of our loan disbursements and 92.49% of our Loans (AUM) are collectively\r\nconcentrated in the states of Tamil Nadu, Andhra Pradesh, Telangana, Karnataka and West Bengal as of\r\nSeptember 30, 2026, and any adverse developments in these states could have an adverse effect on our business,\r\nfinancial condition, results of operations and cash flows."
+  },
+  {
+   "id": 81,
+   "desc": "There are outstanding legal proceedings and matters involving our Company, and any adverse outcome in such\r\nlegal proceedings or matters may adversely affect our business, reputation, financial condition, results of operations\r\nand cash flows."
+  },
+  {
+   "id": 82,
+   "desc": "We are subject to certain obligations under our loan agreements in relation to priority sector lending norms.\r\nChanges in classification of loans issued by our Company in this regard may increase the interest rates payable to\r\nour lenders."
+  },
+  {
+   "id": 83,
+   "desc": "We are exposed to portfolio attrition risks that may arise if our borrowers opt for balance transfers to other banks\r\nor financial institutions, which could adversely affect our business, financial condition, results of operations and\r\ncash flows."
+  },
+  {
+   "id": 84,
+   "desc": "Any failure or significant weaknesses in our internal controls could cause operational errors or fraud, which could\r\nadversely affect our business, reputation, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 85,
+   "desc": "We are dependent on our Managing Director and Chief Executive Officer, D. Arulmany, and our Key Managerial\r\nPersonnel and our Senior Management for our business and growth, and the loss of, or an inability to attract or\r\nretain qualified personnel could adversely affect our business, results of operations, financial condition and cash\r\nflows."
+  },
+  {
+   "id": 86,
+   "desc": "We are exposed to operational risks associated with a portion of our collections from customers being undertaken\r\nin cash, which could adversely affect our business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 87,
+   "desc": "We rely significantly on our technology platforms and systems for our business and operations. Any failure,\r\ndisruption, downtime, inadequacy in or security breach of such platforms or systems could adversely affect our\r\nbusiness, reputation, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 88,
+   "desc": "Negative publicity could damage our reputation and adversely affect our business, financial condition, results of\r\noperations and cash flows."
+  },
+  {
+   "id": 89,
+   "desc": "The company has been delayed in paying certain statutory dues in the past. Any failures or delay in payment of such statutory\r\ndues in the future may expose it to statutory and regulatory action, as well as significant penalties, and may\r\nadversely affect the company's business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 90,
+   "desc": "The company may be unable to successfully expand and scale its operations in new geographic markets, which could have\r\nan adverse effect on the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 91,
+   "desc": "Any downgrade in the company's credit ratings or India's sovereign credit ratings could increase its finance costs and\r\nadversely affect the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 92,
+   "desc": "Adverse developments in the sectors that the company focus its business on could adversely affect the company's business, financial\r\ncondition, results of operations and cash flows."
+  },
+  {
+   "id": 93,
+   "desc": "The company faces operational and other risks associated with its large number of branches and service centres and\r\nwidespread network of operations, which could adversely affect the company's business, financial condition, results of\r\noperations and cash flows."
+  },
+  {
+   "id": 94,
+   "desc": "Any privacy or data security breach and changing laws or regulations in relation to privacy and the protection or\r\ntransfer of personal information or any actual or perceived failures by the company to comply with such laws or regulations\r\ncould adversely affect its business, reputation, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 95,
+   "desc": "The company may faces difficulties and incur additional expenses in operating and expanding in semi-urban and rural areas,\r\nwhere infrastructure may be limited, which could have an adverse effect on the company's business, financial condition,\r\nresults of operations and cash flows."
+  },
+  {
+   "id": 96,
+   "desc": "Any deterioration in the performance of the pools of receivables securitized to banks and other financial institutions\r\nmay adversely affect the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 97,
+   "desc": "An inability to develop, monitor, manage or implement effective risk management frameworks could expose the company to\r\nunidentified risks or unanticipated levels of risk, which could adversely affect its business, financial condition,\r\nresults of operations and cash flows."
+  },
+  {
+   "id": 98,
+   "desc": "Non-compliance with applicable anti-money laundering, combating terrorism-financing and know-your-customer\r\nlaws and regulations could expose the company to liability and have an adverse effect on its business and reputation."
+  },
+  {
+   "id": 99,
+   "desc": "The company operates in a highly competitive industry and its inability to compete effectively may adversely affect the company's\r\nbusiness, reputation, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 100,
+   "desc": "The company relies on direct selling agents for the origination of 23.84% of its Loans (AUM) as of September 30, 2026. Any\r\ndisruption, negligence, fraud or inefficiency in the services provided by these third parties could adversely affect\r\nthe company's business, reputation, results of operation, financial condition and cash flows."
+  },
+  {
+   "id": 101,
+   "desc": "The company is subject to prudential norms on expected credit loss, credit concentration and excessive interest charged by\r\nthe Reserve Bank of India, which may affect its asset quality, profitability and capital adequacy."
+  },
+  {
+   "id": 102,
+   "desc": "The company is exposed to risks associated with its exposure to the real estate sector, the maturity pattern of the company's assets and\r\nliabilities, the provisions for bad debts and liabilities and the impact of these factors on its profitability. The company's\r\nliquidity risk management framework may not be adequate to address potential liquidity disruptions and its ability\r\nto acquire or transfer control of the Company may be subject to regulatory approvals and conditions."
+  },
+  {
+   "id": 103,
+   "desc": "The company requires certain statutory and regulatory licenses and approvals to conduct its business and an inability to\r\nobtain, retain or renew such licenses and approvals could have an adverse effect on the company's business, financial\r\ncondition, results of operations and cash flows."
+  },
+  {
+   "id": 104,
+   "desc": "The company relies on third-party vendors and service providers for undertaking activities related to the company's business including\r\nfor legal, technical, collection support and information technology related services. Any lapse by such third-party\r\nvendors or service providers engaged by the company may adversely affect its business, reputation, financial condition,\r\nresults of operations and cash flows."
+  },
+  {
+   "id": 105,
+   "desc": "The company's insurance coverage on its total assets may not adequately protect the company against losses and successful claims that\r\nexceed its insurance coverage could adversely affect the company's business, financial condition, results of operations and\r\ncash flows."
+  },
+  {
+   "id": 106,
+   "desc": "The company has entered into, and will continue to enter into, related party transactions which may potentially involve\r\nconflicts of interest."
+  },
+  {
+   "id": 107,
+   "desc": "The company operations could be adversely affected by strikes or increased wage demands by disputes with, or misconduct\r\nby, the company's employees, and change in labour laws."
+  },
+  {
+   "id": 108,
+   "desc": "Some of the company's Directors may be associated with or have interests in businesses similar to its, which could result in\r\nconflicts of interest and an inability to address such conflicts of interest could adversely affect the company's business and\r\nfinancial condition."
+  },
+  {
+   "id": 109,
+   "desc": "An inability to protect or uses the company's intellectual property rights may adversely affect its business, financial condition,\r\nresults of operations and cash flows."
+  },
+  {
+   "id": 110,
+   "desc": "The Insolvency and Bankruptcy Code, 2016 may affect the company's ability to recover loans from insolvent borrowers in a\r\ntimely manner or at all, which could adversely affect its results of operations and cash flows."
+  },
+  {
+   "id": 111,
+   "desc": "The company has certain contingent liabilities and its financial condition could be adversely affected if any of these\r\ncontingent liabilities materialize."
+  },
+  {
+   "id": 112,
+   "desc": "Certain sections of this Red Herring Prospectus contain industry and market-related information from an industry\r\nreport prepared by CRISIL Intelligence, a division of CRISIL Limited, which has been commissioned and paid for\r\nby the company in connection with the Offer, and any reliance on such information in making an investment decision in the\r\nOffer is subject to inherent risks."
+  },
+  {
+   "id": 113,
+   "desc": "The company has included in this Red Herring Prospectus certain non-generally accepted accounting principle financial\r\nmeasures and certain other selected statistical information related to its operations and financial condition. These\r\nnon-GAAP measures and statistical information may vary from any standard methodology that is applicable across\r\nthe industry in which the company operates and therefore may not be comparable with financial and statistical information\r\nof similar nomenclature that may be computed and presented by other peer group companies."
+  },
+  {
+   "id": 114,
+   "desc": "Significant differences exist between Indian Accounting Standards and other accounting principles, such as Indian\r\nGenerally Accepted Accounting Principles, U.S. Generally Accepted Accounting Principles and International\r\nFinancial Reporting Standards, which may be relevant to investors assessment of the company's financial condition, results\r\nof operations and cash flows."
+  },
+  {
+   "id": 115,
+   "desc": "The company's listed peers may outperform it in certain accounting ratios and key performance indicators under the section\r\n\"Basis for Offer Price\", which could adversely affect the company's competitive position, reputation, market share and\r\nbusiness."
+  },
+  {
+   "id": 116,
+   "desc": "The company's ability to pay dividends in the future will depends on compliance with certain conditions prescribed by the\r\nReserve Bank of India, the company's earnings, financial condition, capital requirements, restrictive covenants under its\r\nfinancing arrangements and applicable law and the company cannot guarantee that dividends will be declared in a timely\r\nmanner, or at all."
+  },
+  {
+   "id": 117,
+   "desc": "The company's Directors, Key Managerial Personnel and Senior Management may have interests in the Company other than\r\nreimbursement of expenses incurred or normal remuneration or benefits."
+  },
+  {
+   "id": 118,
+   "desc": "The company's provision coverage ratio may not be sufficient to absorb future credit losses, and any shortfall in provisioning\r\ncould materially and adversely affect the company's business, financial condition, results of operations, and cash flows."
+  }
+ ],
+ "about": "Established in 2015, we are a non-deposit taking non-banking financial company (\"NBFC\") registered with the Reserve Bank of India (\"RBI\"), and under the scale-based regulations of the RBI, are classified as an `NBFC-Middle Layer'. As a diversified, retail-focused NBFC, we primarily provide small business loans to micro, small and medium enterprises (\"MSMEs\") and self-employed individuals, and over the years, have expanded our business to include home loans and used commercial vehicle loans. As of March 31, 2026, our Loans (AUM) aggregated to Rs.91,342.93 million, growing at a compounded annual growth rate (\"CAGR\") of 26.33% for the period between the Financial Years 2024 to 2026.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 42,
+   "amt": 14742
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 546,
+   "amt": 191646
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 588,
+   "amt": 206388
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 67,
+   "shares": 2814,
+   "amt": 987714
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 68,
+   "shares": 2856,
+   "amt": 1002456
+  }
+ ],
+ "slug": "veritas-finance-ltd"
+}

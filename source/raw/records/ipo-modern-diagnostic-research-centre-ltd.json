@@ -1,0 +1,478 @@
+{
+ "compDetails": {
+  "ipoId": 95344,
+  "compName": "Modern Diagnostic & Research Centre Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1HK501016",
+  "slug": "modern-diagnostic-research-centre-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2025-12-31",
+  "endDt": "2026-01-02",
+  "listedDt": "2026-01-07",
+  "allotDt": "2026-01-05",
+  "creditOfShares": "2026-01-06",
+  "initiationOfRefunds": "2026-01-06",
+  "compCategory": "SME",
+  "lowLt": 85,
+  "uppLt": 90,
+  "lotSize": 1600,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 36.89
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 118.6,
+    "totalProfit": 5.25,
+    "totalRevenue": 83.11
+   },
+   {
+    "year": 2025,
+    "totalAssets": 64.58,
+    "totalProfit": 9.01,
+    "totalRevenue": 77.95
+   },
+   {
+    "year": 2024,
+    "totalAssets": 49.48,
+    "totalProfit": 5.79,
+    "totalRevenue": 67.13
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2025-12-31",
+   "qib": 193.507157464213,
+   "nii": 519.375757575758,
+   "employee": 0,
+   "retail": 342.462441314554,
+   "total": 350.49
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Experienced Promoter and Management Team."
+  },
+  {
+   "id": 2,
+   "desc": "Comprehensive diagnostics provider delivering all-in-one solution at cost-effective prices."
+  },
+  {
+   "id": 3,
+   "desc": "Focus on quality and customer service."
+  },
+  {
+   "id": 4,
+   "desc": "Centralized information technology platform."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "Any interruptions at its laboratories and diagnostic centres may affect the company's ability to process diagnostic tests, which in turn may adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 2,
+   "desc": "The company's business and prospects may be adversely affected if the company is unable to maintain and grow its brand name and brand image."
+  },
+  {
+   "id": 3,
+   "desc": "Majority of the company's operations are concentrated in state of Haryana and any adverse developments affecting Haryana could have an adverse effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 4,
+   "desc": "The company has certain outstanding litigation against us, an adverse outcome of which may adversely affect its business, reputation and results of operations."
+  },
+  {
+   "id": 5,
+   "desc": "There may be significant dependence on key diagnostic equipment and core technology infrastructure, the failures of which could result in serious service disruptions."
+  },
+  {
+   "id": 6,
+   "desc": "The company's heavy reliance on pathology services as the primary revenue driver presents significant risks that could negatively impact its operations, financial performance, and long-term growth prospects."
+  },
+  {
+   "id": 7,
+   "desc": "Failures to attract and retain skilled healthcare professionals and experienced technical staff may lead to compromised diagnostic service quality and negatively impact patient care delivery."
+  },
+  {
+   "id": 8,
+   "desc": "The company has experienced negative cash flows in the past. Any such negative cash flows in the future could affect its business,\r\nresults of operations and prospects."
+  },
+  {
+   "id": 9,
+   "desc": "Our Restated Financial Statements are prepared and signed by the Peer Review Auditor who is not Statutory Auditor of our Company as required under the provisions of ICDR."
+  },
+  {
+   "id": 10,
+   "desc": "Our Company has incurred losses in last two financial years as per Restated Financial Statements, which may impact our financial performance."
+  },
+  {
+   "id": 11,
+   "desc": "There have been certain instances of regulatory non-compliances or delays or errors in the past. We may be subject to regulatory actions and penalties for any such past or future non-compliance or delays or errors and our business, financial condition and reputation may be adversely affected."
+  },
+  {
+   "id": 12,
+   "desc": "Our business may be adversely affected by growing competition from organized diagnostic chains and unorganized regional service providers, which could result in loss of market share."
+  },
+  {
+   "id": 13,
+   "desc": "There is a risk that failure to maintain required accreditations and quality standards may adversely impact our credibility and weaken market positioning."
+  },
+  {
+   "id": 14,
+   "desc": "Our expansion into new geographic markets and diagnostic service segments may encounter operational, financial, or regulatory challenges which could adversely affect profitability and strategic growth."
+  },
+  {
+   "id": 15,
+   "desc": "There is a risk that any delays in diagnostic report delivery could negatively impact patient satisfaction and damage our brand reputation and clinical reliability."
+  },
+  {
+   "id": 16,
+   "desc": "Our top ten suppliers contribute majority of our purchases. Any loss of business with one or more of them may adversely affect our business operations and profitability."
+  },
+  {
+   "id": 17,
+   "desc": "There is a possibility that sustained increases in input prices and operational expenditures could lead to margin compression and reduced profitability."
+  },
+  {
+   "id": 18,
+   "desc": "Inability to ensure data privacy and security of patient information could result in regulatory action, legal consequences, and a decline in customer trust."
+  },
+  {
+   "id": 19,
+   "desc": "There may be service disruptions arising from our operational dependence on third-party vendors for logistics, IT support, and other critical non-core services."
+  },
+  {
+   "id": 20,
+   "desc": "Our business performance may be adversely affected by seasonal fluctuations in diagnostic test volumes, which could impact revenue predictability and cost efficiency."
+  },
+  {
+   "id": 21,
+   "desc": "There may be a possibility of delays in the establishment of new diagnostic centres and laboratories, which could lead to cost overruns and adversely affect our cash flows, business operations, financial performance, and overall financial condition."
+  },
+  {
+   "id": 22,
+   "desc": "There is a risk that failure to adopt or integrate emerging diagnostic technologies may reduce our service relevance and weaken competitive positioning."
+  },
+  {
+   "id": 23,
+   "desc": "There may be adverse consequences from changes in government healthcare policy or diagnostic sector regulations which could impact our operations and compliance framework."
+  },
+  {
+   "id": 24,
+   "desc": "Our reliance on select vendors for diagnostic consumables and reagents may expose us to supply chain disruptions and price volatility."
+  },
+  {
+   "id": 25,
+   "desc": "Any increase in or occurrence of our contingent liabilities may adversely affect our financial condition."
+  },
+  {
+   "id": 26,
+   "desc": "We may become subject to professional malpractice liability claims, which could be costly and, therefore, could negatively affect our business, results of operations and financial condition."
+  },
+  {
+   "id": 27,
+   "desc": "Any inadequacy in collection of, or failure or delay in the delivery of, specimens to our processing laboratories could compromise or destroy the integrity of such specimens, which could adversely affect our business, results of operations and financial condition."
+  },
+  {
+   "id": 28,
+   "desc": "We have experienced negative cash flows in the past. Any such negative cash flows in the future could affect our business, results of operations and prospects."
+  },
+  {
+   "id": 29,
+   "desc": "We have entered into related party transactions and may continue to enter into such transactions under Ind AS 18, in the future, and there can be no assurance that we could not have achieved more favourable terms had such transactions not been entered into with related parties."
+  },
+  {
+   "id": 30,
+   "desc": "Failure to introduce new tests, services and technologies or acquire new or improved equipment could adversely affect our business, results of operations and financial condition."
+  },
+  {
+   "id": 31,
+   "desc": "Employee misconduct or failure of our internal processes or procedures could harm us by impairing our ability to attract and retain patients and subject us to significant legal liability and reputational harm."
+  },
+  {
+   "id": 32,
+   "desc": "The Company is yet to place orders for some of the Equipments for our proposed object, as specified in the Objects of the Issue. Any delay in placing orders, procurement may delay our implementation schedule and may also lead to increase in price of these plant & machinery, further affecting our revenue and profitability."
+  },
+  {
+   "id": 33,
+   "desc": "Our business operations are being conducted on premises owned by and leased from third parties. Our inability to continue operating from such premises, or to seek renewal or extension of such leases may adversely affect our business and results of operations."
+  },
+  {
+   "id": 34,
+   "desc": "Our insurance coverage may not be sufficient or may not adequately protect us against all material hazards, which may adversely affect our business, results of operations and financial condition."
+  },
+  {
+   "id": 35,
+   "desc": "Our Promoter and Promoter Group will continue to exert substantial voting control over our Company after completion of the Issue, which may limit your ability to influence the outcome of matters submitted for approval of our shareholders."
+  },
+  {
+   "id": 36,
+   "desc": "Our ability to pay dividends in the future will depend on our earnings, financial condition, working capital requirements, capital expenditures and restrictive covenants of our financing arrangements."
+  },
+  {
+   "id": 37,
+   "desc": "Our Company has availed unsecured loans which are repayable on demand. Any demand from lenders for repayment of such unsecured loans, may adversely affect our cash flows."
+  },
+  {
+   "id": 38,
+   "desc": "We have incurred substantial indebtedness which exposes us to various risks which may have an adverse effect on our business and the results of operations."
+  },
+  {
+   "id": 39,
+   "desc": "Our inability to effectively manage our growth or to successfully implement our business plan and growth strategy could have an effect on our business, results of operations and financial condition."
+  },
+  {
+   "id": 40,
+   "desc": "Our Promoter and Executive Directors hold Equity Shares in our Company and are therefore interested in the Company's performance in addition to their remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 41,
+   "desc": "We are heavily dependent on our Directors and Key Managerial Personnels for the continued success of our business through their continuing services and strategic guidance and support."
+  },
+  {
+   "id": 42,
+   "desc": "We have in the last 12 months issued Equity Shares at a price that may be at lower than the Issue Price."
+  },
+  {
+   "id": 43,
+   "desc": "Our Promoters and directors have provided personal guarantees to certain loan facilities availed by us, which if revoked may require alternative guarantees, repayment of amounts due or termination of the facilities."
+  },
+  {
+   "id": 44,
+   "desc": "Industry Overview section of this Draft Red Herring Prospectus contains information from the Dun & Bradstreet Report which we commissioned and purchased and any reliance on such information for making an investment decision in the Issue is subject to inherent risks."
+  },
+  {
+   "id": 45,
+   "desc": "The Issue Price of our Equity Shares may not be indicative of the market price of our Equity Shares after the Issue and the market price of our Equity Shares may decline below the Issue Price and you may not be able to sell your Equity Shares at or above the Issue Price."
+  },
+  {
+   "id": 46,
+   "desc": "Our lenders have charge over our movable and immovable properties in respect of finance availed by us."
+  },
+  {
+   "id": 47,
+   "desc": "Our Company's management will have flexibility in utilizing the Net Proceeds from the Issue. The deployment of the Net Proceeds from the Issue is not subject to any monitoring by any independent agency."
+  },
+  {
+   "id": 48,
+   "desc": "We have not identified any alternate source of raising the funds required for the object of the Issue and the deployment of funds is entirely at our discretion and as per the details mentioned in the section titled \"Objects of the Issue\"."
+  },
+  {
+   "id": 49,
+   "desc": "Any future issuance of Equity Shares may dilute your shareholdings, and sale of the Equity Shares by our major shareholders may adversely affect the trading price of our Equity Shares."
+  },
+  {
+   "id": 50,
+   "desc": "The requirements of being a public listed company may strain our resources and impose additional requirements."
+  },
+  {
+   "id": 51,
+   "desc": "The company requires certain approvals, licenses, registrations and permits to operate the company's business, and failures to obtain or renew\r\nthem in a timely manner or maintain the statutory and regulatory permits and approvals required to operate its business\r\nmay adversely affect the company's operations and financial conditions."
+  },
+  {
+   "id": 52,
+   "desc": "The company's Restated Financial Statements are prepared and signed by the Peer Review Auditor who is not Statutory Auditor of\r\nthe Company as required under the provisions of ICDR."
+  },
+  {
+   "id": 53,
+   "desc": "The Company has incurred losses in one of the last three financial years as per Restated Financial Statements, which\r\nmay impact its financial performance."
+  },
+  {
+   "id": 54,
+   "desc": "There have been certain instances of regulatory non-compliances or delays or errors in the past. The company may be subject to\r\nregulatory actions and penalties for any such past or future non-compliance or delays or errors and its business, financial\r\ncondition and reputation may be adversely affected."
+  },
+  {
+   "id": 55,
+   "desc": "The company's business may be adversely affected by growing competition from organized diagnostic chains and unorganized\r\nregional service providers, which could result in loss of market share."
+  },
+  {
+   "id": 56,
+   "desc": "There is a risk that failures to maintain required accreditations and quality standards may adversely impact the company's credibility\r\nand weaken market positioning."
+  },
+  {
+   "id": 57,
+   "desc": "The company's expansion into new geographic markets and diagnostic service segments may encounter operational, financial, or\r\nregulatory challenges which could adversely affect profitability and strategic growth."
+  },
+  {
+   "id": 58,
+   "desc": "There is a risk that any delays in diagnostic report delivery could negatively impact patient satisfaction and damage the company's\r\nbrand reputation and clinical reliability."
+  },
+  {
+   "id": 59,
+   "desc": "The company's top ten suppliers contribute majority of its purchases. Any loss of business with one or more of them may adversely\r\naffect the company's business operations and profitability."
+  },
+  {
+   "id": 60,
+   "desc": "There is a possibility that sustained increases in input prices and operational expenditures could lead to margin\r\ncompression and reduced profitability."
+  },
+  {
+   "id": 61,
+   "desc": "Inability to ensure data privacy and security of patient information could result in regulatory action, legal consequences,\r\nand a decline in customer trust."
+  },
+  {
+   "id": 62,
+   "desc": "There may be service disruptions arising from the company's operational dependence on third-party vendors for logistics, IT support,\r\nand other critical non-core services."
+  },
+  {
+   "id": 63,
+   "desc": "The company's business performance may be adversely affected by seasonal fluctuations in diagnostic test volumes, which could\r\nimpact revenue predictability and cost efficiency."
+  },
+  {
+   "id": 64,
+   "desc": "There may be a possibility of delays in the establishment of new diagnostic centres and laboratories, which could lead to\r\ncost overruns and adversely affect the company's cash flows, business operations, financial performance, and overall financial\r\ncondition."
+  },
+  {
+   "id": 65,
+   "desc": "There is a risk that failures to adopt or integrate emerging diagnostic technologies may reduce the company's service relevance and\r\nweaken competitive positioning."
+  },
+  {
+   "id": 66,
+   "desc": "There may be adverse consequences from changes in government healthcare policy or diagnostic sector regulations which\r\ncould impact the company's operations and compliance framework."
+  },
+  {
+   "id": 67,
+   "desc": "The company's reliance on select vendors for diagnostic consumables and reagents may expose it to supply chain disruptions and\r\nprice volatility."
+  },
+  {
+   "id": 68,
+   "desc": "Any increase in or occurrence of the company's contingent liabilities may adversely affect its financial condition."
+  },
+  {
+   "id": 69,
+   "desc": "The company may become subject to professional malpractice liability claims, which could be costly and, therefore, could negatively\r\naffect the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 70,
+   "desc": "Any inadequacy in collection of, or failures or delay in the delivery of, specimens to the company's processing laboratories could\r\ncompromise or destroy the integrity of such specimens, which could adversely affect its business, results of operations and\r\nfinancial condition."
+  },
+  {
+   "id": 71,
+   "desc": "The company has entered into related party transactions and may continue to enter into such transactions under Ind AS 18, in the\r\nfuture, and there can be no assurance that the company could not have achieved more favourable terms had such transactions not\r\nbeen entered into with related parties."
+  },
+  {
+   "id": 72,
+   "desc": "Failures to introduce new tests, services and technologies or acquire new or improved equipment could adversely affect\r\nthe company's business, results of operations and financial condition."
+  },
+  {
+   "id": 73,
+   "desc": "Employee misconduct or failures of the company's internal processes or procedures could harm it by impairing the company's ability to attract\r\nand retain patients and subject it to significant legal liability and reputational harm."
+  },
+  {
+   "id": 74,
+   "desc": "The Company is yet to place orders for some of the Equipments for the company's proposed object, as specified in the Objects of the\r\nIssue. Any delay in placing orders, procurement may delay the company's implementation schedule and may also lead to increase in\r\nprice of these plant & machinery, further affecting its revenue and profitability."
+  },
+  {
+   "id": 75,
+   "desc": "The company's business operations are being conducted on premises owned by and leased from third parties. The company's inability to continue\r\noperating from such premises, or to seek renewal or extension of such leases may adversely affect its business and results\r\nof operations."
+  },
+  {
+   "id": 76,
+   "desc": "The company's insurance coverage may not be sufficient or may not adequately protect the company's against all material hazards, which may\r\nadversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 77,
+   "desc": "The company's Promoter and Promoter Group will continue to exert substantial voting control over the Company after completion\r\nof the Issue, which may limit your ability to influence the outcome of matters submitted for approval of the company's shareholders."
+  },
+  {
+   "id": 78,
+   "desc": "The company's ability to pay dividends in the future will depend on its earnings, financial condition, working capital requirements,\r\ncapital expenditures and restrictive covenants of the company's financing arrangements."
+  },
+  {
+   "id": 79,
+   "desc": "The Company has availed unsecured loans which are repayable on demand. Any demand from lenders for repayment of\r\nsuch unsecured loans, may adversely affect the company's cash flows."
+  },
+  {
+   "id": 80,
+   "desc": "The company has incurred substantial indebtedness which exposes it to various risks which may have an adverse effect on the company's\r\nbusiness and the results of operations."
+  },
+  {
+   "id": 81,
+   "desc": "The company's inability to effectively manage its growth or to successfully implement the company's business plan and growth strategy could\r\nhave an effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 82,
+   "desc": "The company's Promoter and Executive Directors hold Equity Shares in the Company and are therefore interested in the Company's\r\nperformance in addition to their remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 83,
+   "desc": "The company is heavily dependent on its Directors and Key Managerial Personnels for the continued success of the company's business\r\nthrough their continuing services and strategic guidance and support."
+  },
+  {
+   "id": 84,
+   "desc": "The company has in the last 12 months issued Equity Shares at a price that may be at lower than the Issue Price."
+  },
+  {
+   "id": 85,
+   "desc": "The company's Promoters and directors have provided personal guarantees to certain loan facilities availed by the company's, which if revoked\r\nmay require alternative guarantees, repayment of amounts due or termination of the facilities."
+  },
+  {
+   "id": 86,
+   "desc": "Industry Overview section of this Red Herring Prospectus contains information from the Dun & Bradstreet Report which\r\nthe company commissioned and purchased and any reliance on such information for making an investment decision in the Issue is\r\nsubject to inherent risks."
+  },
+  {
+   "id": 87,
+   "desc": "The Issue Price of the company's Equity Shares may not be indicative of the market price of its Equity Shares after the Issue and the\r\nmarket price of the company's Equity Shares may decline below the Issue Price and you may not be able to sell your Equity Shares at\r\nor above the Issue Price."
+  },
+  {
+   "id": 88,
+   "desc": "The company's lenders have charge over its movable and immovable properties in respect of finance availed by the company's."
+  },
+  {
+   "id": 89,
+   "desc": "The company has not identified any alternate source of raising the funds required for the object of the Issue and the deployment\r\nof funds is entirely at the company's discretion and as per the details mentioned in the section titled \"Objects of the Issue\"."
+  },
+  {
+   "id": 90,
+   "desc": "Any future issuance of Equity Shares may dilute your shareholdings, and sale of the Equity Shares by the company's major\r\nshareholders may adversely affect the trading price of its Equity Shares."
+  },
+  {
+   "id": 91,
+   "desc": "The requirements of being a public listed company may strain the company's resources and impose additional requirements."
+  }
+ ],
+ "about": "The Company is a services provider in diagnostic and related healthcare tests services in India. It offers a one-stop solution for pathology and radiology testing services such as imaging (including radiology), pathology/clinical laboratory. Through its integrated, nationwide network, the company offers a complete range of diagnostic facilities in radiology and pathology. The Company provides healthcare tests and services for use in core testing, patients' diagnosis and prevention, monitoring of disease and other health conditions. Its customers include individual patients, hospitals and other healthcare providers and corporate customers.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 3200,
+   "amt": 288000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 3200,
+   "amt": 288000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 4800,
+   "amt": 432000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 6,
+   "shares": 9600,
+   "amt": 864000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 7,
+   "shares": 11200,
+   "amt": 1008000
+  }
+ ],
+ "slug": "modern-diagnostic-research-centre-ltd"
+}

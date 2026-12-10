@@ -1,0 +1,433 @@
+{
+ "compDetails": {
+  "ipoId": 94598,
+  "compName": "Yajur Fibres Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0CNJ01010",
+  "slug": "yajur-fibres-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-01-07",
+  "endDt": "2026-01-09",
+  "listedDt": "2026-01-14",
+  "allotDt": "2026-01-12",
+  "creditOfShares": "2026-01-13",
+  "initiationOfRefunds": "2026-01-13",
+  "compCategory": "SME",
+  "lowLt": 168,
+  "uppLt": 174,
+  "lotSize": 800,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 120.41
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 232.31,
+    "totalProfit": 7.52,
+    "totalRevenue": 101.04
+   },
+   {
+    "year": 2025,
+    "totalAssets": 141.37,
+    "totalProfit": 11.68,
+    "totalRevenue": 140.81
+   },
+   {
+    "year": 2024,
+    "totalAssets": 77.86,
+    "totalProfit": 4.27,
+    "totalRevenue": 84.32
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 216.57,
+    "totalProfit": 7.52,
+    "totalRevenue": 100.97
+   },
+   {
+    "year": 2025,
+    "totalAssets": 126.39,
+    "totalProfit": 11.64,
+    "totalRevenue": 113.86
+   },
+   {
+    "year": 2024,
+    "totalAssets": 77.86,
+    "totalProfit": 4.27,
+    "totalRevenue": 84.32
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-01-07",
+   "qib": 1.025,
+   "nii": 0.926880222841226,
+   "employee": 0,
+   "retail": 1.51246051246051,
+   "total": 1.31
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "One of the prominent manufacturers of premium cottonised bast fibre."
+  },
+  {
+   "id": 2,
+   "desc": "Geographical presence and strategic location of its manufacturing unit."
+  },
+  {
+   "id": 3,
+   "desc": "Quality Assurance and Quality Control of its products."
+  },
+  {
+   "id": 4,
+   "desc": "Strong, cordial & long-term relationship with its customers."
+  },
+  {
+   "id": 5,
+   "desc": "Cost effective production and timely fulfilment of orders."
+  },
+  {
+   "id": 6,
+   "desc": "Well experienced management team with proven project management and implementation skills."
+  }
+ ],
+ "risks": [
+  {
+   "id": 73,
+   "desc": "There is an investigation was initiated by Central Bureau of Investigation (\"CBI\") and Charge sheet\r\nwas filed in Special (CBI) Court No. 2, Bichar Bhawan, Calcutta by CBI against six persons, including\r\nthe Company alleging wrongful disbursement of subsidy. In respect of the same matter a money suit\r\nwas filed by National Jute Board before the City Civil Court at Calcutta against the Company, which\r\nwas disposed off as on date. Any adverse outcome of the same may adversely affect its business and\r\nresults of operations."
+  },
+  {
+   "id": 74,
+   "desc": "The company's Statutory Auditor has reported qualifications, in the audit report issued for the Financial Years\r\nended March 31, 2024 and March 31, 2023."
+  },
+  {
+   "id": 75,
+   "desc": "The company derives a substantial portion of its revenue from the sale of Cottonised Flax and loss of sales due to\r\nreduction in demand for such products would have a material adverse effect on the company's business, financial\r\ncondition, results of operations and cash flows."
+  },
+  {
+   "id": 76,
+   "desc": "There are outstanding litigations involving the Company which, if determined adversely, may adversely\r\naffect its business and financial condition."
+  },
+  {
+   "id": 77,
+   "desc": "Certain of the company's corporate records and filings made by it are not traceable. The company cannot assure you that\r\nlegal proceedings or regulatory actions will not be initiated against it in the future, or that the company will not\r\nbe subject to any penalty imposed by the competent regulatory authority, should any discrepancies arise\r\nin such untraceable filings."
+  },
+  {
+   "id": 78,
+   "desc": "The company's expansion into new product categories and an increase in the number of products offered by it\r\nmay expose it to new challenges and more risks."
+  },
+  {
+   "id": 79,
+   "desc": "The company depends on a few customers of its products, for a significant portion of the company's revenue, and any\r\ndecrease in revenues or sales from any one of the company keys customers may adversely affect its business and\r\nresults of operations."
+  },
+  {
+   "id": 80,
+   "desc": "The Company has negative cash flows in the past years, details of which are given below. Sustained\r\nnegative cash flow could impact its growth and business."
+  },
+  {
+   "id": 81,
+   "desc": "A significant portion of the company's revenue from operations from repeat orders of its customers. Any loss of,\r\nor a significant reduction in the repeat orders received by it could adversely affect the company's business, results\r\nof operations, financial condition and cash flows."
+  },
+  {
+   "id": 82,
+   "desc": "The company highly depend on its raw materials and a few key suppliers who help it procure the same. In the\r\nevent the company is unable to procure adequate amounts of raw materials, at competitive prices its business,\r\nresults of operations and financial condition may be adversely affected."
+  },
+  {
+   "id": 83,
+   "desc": "The commercial success of the company's products depends to a large extent on the success of the products of its\r\nend use customers. If the demand for the end use products in which the company's products are used as a raw\r\nmaterials declines, it could have a material adverse effect on its business, financial condition and\r\nresults of operations."
+  },
+  {
+   "id": 84,
+   "desc": "The company's business is subject to seasonal variations that could result in fluctuations in its results of\r\noperations."
+  },
+  {
+   "id": 85,
+   "desc": "Under-utilization of its manufacturing capacities may have an adverse effect on the company's business, future\r\nprospects and future financial performance."
+  },
+  {
+   "id": 86,
+   "desc": "The company cannot assure you that the proposed manufacturing unit which is proposed to be funded from the\r\nNet Proceeds will become operational as scheduled, or at all, or operate as efficiently as planned. If the company\r\nis unable to commission the company's new manufacturing unit in a timely manner or without cost overruns, it\r\nmay adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 87,
+   "desc": "Yashoda Linen Yarn Limited, the company's subsidiary company, had negative cash flows and losses in the past\r\nyears, details of which are given below. Sustained negative cash flow could impact its growth and\r\nbusiness."
+  },
+  {
+   "id": 88,
+   "desc": "The company does not own certain premises used by the Company. Disruption of its rights as licensee/ lessee or\r\ntermination of the agreements with the company's licensors/ lessors would adversely impact its operations and,\r\nconsequently, the company's business."
+  },
+  {
+   "id": 89,
+   "desc": "The company's promoter companies had negative cash flows and losses in the past years, details of which are given\r\nbelow. Sustained negative cash flow could impact its growth and business."
+  },
+  {
+   "id": 90,
+   "desc": "The company's continued operations are critical to its business and any shutdown of the company's manufacturing unit may\r\nadversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 91,
+   "desc": "The company's inability to effectively manage its growth or to successfully implement its business plan and\r\ngrowth strategy could adversely affect the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 92,
+   "desc": "The company generates its major portion of sales from its operations in certain geographical regions. Any\r\nadverse developments affecting the company's operations in these regions could have an adverse impact on its\r\nrevenue and results of operations."
+  },
+  {
+   "id": 93,
+   "desc": "As on date the company's Subsidiary has not obtained some of the approvals, clearances and permissions as may\r\nbe required from the relevant authorities for the Proposed Facility. In the event its Subsidiary is unable\r\nto obtain such approvals and permits, the company's  business, results of operations, cash flows and financial\r\ncondition could be adversely affected."
+  },
+  {
+   "id": 94,
+   "desc": "The company has certain contingent liabilities and its financial condition and profitability may be adversely\r\naffected if any of these contingent liabilities materialize."
+  },
+  {
+   "id": 95,
+   "desc": "Some of the raw materials that the company use are inflammable in nature. While the company takes adequate care and\r\nfollow all relevant safety measures, there is a risk of fire and other accidents, at the company's manufacturing unit\r\nand warehouses. Any accidents is likely to result in loss of property of the Company and/or disruption\r\nin the manufacturing processes which may have a material adverse effect on its results of operations,\r\ncash flows and financial condition."
+  },
+  {
+   "id": 96,
+   "desc": "Any failures in the company's quality control processes may adversely affect its business, results of operations and\r\nfinancial condition. The company may face product liability claims and legal proceedings if the quality of its\r\nproducts does not meet the company's customers' expectations."
+  },
+  {
+   "id": 97,
+   "desc": "The Company requires significant amount of working capital for a continuing growth. The company's inability to\r\nmeet its working capital requirements may adversely affect the company's results of operations."
+  },
+  {
+   "id": 98,
+   "desc": "In the event the company's marketing initiatives do not yield intended results its business and results of\r\noperations may be adversely affected."
+  },
+  {
+   "id": 99,
+   "desc": "Any delays and/or defaults in customer payments could result in increase of working capital investment\r\nand/or reduction of the Company's profits, thereby affecting its operation and financial condition."
+  },
+  {
+   "id": 100,
+   "desc": "The Company has applied for registration of certain trademarks in its name. Until such registrations\r\nare granted, the Company may not be able to prevent unauthorised use of such trademarks by third\r\nparties, which may lead to the dilution of its  goodwill."
+  },
+  {
+   "id": 101,
+   "desc": "The company is dependents on information technology systems in carrying out the company's business activities and it forms\r\nan integral part of its business. Further, if the company is unable to adapt to technological changes and\r\nsuccessfully implement new technologies or if the company faces failures of its information technology systems, the company\r\nmay not be able to compete effectively which may result in higher costs and would adversely affect its\r\nbusiness and results of operations."
+  },
+  {
+   "id": 102,
+   "desc": "The Company has issued Equity Shares in the last one year at a price which may be lower that the Issue\r\nPrice."
+  },
+  {
+   "id": 103,
+   "desc": "The company's manufacturing unit, Registered Officer and Corporate Office are currently located in one\r\ngeographical area. The loss of, or shutdown of or disruption in operations of its offices and unit will\r\nadversely affect the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 104,
+   "desc": "The company may be unable to grow its business in additional geographic regions or international markets,\r\nwhich may adversely affect its business prospects and results of operations."
+  },
+  {
+   "id": 105,
+   "desc": "The company cannot's assure that the company may be able to utilize its Proposed Facility to its full capacity or up to an\r\noptimum capacity, and non-utilisation of the same may lead to loss of profits or can result in losses, and\r\nmay adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 106,
+   "desc": "There can be no assurance that the objects of the Issue will be achieved within the time frame\r\nanticipated or at all, or that the deployment of the Net Proceeds in the manner intended by it will result\r\nin any increase in the value of your investment."
+  },
+  {
+   "id": 107,
+   "desc": "Any variation in the utilization of the Net Proceeds as disclosed in this Red Herring Prospectus shall be\r\nsubject to certain compliance requirements, including prior approval of the shareholders of the\r\nCompany."
+  },
+  {
+   "id": 108,
+   "desc": "The company's funding requirements and proposed deployment of the Net Proceeds of the Issue have not been\r\nappraised by a bank or a financial institution and if there are any delays or cost overruns, the company's business,\r\ncash flows, financial condition and results of operations may be adversely affected."
+  },
+  {
+   "id": 109,
+   "desc": "The company intend to utilise a portion of the Net Proceeds for funding its capital expenditure requirements of\r\nthe Company and of its Subsidiary. The company is yet to place some of the orders for such capital expenditure\r\nmachinery and vehicles."
+  },
+  {
+   "id": 110,
+   "desc": "If the company is not able to obtain, renew or maintain the company's statutory and regulatory licenses, registrations and\r\napprovals required to operate its business, it may have a material adverse effect on the company's business,\r\nresults of operations and financial condition."
+  },
+  {
+   "id": 111,
+   "desc": "The company dependents on third party transportation providers for delivery of raw materials to it from the company's \r\nsuppliers and delivery of its finished products to the company's customers. The company has not entered into any formal\r\ncontracts with its transport providers and any failures on part of such service providers to meet their\r\nobligations could adversely affect its business, financial condition and results of operation."
+  },
+  {
+   "id": 112,
+   "desc": "If the company is unable to identify customer demand accurately and maintain an optimal level of inventory\r\nproportionately, the company's business, results of operations and financial condition may be adversely affected."
+  },
+  {
+   "id": 113,
+   "desc": "The company has significant power requirements for continuous running of its manufacturing unit. Any\r\ndisruption to the company's operations on account of interruption in power supply or any irregular or significant\r\nhike in power tariffs may have an effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 114,
+   "desc": "The Company has availed unsecured loans, which are recallable in nature."
+  },
+  {
+   "id": 115,
+   "desc": "The company is subject to risks associated with rejection of its products consequential to defects, which could\r\ngenerate adverse publicity or adversely affect the company's business, results of operations or financial condition."
+  },
+  {
+   "id": 116,
+   "desc": "Any disruption to the steady and regular supply of workforce for its operations, including due to\r\nstrikes, work stoppages or increased wage demands by the company's workforce or any other kind of disputes with\r\nits workforce or the company's inability to control the composition and cost of its workforce could adversely\r\naffect the company's business, cash flows and results of operations."
+  },
+  {
+   "id": 117,
+   "desc": "The company's  industry is competitive and its inability to compete effectively may adversely affect the company's business,\r\nresults of operations, financial condition and cash flows."
+  },
+  {
+   "id": 118,
+   "desc": "The company's Promoters, Directors and Key Managerial Personnel have interests in the Company other than\r\nreimbursement of expenses incurred or normal remuneration or benefits."
+  },
+  {
+   "id": 119,
+   "desc": "The company's Promoters and members of the Promoter Group have significant control over the Company and\r\nhave the ability to direct its business and affairs; their interests may conflict with your interests as a\r\nshareholder."
+  },
+  {
+   "id": 120,
+   "desc": "The average cost of acquisition of Equity Shares held by the company's Promoters could be lower than the Issue\r\nPrice."
+  },
+  {
+   "id": 121,
+   "desc": "The company's future fund requirements, in the form of further issue of capital or securities and/or loans taken by\r\nit, may be prejudicial to the interest of the Shareholders depending upon the terms on which they are\r\neventually raised."
+  },
+  {
+   "id": 122,
+   "desc": "The company has in past entered into related party transactions and the company may continue to do so in the future."
+  },
+  {
+   "id": 123,
+   "desc": "Members of its Promoter Group have extended personal guarantees with respect to various loan\r\nfacilities availed by the Company. Revocation of any or all of these personal guarantees may adversely\r\naffect the company's business operations and financial condition."
+  },
+  {
+   "id": 124,
+   "desc": "The company's agreements with lenders for financial arrangements contain restrictive covenants for certain\r\nactivities and if the company is unable to get their approval, it might restrict its scope of activities and impede\r\nthe company's growth plans."
+  },
+  {
+   "id": 125,
+   "desc": "In addition to the company's existing indebtedness for its existing operations, the company's may incur further indebtedness\r\nduring the course of business.The company cannot assure that the company would be able to service its existing and/ or\r\nadditional indebtedness."
+  },
+  {
+   "id": 126,
+   "desc": "Any conflict of interest which may occur between the company's business and any other similar business activities\r\npursued by its Promoters could have a material adverse effect on the company's business and results of\r\noperations."
+  },
+  {
+   "id": 127,
+   "desc": "The company has not made any alternate arrangements for meeting its capital requirements for the Objects of\r\nthe Issue. Further, the company has not identified any alternate source of financing the `Objects of the Issue'.\r\nAny shortfall in raising / meeting the same could adversely affect the company's growth plans, operations and\r\nfinancial performance."
+  },
+  {
+   "id": 128,
+   "desc": "The company's success largely depends upon the knowledge and experience of its Promoters, Directors, and the company's \r\nKey Managerial Personnel. Loss of any of its Directors and key managerial personnel or the company's ability to\r\nattract and retain them could adversely affect its business, operations and financial condition."
+  },
+  {
+   "id": 129,
+   "desc": "The company may faces difficulties in implementing the company's strategies including its expansion and diversification\r\nplans of entering new geographical areas, development and commercialization of new products."
+  },
+  {
+   "id": 130,
+   "desc": "Any variation in the utilisation of the Net Proceeds or in the terms of any contract as disclosed in the\r\nRed Herring Prospectus would be subject to certain compliance requirements, including prior\r\nshareholders' approval."
+  },
+  {
+   "id": 131,
+   "desc": "The company's inability to procure and/or maintain adequate insurance cover in connection with its business may\r\nadversely affect the company's operations and profitability."
+  },
+  {
+   "id": 132,
+   "desc": "The company's ability to pay dividends in the future may be affected by any material adverse effect on its future\r\nearnings, financial condition or cash flows."
+  },
+  {
+   "id": 133,
+   "desc": "The company has not independently verified industry related data in this Red Herring Prospectus."
+  },
+  {
+   "id": 134,
+   "desc": "Increased losses due to fraud, employee negligence, theft or similar incidents may have an adverse impact on it."
+  },
+  {
+   "id": 135,
+   "desc": "The requirements of being a listed company may strain the company's resources."
+  },
+  {
+   "id": 136,
+   "desc": "The Equity Shares have never been publicly traded and the Issue may not result in an active or liquid\r\nmarket for the Equity Shares."
+  },
+  {
+   "id": 137,
+   "desc": "There is no guarantee that the Equity Shares issued pursuant to the Issue will be listed on the SME\r\nPlatform of BSE Limited in a timely manner or at all."
+  },
+  {
+   "id": 138,
+   "desc": "There is no existing market for its Equity Shares, and the company does not know if one will develop to provide\r\nyou with adequate liquidity. Further, an active trading market for the Equity Shares may not develop\r\nand the price of the Equity Shares may be volatile."
+  },
+  {
+   "id": 139,
+   "desc": "The price of the Equity Shares may be highly volatile after the Issue."
+  },
+  {
+   "id": 140,
+   "desc": "You will not be able to sell immediately on the Stock Exchanges any of the Equity Shares you purchase\r\nin the Issue."
+  },
+  {
+   "id": 141,
+   "desc": "There are restrictions on daily movements in the trading price of the Equity Shares, which may\r\nadversely affect a shareholder's ability to sell Equity Shares or the price at which Equity Shares can be\r\nsold at a particular point in time."
+  },
+  {
+   "id": 142,
+   "desc": "The price of the Equity Shares may be volatile, which could result in substantial losses for investors\r\nacquiring the Equity Shares in the Issue."
+  },
+  {
+   "id": 143,
+   "desc": "Any future issuance of Equity Shares, or convertible securities or other equity-linked securities by the \r\nCompany may dilute your shareholding and any sale of Equity Shares by its Promoter or members of\r\nthe company's Promoter Group may adversely affect the trading price of the Equity Shares."
+  },
+  {
+   "id": 144,
+   "desc": "Sale of Equity Shares by the company's Promoter or other significant shareholder(s) may adversely affect the\r\ntrading price of the Equity Shares."
+  },
+  {
+   "id": 145,
+   "desc": "Rights of shareholders under Indian laws may be more limited than under the laws of other\r\njurisdictions."
+  }
+ ],
+ "about": "Yajur Fibres Limited operates a bast fibre cottonising unit in India. Situated in Howrah, our Company is a part of the well-recognised conglomerate, The Kankaria Group. The group has rich experience of over 80 years in the Jute Industry. Its group, in the year 2006, acquired the manufacturing operations of cotton and cotton blended yarns into Yajur Bast Fibres Limited (formerly known as M.F.L Corporation Ltd). Subsequently, the company has started manufacturing of premium cottonised bast fibres, including flax (linen), jute, and hemp in the year 2017-18. Yajur Bast Fibres Limited was amalgamated into the Company pursuant to the Scheme of Amalgamation under Section 230 to 232 of the Companies Act, 2013, sanctioned by the National Company Law Tribunal, Kolkata bench, vide order dated January 12, 2023 w.e.f. appointed date of April 1, 2021. The Company specializes in producing premium cottonised bast fibres, including flax (linen), jute, and hemp.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 1600,
+   "amt": 278400
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 1600,
+   "amt": 278400
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 2400,
+   "amt": 417600
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 5600,
+   "amt": 974400
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 6400,
+   "amt": 1113600
+  }
+ ],
+ "slug": "yajur-fibres-ltd"
+}

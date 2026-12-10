@@ -1,0 +1,349 @@
+{
+ "compDetails": {
+  "ipoId": 97300,
+  "compName": "Wiscon Industries Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0NZ501012",
+  "slug": "wiscon-industries-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-10-27",
+  "endDt": "2026-10-29",
+  "listedDt": "2026-11-03",
+  "allotDt": "2026-10-30",
+  "creditOfShares": "2026-11-02",
+  "initiationOfRefunds": "2026-11-02",
+  "compCategory": "SME",
+  "lowLt": 194,
+  "uppLt": 204,
+  "lotSize": 600,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 110
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 90.75,
+    "totalProfit": 20.41,
+    "totalRevenue": 196.87
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 28.88,
+    "totalProfit": 5.57,
+    "totalRevenue": 73.39
+   },
+   {
+    "year": 2025,
+    "totalAssets": 9.51,
+    "totalProfit": 1.25,
+    "totalRevenue": 14.49
+   },
+   {
+    "year": 2024,
+    "totalAssets": 1.28,
+    "totalProfit": -1.36,
+    "totalRevenue": 3.21
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-10-27",
+   "qib": 2.24,
+   "nii": 0.75,
+   "employee": 0,
+   "retail": 0.66,
+   "total": 1.15
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Wide Range of imperative Consumer Electronic Products."
+  },
+  {
+   "id": 2,
+   "desc": "Value proposition for customers."
+  },
+  {
+   "id": 3,
+   "desc": "Established After-Sales Service Network."
+  },
+  {
+   "id": 4,
+   "desc": "Experienced Promoter and management team with proven execution capabilities and Skilled work force with\r\ncontemporary capabilities."
+  }
+ ],
+ "risks": [
+  {
+   "id": 57,
+   "desc": "Our business operations rely significantly on the continuous and timely supply of products from top 5 and top 10 suppliers.\r\nAlso, we do not have continuing and exclusive supply agreement with them. Our purchases of stock-in-trade from top 10\r\nsuppliers are 99.77%, 99.33%, 99.82% and 99.97% for the period ended June 30, 2026 and for the fiscal years 2026, 2025\r\nand 2024 respectively on the basis of Restated Standalone Financial Statements, accordingly, this exposes us to a\r\nconcentration of purchases from top 10 suppliers and also, any interruptions or discontinuation of same will adversely\r\nimpact our overall performance and profitability."
+  },
+  {
+   "id": 58,
+   "desc": "We depend on top 10 customers for a significant portion of our revenue from operations which contributed 63.36%,\r\n67.75%, 67.34% and 47.50% of our revenue from operations on the basis of Restated Standalone Financial Statements,\r\nfor the period ended June 30, 2026 and for the fiscal year 2026, 2025 and 2024 respectively. Also, our Company in the\r\nusual course of Business does not have any long-term contracts with its customers and we rely on purchase orders for\r\ndelivery of our products and our customers may cancel or modify their orders, change quantities, delay or change their\r\nsourcing strategy. Loss of one or more of our top Customers or a reduction in their demand for our products or reduction\r\nin revenue derived from them may adversely affect our Business, Results of Operations and Financial Condition."
+  },
+  {
+   "id": 59,
+   "desc": "We generate 100% of our revenue from operations from domestic market of which major portion of sales from our\r\noperations is generated from certain geographical regions especially, Delhi, Uttar Pradesh and Haryana which totally\r\ncontributed 74.25%, 83.76%, 77.42% and 55.21% for the period ended June 30, 2026 and for the fiscals 2026, 2025 and\r\n2024 respectively on the basis of Restated Standalone Financial Statements. Any adverse developments affecting our\r\noperations in these regions could have an adverse impact on our revenue and results of operations."
+  },
+  {
+   "id": 60,
+   "desc": "In the past and in the current scenario, our Company sources 100% of the products from domestic market and majority\r\nof the domestic purchases are from Delhi and Uttar Pradesh which totally contributed 95.54% 99.15%, 95.87%, and\r\n99.82% of our total purchases for the period ended June 30, 2026 and for the Fiscals 2026, 2025 and 2024 respectively\r\non the basis of Restated Standalone Financial Statements. Any adverse developments or any fluctuations in the future\r\naffecting our procurement from these particular states or such geographical concentration in the domestic purchases,\r\ncould have an adverse impact on our revenue and results of operations."
+  },
+  {
+   "id": 61,
+   "desc": "A major proportion of our revenues are derived from products namely LED TVs and Electric Scooters which totally\r\ncontributed 92.66% 94.75%, 94.26% and 75.45% of our revenue from operations on the basis of Restated Standalone\r\nFinancial Statements for the period ended June 30, 2026 and for the Financial Years ended March 31, 2026, 2025 and\r\n2024 respectively and any reduction in the demand for the above-mentioned products could have an adverse effect on our\r\nbusiness, results of operations and financial condition."
+  },
+  {
+   "id": 62,
+   "desc": "We have entered into and may enter into related party transactions in the future, however, there can be no assurance\r\nthose such transactions, individually or taken together, will not have any adverse effect on our business, prospects, results\r\nof operations and financial condition."
+  },
+  {
+   "id": 63,
+   "desc": "We have certain outstanding litigation against us, Directors, Promoter, KMP and SMP, Group Companies and Wholly\r\nOwned Subsidiary, an adverse outcome of which may adversely affect our business, reputation and results of operations."
+  },
+  {
+   "id": 64,
+   "desc": "There are certain delay filings noticed in some of our corporate records relating to forms filed with the Registrar of\r\nCompanies and other provisions of Companies Act, 2013. Any penalty or action taken by any regulatory authorities in\r\nfuture, for such delay filings with provisions of corporate or any other law could impact the financial position of the\r\nCompany to that extent."
+  },
+  {
+   "id": 65,
+   "desc": "There are certain discrepancies and non-compliances noticed in some of our financial reporting and/or records relating\r\nto filing of returns and deposit of statutory dues with the taxation and other statutory authorities which may affect our\r\nrevenue from operations."
+  },
+  {
+   "id": 66,
+   "desc": "Our Company had incurred losses during Fiscal 2024, and we may continue to incur losses in the future, which could\r\nadversely affect our business, financial condition, cash flows, results of operations and reputation."
+  },
+  {
+   "id": 67,
+   "desc": "Our Registered Office, Warehouse Facilities and Additional Places Of Business are not owned by us. In the event of any\r\ndisruption of our rights as lessee/licensee or termination of the agreements with our lessors/licensors, our Business,\r\nFinancial Condition and Results of Operations and Cash Flows could be adversely affected."
+  },
+  {
+   "id": 68,
+   "desc": "Our existing Registered Office and Warehouse Facilities are concentrated in a single region i.e., Delhi and therefore, any\r\nlocalized social unrest, natural disaster or breakdown of services or any other natural disaster in and around Delhi and\r\nthe inability to operate and grow our business in this particular region may have an adverse effect on our business,\r\nfinancial condition, results of operations, cash flows and future business prospects."
+  },
+  {
+   "id": 69,
+   "desc": "Our Company have negative cash flows in the current and past years from operating and investing activities, details of\r\nwhich are given below. Sustained negative cash flow could impact our growth and business."
+  },
+  {
+   "id": 70,
+   "desc": "Trading of consumer electronic products are subject to strict quality requirements and any failure to comply with quality\r\nstandards may lead to cancellation of existing and future orders. Further, we are a Quality focused company and have\r\nobtained various quality assurance licenses, any failure by us to renew, maintain or obtain the required licenses may\r\nincrease our compliance requirements and may result in the interruption of our operations and may have a material\r\nadverse effect on our business."
+  },
+  {
+   "id": 71,
+   "desc": "Information relating to historical installed capacity of our WOS's processing facility included is based on various\r\nassumptions and estimates and our future production and capacity utilization may vary. Under-utilization of our\r\nWOS's processing capacity and an inability to effectively utilize our expanded processing facilities may have an\r\nadverse effect on our business, future prospects and future financial performance."
+  },
+  {
+   "id": 72,
+   "desc": "Our electronic products are procured from third-party manufacturers who do not possess Bureau of Indian Standards\r\n(\"BIS\") registration for our Brand. Any non-compliance with applicable quality standards and compulsory registration\r\nrequirements may result in regulatory action, including seizure of goods, penalties, legal proceedings, disruption of our\r\noperations, and may adversely affect our business, financial condition, results of operations and reputation."
+  },
+  {
+   "id": 73,
+   "desc": "In case of our inability to obtain, renew or maintain the statutory and regulatory licenses, permits and approvals required\r\nto operate our business it may have a material adverse effect on our business."
+  },
+  {
+   "id": 74,
+   "desc": "Our Order Book may not be representative of our future results. Orders included in our Book may be delayed, cancelled\r\nor not fully paid for by our customers, which could materially harm our cash flow position, revenues and earnings."
+  },
+  {
+   "id": 75,
+   "desc": "We could be subject to product liability claims, refunds and recalls or return of products, warranty claims, negative\r\npublicity which may have a material adverse impact, in which case our business and revenues, and ultimately our\r\nreputation, could be negatively affected."
+  },
+  {
+   "id": 76,
+   "desc": "Orders placed by our customers may be delayed, modified, cancelled or not fully paid for, which may have an adverse\r\neffect on our business, financial condition and results of operations."
+  },
+  {
+   "id": 77,
+   "desc": "Our Company had entered into a Share Transfer Agreement with Mr. Sidhant Dalmia to acquire the shareholding of\r\nDalmia Technologies Limited (DTL) and Memorandum of Understanding with Mr. Prempal Singh, Mr. Sidhant Dalmia, Mr. Vardeep Singh Hora, Mr. Anand Kumar Mishra, Mr. Angad Pal Singh Bicaps, Ms. Meghpreet Kaur and Mr. Mukesh\r\nKumar to acquire the beneficiary interest in favour of our company in Dalmia Technologies Limited (DTL) as a WOS of\r\nour company, the agreement and MOU entered into contained material terms which if not adhered to, could have material\r\nimpact on the business operations of our Company."
+  },
+  {
+   "id": 78,
+   "desc": "Our Company and WOS company requires significant amounts of working capital for a continued growth. Our inability\r\nto meet our and our WOS working capital requirements may have an adverse effect on our results of operations."
+  },
+  {
+   "id": 79,
+   "desc": "Our WOS, Dalmia Technologies Limited have not yet placed orders in relation to proposed object of our company for\r\nFinancing the capital expenditure towards Plant and Machinery through investment in our WOS. In the event of any\r\nDelay or Failure in Placement and Execution of Orders for Plant and Machinery by our WOS may adversely affect\r\nimplementation of our and our WOS business operations."
+  },
+  {
+   "id": 80,
+   "desc": "One of the company objects of the Offer is to fund Marketing and Promotional Activities in the company. The expenditure proposed\r\nto be incurred is subject to external factors and uncertainty of the outcome of such expenditure. Further the Company\r\nhas not yet placed orders in relation to the proposed object of funding marketing and promotional activities in the\r\ncompany. Any delay or failures in deploying the Net Proceeds towards such proposed object may adversely affect its\r\nbusiness operations."
+  },
+  {
+   "id": 81,
+   "desc": "The trademarks are registered under the name of the Promoter and Managing Director Sidhant Dalmia and was\r\nsubsequently transferred through an assignment deed and any disruption in the company right to use such trademarks may\r\nadversely affect its business, reputation and results of operations."
+  },
+  {
+   "id": 82,
+   "desc": "The company has incurred financial indebtedness, also certain of its financing arrangements involve variable interest rates and\r\nan increase in interest rates may adversely affect the company's results of operations and financial condition."
+  },
+  {
+   "id": 83,
+   "desc": "The Company has availed unsecured loans that may be recalled by the lenders on demand, Failures to repay unsecured\r\nloans in a timely manner may have a material adverse effect on its business, results of operation, financial condition\r\nand cash flow."
+  },
+  {
+   "id": 84,
+   "desc": "The company's Promoter,  Sidhant Dalmia have provided personal guarantee for loan facilities obtained by the Company, and\r\nany failures or default by the Company to repay such loans in accordance with the terms and conditions of the financing\r\ndocuments could trigger repayment obligations on them, which may impact their ability to effectively service their\r\nobligations as its Promoter and thereby, impact the company's business and operations."
+  },
+  {
+   "id": 85,
+   "desc": "An inability to provide adequate customer support and ancillary services may adversely affect the company's relationship with its\r\nexisting and prospective customers, and in turn the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 86,
+   "desc": "Volatility in the supply and pricing of the company's products may have an adverse effect on its business, financial condition and\r\nresults of operations."
+  },
+  {
+   "id": 87,
+   "desc": "The company's success largely depends upon the knowledge and experience of its Promoter, Directors, the company's Key Managerial\r\nPersonnel and Senior Management Personnel as well as its ability to attract and retain personnel with technical\r\nexpertise. Any loss of the company's Promoter, Directors, Key Managerial Personnel, Senior Management or its inability to attract\r\nand retain them and other personnel with technical expertise could adversely affect the company's business, financial condition and\r\nresults of operations."
+  },
+  {
+   "id": 88,
+   "desc": "The company is dependent on third-party transportation providers for the supply and delivery of products, However, any such\r\nreductions or interruptions in the supply of the products could adversely affect its business, results of operations and\r\nfinancial condition and may have an adverse effect on the company's ability to deliver its products in a timely or cost-effective\r\nmanner."
+  },
+  {
+   "id": 89,
+   "desc": "The company's Directors on its Board have no experience of being directors in any other listed entity within India, therefore, they\r\nwill be able to provide limited guidance in relation to affairs of the Company post listing."
+  },
+  {
+   "id": 90,
+   "desc": "The company does not have certain documents evidencing the educational qualifications of its Executive Director, Prempal\r\nSingh disclosed in the section titled \"The company's Management\" beginning on page 243 of this Red Herring Prospectus."
+  },
+  {
+   "id": 91,
+   "desc": "In addition to normal remuneration and reimbursement of expenses, some of the company's directors (including its Promoter) are\r\ninterested in the Company to the extent of their shareholding and dividend entitlement in the Company."
+  },
+  {
+   "id": 92,
+   "desc": "The company's success depends upon its ability to attract, develop and retain trained manpower, any loss of such trained Manpower\r\nor the company's inability to attract and retain them and other personnel with technical expertise could adversely affect its business,\r\nfinancial condition and results of operations."
+  },
+  {
+   "id": 93,
+   "desc": "The company's insurance coverage may not be adequate to protect it against all potential losses, which may have a material\r\nadverse effect on the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 94,
+   "desc": "Within the parameters as mentioned in the chapter titled \"Objects of the Offer\" beginning on page 118 of this Red Herring\r\nProspectus, the Company's management will have flexibility in applying the proceeds of the Offer. The fund requirement\r\nand deployment mentioned in the Objects of the Offer have not been appraised by any bank or financial institution."
+  },
+  {
+   "id": 95,
+   "desc": "Any variation in the utilization of the Net Proceeds shall be subject to certain compliance requirements, including prior\r\napproval of the shareholders of the Company and its WOS, if such approval is not obtained in a timely manner, or at\r\nall, it could negatively affect the company operations."
+  },
+  {
+   "id": 96,
+   "desc": "Portion of the company's Offer Proceeds are proposed to be utilized for general corporate purposes which constitute [?] % of the\r\nOffer Proceed, if the Company could not utilise the Portion of its Offer Proceeds allocated for general corporate purposes\r\nand such unutilized Net Proceeds is in the interest of the Company, its ability to do so may be restricted, thereby limiting\r\nthe company's flexibility to respond to changing business or financial conditions, and adversely affecting its business, results of\r\noperations, cash flows, and financial condition."
+  },
+  {
+   "id": 97,
+   "desc": "The Company and its WOS have not made any alternate arrangements for meeting the company and its WOS capital\r\nrequirements for the Objects of the Offer. Further the Company and its WOS have not identified any alternate source\r\nof financing the Objects of the Offer. Any shortfall in raising / meeting the same could adversely affect the company's growth plans,\r\nbusiness operations and financial condition."
+  },
+  {
+   "id": 98,
+   "desc": "The company operates in a competitive environment and faces fair competition in its business from organized and unorganized\r\nplayers, which may adversely affect the company's business operations and financial condition."
+  },
+  {
+   "id": 99,
+   "desc": "Any disruption in the company's information technology systems may adversely affect its business, results of operations and\r\nprospects."
+  },
+  {
+   "id": 100,
+   "desc": "The average cost of acquisition of Equity Shares by the company's Promoter (Selling Shareholder) could be lower than the Offer\r\nPrice to be decided by the Company and Selling Shareholder in consultation with the Book Running Lead Manager in\r\naccordance with the SEBI ICDR Regulations and amendments thereto."
+  },
+  {
+   "id": 101,
+   "desc": "The company's Promoter will continue to retain majority control over the Company after the Offer, which will allow him to determine\r\nthe outcome of matters submitted to shareholders for approval."
+  },
+  {
+   "id": 102,
+   "desc": "The company is exposed to counterparty credit risk and any delay in receiving payments or non-receipt of payments may adversely\r\nimpact its results of operations."
+  },
+  {
+   "id": 103,
+   "desc": "The company's inability to accurately forecast demand or price for its products and manage the company's inventory may adversely affect its\r\nbusiness, results of operations and financial condition."
+  },
+  {
+   "id": 104,
+   "desc": "The company may not be successful in implementing its business strategies, Failures to implement the company's business strategies would\r\nhave a material adverse effect on its business and results of operations."
+  },
+  {
+   "id": 105,
+   "desc": "If the company is unable to source business opportunities effectively, its may not achieve the company's financial objectives."
+  },
+  {
+   "id": 106,
+   "desc": "The Company's ability to pay dividends in the future will depends on the Company's future results of operations, financial\r\ncondition, cash flows and working capital and capital expenditure requirements."
+  },
+  {
+   "id": 107,
+   "desc": "The company has not commissioned any industry report for the disclosures made in the section titled `Industry Overview' and\r\nmade disclosures on the basis of the data available on the internet and such data has not been independently verified by\r\nthe company."
+  },
+  {
+   "id": 108,
+   "desc": "If the company fails to maintain an effective system of internal controls, its may not be able to successfully manage, or accurately\r\nreport, the company's financial risks. Despite its internal control systems, the company may be exposed to operational risks, including fraud,\r\npetty theft and embezzlement, which may adversely affect its reputation, business, financial condition, results of\r\noperations and cash flows."
+  },
+  {
+   "id": 109,
+   "desc": "Failures to deal effectively with fraudulent activities on emails would increase the company's fraud losses and harm its business\r\nand could severely diminish seller and customer confidence in and use of the company's products."
+  },
+  {
+   "id": 110,
+   "desc": "The company might infringe upon the intellectual property rights of others and may be susceptible to claims from third parties,\r\naffecting its operations and financial condition."
+  },
+  {
+   "id": 111,
+   "desc": "As the company continue to grow, its may not be able to effectively manage the company's growth and the increased complexity of its business,\r\nwhich could negatively impact the company's brand and financial performance."
+  },
+  {
+   "id": 112,
+   "desc": "The Company will not receive any proceeds from the Offer for Sale. The company's Selling Shareholder will receive the proceeds\r\nfrom the Offer for Sale."
+  },
+  {
+   "id": 113,
+   "desc": "Significant differences exist between Indian GAAP and other accounting principles, such as US GAAP and IFRS, which\r\nmay be material to investors assessments of the Company's financial condition. The company failures to successfully adopt IFRS\r\nmay have an adverse effect on the price of its Equity Shares. The proposed adoption of IFRS could result in the company's financial\r\ncondition and results of operations appearing materially different than under Indian GAAP."
+  }
+ ],
+ "about": "$2c",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 1200,
+   "amt": 244800
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 1200,
+   "amt": 244800
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 1800,
+   "amt": 367200
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 8,
+   "shares": 4800,
+   "amt": 979200
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 9,
+   "shares": 5400,
+   "amt": 1101600
+  }
+ ],
+ "slug": "wiscon-industries-ltd"
+}

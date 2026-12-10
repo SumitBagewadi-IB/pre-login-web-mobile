@@ -1,0 +1,343 @@
+{
+ "compDetails": {
+  "ipoId": 97411,
+  "compName": "Robokidz Eduventures Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1W8R01018",
+  "slug": "robokidz-eduventures-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-09-21",
+  "endDt": "2026-09-23",
+  "listedDt": "2026-09-28",
+  "allotDt": "2026-09-24",
+  "creditOfShares": "2026-09-25",
+  "initiationOfRefunds": "2026-09-25",
+  "compCategory": "SME",
+  "lowLt": 100,
+  "uppLt": 106,
+  "lotSize": 1200,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 31.09
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 95.25,
+    "totalProfit": 10.06,
+    "totalRevenue": 93.22
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2025,
+    "totalAssets": 34.16,
+    "totalProfit": 4.98,
+    "totalRevenue": 58.75
+   },
+   {
+    "year": 2024,
+    "totalAssets": 30.1,
+    "totalProfit": 2.42,
+    "totalRevenue": 38.17
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-09-21",
+   "qib": 306.731019522777,
+   "nii": 1148.03105590062,
+   "employee": 0,
+   "retail": 807.120987654321,
+   "total": 769.48
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Integrated Business Model with End-to-End Solutions."
+  },
+  {
+   "id": 2,
+   "desc": "Structured Project Management, Experienced Management Team and Operational Capabilities."
+  },
+  {
+   "id": 3,
+   "desc": "Experienced Promoters having deep domain knowledge to scale up the business."
+  },
+  {
+   "id": 4,
+   "desc": "Established financial track record."
+  }
+ ],
+ "risks": [
+  {
+   "id": 42,
+   "desc": "The company's business is working capital intensive. If the company is unable to generates sufficient cash flows to allow it to make required\r\npayments, there may be an adverse effect on the company's results of operations."
+  },
+  {
+   "id": 43,
+   "desc": "The company's business is dependent on schools, institutions and its channel partners for student enrolments. Any inability to\r\nmaintain or expand such relationships with schools and institutions may adversely affect the company's business and results of\r\noperations."
+  },
+  {
+   "id": 44,
+   "desc": "A significant portion of the company's revenue from operations is derived from certain geographic regions, particularly Maharashtra,\r\nand any adverse developments affecting such regions may adversely affect its business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 45,
+   "desc": "Changes in education policies, government regulations or regulatory requirements applicable to the education sector may\r\nadversely affect the company's business, operations, financial condition and results of operations."
+  },
+  {
+   "id": 46,
+   "desc": "The company's Promoter,  Sagar Lalit Sanghvi, was previously subject to disqualification under the Companies Act, 2013."
+  },
+  {
+   "id": 47,
+   "desc": "The company does not have binding agreements with its customers. If they decide to source their requirements elsewhere, the company's business\r\nand operational results could be negatively impacted."
+  },
+  {
+   "id": 48,
+   "desc": "The company's business requires updates to its curriculum to align with developments in technology, and any delay or variation in\r\nsuch updates and their implementation may adversely affect the company's business."
+  },
+  {
+   "id": 49,
+   "desc": "The company depends on a limited number of customers for a significant portion of its revenue from operations. Any loss of, or\r\nreduction in business from, these customers could adversely affect the company's business, financial condition, cash flows and results\r\nof operations."
+  },
+  {
+   "id": 50,
+   "desc": "The company depends on a limited number of suppliers for equipment, electronic components and other materials required for its\r\nbusiness operations. Any interruption in the availability or timely supply of such materials may adversely affect the company's business,\r\noperations and results of operations."
+  },
+  {
+   "id": 51,
+   "desc": "The company may be unable to sufficiently obtain, maintain, protect, or enforce its intellectual property and other proprietary rights."
+  },
+  {
+   "id": 52,
+   "desc": "Delays in receipt of payments from the company's customers may adversely affect its liquidity, working capital requirements, cash\r\nflows and results of operations."
+  },
+  {
+   "id": 53,
+   "desc": "The company relies on its in-house Design, Development and Execution team. Loss of employee(s) may have an adverse effect on the\r\nexecution of the company's projects."
+  },
+  {
+   "id": 54,
+   "desc": "The Company, its Directors and the company's Promoters are party to certain litigation and claims. These legal proceedings are pending\r\nat different levels of adjudication before various forums and regulatory authorities. Any adverse decision may make the company\r\nliable to liabilities/penalties and may adversely affect its reputation, business and financial status."
+  },
+  {
+   "id": 55,
+   "desc": "The Company does not own the properties from which it operates. In the event the Company is unable to renew its existing\r\nlease arrangements or if such renewals are executed on terms that are not favourable, it may result in disruption of\r\noperations or requires relocation of its premises. Any such disruption or relocation may lead to additional costs and may\r\nhave an impact on the Company's business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 56,
+   "desc": "The Company had negative cash flow in the past recent years."
+  },
+  {
+   "id": 57,
+   "desc": "The company requires certain approvals, licenses, registration and permits for its business, and the failures to obtain or renew them\r\nin a timely manner may adversely affect the company operations."
+  },
+  {
+   "id": 58,
+   "desc": "Any disruption or inefficiency in the company's digital platform - Drag-on.AI and its learning management system interface could\r\naffect program delivery and may adversely affect business operations."
+  },
+  {
+   "id": 59,
+   "desc": "The Company has, in the past, not complied with certain provisions of the Companies Act, 2013 and has identified certain\r\nhistorical clerical errors, disclosure inconsistencies and reconciliation differences in its statutory filings. Any adverse\r\nregulatory action, penalties, compounding fees or other proceedings in relation to such matters may adversely affect the company's\r\nbusiness, financial condition, results of operations, cash flows and reputation."
+  },
+  {
+   "id": 60,
+   "desc": "The company's business is subject to seasonal enrolment patterns and revenue concentration in academic cycles, which may adversely\r\naffect its business."
+  },
+  {
+   "id": 61,
+   "desc": "The Company has undergone a change in control in the past, and any adverse consequences arising from such change\r\ncould affect its business, reputation and the trading price of the company's Equity Shares."
+  },
+  {
+   "id": 62,
+   "desc": "The company operates in a competitive industry and may faces competition from existing and new market participants, which may\r\nadversely affect the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 63,
+   "desc": "The company's recent significant growth in revenue and profitability may not be indicative of its future performance and the company's inability\r\nto sustain such growth or margins could affect its business and financial condition."
+  },
+  {
+   "id": 64,
+   "desc": "Any fraudulent, negligent or improper acts by the company's employees or third-party service providers may adversely affect its\r\nbusiness, reputation, financial condition and results of operations."
+  },
+  {
+   "id": 65,
+   "desc": "Any incident affecting the safety of students participating in the company's educational programmes may adversely affect its\r\nreputation, business, results of operations."
+  },
+  {
+   "id": 66,
+   "desc": "The company engages third-party service providers for certain training and instructional requirements on a purchase order basis and\r\ndoes not have long-term contractual arrangements with such service providers. Any inability to secure their services on a\r\ntimely or consistent basis may adversely affect the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 67,
+   "desc": "The company has entered into related party transactions in the past and may continue to do so in the future. Such transactions may\r\ninvolve potential conflicts of interest and could adversely affect the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 68,
+   "desc": "The company's business is dependent on third-party vendors for the supply of equipment and components for training kits. Any\r\ndisruption in such supply may adversely affect its operations and results of operations."
+  },
+  {
+   "id": 69,
+   "desc": "The course study material developed and used by the company may be subject to plagiarism or unauthorized use, which could adversely\r\naffect its business and results of operations."
+  },
+  {
+   "id": 70,
+   "desc": "The company's frequent changes in statutory auditors may affect continuity in the audit process and may adversely affect its financial\r\nreporting and reputation."
+  },
+  {
+   "id": 71,
+   "desc": "The company is dependent on its management and key employees. Any inability to attract or retain such personnel could adversely\r\naffect the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 72,
+   "desc": "The company does not have directly comparable Listed Peer Companies."
+  },
+  {
+   "id": 73,
+   "desc": "Loans availed by the Company has been secured on personal guarantees of its directors. The company's business, financial condition,\r\nresults of operations, cash flows and prospects may be adversely affected in case of invocation of any personal guarantees\r\nprovided by the company's Directors."
+  },
+  {
+   "id": 74,
+   "desc": "In addition to normal remuneration, other benefits and reimbursement of expenses, some of its Directors are interested in\r\nthe Company through their shareholding and dividend entitlement, and have also provided personal guarantees in respect\r\nof certain borrowings of the Company."
+  },
+  {
+   "id": 75,
+   "desc": "An inability to comply with repayment and other obligations under the company's financing arrangements or otherwise meet its debt\r\nservicing obligations could adversely affect the company's business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 76,
+   "desc": "The company's insurance coverage may not adequately protect it against all material hazards, which may adversely affect the company's\r\nbusiness, results of operations and financial condition."
+  },
+  {
+   "id": 77,
+   "desc": "Any inability to develop, upgrade or maintain the company's technology infrastructure may affect its competitiveness and operations."
+  },
+  {
+   "id": 78,
+   "desc": "Any non-compliance or delays in ESIC, EPF and GST Return Filings may expose the company to penalties from the regulators."
+  },
+  {
+   "id": 79,
+   "desc": "The company is subject to impact of foreign exchange fluctuation. Any significant movement in foreign exchange rates, could\r\nadversely impact the company's costs of sourcing raw materials through imports, which in turn could adversely impact its operations."
+  },
+  {
+   "id": 80,
+   "desc": "If the company fails to maintain effective internal control systems, its may be unable to manage financial and operational risks\r\nassociated with the company's education business, which could adversely affect its business and financial performance."
+  },
+  {
+   "id": 81,
+   "desc": "The company's inability to effectively implement its business and growth strategy may have an adverse effect on the company operation and\r\ngrowth."
+  },
+  {
+   "id": 82,
+   "desc": "None of the Executive Directors of the Company has experience of being a director of a public listed company."
+  },
+  {
+   "id": 83,
+   "desc": "The company has not paid any dividends in the past, and its ability to pay dividends in the future will depends on factors such as the company's\r\nearnings, financial condition, working capital needs, the performance of its acquired businesses, capital expenditures, and\r\nthe restrictive covenants of the company's financing arrangements."
+  },
+  {
+   "id": 84,
+   "desc": "The company's Promoter and the Promoter Group will jointly continue to retain majority shareholding in the Company after the issue,\r\nwhich will allow them to determine the outcome of the matters requiring the approval of shareholders."
+  },
+  {
+   "id": 85,
+   "desc": "Operating as a publicly listed company could requires greater resource allocation and adherence to enhanced regulatory\r\nand compliance standards."
+  },
+  {
+   "id": 86,
+   "desc": "The company has not commissioned an industry report for the disclosures made in the section titled `its Industry' and made\r\ndisclosures on the basis of the data available on the internet and such data has not been independently verified by the company."
+  },
+  {
+   "id": 87,
+   "desc": "In the absence of a monitoring agency, investors must relies on the Issuer's discretion for utilisation of the Issue Proceeds."
+  },
+  {
+   "id": 88,
+   "desc": "Any future issuance of Equity Shares may dilute your shareholdings, and sale of the Equity Shares by the company's major\r\nshareholders may adversely affect the trading price of its Equity Shares."
+  },
+  {
+   "id": 89,
+   "desc": "The company has not made any alternate arrangements for meeting its capital requirements for the Objects of the Issue. Further,\r\nthe company has not identified any alternate source of financing the `Objects of the Issue. Any shortfall in raising / meeting the\r\nsame could adversely affect its growth plans, operations and financial performance."
+  },
+  {
+   "id": 90,
+   "desc": "The company propose to utilize the Net Proceeds for purposes identified in the section titled \"Objects of the Issue\" in this Red Herring\r\nProspectus. Any variation in the utilization of the Net Proceeds as disclosed in this Red Herring Prospectus shall be subject\r\nto certain compliance requirements, including prior shareholders approval."
+  },
+  {
+   "id": 91,
+   "desc": "The average cost of acquisition of Equity Shares held by the company's Promoters could be lower than the Issue Price."
+  },
+  {
+   "id": 92,
+   "desc": "There are restrictions on daily movements in the price of the Equity Shares, which may adversely affect a shareholder's\r\nability to sell, or the price at which it can sell, Equity Shares at a particular point in time."
+  },
+  {
+   "id": 93,
+   "desc": "The Issue price of the company's Equity Shares may not be indicative of the market price of its Equity Shares after the Issue and the\r\nmarket price of the company's Equity Shares may decline below the Issue price and you may not be able to Sell your Equity Shares at\r\nor above the Issue Price."
+  },
+  {
+   "id": 94,
+   "desc": "After this Issue, the price of the Equity Shares may be highly volatile, or an active trading market for the Equity Shares\r\nmay not develop."
+  },
+  {
+   "id": 95,
+   "desc": "In the event there is any delay in the completion of the Issue, or delay in schedule of implementation, there would be a\r\ncorresponding delay in the completion of the objects of this issue which would in turn affect the company's revenue and results of\r\noperations."
+  },
+  {
+   "id": 96,
+   "desc": "There is no guarantee that the Equity Shares issued pursuant to the Issue will be listed on the SME platform of BSE Limited\r\nin a timely manner, or at all."
+  },
+  {
+   "id": 97,
+   "desc": "Rights of shareholders under Indian laws may be more limited than under the laws of other jurisdictions."
+  },
+  {
+   "id": 98,
+   "desc": "QIBs and Non-Institutional Investors are not permitted to withdraw or lower their Bids (in terms of quantity of Equity\r\nShares or the Bid Amount) at any stage after submitting a Bid, and Retail Individual Bidders are not permitted to withdraw\r\ntheir Bids after the Bid/ offer Closing Date."
+  }
+ ],
+ "about": "Our Company is engaged in providing technology enabled learning and skill development solutions for K-12 students in the areas of Robotics, Artificial Intelligence (\"AI\"), Coding, Electronics and STEM (Science, Technology, Engineering and Mathematics). We primarily provide these solutions to schools and educational institutions through educational laboratory setup projects, subscription-based learning programmes and other educational services.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 254400
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 254400
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3600,
+   "amt": 381600
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 8400,
+   "amt": 890400
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 9600,
+   "amt": 1017600
+  }
+ ],
+ "slug": "robokidz-eduventures-ltd"
+}

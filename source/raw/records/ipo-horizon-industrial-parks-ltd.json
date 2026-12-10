@@ -1,0 +1,335 @@
+{
+ "compDetails": {
+  "ipoId": 96371,
+  "compName": "Horizon Industrial Parks Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE685T01010",
+  "slug": "horizon-industrial-parks-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-08-17",
+  "endDt": "2026-08-19",
+  "listedDt": "2026-08-24",
+  "allotDt": "2026-08-20",
+  "creditOfShares": "2026-08-21",
+  "initiationOfRefunds": "2026-08-21",
+  "compCategory": "Mainboard",
+  "lowLt": 57,
+  "uppLt": 60,
+  "lotSize": 250,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 2600
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 13637.37,
+    "totalProfit": -197.64,
+    "totalRevenue": 691.38
+   },
+   {
+    "year": 2025,
+    "totalAssets": 9974.19,
+    "totalProfit": -166.35,
+    "totalRevenue": 390.29
+   },
+   {
+    "year": 2024,
+    "totalAssets": 4342.63,
+    "totalProfit": -135.49,
+    "totalRevenue": 233.55
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 8346.55,
+    "totalProfit": 65.74,
+    "totalRevenue": 137.46
+   },
+   {
+    "year": 2025,
+    "totalAssets": 3414.25,
+    "totalProfit": -9.17,
+    "totalRevenue": 131.36
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-08-17",
+   "qib": 1.84630212444089,
+   "nii": 0.975333343105459,
+   "employee": 1.41908068115873,
+   "retail": 0.959060710272729,
+   "total": 1.45
+  }
+ ],
+ "strength": [
+  {
+   "id": 9,
+   "desc": "Premium-quality offerings strategically located across prime markets, including in-city locations with fully integrated platform."
+  },
+  {
+   "id": 10,
+   "desc": "Well positioned to benefit from industry tailwinds - Our business is derivative of India's manufacturing, consumption and e-commerce tailwinds."
+  },
+  {
+   "id": 11,
+   "desc": "Strong customer relationship - A testament to our ability to lease and actively manage our assets with an ability to provide a comprehensive business ecosystem to our customers, not just real estate solutions."
+  },
+  {
+   "id": 12,
+   "desc": "Proven engineering and technical capabilities enabling execution of complex industrial projects."
+  },
+  {
+   "id": 13,
+   "desc": "Proven expertise in development and acquisitions, backed by a track record of executing joint ventures and maintaining government partnerships."
+  },
+  {
+   "id": 14,
+   "desc": "Proven track record of active asset management."
+  },
+  {
+   "id": 15,
+   "desc": "Commitment to enhanced sustainability practices with high sustainability standards."
+  },
+  {
+   "id": 16,
+   "desc": "Highly skilled and professional leadership team backed by a experienced promoter with extensive industry experience and execution expertise."
+  }
+ ],
+ "risks": [
+  {
+   "id": 44,
+   "desc": "A significant portion of its assets in the company's network has been acquired by the Company from its Promoters and other sellers recently (in Fiscals 2025 and 2026) and the company may undertake such acquisitions to expand its network in the future. Further, the Proforma Financial Information included in this Red Herring Prospectus is presented for illustrative purposes only, to demonstrate the impact of the Acquisition Transactions as if such acquisitions has been consummated on April 1, 2023 or from the date of incorporation of such acquired entities, whichever is later, and may not accurately reflect the company's financial condition or results of operations."
+  },
+  {
+   "id": 45,
+   "desc": "The company incurred losses of Rs.2,036.49 million, Rs.1,787.81 million and Rs.1,622.10 million, on a restated consolidated basis in Fiscals 2026, 2025, 2024, respectively and Rs.1,908.20 million, Rs.2,394.27 million and Rs.2,750.70 million, on a proforma basis, in Fiscals 2026, 2025 and 2024, respectively and some of its Material Subsidiaries incurred losses in the past, based on their respective standalone financial information primarily due to high finance costs and depreciation and amortization expenses. There can be no assurance that its will achieve or maintain profitability in the future."
+  },
+  {
+   "id": 46,
+   "desc": "The company's Development Network of 30.03 msf (which constituted 51.26% of its Total Network) included 7.22 msf of Near Term Deliveries (24.04% of Development Network) and 22.81 msf of Planned Projects (75.96% of Development Network) as of May 31, 2026, is subject to various risks and uncertainties, including construction delays and increasing construction costs, which could lead to time and cost overruns, and adversely affect the company's business, financial condition, operations and cash flows."
+  },
+  {
+   "id": 47,
+   "desc": "A substantial portion of the Net Proceeds, up to Rs.22,500.00 million, will be utilized for the repayment/prepayment of certain outstanding borrowings availed of by the Company and the Identified Subsidiaries. Any variation in the utilisation of the Net Proceeds would be subject to certain compliance requirements, including prior shareholders' approval. Its total borrowings were Rs.68,843.41 million as of March 31, 2026, on a restated basis, which will reduce to Rs.46,343.41 million, subsequent to the repayment/prepayment from Net Proceeds and its debt-equity ratio as of March 31, 2026 will accordingly reduce from 1.18 times to 0.55 times."
+  },
+  {
+   "id": 48,
+   "desc": "The company requires substantial funds for meeting its capital expenditure requirements. The company may not be able to secure funding for such capital expenditure in a timely manner or at all which may adversely impact its growth prospects and overall financial performance."
+  },
+  {
+   "id": 49,
+   "desc": "The company's revenue is significantly dependent on its top 10 customers (identified based on their proforma revenue contribution in Fiscal 2026). These customers accounted for 42.60%, 43.12% and 54.04% of the company's proforma revenue from operations in Fiscals 2026, 2025 and 2024, respectively. Loss of any of these customers or a significant reduction in their lease commitments could adversely affect its business, results of operations, financial condition and prospects."
+  },
+  {
+   "id": 50,
+   "desc": "A significant portion of the company's revenue is derived from its assets situated in the cities of Delhi-NCR, Chennai, Bangalore and Pune, which collectively contributed 79.00%, 79.79% and 87.67% of the company's proforma revenue from operations for Fiscals 2026, 2025 and 2024, respectively. Any adverse developments affecting the locations of its assets in these cities could have an adverse effect on the company's business, results of operations, financial condition and prospects."
+  },
+  {
+   "id": 51,
+   "desc": "The title and development rights or other interests over land where the company's assets are located, may be subject to legal uncertainties and defects, which may interfere with its ownership of the company's assets and result in it incurring additional costs to remedy and cure such defects."
+  },
+  {
+   "id": 52,
+   "desc": "The company is exposed to the risks pertaining to land scarcity and the limited supply of land, increasing competition and applicable regulations, which may adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 53,
+   "desc": "The company relies on independent contractors for the construction of its assets and any failures on their part to perform their obligations could adversely affect the company's business, results of operations, financial condition and prospects."
+  },
+  {
+   "id": 54,
+   "desc": "A portion of the Net Proceeds are proposed to be utilized for repayment or pre-payment of certain borrowings availed by the company's Subsidiaries from State Bank of India and Axis Bank Limited, which is an associate of SBI Capital Markets Limited and Axis Capital Limited, respectively, two of the BRLMs."
+  },
+  {
+   "id": 55,
+   "desc": "The company has substantial indebtedness which requires significant cash flows to service and limits its ability to operates freely. Any breach of terms under the company's financing arrangements or its inability to meet the company's obligations, including financial and other covenants under its debt financing arrangements could adversely affect the company's business and financial condition."
+  },
+  {
+   "id": 56,
+   "desc": "The company's success depends on its ability to attract and retain customers. Further, any adverse developments affecting the company's customers could impact their ability to make timely payment to it, requires them to reduce usage of its services or cause them to default on their contractual obligations, any of which could adversely affect the company's business, results of operations, financial condition and prospects."
+  },
+  {
+   "id": 57,
+   "desc": "Its Promoters has substantial interest in the Company. Conflicts of interest may arise out of common business objectives shared by the company's Promoters, its Company and their respective associates/affiliates and the company's Directors."
+  },
+  {
+   "id": 58,
+   "desc": "Certain of the company's assets and its Registered and Corporate Office are leased by it. If the company is unable to comply with the terms of these lease deeds or renew such lease deeds or enter into new lease deeds on favourable terms, or at all, its business, results of operations, financial condition and cash flows may be adversely affected."
+  },
+  {
+   "id": 59,
+   "desc": "In the event the company fails to obtain, maintain or renew the statutory and regulatory licenses, permits and approvals required to operates its business, the company's business, results of operations, financial condition and prospects may be adversely affected."
+  },
+  {
+   "id": 60,
+   "desc": "There are outstanding legal proceedings against the Company, Subsidiaries, and certain of its Directors. Any adverse decision in such proceedings may render it liable to liabilities/penalties and may adversely affect the company's business, cash flows and reputation."
+  },
+  {
+   "id": 61,
+   "desc": "Audit reports on the company's Restated Consolidated Financial Information and the assurance report on its Proforma Financial Information disclose certain emphasis of matters, Companies (Auditor's Report) Order, 2020 (\"CARO 2020\") and other matters. There can be no assurance that future audit reports will not include similar observations, qualifications, modifications, material uncertainties, remarks or matters of emphasis, which may have an adverse effect on its business, financial condition, results of operations, cash flows and prospects."
+  },
+  {
+   "id": 62,
+   "desc": "The company has contingent liabilities and capital commitments as of March 31, 2026, and its financial condition could be adversely affected if any of these contingent liabilities or capital commitments materialise."
+  },
+  {
+   "id": 63,
+   "desc": "Land may be subject to acquisition or eminent domain by governments and regulatory authorities and compensation in lieu of such acquisition may be inadequate."
+  },
+  {
+   "id": 64,
+   "desc": "The company has issued Equity Shares during the preceding twelve months at a price which may be lower than the Issue Price."
+  },
+  {
+   "id": 65,
+   "desc": "The company's Promoters is affiliated with Blackstone, which has diverse interests across the globe and adverse developments concerning those interests could have an adverse impact on the Company's brand and reputation and the performance of its Equity Shares."
+  },
+  {
+   "id": 66,
+   "desc": "The company may be vulnerable to security breaches, cyberattacks or other disruptions to its information technology systems, which could disrupt the company's operations and have a material adverse effect on its financial condition, operating results and reputation."
+  },
+  {
+   "id": 67,
+   "desc": "The company has in the past inadvertently been in non-compliance with certain provisions of the FEMA (in relation to certain form filings) and have paid the relevant fees for such non-compliances. Further, in relation to acquisition of certain Subsidiaries, the company is in the process of filing Form FCTRS and Form DI with the RBI as of the date of this Red Herring Prospectus. Its cannot assure you that there will be no such non-compliances in the future and that the company will not be subject to any action including payment of penalty amount."
+  },
+  {
+   "id": 68,
+   "desc": "The company may not be able to prevent others from unauthorized use of its intellectual property or may be subject to claims by third parties for alleged infringement, misappropriation, or other violation of their intellectual property or other proprietary rights, any of which could harm the company's business and competitive position."
+  },
+  {
+   "id": 69,
+   "desc": "The company may not be able to successfully manage its operating costs, which could adversely affect the company's results of operations and financial condition."
+  },
+  {
+   "id": 70,
+   "desc": "Some of the company's Subsidiaries, including one of its Material Subsidiaries, Volumnus Developers Private Limited, has negative net worth in the past and may continue to record negative net worth in the future which could result in an adverse effect on the company's business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 71,
+   "desc": "Any downgrade of the company's credit ratings may restrict its access to capital and thereby adversely affect the company's business, reputation, cash flows and results of operations."
+  },
+  {
+   "id": 72,
+   "desc": "There have been certain instances of delays in payment of statutory dues by the Company and its Subsidiaries during Fiscals 2026, 2025 and 2024. Any failures or delay in payment of such statutory dues in future, may result in the imposition of penalties and in turn may have an adverse effect on the company's business, financial condition, results of operation and cash flows."
+  },
+  {
+   "id": 73,
+   "desc": "The company's inability to attract and retain its Key Managerial Personnel, Senior Management Personnel, or other key employees, could adversely affect the company's business, results of operations, financial condition and prospects."
+  },
+  {
+   "id": 74,
+   "desc": "The company's assets and operations is subject to certain risks and hazards, including the risk that its may be subject to third-party indemnification or liability claims. The company's insurance coverage may not be sufficient to protect it from all business risks, and if the company's insurance coverage is inadequate, it may have an adverse effect on its business, results of operations, financial condition and prospects."
+  },
+  {
+   "id": 75,
+   "desc": "The company has engaged in, and may continue to engage in, related party transactions. Its cannot assure you that such transactions, individually or in the aggregate, will not have an adverse effect on the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 76,
+   "desc": "The company may not be able to maintain the historical rate at which the company has pursued new acquisitions or execute its broader business plans, which may prevent it from achieving the company's historical pace of growth and could materially and adversely affect the company's business and prospects."
+  },
+  {
+   "id": 77,
+   "desc": "The company's funding requirements and the proposed deployment of Net Proceeds are not appraised by any independent agency, which may affect its business and results of operations."
+  },
+  {
+   "id": 78,
+   "desc": "Competition in the warehousing and logistics industry may increase over time if the company's competitors open new facilities or expand their offerings."
+  },
+  {
+   "id": 79,
+   "desc": "The company's financial performance is dependent on maintaining high committed occupancy levels across its Operational Network. Any failures to achieve or maintain occupancy at desired levels could materially and adversely affect its revenue from operations, cash flows, profitability, and overall financial condition."
+  },
+  {
+   "id": 80,
+   "desc": "The company's business depends on its brand and reputation. If the company is unable to maintain and enhance its brand or if the company is unable to establish and maintain an effective internal controls and compliance system, its business, financial condition, results of operations and reputation could be adversely affected. In addition, misconducts by the company's employees, its customers or any of their affiliates could harm it and is difficult to detect and deter, and such misconduct could adversely affect the company's business and its reputation."
+  },
+  {
+   "id": 81,
+   "desc": "If the company is unable to establish and maintain effective internal controls measures and compliance system, its business and reputation could be adversely affected."
+  },
+  {
+   "id": 82,
+   "desc": "The company's Promoters will continue to retain a significant shareholding in the Company after the Issue, which will allow them to exercise influence and control over it. Any substantial change in the company's Promoters' shareholding, or change in their shareholding in its Company, may have an impact on the trading price of the company's Equity Shares of face value of Rs. 10 each which could have an adverse effect on its business, results of operations, financial condition and prospects."
+  },
+  {
+   "id": 83,
+   "desc": "Certain sections of this Red Herring Prospectus contain information from the JLL Report which has been exclusively commissioned and paid for by the Company in relation to the Issue and any reliance on such information contained therein for making an investment decision in this offering is subject to inherent risks."
+  },
+  {
+   "id": 84,
+   "desc": "Any failures by the company or business partners who work with it to comply with applicable anti-corruption, anti-money laundering, counter-terrorist financing and economic sanction laws and regulations could lead to penalties and may damage the company's reputation."
+  },
+  {
+   "id": 85,
+   "desc": "The company is required to comply with data privacy regulations and any non-compliance in the future may have an adverse impact on business, results of operations, financial condition and prospects."
+  },
+  {
+   "id": 86,
+   "desc": "The company is and after this offering may remain, a \"foreign owned and controlled\" company in accordance with the Consolidated FDI Policy and FEMA Rules and accordingly, its shall be subject to Indian foreign investment laws."
+  },
+  {
+   "id": 87,
+   "desc": "The company's properties is subject to impairment risk, which may requires it to record significant charges to earnings in the future."
+  },
+  {
+   "id": 88,
+   "desc": "The company's work with heavy machinery and hazardous materials at its assets and activities in the company's operations can be dangerous, which could cause injuries to people or damage property. Failures to ensure safe working conditions or to prevent workplace accidents could adversely affect the company's business and reputation."
+  },
+  {
+   "id": 89,
+   "desc": "The company tracks certain operational and non-GAAP metrics with internal systems and tools and does not independently verify such metrics. Certain of its operational metrics is subject to inherent challenges in measurement and any real or perceived inaccuracies in such metrics may adversely affect the company's business and reputation."
+  },
+  {
+   "id": 90,
+   "desc": "Corrupt practices or fraud or improper conduct may delay the development of a project and adversely affect the company's business and results of operations."
+  },
+  {
+   "id": 91,
+   "desc": "The requirements of being a listed company may strain its resources which may have a material adverse impact on the company's operations."
+  }
+ ],
+ "about": "We are India's largest industrial and logistics infrastructure developer, owner and operator in terms of Total Network (in terms of total area of our assets).  We offer our clients Grade A quality fulfillment centers (warehouses), industrial facilities, and in-city centers across the country's major industrial and consumption hubs. Our comprehensive business ecosystem provides a holistic end-to-end solution that enables our customers to operate seamlessly and reduce time-to-market. Our solutions include, among others, built-to-suit facilities, fully fitted plug-and-play facilities, cold storage, energy solutions, on-site staff accommodation, racking and material handling equipment (\"MHEs\"), all designed to support efficient operations. As of the date of this Red Herring Prospectus, our pan-India Network consists of 45 assets spread across 10 cities, totalling 58.58 million square feet (\"msf\").",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 250,
+   "amt": 15000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 3250,
+   "amt": 195000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 3500,
+   "amt": 210000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 66,
+   "shares": 16500,
+   "amt": 990000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 67,
+   "shares": 16750,
+   "amt": 1005000
+  }
+ ],
+ "slug": "horizon-industrial-parks-ltd"
+}

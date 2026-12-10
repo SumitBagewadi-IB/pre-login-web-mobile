@@ -1,0 +1,400 @@
+{
+ "compDetails": {
+  "ipoId": 96354,
+  "compName": "Mother Agri Food Ltd",
+  "ind": null,
+  "logoUrl": "http://complogosapi.cmots.com/complogodata/MotherAgriFoodLtd_26970870_96354.png",
+  "isin": "INE0ROK01014",
+  "slug": "mother-agri-food-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-12-08",
+  "endDt": "2026-12-10",
+  "listedDt": "2026-12-15",
+  "allotDt": "2026-12-11",
+  "creditOfShares": "2026-12-14",
+  "initiationOfRefunds": "2026-12-14",
+  "compCategory": "SME",
+  "lowLt": 40,
+  "uppLt": 42,
+  "lotSize": 3000,
+  "exchange": [],
+  "discount": null,
+  "issueSize": 26.57
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 42.14,
+    "totalProfit": 7.11,
+    "totalRevenue": 154.23
+   },
+   {
+    "year": 2025,
+    "totalAssets": 30.38,
+    "totalProfit": 5.87,
+    "totalRevenue": 127.68
+   },
+   {
+    "year": 2024,
+    "totalAssets": 24.32,
+    "totalProfit": 4.51,
+    "totalRevenue": 87.8
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-12-08",
+   "qib": null,
+   "nii": null,
+   "employee": null,
+   "retail": null,
+   "total": null
+  }
+ ],
+ "strength": [
+  {
+   "id": 6,
+   "desc": "Established and proven track record."
+  },
+  {
+   "id": 7,
+   "desc": "Leveraging the experience of our Promoters."
+  },
+  {
+   "id": 8,
+   "desc": "Experienced management team and a motivated and efficient work force."
+  },
+  {
+   "id": 9,
+   "desc": "Cordial relations with our customers."
+  },
+  {
+   "id": 10,
+   "desc": "Quality Assurance & Control."
+  }
+ ],
+ "risks": [
+  {
+   "id": 72,
+   "desc": "Inadvertent procedural error during conversion of the erstwhile partnership firm into the Company."
+  },
+  {
+   "id": 73,
+   "desc": "Our Company, Directors, Promoters and Group Companies are parties to certain legal proceedings. Any adverse\r\ndecision in such proceedings may have a material adverse effect on our business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 74,
+   "desc": "Increase in the prices or unavailability of raw materials may adversely affect our manufacturing costs, customer\r\nbase, profit margins, and overall financial performance."
+  },
+  {
+   "id": 75,
+   "desc": "If we are unable to successfully implement our proposed expansion plans; our results of operations and financial\r\ncondition could be adversely affected."
+  },
+  {
+   "id": 76,
+   "desc": "Any reduction in the demand for our products could lead to underutilisation of our manufacturing capacity."
+  },
+  {
+   "id": 77,
+   "desc": "Our Company is yet to place orders for civil work and plant & machineries towards proposed set up of oil mill and\r\ninstallation of solar power plant. Any delay in placing orders or completion of civil works or procurement of such\r\nmachinery may delay the schedule of implementation and possibly increase the cost of commencing operations."
+  },
+  {
+   "id": 78,
+   "desc": "Improper handling, processing or storage of our products or raw materials, as well as any spoilage, damage or\r\nreal/perceived contamination, could expose us to regulatory action, harm our reputation, and adversely impact our\r\nbusiness, results of operations and financial condition. We derive a significant portion of our revenue from the\r\nsale of groundnut seeds and wheat, and any reduction in the demand for or processing of these products could\r\nsimilarly have a material adverse effect on our business, results of operations and financial condition."
+  },
+  {
+   "id": 79,
+   "desc": "An inability to renew quality accreditations in a timely manner or at all, or any deficiencies in the quality of our\r\nproducts may adversely affect our business prospects and financial performance."
+  },
+  {
+   "id": 80,
+   "desc": "There are certain discrepancies noticed in some of our corporate records relating to forms filed with the Registrar\r\nof Companies."
+  },
+  {
+   "id": 81,
+   "desc": "Failure to protect our intellectual property rights may adversely affect our competitive business position, financial\r\ncondition and profitability."
+  },
+  {
+   "id": 82,
+   "desc": "There have been some instances of delayed filing of returns and depositing of statutory dues with regulatory\r\nauthorities."
+  },
+  {
+   "id": 83,
+   "desc": "Our Company had negative cash flow in recent fiscals, details of which are given below. Sustained negative cash\r\nflow could adversely impact our business, financial condition and results of operations."
+  },
+  {
+   "id": 84,
+   "desc": "Our inability to manage our inventory, accurately forecast demand and procure seasonal raw materials may\r\nadversely affect our reputation, business, results of operations and financial performance."
+  },
+  {
+   "id": 85,
+   "desc": "Our Company has been converted from the running business of M/s Mother Agri Export (Partnership firm) as per\r\nthe provisions of Chapter XXI Part I of the Companies Act, 2013 thus we have limited operating history as a\r\nCompany which may make it difficult for investors to evaluate our historical performance or future prospects."
+  },
+  {
+   "id": 86,
+   "desc": "The company's business is dependent on certain suppliers and the loss of one or more of them would have a\r\nmaterial adverse effect on the business."
+  },
+  {
+   "id": 87,
+   "desc": "Inconsistencies in the names of our Promoters/Promoter Group members/Directors/KMP/SMP across certain KYC\r\ndocuments may lead to regulatory scrutiny, administrative delays or reputational concerns."
+  },
+  {
+   "id": 88,
+   "desc": "Our Company has entered into purchases and sales with related parties in the past, which exposes us to\r\nconcentration risk and potential conflicts of interest. However, we have entered into Non-Compete Agreements\r\nwith related parties to mitigate potential competitive and conflict risks. Any disruption in, or deterioration of, our\r\nrelationships with such related parties could adversely affect our supply chain, sales, and business operations."
+  },
+  {
+   "id": 89,
+   "desc": "Our Company has witnessed sharp growth in profits in recent periods, which may not be sustainable and any\r\nslowdown or reversal could adversely affect our business, financial condition and results of operations"
+  },
+  {
+   "id": 90,
+   "desc": "We have not entered into any long-term contracts with any of our clients."
+  },
+  {
+   "id": 91,
+   "desc": "Substantial portion of our revenues has been dependent upon few customers. The loss of any one or more of our\r\nmajor customers would have a material effect on our business operations and profitability."
+  },
+  {
+   "id": 92,
+   "desc": "Our operations are subject to high working capital requirements. If we are unable to generate sufficient cash flows\r\nto allow us to make required payments, there may be an adverse effect on our results of operations."
+  },
+  {
+   "id": 93,
+   "desc": "Our success depends on stable and reliable logistics and transportation infrastructure. Disruption of logistics and\r\ntransportation services could impair our ability to deliver our products to our customers and/ or increase our\r\ntransportation costs, which may adversely affect our operations."
+  },
+  {
+   "id": 94,
+   "desc": "Delays or defaults in customer payments could adversely affect our financial condition."
+  },
+  {
+   "id": 95,
+   "desc": "Our business is subject to seasonal and other fluctuations that may affect our cash flows and business operations."
+  },
+  {
+   "id": 96,
+   "desc": "We are subject to certain government regulation and if we fail to obtain, maintain or renew our statutory and\r\nregulatory licenses, permits and approvals required to operate our business, our business and results of operations\r\nmay be adversely affected."
+  },
+  {
+   "id": 97,
+   "desc": "We operate in an industry with several competitors and we may fail to compete successfully against existing or new\r\ncompetitors, which may reduce the demand for our products and services which may lead to reduced prices,\r\noperating margins, profits and further result in loss of market share across product categories."
+  },
+  {
+   "id": 98,
+   "desc": "We majorly sell our products in Gujarat and any adverse developments affecting our operations in this region could\r\nadversely impact our revenue and results of operations."
+  },
+  {
+   "id": 99,
+   "desc": "Dependency on a single manufacturing facility exposes us to localized operational and environmental risks that\r\nmay adversely affect our operations and financial performance."
+  },
+  {
+   "id": 100,
+   "desc": "The average cost of acquisition of Equity Shares by our Promoters is lower than the Issue Price."
+  },
+  {
+   "id": 101,
+   "desc": "The success of our business strategy depends on our ability to enhance our brand and expand our product portfolio.\r\nIf we fail to maintain and promote our brand and reputation, our business may be materially and adversely affected."
+  },
+  {
+   "id": 102,
+   "desc": "Shortage or non-availability of essential utilities such as electricity could affect our manufacturing operations and\r\nhave an adverse effect on our business, results of operations and financial condition."
+  },
+  {
+   "id": 103,
+   "desc": "Our Company' insurance policies may not protect us against certain operational risks or claims by our employees."
+  },
+  {
+   "id": 104,
+   "desc": "Our actual results could differ from the estimates and projections used to prepare our financial statements."
+  },
+  {
+   "id": 105,
+   "desc": "Our Company is dependent on casual labour for certain non-core activities and any disruption in the availability\r\nof such labour may adversely affect our business operations."
+  },
+  {
+   "id": 106,
+   "desc": "We have entered into certain related party transactions and may continue to do so."
+  },
+  {
+   "id": 107,
+   "desc": "Our loan agreements contain certain restrictive covenants that may adversely affect our Company's business, credit\r\nratings, prospects, results of operations and financial condition."
+  },
+  {
+   "id": 108,
+   "desc": "Our management will have broad discretion in how we apply the Net Proceeds of the Issue and there is no\r\nassurance that the Objects of the Offer will be achieved within the time frame expected, or at all, or that the\r\ndeployment of Net Proceeds in the manner intended by us will result in an increase in the value of your investment."
+  },
+  {
+   "id": 109,
+   "desc": "Our revenues are highly dependent on clients located in India. Any decline in the economic health of India could\r\nadversely affect our business, financial condition and results of operations."
+  },
+  {
+   "id": 110,
+   "desc": "In addition to our existing indebtedness for our operations, we may be required to obtain further loan during the\r\ncourse of business. There can be no assurance that we would be able to service our existing and/or additional\r\nindebtedness."
+  },
+  {
+   "id": 111,
+   "desc": "Our Directors and certain Key Management Personnel hold Equity Shares in our Company and are therefore\r\ninterested in the Company's performance in addition to their remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 112,
+   "desc": "We are dependent on a number of key personnel, and the loss of or our inability to attract or retain such persons\r\ncould adversely affect our business, results of operations and financial condition."
+  },
+  {
+   "id": 113,
+   "desc": "The deployment of funds raised through this Issue shall not be subject to any Monitoring Agency and shall be\r\npurely dependent on the discretion of the management of our Company."
+  },
+  {
+   "id": 114,
+   "desc": "We could be harmed by employee misconduct or errors that are difficult to detect and any such incidences could\r\nadversely affect our financial condition, results of operations and reputation."
+  },
+  {
+   "id": 115,
+   "desc": "We may not be successful in implementing our business strategies."
+  },
+  {
+   "id": 116,
+   "desc": "Major fraud, lapses of internal control or system failures could adversely impact the company's business."
+  },
+  {
+   "id": 117,
+   "desc": "Our Promoters have provided personal guarantees for loans availed by our Company. Our business, financial\r\ncondition, results of operations, cash flows and prospects may be adversely affected by the invocation of all or any\r\npersonal guarantees provided by our Promoter."
+  },
+  {
+   "id": 118,
+   "desc": "Our funding requirements and the proposed deployment of the Net Proceeds are based on management estimates\r\nand have not been independently appraised."
+  },
+  {
+   "id": 119,
+   "desc": "Excessive dependence on Axis Bank in respect of Loan facilities obtained by our Company."
+  },
+  {
+   "id": 120,
+   "desc": "Our lenders have charge over our Movable and Immovable Property, Machinery, book debts, stocks in respect of\r\nfinance availed by us."
+  },
+  {
+   "id": 121,
+   "desc": "Any destruction, breakdown, theft our major plants or machinery or failures to repair or maintain the same may\r\nadversely affect our business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 122,
+   "desc": "Our manufacturing Unit is situated in Dhoraji, Rajkot; Gujarat and our operations may be affected by various\r\nfactors associated with the region where we operate."
+  },
+  {
+   "id": 123,
+   "desc": "Our Promoters and Promoter Group will continue to retain control over our Company after completion of the\r\nIssue, which will allow them to influence the outcome of matters submitted for approval of our shareholders."
+  },
+  {
+   "id": 124,
+   "desc": "We are subject to risks arising from interest rate fluctuations, which could adversely affect our business, financial\r\ncondition and results of operations."
+  },
+  {
+   "id": 125,
+   "desc": "The future operating results are difficult to predict and may fluctuate or adversely vary from the past performance."
+  },
+  {
+   "id": 126,
+   "desc": "Information in relation to our installed capacity and capacity utilization of our manufacturing facility included in\r\nthis Red Herring Prospectus is based on various assumptions and estimates, and future production and capacity\r\nutilization may vary."
+  },
+  {
+   "id": 127,
+   "desc": "Certain key performance indicators for certain listed industry peers included in this Red Herring Prospectus have\r\nbeen sourced from public sources and there is no assurance that such financial and other industry information is\r\ncomplete."
+  },
+  {
+   "id": 128,
+   "desc": "Industry information included in this Red Herring Prospectus has been derived from www.ibef.org. There can be\r\nno assurance that such third-party statistical, financial and other industry information is either complete or\r\naccurate."
+  },
+  {
+   "id": 129,
+   "desc": "Portion of the company's Issue Proceeds are proposed to be utilized for general \r\ncorporate purposes amounting to Rs. [*] lakhs\r\nwhich constitute [*] % of the total Issue Proceeds."
+  },
+  {
+   "id": 130,
+   "desc": "In the event there is any delay in the completion of the Issue, there would be a corresponding delay in the\r\ncompletion of the objects of this Issue which would in turn affect the company's revenue and results of operations."
+  },
+  {
+   "id": 131,
+   "desc": "There is no guarantee that the company's Equity Shares will be listed on the SME Platform of BSE Limited in a timely manner\r\nor at all."
+  },
+  {
+   "id": 132,
+   "desc": "The Issue Price of the company's Equity Shares may not be indicative of the market price of its Equity Shares after the Issue."
+  },
+  {
+   "id": 133,
+   "desc": "There are restrictions on daily movements in the price of the Equity Shares, which may adversely affect a\r\nshareholder's ability to sell, or the price at which it can sell, Equity Shares at a particular point in time."
+  },
+  {
+   "id": 134,
+   "desc": "After this Issue, the price of the company's Equity Shares may be volatile, or an active trading market for its Equity Shares\r\nmay not be sustained."
+  },
+  {
+   "id": 135,
+   "desc": "The investors will not be able to sell immediately on an Indian stock exchange any of the Equity Shares they\r\npurchase in the Issue."
+  },
+  {
+   "id": 136,
+   "desc": "Any future issuance of Equity Shares may dilute the investors shareholdings or sales of the company's Equity Shares by its\r\nPromoters or Promoter Group may adversely affect the trading price of the company's Equity Shares."
+  },
+  {
+   "id": 137,
+   "desc": "You may be subject to Indian taxes arising out of capital gains on sale of Equity Shares."
+  },
+  {
+   "id": 138,
+   "desc": "None of the Applicants can withdraw their applications at any stage."
+  },
+  {
+   "id": 139,
+   "desc": "The company's ability to pay dividends in the future will depends on its earnings, financial condition, working capital\r\nrequirements, capital expenditures and restrictive covenants of the company's financing arrangements."
+  },
+  {
+   "id": 140,
+   "desc": "The investors may be restricted in their ability to exercise pre-emptive rights under Indian law and may be adversely\r\naffected by future dilution of their ownership position."
+  },
+  {
+   "id": 141,
+   "desc": "Rights of shareholders under Indian law may be more limited than under the laws of other jurisdictions."
+  },
+  {
+   "id": 142,
+   "desc": "The company's Equity Shares are quoted in Indian Rupees in India, and therefore investors may be subject to potential losses\r\narising out of exchange rate risk on the Indian Rupee and risks associated with the conversion of Indian Rupee\r\nproceeds into foreign currency."
+  }
+ ],
+ "about": "Mother Agri Food Limited originated as a sole proprietorship, Archana Enterprise, and later transitioned into a partnership firm, Mother Agri Export, to address the growing demand for quality agricultural commodities. Over time, the entity strengthened its operations by investing in cleaning, grading, and packaging infrastructure, ensuring consistent quality and a reliable market reputation. On September 22, 2023, it was converted into a corporate entity to pursue growth opportunities.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 6000,
+   "amt": 252000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 6000,
+   "amt": 252000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 9000,
+   "amt": 378000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 21000,
+   "amt": 882000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 24000,
+   "amt": 1008000
+  }
+ ],
+ "slug": "mother-agri-food-ltd"
+}

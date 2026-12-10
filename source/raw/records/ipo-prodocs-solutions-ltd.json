@@ -1,0 +1,327 @@
+{
+ "compDetails": {
+  "ipoId": 95594,
+  "compName": "Prodocs Solutions Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE10XK01019",
+  "slug": "prodocs-solutions-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2025-12-08",
+  "endDt": "2025-12-10",
+  "listedDt": "2025-12-15",
+  "allotDt": "2025-12-11",
+  "creditOfShares": "2025-12-12",
+  "initiationOfRefunds": "2025-12-12",
+  "compCategory": "SME",
+  "lowLt": 131,
+  "uppLt": 138,
+  "lotSize": 1000,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 27.6
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 77.91,
+    "totalProfit": 9.46,
+    "totalRevenue": 55.23
+   },
+   {
+    "year": 2025,
+    "totalAssets": 35.09,
+    "totalProfit": 4.98,
+    "totalRevenue": 41.79
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 64.92,
+    "totalProfit": 8.02,
+    "totalRevenue": 45.13
+   },
+   {
+    "year": 2025,
+    "totalAssets": 35.09,
+    "totalProfit": 4.98,
+    "totalRevenue": 41.79
+   },
+   {
+    "year": 2024,
+    "totalAssets": 13.06,
+    "totalProfit": 3.16,
+    "totalRevenue": 45.43
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2025-12-08",
+   "qib": 0,
+   "nii": 1.48,
+   "employee": 0,
+   "retail": 0.352238805970149,
+   "total": 0.57
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Integrated solutions across multiple domains."
+  },
+  {
+   "id": 2,
+   "desc": "Commitment to quality and compliance."
+  },
+  {
+   "id": 3,
+   "desc": "Global reach with diverse clientele."
+  },
+  {
+   "id": 4,
+   "desc": "Experience and expertise."
+  },
+  {
+   "id": 5,
+   "desc": "Data Security and Confidentiality Policies."
+  },
+  {
+   "id": 6,
+   "desc": "Our established, long-term relationships with eData Solutions Inc and eData Services Inc."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The Company has a significant reliance on its Promoter Group entities, i.e. eData Solutions Inc and eData Services Inc, for revenue generation."
+  },
+  {
+   "id": 2,
+   "desc": "Fluctuations in foreign exchange rates pose a significant risk to the company financial performance, given its heavy reliance on international markets."
+  },
+  {
+   "id": 3,
+   "desc": "The company has experienced significant growth in its PAT by 105.46% from Fiscal 2023 to 2024 and 61.46% from Fiscal 2024 to 2025. However, the company growth in the past may not be indicative of its future financial performance. Failure to effectively manage the company growth could materially and adversely affect the success of its business and/or impact the company margins."
+  },
+  {
+   "id": 4,
+   "desc": "Certain filings of the Company under the Companies Act have been filed post the prescribed date of filing. There may also be certain inadvertent errors in these filings."
+  },
+  {
+   "id": 5,
+   "desc": "The company has been some instances of delays in filing of statutory and regulatory dues in the past with the various government authorities."
+  },
+  {
+   "id": 6,
+   "desc": "The company has experienced negative cash flows in the past. Any such negative cash flows in the future could adversely affect its business, results of operations and prospects."
+  },
+  {
+   "id": 7,
+   "desc": "There are outstanding legal proceedings involving the Company, Promoters, Directors, KMPs, SMPs, Group Company and Subsidiaries which could has an adverse effect on its business, financial condition and results of operations."
+  },
+  {
+   "id": 8,
+   "desc": "The company exposed to significant risks related to cybersecurity and data privacy due to the sensitive client information its handle. Any data breach, hacking incident or unauthorized access to client information could result in financial losses, legal penalties, reputational damage, and potential compensation claims, loss of existing clients and its business continuity."
+  },
+  {
+   "id": 9,
+   "desc": "The IT-enabled services industry is changing rapidly, driven by new technologies such as artificial intelligence (AI), robotic process automation (RPA), and blockchain."
+  },
+  {
+   "id": 10,
+   "desc": "The company has entered into related party transactions in the past and may continue to does so in the future, which may potentially involve conflicts of interest with the equity shareholders further its Subsidiaries and Its Group Company are also in a similar line of business which may be potential conflict of interests with the Company."
+  },
+  {
+   "id": 11,
+   "desc": "Delay in customer payments could adversely impact its business."
+  },
+  {
+   "id": 12,
+   "desc": "Employee benefit expenses constitute a significant percentage of the Company's total expenses. Any increase in prices and any decrease in the supply would materially adversely affect the Company's business."
+  },
+  {
+   "id": 13,
+   "desc": "The company indebtedness and the conditions and restrictions imposed by its financing agreements and any non-compliance thereof may lead to, among others, suspension of further draw downs, which could has an adverse effect on the company business, results of operations and financial condition."
+  },
+  {
+   "id": 14,
+   "desc": "Unsecured loans of Rs. 811.69 lakes taken by the Company from lenders can be recalled at any time."
+  },
+  {
+   "id": 15,
+   "desc": "The Company has not yet placed orders for acquisition of office equipment's aggregating Rs. 392.69 lakes forming part of Objects of the Offer . Any delay in placing the orders / or supply may result in time and cost overruns, and may affect its profitability."
+  },
+  {
+   "id": 16,
+   "desc": "The Company's logo is not registered with the Registrar of Trademark; any infringement of its brand name or failures to get it registered may adversely affect the company business."
+  },
+  {
+   "id": 17,
+   "desc": "The company Registered Office and Branch Offices are located on rental premises. If its unable to renew this rent agreement or relocate on commercially suitable terms, it may has a material adverse effect on its business, results of operation and financial condition."
+  },
+  {
+   "id": 18,
+   "desc": "The company has not made any alternate arrangements for meeting its capital requirements for the Objects of the Offer. Further the company has not identified any alternate source of financing the Objects of the Offer. Any shortfall in raising / meeting the same could adversely affect its growth plans, business operations and financial condition."
+  },
+  {
+   "id": 19,
+   "desc": "The average cost of acquisition of Equity Shares by its Promoters and the Selling Shareholders could be lower than the Offer Price."
+  },
+  {
+   "id": 20,
+   "desc": "The success of its business depends on a skilled workforce, including engineers, project managers, and technical staff."
+  },
+  {
+   "id": 21,
+   "desc": "The company faces competition from Large IT-BPO Firms which may lead to pricing pressures and reducing its profit margins and potential loss of clients. Offshore service providers in low-cost regions also add to this competitive risk, impacting its ability to grow and retain market share."
+  },
+  {
+   "id": 22,
+   "desc": "Loss of a major client or renegotiation could adversely affect its business, such as reduced pricing or services could significantly impact the company revenue and financial stability. As most contracts are for fixed terms, there's inherent uncertainty regarding renewals. Failure to meet agreed service levels may also lead to penalties, terminations, or loss of future business."
+  },
+  {
+   "id": 23,
+   "desc": "The company services involve handling proprietary client data and intellectual property, exposing it to legal risks such as IP\r\ninfringement or licensing violations. These could result in legal disputes or financial liabilities, especially if clients require indemnification. Failure to protect the company own proprietary software and innovations may also weaken its competitive position."
+  },
+  {
+   "id": 24,
+   "desc": "Its relies on external vendors for IT infrastructure, internet services, and software tools. Any disruption or pricing changes in these essential services could impact operational efficiency."
+  },
+  {
+   "id": 25,
+   "desc": "Any failures in Its quality control process could result loss of Business due to incorrect or inconsistent deliveries, leading to client dissatisfaction, legal consequences, or contract cancellations. Inaccuracies or delays can damage the company reputation in the competitive non voice BPO segment and drive clients to competitors. Such risks may reduce future work and affect revenue growth."
+  },
+  {
+   "id": 26,
+   "desc": "The company plan to diversify its offerings of various solutions and expand geographic presence domestically and internationally. If such expansion does not lead to increases in its revenue from operations, it could has an adverse effect on the company business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 27,
+   "desc": "The company Business requires it to obtain and renew certain registrations, licenses and permits from government and regulatory authorities and the failure to obtain and renew them in a timely manner may adversely affect its business operations."
+  },
+  {
+   "id": 28,
+   "desc": "The company success depends largely upon the services of its Promoters, Managing Directors and other key managerial personnel and its ability to attract and retain them."
+  },
+  {
+   "id": 29,
+   "desc": "Major fraud, lapses of internal control or system failures could adversely impact the Company's business."
+  },
+  {
+   "id": 30,
+   "desc": "Except Hasmukh Gulabchand Mehta, Its Independent Director, all other members of the company Board does not has prior experience serving on boards of listed companies."
+  },
+  {
+   "id": 31,
+   "desc": "Certain sections of this Red Herring Prospectus disclose information from the industry report which has been commissioned and paid for by it exclusively in connection with the Offer and any reliance on such information for making an investment decision in the Offer is subject to inherent risks."
+  },
+  {
+   "id": 32,
+   "desc": "The company inability to manage growth could disrupt its business and reduce the company profitability."
+  },
+  {
+   "id": 33,
+   "desc": "Stringent data protection laws, including the Digital Personal Data Protection Act (DPDP), 2023, rising cybersecurity threats and heightened client scrutiny may materially impact its business and any data breach or security incident, could result in substantial monetary penalties, regulatory sanctions, enhanced scrutiny, contractual claims, termination or non-renewal of client contracts, loss of global clients, reputational damage and other liabilities, any of which could has a material adverse effect on the company business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 34,
+   "desc": "Natural disasters, such as earthquakes, floods, fires, or storms, can cause severe damage to its business."
+  },
+  {
+   "id": 35,
+   "desc": "Changing regulations in India could lead to new compliance requirements that are uncertain. The regulatory environment in which the company operate is evolving and is subject to change."
+  },
+  {
+   "id": 36,
+   "desc": "The issue price of equity share of the Company has been increased from Rs. 80 in 2022 to Rs. 300 per share in 2024."
+  },
+  {
+   "id": 37,
+   "desc": "The company results of operations are likely to vary from year to year and be unpredictable, which could cause the market price of the Equity Shares to be volatile."
+  },
+  {
+   "id": 38,
+   "desc": "Any variation in the utilization of the Net Proceeds as disclosed in this Red Herring Prospectus shall be subject to certain compliance requirements, including prior Shareholders' approval."
+  },
+  {
+   "id": 39,
+   "desc": "The company funding requirements and deployment of the Offer proceeds are based on management estimates and has not been independently appraised by any bank or financial institution."
+  },
+  {
+   "id": 40,
+   "desc": "The company's ability to pay dividends in the future will depends on the company earnings, financial condition, working capital requirements, capital expenditures and restrictive covenants of its financing arrangements."
+  },
+  {
+   "id": 41,
+   "desc": "The company insurance cover may not be adequate and hence its may not be able to protect ourselves from all losses and may\r\nin turn adversely affect the company financial condition."
+  },
+  {
+   "id": 42,
+   "desc": "There is no guarantee that the Equity Shares issued pursuant to the Offer will be listed on the SME Platform of BSE in a timely manner, or at all."
+  },
+  {
+   "id": 43,
+   "desc": "The requirements of being a listed company may strain the company resources."
+  },
+  {
+   "id": 44,
+   "desc": "The Company will not receive any proceeds from the Offer for Sale by the Selling Shareholders."
+  },
+  {
+   "id": 45,
+   "desc": "The company's Promoters' shareholding before and after the completion of the Offer is substantial which will allow them to influence the outcome of matters submitted for approval of the company Shareholders."
+  },
+  {
+   "id": 46,
+   "desc": "A third party could be prevented from acquiring control of the Company because of anti-takeover provisions under Indian law."
+  },
+  {
+   "id": 47,
+   "desc": "The company's may requires further equity issuance, which will lead to dilution of equity and may affect the market price of the company Equity Shares."
+  },
+  {
+   "id": 48,
+   "desc": "The company's may raise additional funds through incurring debt to satisfy the company capital needs, which its may not be able to procure."
+  }
+ ],
+ "about": "We are engaged in IT Enabled Services (ITES/BPO) business and operates in the non-voice BPO segment. We are a diverse\r\nnon-voice BPO Company providing wide spectrum of services ranging from Indexing Services, Title Services, e-Publishing\r\nand Other business services. Also, we have a small in-house IT team assisting in systems integrations, internal application\r\ndevelopments and maintenance.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 276000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 276000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3000,
+   "amt": 414000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 7000,
+   "amt": 966000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 8000,
+   "amt": 1104000
+  }
+ ],
+ "slug": "prodocs-solutions-ltd"
+}

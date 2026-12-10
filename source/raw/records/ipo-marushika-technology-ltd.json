@@ -1,0 +1,577 @@
+{
+ "compDetails": {
+  "ipoId": 95845,
+  "compName": "Marushika Technology Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0X7G01013",
+  "slug": "marushika-technology-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-02-12",
+  "endDt": "2026-02-16",
+  "listedDt": "2026-02-19",
+  "allotDt": "2026-02-17",
+  "creditOfShares": "2026-02-18",
+  "initiationOfRefunds": "2026-02-18",
+  "compCategory": "SME",
+  "lowLt": 111,
+  "uppLt": 117,
+  "lotSize": 1200,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 26.97
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 87.07,
+    "totalProfit": 8.95,
+    "totalRevenue": 116.43
+   },
+   {
+    "year": 2025,
+    "totalAssets": 53.94,
+    "totalProfit": 6.28,
+    "totalRevenue": 85.25
+   },
+   {
+    "year": 2024,
+    "totalAssets": 48.37,
+    "totalProfit": 3.14,
+    "totalRevenue": 60.66
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 86.56,
+    "totalProfit": 9.03,
+    "totalRevenue": 116.43
+   },
+   {
+    "year": 2025,
+    "totalAssets": 53.14,
+    "totalProfit": 6.43,
+    "totalRevenue": 85.25
+   },
+   {
+    "year": 2024,
+    "totalAssets": 46.47,
+    "totalProfit": 2.49,
+    "totalRevenue": 54.44
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-02-12",
+   "qib": 2.9228650137741,
+   "nii": 30.5951742627346,
+   "employee": 0,
+   "retail": 16.5109034267913,
+   "total": 16.7438316400581
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Good track record."
+  },
+  {
+   "id": 2,
+   "desc": "Effective market anticipation."
+  },
+  {
+   "id": 3,
+   "desc": "Cordial relations with our clients."
+  },
+  {
+   "id": 4,
+   "desc": "Emerging segment in India."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company's revenue generation is significantly dependent on Government tendered projects and its associated entities\r\nincluding public sector undertakings and government organisations. If there are unfavorable changes in the\r\npolicies of the government, it could result in closure, termination or renegotiation of our projects order, which\r\nwould impact on its business and financial performance significantly."
+  },
+  {
+   "id": 2,
+   "desc": "The company is dependents on a limited number of clients for a significant portion of its revenue. Any adverse changes in\r\nindustry dynamics, client strategies, or the loss of a major client could significantly affect the company's business operations\r\nand financial performance."
+  },
+  {
+   "id": 3,
+   "desc": "The Contracts in the company's order book may be adjusted, cancelled, or suspended by its clients at their discretion, and\r\ntherefore the company's order book is not necessarily indicative of future revenues or earnings."
+  },
+  {
+   "id": 4,
+   "desc": "Majority of its revenue is dependent on the products and services provided by the company under IT and Telecom\r\nInfrastructure (IT) Vertical, any decline in the demand for these services can affect our revenue and result of\r\noperations."
+  },
+  {
+   "id": 5,
+   "desc": "The Company is dependent on various Original Equipment Manufacturers (OEMs) for the supply of products\r\nrequired for its projects, to act as a value-added distributor and is exposed to risks relating to fluctuations in\r\ntheir prices and shortage of Products."
+  },
+  {
+   "id": 6,
+   "desc": "The company's business will suffer if we fail to anticipate and develop new services and enhance existing services in order\r\nto keep pace with rapid changes in technology and the industries on which the company focus."
+  },
+  {
+   "id": 7,
+   "desc": "The company's contingent liabilities as stated in the company's Restated Financial Statements could adversely affect its financial\r\nconditions."
+  },
+  {
+   "id": 8,
+   "desc": "the company's top 10 Suppliers contribute a significant portion of its product purchase during the financial year ended\r\nMarch 31, 2025 and March 31, 2024. Any dispute with one or more of them may adversely affect the company's business\r\noperations."
+  },
+  {
+   "id": 9,
+   "desc": "Majority of its revenues from operations are majorly derived from the state of Delhi and Uttar Pradesh. Any\r\nadverse developments affecting its operations in the state could have an adverse impact on the company's revenue and the\r\nresults of operations."
+  },
+  {
+   "id": 10,
+   "desc": "There are outstanding legal proceedings involving the Company, Promoters, Directors, KMPs, SMPs and Group\r\nCompany. Any adverse decision in such proceedings may have a material adverse effect on the company's business, results\r\nof operations and financial condition."
+  },
+  {
+   "id": 11,
+   "desc": "The company had negative cash flows in the past and may continue to have negative cash flows in the future."
+  },
+  {
+   "id": 12,
+   "desc": "The properties used by the Company as its registered office and corporate office, for the purpose of its operations\r\nare not owned by the company. Any termination of the relevant lease or leave and license agreements could adversely affect\r\nits operations."
+  },
+  {
+   "id": 13,
+   "desc": "The company's insurance coverage in connection with its business may not be adequate and may adversely affect the company's \r\noperations and profitability."
+  },
+  {
+   "id": 14,
+   "desc": "The company depends on the services of external third-party service providers or sub-contractors to carry out specific\r\ncomponents of its projects. Any failure on their part to fulfill their contractual obligation could have adverse\r\nimplications for the company's business, operational results, and cash flows."
+  },
+  {
+   "id": 15,
+   "desc": "As an integral aspect of its business operations, it is necessary for the company to provide bank guarantees and additional\r\nguarantees. Failing to secure these guarantees or the activation of such guarantees has the potential to\r\nnegatively impact its cash flows and financial standing."
+  },
+  {
+   "id": 16,
+   "desc": "The Company may incur penalties or liabilities for non-compliances with certain provisions of the GST Act,\r\nIncome Tax Act, and other applicable laws in the last 5 Years."
+  },
+  {
+   "id": 17,
+   "desc": "The company's business demands substantial working capital, and any shortfall in cash flow, credit, or funding availability\r\ncould adversely impact its operations."
+  },
+  {
+   "id": 18,
+   "desc": "The company generally do business with its customers on purchase order basis and do not enter into long term contracts\r\nwith most of them."
+  },
+  {
+   "id": 19,
+   "desc": "The Company has made delays in compliance with certain statutory provisions of the Companies Act, 2013.\r\nSuch non- compliances / delayed filings may attract penalties and prosecution against the Company and its\r\ndirectors which could impact the financial position of the Company to that extent."
+  },
+  {
+   "id": 20,
+   "desc": "Majority of the employees of the company have not been registered in the EPFO Portal and ESI Portal."
+  },
+  {
+   "id": 21,
+   "desc": "The company's operations are based on a Bill-to-Ship model, wherein products procured from its suppliers are billed to\r\nour Company but delivered directly to the company's clients for project execution. Consequently,the company relies heavily on third-party transporters for the timely and safe delivery of such products. Any failure on the part of these transporters\r\nto fulfill their obligations may adversely affect its business, financial condition, and operational results."
+  },
+  {
+   "id": 22,
+   "desc": "There are no alternate arrangements for meeting the company's working capital requirements for the Objects of the Issue.\r\nAny shortfall in raising / meeting the same could adversely affect its growth plans, operations and financial\r\nperformance."
+  },
+  {
+   "id": 23,
+   "desc": "The company's projects may face various implementation and other uncertainties, such as the risks of exceeding planned\r\ntime and cost, which could have negative effects on its business, financial health, operational results, and\r\noverall prospects."
+  },
+  {
+   "id": 24,
+   "desc": "Failures to compete effectively against the company's competitors and new entrants in the industry in which the company currently\r\noperate and the industry in which the company intend to operate may adversely affect its business, financial condition\r\nand results of operations."
+  },
+  {
+   "id": 25,
+   "desc": "The company's business growth may be impacted by the uncertainty and competitive nature of tender bidding processes,\r\nwhich are influenced by factors beyond its control."
+  },
+  {
+   "id": 26,
+   "desc": "The company utilizes several credit facilities provided by the bank, and in accordance with the sanctioned terms,\r\ncertain restrictive covenants are imposed on our company. If the company is unable to obtain approval from its lenders,\r\nit might restrict the company's scope of activities and obstruct its growth plans."
+  },
+  {
+   "id": 27,
+   "desc": "The average cost of acquisition of Equity Shares by its Promoters could be lower than the Issue Price."
+  },
+  {
+   "id": 28,
+   "desc": "The company's Inability to protect its intellectual property or any claim that the company infringe on the intellectual property rights\r\nof others could erode its competitive advantage and could have a material adverse effect on the company."
+  },
+  {
+   "id": 29,
+   "desc": "The Company's operation and growth is dependent upon successful implementation of its business strategies."
+  },
+  {
+   "id": 30,
+   "desc": "In the event there is any delay in the completion of the Issue, or delay in schedule of implementation, there would\r\nbe a corresponding delay in the completion of the objects of this Issue which would in turn affect its revenues\r\nand results of operations."
+  },
+  {
+   "id": 31,
+   "desc": "Any variation in the utilization of the Net Proceeds as disclosed in this Draft Red Herring Prospectus shall be\r\nsubject to certain compliance requirements, including prior approval of the shareholders of the Company."
+  },
+  {
+   "id": 32,
+   "desc": "The company requires certain approvals and licenses in the ordinary course of business and the failures to successfully\r\nobtain/renew such registrations would adversely affect its operations, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 33,
+   "desc": "Company's operations and decisions are subject to lender's strict covenants and conditions."
+  },
+  {
+   "id": 34,
+   "desc": "The Company has entered into certain related party transactions in the past and may continue to do so in the\r\nfuture."
+  },
+  {
+   "id": 35,
+   "desc": "If the company is unable to attract and retain highly skilled IT professionals, the company may not have the necessary resources\r\nto properly staff projects, and failures to successfully compete for such IT professionals could materially adversely\r\naffect the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 36,
+   "desc": "The Company has obtained unsecured loans amounting to Rs. 404.93 Lakhs on the basis of restated standalone\r\nfinancial statements that may be recalled by the lenders at any time."
+  },
+  {
+   "id": 37,
+   "desc": "The company has issued Equity Shares during the last one year at a price that may be below the Issue Price."
+  },
+  {
+   "id": 38,
+   "desc": "The company's Board of Directors does not have any experience of listed companies."
+  },
+  {
+   "id": 39,
+   "desc": "The company's success is dependent on its Promoters, senior management and other key personnel. The company's inability to attract\r\nand retain key personnel or the loss of services of the company's Promoters or Managing Director and Directors may effect\r\nthe company's business results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 40,
+   "desc": "The company could be harmed by employee misconduct, errors, fraud, theft, misbehaviour, negligence, or data theft, which\r\nare difficult to detect, and any such incidents could adversely affect its financial condition, results of operations,\r\nand reputation."
+  },
+  {
+   "id": 41,
+   "desc": "If the company fails to maintain an effective system of internal controls, the company may not be able to successfully manage or\r\naccurately report its financial risk."
+  },
+  {
+   "id": 42,
+   "desc": "The company's present promoters of the Company are first generation entrepreneurs."
+  },
+  {
+   "id": 43,
+   "desc": "This Draft Red Herring Prospectus contains information from third parties, including an industry report\r\nprepared by an independent third-party research agency, Dun & Bradstreet Information Services India Private\r\nLimited, which the company has commissioned and paid for purposes of confirming its understanding of the industry\r\nexclusively in connection with the Offer."
+  },
+  {
+   "id": 44,
+   "desc": "The company faces competition in the company's  business from organized and unorganized players, which may adversely affect its\r\nbusiness operation and financial condition."
+  },
+  {
+   "id": 45,
+   "desc": "Potential conflicts of interest may arise due to the involvement of its Promoters, Directors and certain Group\r\nCompanies in businesses similar to that of the Company."
+  },
+  {
+   "id": 46,
+   "desc": "Failures to comply with client-imposed standards, including industry- and country-specific laws and regulations,\r\ncould adversely affect the company's reputation, result in liability claims, and impact future business opportunities."
+  },
+  {
+   "id": 47,
+   "desc": "Certain Agreements, deeds or licenses and certificates may be in the previous name of the company, the company has to\r\nupdate the name of the company in all the statutory approvals and certificates due to the conversion of the\r\nCompany."
+  },
+  {
+   "id": 48,
+   "desc": "There is no monitoring agency appointed by the Company and the deployments of funds are at the discretion of\r\nits Management and the company's Board of Directors, though it shall be monitored by the Audit Committee."
+  },
+  {
+   "id": 49,
+   "desc": "The company's Independent Directors do not possess educational qualifications relevant to its business operations, which\r\nmay affect their ability to provide effective oversight."
+  },
+  {
+   "id": 50,
+   "desc": "Certain key performance indicators for certain listed industry peers included in this Draft Red Herring\r\nProspectus have been sourced from public sources and there is no assurance that such financial and other\r\nindustry information is complete."
+  },
+  {
+   "id": 51,
+   "desc": "The Company's future funding requirements, in the form of further issue of capital or other securities and/or\r\nloans that might be availed by the company, may turn out to be prejudicial to the interest of the shareholders depending\r\nupon the terms and conditions on which they are raised."
+  },
+  {
+   "id": 52,
+   "desc": "Industry information included in this Draft Red Herring Prospectus has been derived from an industry report\r\nfrom various websites. The reliability on the forecasts of the reports could be incorrect and would significantly\r\nimpact its operations."
+  },
+  {
+   "id": 53,
+   "desc": "The company's revenue generation is significantly dependent on Government tendered projects and its associated entities\r\nincluding public sector undertakings and government organisations. If there are unfavorable changes in the\r\npolicies of the government, it could result in closure, termination or renegotiation of the company's projects order, which\r\nwould impact on the company's business and financial performance significantly."
+  },
+  {
+   "id": 54,
+   "desc": "The company is dependents on a limited number of clients for a significant portion of the company's revenue. Any adverse changes in\r\nindustry dynamics, client strategies, or the loss of a major client could significantly affect its business operations\r\nand financial performance."
+  },
+  {
+   "id": 55,
+   "desc": "The Contracts in the company's order book may be adjusted, cancelled, or suspended by the company's clients at their discretion, and\r\ntherefore its order book is not necessarily indicative of future revenues or earnings."
+  },
+  {
+   "id": 56,
+   "desc": "Majority of the company's revenue is dependent on the products and services provided by the company under IT and Telecom\r\nInfrastructure (IT) Vertical, any decline in the demand for these services can affect its revenue and result of\r\noperations."
+  },
+  {
+   "id": 57,
+   "desc": "Majority of the company's revenues from operations are majorly derived from the state of Delhi and Uttar Pradesh. Any\r\nadverse developments affecting our operations in the state could have an adverse impact on the company's revenue and the\r\nresults of operations."
+  },
+  {
+   "id": 58,
+   "desc": "The Company is dependent on various Original Equipment Manufacturers (OEMs) for the supply of products\r\nrequired for the company's projects, to act as a value-added distributor and is exposed to risks relating to fluctuations in\r\ntheir prices and shortage of Products."
+  },
+  {
+   "id": 59,
+   "desc": "The company's business will suffer if the company fails to anticipate and develop new services and enhance existing services in order\r\nto keep pace with rapid changes in technology and the industries on which the company focus."
+  },
+  {
+   "id": 60,
+   "desc": "As an integral aspect of the company's business operations, it is necessary for the company to provide bank guarantees and additional\r\nguarantees. Failing to secure these guarantees or the activation of such guarantees has the potential to\r\nnegatively impact its cash flows and financial standing."
+  },
+  {
+   "id": 61,
+   "desc": "The company's business demands substantial working capital, and any shortfall in cash flow, credit, or funding availability\r\ncould adversely impact its operations."
+  },
+  {
+   "id": 62,
+   "desc": "If the company is unable to attract and retain highly skilled IT professionals, the company may not have the necessary resources\r\nto properly staff projects, and failure to successfully compete for such IT professionals could materially adversely\r\naffect its business, financial condition and results of operations."
+  },
+  {
+   "id": 63,
+   "desc": "The company's Top 10 Suppliers contribute a significant portion of the company's product purchase during the period ended\r\nSeptember 30, 2025 and for the financial year ended March 31, 2025, March 31, 2024 and March 31, 2023. Any\r\ndispute with one or more of them may adversely affect its business operations."
+  },
+  {
+   "id": 64,
+   "desc": "There are outstanding legal proceedings involving the Company, Promoters, Directors, KMPs, SMPs and Group\r\nCompany. Any adverse decision in such proceedings may have a material adverse effect on the company's business, results\r\nof operations and financial condition."
+  },
+  {
+   "id": 65,
+   "desc": "The company has negative cash flows in the past and may continue to have negative cash flows in the future."
+  },
+  {
+   "id": 66,
+   "desc": "The properties used by the Company as its registered office and corporate office, for the purpose of its operations\r\nare not owned by the company. Any termination of the relevant lease or leave and license agreements could adversely affect\r\nits operations."
+  },
+  {
+   "id": 67,
+   "desc": "The company's insurance coverage in connection with its business may not be adequate and may adversely affect its\r\noperations and profitability."
+  },
+  {
+   "id": 68,
+   "desc": "The company depends on the services of external third-party service providers or sub-contractors to carry out specific\r\ncomponents of the company's projects. Any failures on their part to fulfill their contractual obligation could have adverse\r\nimplications for the company's business, operational results, and cash flows."
+  },
+  {
+   "id": 69,
+   "desc": "The Company may incur penalties or liabilities for non-compliances with certain provisions of the GST Act,\r\nIncome Tax Act, and other applicable laws in the last 5 Years."
+  },
+  {
+   "id": 70,
+   "desc": "The company generally do business with its customers on purchase order basis and do not enter into long term contracts\r\nwith most of them."
+  },
+  {
+   "id": 71,
+   "desc": "The Company have made delays in compliance with certain statutory provisions of the Companies Act, 2013.\r\nSuch non- compliances / delayed filings may attract penalties and prosecution against the Company and its\r\ndirectors which could impact the financial position of the Company to that extent."
+  },
+  {
+   "id": 72,
+   "desc": "Majority of the employees of the company have not been registered in the EPFO Portal and ESI Portal."
+  },
+  {
+   "id": 73,
+   "desc": "The company's operations are based on a Bill-to-Ship model, wherein products procured from its suppliers are billed to\r\nthe Company but delivered directly to the company's clients for project execution. Consequently, the company relies heavily on thirdparty\r\ntransporters for the timely and safe delivery of such products. Any failures on the part of these transporters\r\nto fulfill their obligations may adversely affect its business, financial condition, and operational results."
+  },
+  {
+   "id": 74,
+   "desc": "There are no alternate arrangements for meeting the company's working capital requirements for the Objects of the Issue.\r\nAny shortfall in raising / meeting the same could adversely affect its growth plans, operations and financial\r\nperformance."
+  },
+  {
+   "id": 75,
+   "desc": "The company's projects may faces various implementation and other uncertainties, such as the risks of exceeding planned\r\ntime and cost, which could have negative effects on the company's business, financial health, operational results, and\r\noverall prospects."
+  },
+  {
+   "id": 76,
+   "desc": "Failures to compete effectively against the company's competitors and new entrants in the industry in which the company currentlys\r\noperate and the industry in which the company intend to operate may adversely affect its business, financial condition\r\nand results of operations."
+  },
+  {
+   "id": 77,
+   "desc": "Potential conflicts of interest may arise due to the involvement of its Promoters, Directors and certain Group\r\nCompanies in businesses similar to that of the Company."
+  },
+  {
+   "id": 78,
+   "desc": "The Company has incurred indebtedness, and any inability to comply with repayment obligations or covenants\r\nunder financing agreements, or an increase in interest rates under floating rate facilities, could adversely affect\r\nits business, financial condition, and results of operations."
+  },
+  {
+   "id": 79,
+   "desc": "The company's business growth may be impacted by the uncertainty and competitive nature of tender bidding processes,\r\nwhich are influenced by factors beyond its control."
+  },
+  {
+   "id": 80,
+   "desc": "The average cost of acquisition of Equity Shares by the company's Promoters could be lower than the Issue Price."
+  },
+  {
+   "id": 81,
+   "desc": "The company's Inability to protect its intellectual property or any claim that the company infringes on the intellectual property rights\r\nof others could erode the company's competitive advantage and could have a material adverse effect on the company."
+  },
+  {
+   "id": 82,
+   "desc": "The Company's operation and growth is dependent upon successful implementation of the company's business strategies."
+  },
+  {
+   "id": 83,
+   "desc": "In the event there is any delay in the completion of the Issue, or delay in schedule of implementation, there would\r\nbe a corresponding delay in the completion of the objects of this Issue which would in turn affect its revenues\r\nand results of operations."
+  },
+  {
+   "id": 84,
+   "desc": "Any variation in the utilization of the Net Proceeds as disclosed in this Red Herring Prospectus shall be subject\r\nto certain compliance requirements, including prior approval of the shareholders of the Company."
+  },
+  {
+   "id": 85,
+   "desc": "The Company has dues which are outstanding to creditors. Any failures in payment of these dues may have a\r\nmaterial adverse effect on reputation, business and financial condition."
+  },
+  {
+   "id": 86,
+   "desc": "Any failures to maintain quality of customer service and deal with customer complaints could materially and\r\nadversely affect business and operating results."
+  },
+  {
+   "id": 87,
+   "desc": "The company requires certain approvals and licenses in the ordinary course of business and the failures to successfully\r\nobtain/renew such registrations would adversely affect its operations, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 88,
+   "desc": "Company's operations and decisions are subject to lender's strict covenants and conditions."
+  },
+  {
+   "id": 89,
+   "desc": "The Company has entered into certain related party transactions in the past and may continue to do so in the\r\nfuture."
+  },
+  {
+   "id": 90,
+   "desc": "If the company is unable to attract and retain highly skilled IT professionals, the company may not have the necessary resources\r\nto properly staff projects, and failures to successfully compete for such IT professionals could materially adversely\r\naffect its business, financial condition and results of operations."
+  },
+  {
+   "id": 91,
+   "desc": "If the company fails to maintain an effective system of internal controls, the company may not be able to successfully manage or\r\naccurately report its financial risk."
+  },
+  {
+   "id": 92,
+   "desc": "The company's present promoters of the Company are first generation entrepreneurs."
+  },
+  {
+   "id": 93,
+   "desc": "Delays in Customer payments and receivables may adversely impact the profits and affect cash flows."
+  },
+  {
+   "id": 94,
+   "desc": "An increase in employee benefits expenses could reduce profitability."
+  },
+  {
+   "id": 95,
+   "desc": "The Company Promoters and some of Directors, Key Managerial Personnel and Senior Management may have\r\ninterests other than reimbursement of expenses incurred and normal remuneration or benefits."
+  },
+  {
+   "id": 96,
+   "desc": "The past performance may not be indicative of future growth. An inability to effectively manage growth and\r\nexpansion may have a material adverse effect on business prospects and future financial performance"
+  },
+  {
+   "id": 97,
+   "desc": "The Company has obtained unsecured loans amounting to Rs. 302.77 Lakhs on the basis of restated consolidated\r\nfinancial statements that may be recalled by the lenders at any time."
+  },
+  {
+   "id": 98,
+   "desc": "The company's Board of Directors does not have any experience of listed companies."
+  },
+  {
+   "id": 99,
+   "desc": "The company could be harmed by employee misconduct, errors, fraud, theft, misbehaviour, negligence, or data theft, which\r\nare difficult to detect, and any such incidents could adversely affect its financial condition, results of operations,\r\nand reputation."
+  },
+  {
+   "id": 100,
+   "desc": "The company's success is dependent on the company's Promoters, senior management and other key personnel. The company's inability to attract\r\nand retain key personnel or the loss of services of the company's Promoters or Managing Director and Directors may effect\r\nits business results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 101,
+   "desc": "The company's Independent Directors does not possess professional experience relevant to IT and Telecom infrastructure,\r\nwhich may affect their ability to provide effective oversight."
+  },
+  {
+   "id": 102,
+   "desc": "The Company is Exposed to Risks Arising from Fluctuations in Foreign Currency Exchange Rates which May\r\nAdversely Affect the Company's Financial Performance and Cash Flows."
+  },
+  {
+   "id": 103,
+   "desc": "This Red Herring Prospectus contains information from third parties, including an industry report prepared by\r\nan independent third-party research agency, Dun & Bradstreet Information Services India Private Limited,\r\nwhich the company has commissioned and paid for purposes of confirming our understanding of the industry exclusively\r\nin connection with the Offer."
+  },
+  {
+   "id": 104,
+   "desc": "The company faces competition in the company's business from organized and unorganized players, which may adversely affect its\r\nbusiness operation and financial condition."
+  },
+  {
+   "id": 105,
+   "desc": "Failures to comply with client-imposed standards, including industry- and country-specific laws and regulations,\r\ncould adversely affect its reputation, result in liability claims, and impact future business opportunities."
+  },
+  {
+   "id": 106,
+   "desc": "Certain Agreements, deeds or licenses and certificates may be in the previous name of the company, the company has to\r\nupdate the name of the company in all the statutory approvals and certificates due to the conversion of the\r\nCompany."
+  },
+  {
+   "id": 107,
+   "desc": "There is no monitoring agency appointed by the Company and the deployments of funds are at the discretion of\r\nthe company's Management and its Board of Directors, though it shall be monitored by the Audit Committee."
+  },
+  {
+   "id": 108,
+   "desc": "Certain key performance indicators for certain listed industry peers included in this Red Herring Prospectus\r\nhave been sourced from public sources and there is no assurance that such financial and other industry\r\ninformation is complete."
+  },
+  {
+   "id": 109,
+   "desc": "The Company's future funding requirements, in the form of further issue of capital or other securities and/or\r\nloans that might be availed by the company, may turn out to be prejudicial to the interest of the shareholders depending\r\nupon the terms and conditions on which they are raised."
+  },
+  {
+   "id": 110,
+   "desc": "Industry information included in this Red Herring Prospectus has been derived from an industry report from\r\nvarious websites. The reliability on the forecasts of the reports could be incorrect and would significantly impact\r\nthe company's operations."
+  },
+  {
+   "id": 111,
+   "desc": "The company's ability to pay dividends in the future will depends on the company's earnings, financial condition, working capital\r\nrequirements, capital expenditures and restrictive covenants of the company's financing arrangements."
+  }
+ ],
+ "about": "We, Marushika Technology Limited, is engaged in the business of distribution of Information Technologies (IT) and Telecom Infrastructure products. We provide wide range of IT products and services to our clients in setting up their data centre's infrastructure, active networking, telecom system, advanced surveillance systems, data protection, cybersecurity and power management. We also offer installation, maintenance services and assisting clients in selecting the right type of IT infrastructure for their specific need. Additionally, Our Company offers a range of smart solution including smart access control, parking, lighting, and waste management.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 280800
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 280800
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3600,
+   "amt": 421200
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 8400,
+   "amt": 982800
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 9600,
+   "amt": 1123200
+  }
+ ],
+ "slug": "marushika-technology-ltd"
+}

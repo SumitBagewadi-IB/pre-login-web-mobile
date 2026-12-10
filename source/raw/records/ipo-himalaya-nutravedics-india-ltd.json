@@ -1,0 +1,354 @@
+{
+ "compDetails": {
+  "ipoId": 96747,
+  "compName": "Himalaya Nutravedics India Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1OTR01013",
+  "slug": "himalaya-nutravedics-india-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-09-22",
+  "endDt": "2026-09-24",
+  "listedDt": "2026-09-29",
+  "allotDt": "2026-09-25",
+  "creditOfShares": "2026-09-28",
+  "initiationOfRefunds": "2026-09-28",
+  "compCategory": "SME",
+  "lowLt": 100,
+  "uppLt": 106,
+  "lotSize": 1200,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 26.5
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 24.42,
+    "totalProfit": 7.39,
+    "totalRevenue": 43.07
+   },
+   {
+    "year": 2025,
+    "totalAssets": 10.82,
+    "totalProfit": 2.23,
+    "totalRevenue": 21
+   },
+   {
+    "year": 2024,
+    "totalAssets": 6.1,
+    "totalProfit": 0.43,
+    "totalRevenue": 14.43
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-09-22",
+   "qib": 1,
+   "nii": 2.90298507462687,
+   "employee": 0,
+   "retail": 2.56195965417867,
+   "total": 2.24
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Experienced Promoters and Management Team."
+  },
+  {
+   "id": 2,
+   "desc": "End to end execution capabilities."
+  },
+  {
+   "id": 3,
+   "desc": "Long term Relationship with the Clients."
+  },
+  {
+   "id": 4,
+   "desc": "Quality Assurance & Control."
+  }
+ ],
+ "risks": [
+  {
+   "id": 116,
+   "desc": "The company may be unable to sufficiently obtain, maintain, protect, or enforce its intellectual property and other\r\nproprietary rights."
+  },
+  {
+   "id": 117,
+   "desc": "The company derives a significant portion of its revenue from the sale of products in the Ayurvedic products which\r\nconstituted 94.57%, 92.09% and 79.27% of the company's revenue from operations for the Fiscals 2026, 2025 and 2024,\r\nrespectively. Any reduction in demand for these products could have an adverse effect on its business, results\r\nof operations, financial condition and cash flows."
+  },
+  {
+   "id": 118,
+   "desc": "The company is dependent on and derives a substantial portion of its revenue from certain key customers. Revenue\r\ngenerated from the company's top 10 customers accounted for 81.24%, 86.97%, and 84.19%, of its revenue from\r\noperations during the Fiscals 2026, 2025 and 2024, respectively. Loss of relationship with any of these\r\ncustomers or delays or reductions in their orders may have an adverse effect on the company's business, results of\r\noperations, financial condition and cash flows."
+  },
+  {
+   "id": 119,
+   "desc": "The company has historically derived, and may continue to derives, a significant portion of its supply from top 10\r\nSuppliers."
+  },
+  {
+   "id": 120,
+   "desc": "The company profitability may be adversely affected upon the expiry of tax benefits available under Section 80-IAC of\r\nthe Income Tax Act, 1961, as applicable under the existing tax regime, and under Section 140 of the Income\r\nTax Act, 2025, upon such new tax regime becoming effective."
+  },
+  {
+   "id": 121,
+   "desc": "The company operates out of a single Manufacturing Facility, located at Hyderabad, Telangana which exposes its\r\noperations to potential geographical concentration risks arising from local and regional factors which may\r\nadversely affect the company operations and in turn its business, results of operations and cash flows."
+  },
+  {
+   "id": 122,
+   "desc": "The Company is significantly dependent on the experience, expertise, and continued support of its Promoters\r\nfor the growth and development of the company's business, and any loss of their involvement could adversely affect its\r\noperations and future prospects."
+  },
+  {
+   "id": 123,
+   "desc": "The company's Registered and Corporate Office and Factory is located on the same premise, which is not owned by the company\r\nand has been taken on a long term lease. Disruption of its rights as lessee or termination of the agreement with the company's lessor may adversely impact its operations and, consequently, the company's business, financial condition and\r\nresults of operations."
+  },
+  {
+   "id": 124,
+   "desc": "The company's inability to accurately forecast demand for its products and manage the company's inventory may have an adverse\r\neffect on its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 125,
+   "desc": "The company's business is subject to stringent and evolving labelling and regulatory requirements under applicable laws,\r\nincluding those administered by the Food Safety and Standards Authority of India and the Ministry of AYUSH,\r\nand any failures to comply may adversely affect the company's business."
+  },
+  {
+   "id": 126,
+   "desc": "There are certain discrepancies/errors/delayed-filings which have occurred in some of the company's corporate\r\nsecretarial records relating to forms filed with the RoC under the provisions of the Companies Act, 2013."
+  },
+  {
+   "id": 127,
+   "desc": "Products returned by Stockists upon expiry may adversely affect the company's revenue, margins and inventory\r\nmanagement."
+  },
+  {
+   "id": 128,
+   "desc": "The company does not have long-term contracts with its suppliers and customers, which may expose the company to risks relating\r\nto supply disruptions and loss of business."
+  },
+  {
+   "id": 129,
+   "desc": "The company has had negative cash flows from operating activities in the past and may, in the future, experience similar\r\nnegative cash flows."
+  },
+  {
+   "id": 130,
+   "desc": "Any delay in payment of statutory dues by the Company in future, may result in the imposition of penalties\r\nand in turn may have an adverse effect on the Company's business, financial condition, results of operation\r\nand cash flows."
+  },
+  {
+   "id": 131,
+   "desc": "The Company may incur losses in the future, which could adversely affect its business, financial condition\r\nand results of operations."
+  },
+  {
+   "id": 132,
+   "desc": "The company's inability to effectively implement and scale its digital and online initiatives may adversely affect the company's\r\nbusiness operations, customer acquisition and financial performance."
+  },
+  {
+   "id": 133,
+   "desc": "The Company may incur significant customer acquisition, marketing and distribution costs in connection with\r\nits D2C operations, which may adversely affect the company profitability and margins."
+  },
+  {
+   "id": 134,
+   "desc": "The Company's D2C operations expose it to risks relating to logistics, fulfillment, scalability and competition,\r\nwhich may adversely affect its business and profitability."
+  },
+  {
+   "id": 135,
+   "desc": "The company's manufacturing units are subject to periodic inspections and audits by regulatory authorities and its\r\ncustomers. Any manufacturing or quality control problems may subject the company to regulatory action, damage its\r\nreputation and have an adverse effect on the company's business, results of operations, financial condition and cash\r\nflows."
+  },
+  {
+   "id": 136,
+   "desc": "Certain of the company's third-party manufacturing customers may operates in the same product categories as its branded\r\nproducts business, which could give rise to potential conflicts of interest and may adversely affect the company's business."
+  },
+  {
+   "id": 137,
+   "desc": "The company operations are labour intensive, and its may be subject to strikes, work stoppages or increased wage demands\r\nby the company's employees, which could adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 138,
+   "desc": "The company operations are primarily focused on the domestic market, and any adverse developments in India could\r\nmaterially affect its business."
+  },
+  {
+   "id": 139,
+   "desc": "The Company has experienced delays in obtaining certain statutory environmental approvals, and any future\r\nnon-compliance with applicable environmental laws may expose it to regulatory action and penalties."
+  },
+  {
+   "id": 140,
+   "desc": "Under-utilization of the company's manufacturing capacities may have an adverse effect on its business, future prospects\r\nand future financial performance. Moreover, information relating to capacity utilization of the company's production\r\nfacility included in this Red Herring Prospectus is based on certain assumptions and has been subjected to\r\nrounding off and future production and capacity utilization may vary."
+  },
+  {
+   "id": 141,
+   "desc": "The Company is reliant on the demand from the Ayurvedic industry for a significant portion of its revenue.\r\nAny downturn in the Ayurvedic industry or an inability to increase or effectively manage its sales could have\r\nan adverse impact on the Company's business and results of operations."
+  },
+  {
+   "id": 142,
+   "desc": "The company's manufacturing operations are subject to risks, including equipment failures, accidents, and natural\r\ndisasters, which could disrupt production."
+  },
+  {
+   "id": 143,
+   "desc": "The company has certain contingent liabilities and its financial condition and profitability may be adversely affected\r\nif any of those contingent liabilities materialize."
+  },
+  {
+   "id": 144,
+   "desc": "The Company in involved certain tax proceedings which are pending before the appellate tribunal. Any adverse\r\ndecision in such proceedings may render the company liable to liabilities/penalties and may adversely affect its business\r\nand results of operations."
+  },
+  {
+   "id": 145,
+   "desc": "The company's ability to sustain growth and remain competitive depends on its ability to effectively manage the company operating\r\ncosts."
+  },
+  {
+   "id": 146,
+   "desc": "The Ayurvedic industry is intensely competitive and the company's inability to compete effectively may adversely affect\r\nits business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 147,
+   "desc": "The company has incurred indebtedness and an inability to comply with repayment and other covenants in its financing\r\nagreements could adversely affect the company's business and financial condition."
+  },
+  {
+   "id": 148,
+   "desc": "Certain of the company's Promoters have provided personal guarantees for certain borrowings obtained by the Company.\r\nAny failures or default by the Company to repay such loans could trigger repayment obligations on its\r\nPromoters which may impact their ability to effectively service their obligations and thereby, adversely impact\r\nthe company's business and operations."
+  },
+  {
+   "id": 149,
+   "desc": "The regulatory framework governing sourcing, testing and quality requirements for raw materials used in the company's\r\nproducts may become more stringent, which could increase its compliance costs and adversely affect the company\r\noperations."
+  },
+  {
+   "id": 150,
+   "desc": "The company is dependent on third party transportation and logistics service providers. Any increase in the charges of\r\nthese entities could adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 151,
+   "desc": "The Company has acquired rights, title, and interest in certain trademarks pursuant to duly executed\r\nassignment deeds, uncertainty in approval of post-registration changes for assigned trademarks may adversely\r\naffect its rights and operations."
+  },
+  {
+   "id": 152,
+   "desc": "The company interactions with healthcare professionals are subject to strict ethical standards and regulatory\r\nrequirements. Any actual or alleged failures to comply may result in regulatory action, monetary penalties,\r\nreputational harm, and an adverse impact on the company's business."
+  },
+  {
+   "id": 153,
+   "desc": "Changes in taxation or import and export duties and documentation norms may adversely affect the company's cost\r\nstructures and timelines for entering international markets."
+  },
+  {
+   "id": 154,
+   "desc": "The company's insurance coverage may not be sufficient or adequate to protect it against all material hazards, which\r\nmay adversely affect the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 155,
+   "desc": "The company operations are subject to high working capital requirements. The company's inability to maintain an optimal level of\r\nworking capital required for its business may impact the company operations adversely."
+  },
+  {
+   "id": 156,
+   "desc": "As the company continue to grow, its may not be able to effectively manage the company's growth and the increased complexity of\r\nits business, which could negatively impact the company and financial performance."
+  },
+  {
+   "id": 157,
+   "desc": "The company has in the past entered into related party transactions and may continue to do so in the future."
+  },
+  {
+   "id": 158,
+   "desc": "Any variation in the utilization of the Net Proceeds as disclosed in this Red Herring Prospectus shall be subject\r\nto certain compliance requirements, including prior approval of the shareholders of the Company."
+  },
+  {
+   "id": 159,
+   "desc": "The company is required to obtain, renew or maintain certain material statutory and regulatory permits and approvals\r\nrequired to operates its business, and if the company fails to do so in a timely manner or at all, its may be unable to\r\noperates the company's business and its results of operations may be adversely affected."
+  },
+  {
+   "id": 160,
+   "desc": "The company is exposed to counterparty credit risk and any delay in receiving payments or non-receipt of payments\r\nmay adversely impact its results of operations."
+  },
+  {
+   "id": 161,
+   "desc": "If the company fails to maintain an effective system of internal controls, its may not be able to successfully manage, or\r\naccurately report, the company's financial risks."
+  },
+  {
+   "id": 162,
+   "desc": "Major fraud, system failures, theft, employee negligence or similar incidents could adversely impact the\r\nCompany's business."
+  },
+  {
+   "id": 163,
+   "desc": "The company may requires additional capital to support the growth of its business, which may not be available on terms\r\nfavourable to the company or at all and may impose certain restrictive covenants that limit its operations or the company's ability\r\nto pay dividends, or in the case of an issuance of securities, dilute its shareholders."
+  },
+  {
+   "id": 164,
+   "desc": "The company has issued Equity shares in the last one year from the date of this Red Herring Prospectus, which could\r\nhave been issued at a price lower than the Issue price."
+  },
+  {
+   "id": 165,
+   "desc": "The company relies on certain key operating metrics and non-GAAP measures to evaluate the performance of its business,\r\nand real or perceived inaccuracies in such metrics may harm the company's reputation and negatively affect its business."
+  },
+  {
+   "id": 166,
+   "desc": "The company's Key Managerial Personnel does not have prior experience in managing the affairs of a listed company,\r\nwhich may impact its ability to comply with regulatory requirements."
+  },
+  {
+   "id": 167,
+   "desc": "Certain of its Key Managerial Personnel (\"KMP\") have been associated with the Company for less than a\r\nyear, which may pose challenges in terms of understanding its business operations and industry."
+  },
+  {
+   "id": 168,
+   "desc": "The company's Directors and key managerial personnel have interests in the Company in addition to their remuneration\r\nand reimbursement of expenses."
+  },
+  {
+   "id": 169,
+   "desc": "The company's Promoters and members of the Promoter Group will continue jointly to retain majority control over the\r\nCompany even after the Issue which will allow them to determine the outcome of matters submitted to\r\nshareholders for approval."
+  },
+  {
+   "id": 170,
+   "desc": "The Equity Shares of face value of Rs. 10 each have never been publicly traded, and, after the Issue, the Equity\r\nShares of face value of Rs.10 each may experience price and volume fluctuations, and an active trading market\r\nfor the Equity Shares of face value of Rs.10 each may not develop."
+  },
+  {
+   "id": 171,
+   "desc": "The company's ability to pay any dividends will depends upon future earnings, financial condition, cash flows and working\r\ncapital requirements."
+  },
+  {
+   "id": 172,
+   "desc": "Certain sections of this Red Herring Prospectus contain information from the Infomerics Report which has\r\nbeen commissioned and paid for by the company and any reliance on such information for making an investment decision\r\nin this offering is subject to inherent risks."
+  },
+  {
+   "id": 173,
+   "desc": "The Issue price of the company's Equity Shares may not be indicative of the market price of its Equity Shares after the\r\nIssue and the market price of the company's Equity Shares may decline below the Issue price and you may not be able to\r\nsell your Equity Shares at or above the Issue Price."
+  },
+  {
+   "id": 174,
+   "desc": "There is no guarantee that the Equity Shares issued pursuant to the Issue will be listed on exchange in a timely\r\nmanner or at all."
+  },
+  {
+   "id": 175,
+   "desc": "The requirements of being a public listed company may strain its resources and impose additional\r\nrequirements."
+  }
+ ],
+ "about": "Our Company, Himalaya Nutravedics India Limited (the \"Company\"), is engaged in the manufacture, marketing and distribution of Ayurvedic and Nutraceutical formulations in India and also undertakes third-party contract manufacturing for other Ayurvedic and Nutraceutical companies. Our Company manufactures a diversified portfolio comprising classical (Shastric) Ayurvedic formulations, which are based on compositions and processes described in traditional Ayurvedic texts, proprietary Ayurvedic formulations and Nutraceutical products across multiple dosage forms, including soft gelatin capsules, hard gelatin capsules, tablets, Liquid orals, Medicated oils.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 254400
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 254400
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3600,
+   "amt": 381600
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 8400,
+   "amt": 890400
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 9600,
+   "amt": 1017600
+  }
+ ],
+ "slug": "himalaya-nutravedics-india-ltd"
+}

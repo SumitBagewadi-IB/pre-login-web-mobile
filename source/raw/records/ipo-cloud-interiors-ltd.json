@@ -1,0 +1,352 @@
+{
+ "compDetails": {
+  "ipoId": 96999,
+  "compName": "Cloud Interiors Ltd",
+  "ind": null,
+  "logoUrl": "http://complogosapi.cmots.com/complogodata/CloudInteriorsLtd_26214091_96999.png",
+  "isin": "INE2P8501025",
+  "slug": "cloud-interiors-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-12-07",
+  "endDt": "2026-12-09",
+  "listedDt": "2026-12-14",
+  "allotDt": "2026-12-10",
+  "creditOfShares": "2026-12-11",
+  "initiationOfRefunds": "2026-12-11",
+  "compCategory": "SME",
+  "lowLt": 64,
+  "uppLt": 66,
+  "lotSize": 2000,
+  "exchange": [],
+  "discount": null,
+  "issueSize": 43.03
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 63.65,
+    "totalProfit": 8.49,
+    "totalRevenue": 51.16
+   },
+   {
+    "year": 2025,
+    "totalAssets": 31.4,
+    "totalProfit": 3.3,
+    "totalRevenue": 32.97
+   },
+   {
+    "year": 2024,
+    "totalAssets": 21.23,
+    "totalProfit": 1.09,
+    "totalRevenue": 28.27
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-12-07",
+   "qib": 9.74193548387097,
+   "nii": 4.42582710779082,
+   "employee": 0,
+   "retail": 0.0305410122164049,
+   "total": 1.39
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Established Track Record in Corporate Interior Solutions."
+  },
+  {
+   "id": 2,
+   "desc": "Strong Order Book and Revenue Visibility."
+  },
+  {
+   "id": 3,
+   "desc": "Long-standing Relationships with Reputed Clients."
+  },
+  {
+   "id": 4,
+   "desc": "End-to-End Execution Capabilities."
+  },
+  {
+   "id": 5,
+   "desc": "Strong Vendor and Contractor Network."
+  },
+  {
+   "id": 6,
+   "desc": "Experienced Promoters."
+  },
+  {
+   "id": 7,
+   "desc": "Asset-Light and Scalable Business Model."
+  },
+  {
+   "id": 8,
+   "desc": "Strong Execution Capabilities and Timely Delivery."
+  },
+  {
+   "id": 9,
+   "desc": "Diversified Project Portfolio."
+  },
+  {
+   "id": 10,
+   "desc": "Focus on Quality and Compliance."
+  }
+ ],
+ "risks": [
+  {
+   "id": 48,
+   "desc": "The company has recently relocated its manufacturing facility from Vanagaram, Chennai to Kuthambakkam, Thiruvallur\r\nDistrict. Any disruption at the new facility, or any failures to renew its rental arrangement, could adversely affect the company's\r\nbusiness, results of operations and financial condition."
+  },
+  {
+   "id": 49,
+   "desc": "The company derives a significant portion of its revenues from a limited number of clients. The loss of any significant clients\r\nmay have an adverse effect on the company's business, financial condition, results of operations, and prospects."
+  },
+  {
+   "id": 50,
+   "desc": "The company's business and profitability are dependent upon the availability and the cost of its fit-out materials used in the\r\nprojects and raw materials consumed in manufacturing process. Any disruption to the timely and adequate supply of\r\nsuch materials, or volatility in the prices of such materials may adversely impact on the company's business, results of operations,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 51,
+   "desc": "The company depends on third party suppliers for a steady supply of both, finished products for installation at project site and\r\nraw materials for manufacturing furniture items. The company does not have continuing or exclusive arrangements with any of\r\nits suppliers. Loss of suppliers or any failures by the company's suppliers to make timely delivery of raw materials may have an\r\nadverse effect on its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 52,
+   "desc": "The company projects have historically been mainly concentrated in the state of Tamil Nadu and any changes affecting the\r\npolicies, laws and regulations or the political and economic environment in the region may adversely impact the company's\r\nbusiness, financial condition and results of operations."
+  },
+  {
+   "id": 53,
+   "desc": "The company clients does not commit to long-term or continuing contracts and may cancel or modify their orders or postpone or\r\ndefault on their payments. Any cancellation, modification, payment postponement or payment default in regard to the company\r\norder book could materially harm its cash flow position, revenues and earnings."
+  },
+  {
+   "id": 54,
+   "desc": "If the furniture products manufactured and delivered by the company, experience quality defects or if the services the company provide as\r\npart of its contracts with the company clients are found to be deficient, its may lose the company clients which may also cause damage\r\nto its reputation and/or adversely affect the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 55,
+   "desc": "The Company has experienced negative cash flows in certain periods and sustained negative cash flows could\r\nadversely affect the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 56,
+   "desc": "The company trade receivables have increased disproportionately to its revenue."
+  },
+  {
+   "id": 57,
+   "desc": "The company's recent growth in revenue and profitability may not be sustainable and may not be indicative of its future\r\nperformance."
+  },
+  {
+   "id": 58,
+   "desc": "In addition to executing projects on a contracting basis, the company also undertake sub-contracting projects, which may involve\r\nadditional conditions and requirements. Failures to comply with these conditions could result in early termination or\r\npenalties imposed by the contractor, potentially adversely affecting the company's cash flows, business operations, and financial\r\nperformance."
+  },
+  {
+   "id": 59,
+   "desc": "The property used by the Company for the purpose of its Manufacturing Facility and warehouses are not owned by\r\nthe company. Any termination of the agreement in connection with such property or its failures to renew the same could\r\nadversely affect the company operations."
+  },
+  {
+   "id": 60,
+   "desc": "The company depends on skilled talent across various functions to successfully execute projects and meet client standards. Any\r\ninability to retain or attract such qualified personnel could negatively affect the company's business operations."
+  },
+  {
+   "id": 61,
+   "desc": "The company Order Book may not be representative of its future revenues and actual revenues realized may be lower than the\r\nestimates reflected therein."
+  },
+  {
+   "id": 62,
+   "desc": "The company has certain outstanding litigation against it, an adverse outcome of which may adversely affect the company's business,\r\nreputation and results of operations."
+  },
+  {
+   "id": 63,
+   "desc": "The company's manufacturing unit is concentrated in the state of Tamil Nadu and any significant social, political, economic or\r\nseasonal disruption, natural calamities or civil disruptions could have an adverse effect on the company's business, results of\r\noperations and financial condition."
+  },
+  {
+   "id": 64,
+   "desc": "The company may be unable to detect, deter and prevent all instances of fraud or other misconduct committed by its employees\r\nwhich may have a material adverse effect on the company's business, reputation, results of operations, financial condition and\r\ncash flows."
+  },
+  {
+   "id": 65,
+   "desc": "The company intends to utilise some portion of the Net Proceeds for funding its capital expenditure requirements. The company is yet to\r\nplace orders for such capital expenditure."
+  },
+  {
+   "id": 66,
+   "desc": "The company extend advances to its suppliers, vendors and labour contractors in the ordinary course of business. Any delay in\r\ntheir adjustment could affect the company's cash flows and results of operations."
+  },
+  {
+   "id": 67,
+   "desc": "The company's manufacturing facilities may be subject to under-utilization of capacity, which may adversely affect the company's business\r\nand profitability."
+  },
+  {
+   "id": 68,
+   "desc": "The company's business requires it to maintain high levels of inventory. Any inability to manage the company's inventory effectively could\r\nresult in blockage of working capital, wastage or obsolescence of materials, and could adversely affect its cash flows,\r\nresults of operations and financial condition."
+  },
+  {
+   "id": 69,
+   "desc": "The company operations are subject to high working capital requirements. The company's inability to maintain sufficient cash flow, credit\r\nfacilities and other sources of funding, in a timely manner, or at all, to meet requirement of working capital or pay\r\nout debts, could adversely affect the company operations."
+  },
+  {
+   "id": 70,
+   "desc": "Delay or Failures in Execution of Lease Deed for the Proposed Manufacturing Facility May Adversely Affect the\r\nImplementation of the company's Expansion Project and Utilization of Issue Proceeds."
+  },
+  {
+   "id": 71,
+   "desc": "The company has had made delay in compliances of certain provision under Companies Act, 2013."
+  },
+  {
+   "id": 72,
+   "desc": "The company's Business is Dependent on the Availability and Performance of Skilled Labour and Third-Party Service Providers."
+  },
+  {
+   "id": 73,
+   "desc": "Shortage or non-availability of essential utilities such as electricity could affect the company's manufacturing operations and\r\nhave an adverse effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 74,
+   "desc": "The company has certain contingent liabilities that have not been provided for in the Company's financials which if\r\nmaterialized, could adversely affect its financial condition."
+  },
+  {
+   "id": 75,
+   "desc": "The Company has incurred substantial indebtedness which exposes it to various risks which may have an adverse\r\neffect on the company's business and results of operations."
+  },
+  {
+   "id": 76,
+   "desc": "The company has experienced delays in making payment under the Employees Provident Fund Act, 1948 and Employees State\r\nInsurance Act, 1948 in the past, which may expose it to regulatory actions and could adversely impact the company's business\r\nand reputation."
+  },
+  {
+   "id": 77,
+   "desc": "Past Delays in Filing GST Returns May Expose it to Regulatory Actions and Financial Liabilities."
+  },
+  {
+   "id": 78,
+   "desc": "The company's contracts typically include provisions allowing its clients to withhold certain portions of the total payment\r\nfollowing project completions. Any failures to recover such retained payments could adversely impact the company's cashflows\r\nand availability of working capital."
+  },
+  {
+   "id": 79,
+   "desc": "The industry segments in which the company operates being fragmented, its faces competition from other players, which may\r\naffect the company's business operational and financial conditions."
+  },
+  {
+   "id": 80,
+   "desc": "The Company may not be able to obtain, renew or maintain its statutory and regulatory permits and approvals\r\nrequired to operates the company's businesses on time or at all. Any failures to obtain, maintain or renew the required approvals,\r\nlicenses, registrations or permits, may adversely affect the company operations."
+  },
+  {
+   "id": 81,
+   "desc": "The company's ability to pay dividends in the future will depends upon its future earnings, financial condition, cash flows,\r\nworking capital requirements, capital expenditure and restrictive covenants in the company's financing arrangements."
+  },
+  {
+   "id": 82,
+   "desc": "The Interior fit industry is capital intensive, and the Company may need to seek additional financing in the future to\r\nsupport growth strategies. Any failures to raise additional financing could have an adverse effect on the company's business, results\r\nof operations, financial condition and cash flows."
+  },
+  {
+   "id": 83,
+   "desc": "The company's insurance coverage may not be adequate."
+  },
+  {
+   "id": 84,
+   "desc": "The company's unsecured borrowings carrying relatively high rates of interest may adversely affect its profitability, liquidity,\r\nand financial condition."
+  },
+  {
+   "id": 85,
+   "desc": "If the company is unable to source business opportunities effectively, its may not achieve the company's financial objectives."
+  },
+  {
+   "id": 86,
+   "desc": "The company may not be successful in implementing its business strategies."
+  },
+  {
+   "id": 87,
+   "desc": "There may be potential conflicts of interest if the company's Promoters, Promoters Group entities who are involved in same\r\nbusiness activities that compete with or are in the same line of activity as the company's business operations."
+  },
+  {
+   "id": 88,
+   "desc": "The company's promoters will continue to retain significant control over the Company after the Public Issue."
+  },
+  {
+   "id": 89,
+   "desc": "The company's Promoters Directors may have interest in the Company other than normal remuneration or benefits and\r\nreimbursement of expenses incurred."
+  },
+  {
+   "id": 90,
+   "desc": "The company is heavily dependent on its Promoter Directors, Key Managerial Personnels and Senior Management Personnel\r\nfor the continued success of the company's business through their continuing services and strategic guidance and support."
+  },
+  {
+   "id": 91,
+   "desc": "The average cost of acquisition of Equity shares by the company's Promoter is lower than the Issue price."
+  },
+  {
+   "id": 92,
+   "desc": "Delays or defaults in client payments could affect the company operations."
+  },
+  {
+   "id": 93,
+   "desc": "The Issue price of the company's Equity Shares may not be indicative of the market price of its Equity Shares after the Issue\r\nand the market price of the company's Equity Shares may decline below the issue price and you may not be able to sell your\r\nEquity Shares at or above the Issue Price."
+  },
+  {
+   "id": 94,
+   "desc": "The company's lenders have charge over its movable assets in respect of finance availed by the company."
+  },
+  {
+   "id": 95,
+   "desc": "There is no monitoring agency appointed by the Company to monitor the utilization of the Issue proceeds."
+  },
+  {
+   "id": 96,
+   "desc": "The company's funding requirements and the proposed deployment of Net Proceeds are based on management estimates and\r\nhave not been appraised by any bank or financial institution or any other independent agency and may be subject to\r\nchange based on various factors, some of which may be beyond its control. The company has not entered into any definitive\r\nagreements to utilise certain portions of the Net Proceeds of the Issue."
+  },
+  {
+   "id": 97,
+   "desc": "In the event there is any delay in the completion of the Issue, or delay in schedule of implementation, there would be\r\na corresponding delay in the completion of the objects of this Issue which would in turn affect the company's revenue and\r\nresults of operations."
+  },
+  {
+   "id": 98,
+   "desc": "The company has not identified any alternate source of raising the funds required for the object of the Issue and the deployment\r\nof funds is entirely at its discretion and as per the details mentioned in the section titled \"Objects of the Issue\"."
+  },
+  {
+   "id": 99,
+   "desc": "Any future issuance of Equity Shares may dilute your shareholdings, and sale of the Equity Shares by the company's major\r\nshareholders may adversely affect the trading price of its Equity Shares."
+  },
+  {
+   "id": 100,
+   "desc": "The requirements of being a public listed company may strain its resources and impose additional requirements."
+  },
+  {
+   "id": 101,
+   "desc": "Third party statistical and financial data in this Red Herring Prospectus may be incomplete or unreliable."
+  }
+ ],
+ "about": "We are engaged in the business of delivering comprehensive interior fit-out solutions, specializing in the development of corporate and commercial spaces. Our interior services majorly focus on corporate offices, research and development facilities, laboratories, lounges, flexible workspaces, hospitals, commercial retail outlets, and other specialized environments. Our services are focused on executing visually appealing, efficient, and purpose-driven spaces across India. We enhance both the aesthetic appeal and functional efficiency of workplaces through end-to-end interior fit-out solutions. Our offerings cover the entire spectrum from bare shell structures to fully furnished and operational commercial spaces.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 4000,
+   "amt": 264000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 4000,
+   "amt": 264000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 6000,
+   "amt": 396000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 14000,
+   "amt": 924000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 16000,
+   "amt": 1056000
+  }
+ ],
+ "slug": "cloud-interiors-ltd"
+}

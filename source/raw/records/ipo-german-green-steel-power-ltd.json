@@ -1,0 +1,386 @@
+{
+ "compDetails": {
+  "ipoId": 82141,
+  "compName": "German Green Steel & Power Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0D4501011",
+  "slug": "german-green-steel-power-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-09-25",
+  "endDt": "2026-09-29",
+  "listedDt": "2026-10-05",
+  "allotDt": "2026-09-30",
+  "creditOfShares": "2026-10-01",
+  "initiationOfRefunds": "2026-10-01",
+  "compCategory": "Mainboard",
+  "lowLt": 132,
+  "uppLt": 139,
+  "lotSize": 107,
+  "exchange": [
+   "NSE",
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 303.9
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 1220.97,
+    "totalProfit": 79.89,
+    "totalRevenue": 1678.98
+   },
+   {
+    "year": 2025,
+    "totalAssets": 1018.49,
+    "totalProfit": 59.94,
+    "totalRevenue": 1507.57
+   },
+   {
+    "year": 2024,
+    "totalAssets": 559.74,
+    "totalProfit": 41.67,
+    "totalRevenue": 1129.78
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2025,
+    "totalAssets": 676.06,
+    "totalProfit": 42.96,
+    "totalRevenue": 1028.76
+   },
+   {
+    "year": 2024,
+    "totalAssets": 554.35,
+    "totalProfit": 40.89,
+    "totalRevenue": 1129.78
+   },
+   {
+    "year": 2023,
+    "totalAssets": 375.13,
+    "totalProfit": 38.01,
+    "totalRevenue": 1121.13
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-09-25",
+   "qib": 20.9273145872788,
+   "nii": 54.0319325023836,
+   "employee": 0,
+   "retail": 22.828054577248,
+   "total": 28.98
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Vertically integrated manufacturing setup which includes captive power plant."
+  },
+  {
+   "id": 2,
+   "desc": "Extensive distribution network in Gujarat with long-term customer relationships."
+  },
+  {
+   "id": 3,
+   "desc": "Experienced Promoters supported by a strong management and execution team."
+  },
+  {
+   "id": 4,
+   "desc": "Strong brand recall driven by quality products."
+  },
+  {
+   "id": 5,
+   "desc": "Track record of growth in financial performance."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company derives a majority portion (50.62% in Fiscal 2026) of its revenue from operations from the company's top\r\n10 customers, with its single largest customer contributing to 10.67% of the company's revenue from operations in Fiscal\r\n2026. Loss of any of these customers or a reduction in purchases by any of them could adversely affect its\r\nbusiness, results of operations and financial condition."
+  },
+  {
+   "id": 2,
+   "desc": "Other than the company's sales to direct institutional customers, the company relies on its dealers and distributors for the\r\ndistribution of the company's products to end customers. A termination of its distribution arrangements or if the company's\r\ndealers/distributors does not effectively sell or market its products, the company's business, results of operations and\r\nfinancial condition may be adversely affected."
+  },
+  {
+   "id": 3,
+   "desc": "The company's business and profitability are substantially dependent on the availability of materials and the company is\r\ndependent on third party suppliers for meeting its material requirements which are on purchase order basis.\r\nAny disruption to the timely and adequate supply of materials, or volatility in the prices of materials may\r\nadversely impact the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 4,
+   "desc": "The demand and pricing for the company's products such as TMT Bars, MS Billets and Sponge Iron are volatile\r\nand sensitive to the cyclical nature of the industries it serves and raw material prices. A decrease in TMT Bar\r\nprices may have a material adverse effect on the company's business, results of operations, prospects and financial\r\ncondition."
+  },
+  {
+   "id": 5,
+   "desc": "The company intends to utilise the Net Proceeds for funding its capital expenditure requirements which\r\naggregates to Rs. 22,633.05 lakhs and the company is yet to place orders for certain of its capital expenditure\r\nrequirements. There is no assurance that the company would be able to source such capital expenditure requirements in\r\na timely manner or at commercially acceptable prices."
+  },
+  {
+   "id": 6,
+   "desc": "The company faces competition from national and local players and its inability to compete effectively may have\r\na material adverse impact on the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 7,
+   "desc": "The company's Manufacturing Facilities are located in Gujarat in India. Any significant social, political,\r\neconomic or seasonal disruption, natural calamities or civil disruptions in Gujarat could have an adverse effect\r\non its business, results of operations and financial condition."
+  },
+  {
+   "id": 8,
+   "desc": "The company has incurred indebtedness, and an inability to comply with repayment and other covenants in its\r\nfinancing agreements could adversely affect the company's business and financial condition."
+  },
+  {
+   "id": 9,
+   "desc": "The company's success largely depends upon the knowledge and experience of its Promoters, Directors, Key\r\nManagerial Personnel and Senior Management as well as the company's ability to attract and retain personnel with\r\ntechnical expertise. The company's inability to retain its Promoters, Directors, Key Managerial Personnel and Senior\r\nManagement or the company's ability to attract and retain other personnel with technical expertise could adversely affect\r\nits business, results of operations and financial condition."
+  },
+  {
+   "id": 10,
+   "desc": "The Company and its Material Subsidiary were in receipt of cease and desist notices from using\r\ncertain trademarks. The company may become involved in claims concerning intellectual property rights and its could\r\nsuffer litigation or related expenses."
+  },
+  {
+   "id": 11,
+   "desc": "The company's contingent liabilities could materially and adversely affect its business, results of operations and\r\nfinancial condition."
+  },
+  {
+   "id": 12,
+   "desc": "The company has significant power, fuel, water and electricity requirements for its business operations and\r\nany disruption or shortage of essential utilities could disrupt the company's manufacturing operations and increase its\r\nproduction costs, which could adversely affect the company's results of operations."
+  },
+  {
+   "id": 13,
+   "desc": "The company has in the past entered into related party transactions and may continue to do so in the future."
+  },
+  {
+   "id": 14,
+   "desc": "The company has substantial capital expenditure and working capital requirements and may requires additional\r\nfinancing to meet those requirements, which could have an adverse effect on the company's results of operations and\r\nfinancial condition."
+  },
+  {
+   "id": 15,
+   "desc": "The company requires various licenses and approvals for undertaking its businesses, including the company proposed\r\ncapital expenditure and the failures to obtain or retain such licenses or approvals in a timely manner, or at all,\r\nmay adversely affect the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 16,
+   "desc": "Under-utilization of the company's manufacturing capacities and an inability to effectively utilize its expanded\r\nmanufacturing capacities could have an adverse effect on the company's business, future prospects and future financial\r\nperformance. The company's inability to accurately forecast demand for its products may have an adverse effect on the company's\r\nbusiness, results of operations and financial condition."
+  },
+  {
+   "id": 17,
+   "desc": "The company's business is dependent and will continue to depends on its Manufacturing Facilities, and the company is\r\nsubject to certain risks in its manufacturing process. Any slowdown or shutdown in the company's manufacturing\r\noperations that could interfere with its operations could have an adverse effect on the company's business, results of\r\noperations and financial condition."
+  },
+  {
+   "id": 18,
+   "desc": "There are outstanding legal proceedings against the Company, Promoters, Subsidiaries and\r\nDirectors. Any adverse decision in such proceedings may render the company/them liable to liabilities/penalties and may\r\nadversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 19,
+   "desc": "The company's Joint Statutory Auditors have included emphasis of matters for the Restated Consolidated Financial\r\nInformation pertaining to the Fiscals 2025 and 2024. There can be no assurance that its audit reports for\r\nfuture periods will not contain any qualifications, emphasis of matters or other observations, which may\r\naffect the company's results of operations in such future periods."
+  },
+  {
+   "id": 20,
+   "desc": "The company's logo \"German TMT\" is not registered in its name. If the company is unable to protect its intellectual\r\nproperty rights, the company's business, results of operations and financial condition may be adversely affected."
+  },
+  {
+   "id": 21,
+   "desc": "Certain of the company's immovable properties, including its Registered and Corporate Office, are leased. If the company is unable to renew existing leases or relocate its operations on commercially reasonable terms, there may be\r\nan adverse effect on the company's business, financial condition and operations."
+  },
+  {
+   "id": 22,
+   "desc": "The company's Promoters and certain members of the Promoter Group have provided loans and personal\r\nguarantees for certain borrowings obtained by the Company and Subsidiaries, and any failures or default by\r\nthe Company and Subsidiaries to repay such loans could trigger repayment obligations on its Promoters and certain members of the Promoter Group, which may impact their ability to effectively service their obligations\r\nand thereby, adversely impact the company's business and operations."
+  },
+  {
+   "id": 23,
+   "desc": "As part of its business strategies, the company intends to strengthen its institutional customer base and expand\r\nthe company's distribution network into adjoining states. The company's inability to successfully expand into new geographical areas\r\nmay have an adverse effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 24,
+   "desc": "The company may be subject to industrial unrest and increased employee costs, which may adversely affect its\r\nbusiness and results of operations."
+  },
+  {
+   "id": 25,
+   "desc": "The company is dependent on contract labour and any disruption to the supply of such labour or the company's inability\r\nto control the composition and cost of its contract labour could adversely affect the company operations and financial\r\nperformance."
+  },
+  {
+   "id": 26,
+   "desc": "Any delays in the schedule of implementation of the company proposed objects could have an adverse impact\r\non its business, financial condition and results of operations."
+  },
+  {
+   "id": 27,
+   "desc": "While the company has its own fleet of vehicles for delivery of the company's products to its customers, the company also uses third party transportation and logistics service providers for delivery of raw materials to its Manufacturing\r\nFacilities. Any delay in delivery of raw materials or increase in service providers could adversely affect the company's\r\nbusiness, results of operations and financial condition. Its also may be exposed to the risk of theft, accidents\r\nand/or loss of the company's products in transit."
+  },
+  {
+   "id": 28,
+   "desc": "Its financial performance may be adversely affected if the company is not successful in forecasting customer\r\ndemands, managing its inventory levels."
+  },
+  {
+   "id": 29,
+   "desc": "The company's inability to collect receivables in time or at all and default in payment from its customers could\r\nresult in the reduction of the company's profits and affect its cash flows."
+  },
+  {
+   "id": 30,
+   "desc": "The company could incur losses under its purchase orders with the company's customers or be subjected to disputes or\r\ncontractual penalties as a result of delays in delivery or failures to meet contract specifications or delivery\r\nschedules which may have a material adverse effect on the company's business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 31,
+   "desc": "The company may not have sufficient insurance coverage to cover its economic losses as well as certain other\r\nrisks, not covered in the company's insurance policies, which could adversely affect business, results of operations and\r\n\r\nfinancial condition."
+  },
+  {
+   "id": 32,
+   "desc": "The company has acquired a manufacturing plant through proceedings before the Debt Recovery Tribunal.\r\nHowever, a special leave petition has been filed before the Hon'ble Supreme Court of India, challenging the\r\ndiscretion exercised by the Recovery Officer in confirming the auction sale of the manufacturing plant in\r\nfavour of the Company. Although this asset is not integral to its current capacity expansion plans, failures to\r\nsecure possession may have an adverse impact on the company's business operations."
+  },
+  {
+   "id": 33,
+   "desc": "Exchange rate fluctuations may adversely affect the company's results of operations as a portion of its\r\nexpenditures and the company's sales from exports are denominated in foreign currencies."
+  },
+  {
+   "id": 34,
+   "desc": "A reduction in import duties on steel products in India may lead to increased competition from foreign\r\ncompanies, reduce the company's market share and reduce margins on its products."
+  },
+  {
+   "id": 35,
+   "desc": "There have been delays in the payment of certain statutory dues by the Company in the past. Inability\r\nto make timely payment of its statutory dues could result the company into paying interest on the delay in payment of\r\nstatutory dues which could adversely affect its business, the company's results of operations and financial condition."
+  },
+  {
+   "id": 36,
+   "desc": "There are certain delays in filings which have occurred in some of the company's corporate records relating to\r\nforms filed with the RoC and other provisions of Companies Act, 2013. Further, there was a failures to comply\r\nwith certain provisions of the Companies Act, 2013. Any penalty or action taken by any regulatory authorities\r\nin future in this regard could impact the financial position of the Company to that extent."
+  },
+  {
+   "id": 37,
+   "desc": "Non-compliance with and changes in, safety, health, environmental laws and other applicable\r\nregulations in India, may adversely affect the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 38,
+   "desc": "The company's Promoters/ Directors are involved in certain ventures which are authorised to engages in similar\r\nline of business as that of the Company."
+  },
+  {
+   "id": 39,
+   "desc": "The company's Promoters and some of its Directors and Key Managerial Personnel have interests in the\r\nCompany other than reimbursement of expenses incurred and normal remuneration or benefits."
+  },
+  {
+   "id": 40,
+   "desc": "The company is subject to strict quality requirement of its customers, and any failures to comply with quality\r\nstandards may lead to cancellation of sales orders and loss of revenue. In addition, the company's business may expose\r\nit to potential product recalls and returns, which could adversely affect the company's results of operation, goodwill and\r\nthe marketability of its products. Further, the company may be exposed to potential product liability claims which could\r\nadversely affect its results of operation, goodwill and the marketability of the company's products."
+  },
+  {
+   "id": 41,
+   "desc": "Majority of the company's Directors does not have prior experience of holding a directorship in a company listed\r\non the Stock Exchanges."
+  },
+  {
+   "id": 42,
+   "desc": "After the completion of the Offer, the company's Promoters will continue to collectively hold substantial\r\nshareholding in the Company."
+  },
+  {
+   "id": 43,
+   "desc": "Certain unsecured loans have been availed by the company which may be recalled by lenders."
+  },
+  {
+   "id": 44,
+   "desc": "Any variation in the utilisation of the Net Proceeds would be subject to certain compliance\r\nrequirements, including prior shareholders approval."
+  },
+  {
+   "id": 45,
+   "desc": "The company funding requirements and the proposed deployment of Net Proceeds have not been appraised by\r\nany bank or financial institution or any other independent agency and the company's management will have broad\r\ndiscretion over the uses of the Net Proceeds."
+  },
+  {
+   "id": 46,
+   "desc": "The company's inability to successfully implement some or all its business strategies in a timely manner or at\r\nall could have an adverse effect on the company's business."
+  },
+  {
+   "id": 47,
+   "desc": "Any downgrade of the company's credit ratings may adversely affect its business and financial conditions and\r\nthe company's ability to raise capital in the future."
+  },
+  {
+   "id": 48,
+   "desc": "The company might infringe upon the intellectual property rights of others and any misappropriation of its\r\nintellectual property could harm the company's competitive position."
+  },
+  {
+   "id": 49,
+   "desc": "The Company may have issued Equity Shares during the last twelve months at a price which may be\r\nlower than the Offer Price."
+  },
+  {
+   "id": 50,
+   "desc": "Failures or disruption of the company's IT systems may adversely affect its business, results of operations and\r\nfinancial condition."
+  },
+  {
+   "id": 51,
+   "desc": "The company's employees may engages in misconduct or other improper activities, including non - compliance\r\nwith regulatory standards and requirements."
+  },
+  {
+   "id": 52,
+   "desc": "If the company is unable to establish and maintain an effective internal controls and compliance system, its\r\nbusiness and reputation could be adversely affected."
+  },
+  {
+   "id": 53,
+   "desc": "Information relating to the installed manufacturing capacity, actual production and capacity\r\nutilisation of the company's manufacturing facilities in India included in this Red Herring Prospectus are based on\r\nvarious assumptions and estimates and future production and capacity may vary."
+  },
+  {
+   "id": 54,
+   "desc": "Certain sections of this Red Herring Prospectus contain information from the CARE Report which\r\nthe company commissioned and purchased and any reliance on such information for making an investment decision in\r\nthe Offer is subject to inherent risks."
+  },
+  {
+   "id": 55,
+   "desc": "The company has in this Red Herring Prospectus included certain Non-GAAP Measures that may vary from\r\nany standard methodology that is applicable across the industry and may not be comparable with financial\r\ninformation of similar nomenclature computed and presented by other companies."
+  },
+  {
+   "id": 56,
+   "desc": "The company faces certain risks that are specific to the steel industry in India. If some or all of these materialise\r\nit could have a material adverse effect on the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 57,
+   "desc": "Two of the company's Promoters does not possess any formal educational qualifications."
+  },
+  {
+   "id": 58,
+   "desc": "The Company, its Promoters, certain members of the company's Promoter Group, its Group Companies,\r\ncertain officials of the Company and its Manufacturing Facilities have been subject to search and seizure\r\noperations conducted by the Indian income tax authorities. Any adverse determination by the tax authorities\r\nin this matter could increase the company's tax liability and subject it to monetary penalties."
+  },
+  {
+   "id": 59,
+   "desc": "Its Group Companies have incurred losses in the past and any operating losses in the future could\r\nadversely affect the results of operations and financial conditions of its group company."
+  },
+  {
+   "id": 60,
+   "desc": "The requirements of being a publicly listed company may strain its resources."
+  },
+  {
+   "id": 61,
+   "desc": "Changes in technology may render the company's current technologies obsolete or requires it to make substantial\r\ncapital investments."
+  },
+  {
+   "id": 62,
+   "desc": "The Company will not receive any proceeds from the Offer for Sale portion amounting to Rs. [?] lakhs,\r\nand the Promoter Selling Shareholders shall be entitled to the Offer Proceeds to the extent of the Equity Shares\r\noffered by them in the Offer for Sale."
+  }
+ ],
+ "about": "We are a vertically integrated iron and steel manufacturer primarily operating in the western region of India, with a presence in Gujarat with a main focus on TMT Bars. We have two (2) manufacturing facilities located in the state of Gujarat (\"Manufacturing Facilities\"): one located at Samakhiyali (the\r\n\"Samakhiyali Facility\") which is vertically integrated, and the other is located at Viramgam (\"Viramgam Facility\") which is operated through our Material Subsidiary- German TMT Private Limited.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 107,
+   "amt": 14873
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 1391,
+   "amt": 193349
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 1498,
+   "amt": 208222
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 67,
+   "shares": 7169,
+   "amt": 996491
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 68,
+   "shares": 7276,
+   "amt": 1011364
+  }
+ ],
+ "slug": "german-green-steel-power-ltd"
+}

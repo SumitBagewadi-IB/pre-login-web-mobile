@@ -1,0 +1,262 @@
+{
+ "compDetails": {
+  "ipoId": 95850,
+  "compName": "Helloji Holidays Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1FJE01010",
+  "slug": "helloji-holidays-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2025-12-02",
+  "endDt": "2025-12-04",
+  "listedDt": "2025-12-09",
+  "allotDt": "2025-12-05",
+  "creditOfShares": "2025-12-08",
+  "initiationOfRefunds": "2025-12-08",
+  "compCategory": "SME",
+  "lowLt": 110,
+  "uppLt": 118,
+  "lotSize": 1200,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 10.96
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 18.23,
+    "totalProfit": 1.25,
+    "totalRevenue": 27.66
+   },
+   {
+    "year": 2025,
+    "totalAssets": 8.23,
+    "totalProfit": 1.93,
+    "totalRevenue": 28.12
+   },
+   {
+    "year": 2024,
+    "totalAssets": 4.84,
+    "totalProfit": 1.8,
+    "totalRevenue": 25.97
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2025-12-02",
+   "qib": 34.3972602739726,
+   "nii": 30.8476821192053,
+   "employee": 0,
+   "retail": 22.8015564202335,
+   "total": 28.05
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Strategic focus on conferences and events, which generate higher profitability."
+  },
+  {
+   "id": 2,
+   "desc": "Positioned as a one-stop solution catering to diverse customer requirements."
+  },
+  {
+   "id": 3,
+   "desc": "Customized and tailor-made offerings designed to meet individual customer needs."
+  },
+  {
+   "id": 4,
+   "desc": "Strong emphasis on reliability and security of customer data."
+  },
+  {
+   "id": 5,
+   "desc": "Experienced and dedicated senior management team supported by a qualified workforce."
+  },
+  {
+   "id": 6,
+   "desc": "Proven ability to deliver quality services ensuring high customer satisfaction."
+  },
+  {
+   "id": 7,
+   "desc": "Strong capability to identify and capitalize on emerging business opportunities."
+  },
+  {
+   "id": 8,
+   "desc": "Consistent track record of growth and robust financial performance."
+  },
+  {
+   "id": 9,
+   "desc": "Ability to serve a wide range of customer needs across segments."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "An outbreak of pandemic like COVID-19 pandemic disease may have a material adverse effect on the travel industry and may affect Its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 2,
+   "desc": "The company Registered Office, Corporate Office and Branch Offices are located on premises which are not owned by it and has been obtained on rent basis. Disruption of the company rights as licensee/ lessee or termination of the agreements with its licensor lessors would adversely impact the company operations and, consequently, its business, financial condition and results of operations."
+  },
+  {
+   "id": 3,
+   "desc": "The company derives a significant portion of its revenue from the company top customer, top 5 customer & top 10 customers. The loss of one or more such customers, the deterioration of their financial condition or prospects, or a reduction in their demand for the company products could adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 4,
+   "desc": "The company has dependent on its airline ticketing business, which generates a significant percentage of the company revenues."
+  },
+  {
+   "id": 5,
+   "desc": "Its relies on third party service providers for a significant portion of the company operational services, and its business may be adversely affected if they fail to meet the company requirements or face operational disruptions."
+  },
+  {
+   "id": 6,
+   "desc": "The company has experienced negative cash flows in relation to its operating activities, investing activities and financing activities for the Financial Year 2022 - 23, 2023 - 24 and 2024 - 25 and period ended September 30, 2025. Any negative cash flows in the future would adversely affect the company results of operations and financial condition."
+  },
+  {
+   "id": 7,
+   "desc": "The company has been instances of delays of certain forms which were required to be filed as per the reporting requirements under the Companies Act, 2013 to the Registrar of Companies."
+  },
+  {
+   "id": 8,
+   "desc": "The company has been certain instances of delays in payment of certain statutory dues by it. Any further delays in payment of statutory dues may attract financial penalties from the respective government authorities and in turn may have a material adverse impact on its financial condition and cash flows."
+  },
+  {
+   "id": 9,
+   "desc": "The company generally conduct business without long-term contracts with the company customers or travel agents, which exposes it to risks of non-continuity."
+  },
+  {
+   "id": 10,
+   "desc": "Any deficiency in its services could make the Company liable for customer claims, which in turn could affect the Company's results of operations."
+  },
+  {
+   "id": 11,
+   "desc": "The company industry is intensely competitive, and increasing competition may adversely affect its business and results of operations."
+  },
+  {
+   "id": 12,
+   "desc": "Its may not be able to adequately control and ensure the quality of travel products and services sourced from the company suppliers."
+  },
+  {
+   "id": 13,
+   "desc": "The company's may be exposed to risks relating to processing, storage, use and disclosure of customer data, and any security breach or misuse could adversely affect the company business."
+  },
+  {
+   "id": 14,
+   "desc": "Any failures to maintain the company brand and reputation or protect its intellectual property could have a material adverse effect on the company business."
+  },
+  {
+   "id": 15,
+   "desc": "The company put at risk of claims arising from travel-related accidents during their travels, the occurrence of which may be beyond its control."
+  },
+  {
+   "id": 16,
+   "desc": "Any disruption in the supply or increase in the cost of travel products and services could adversely affect the company operations and profitability."
+  },
+  {
+   "id": 17,
+   "desc": "Its business is subject to economic cycles and seasonality, which could materially affect the company operations and financial performance."
+  },
+  {
+   "id": 18,
+   "desc": "The company business is dependent on its Directors, Promoters and Key Managerial Personnel, and the loss of or inability to attract and retain such talent may adversely affect the company performance."
+  },
+  {
+   "id": 19,
+   "desc": "The average cost of acquisition of Equity Shares by the company Promoters is lower than the floor price."
+  },
+  {
+   "id": 20,
+   "desc": "Industry information included in this Red Herring Prospectus has been derived from the Industry Analysis of the \"From Bookings to Experiences: India's Evolving Travel Value Chain\" (\"Infomerics Report\", which was prepared by Infomerics Analytics & Research Private Limited (\"Infomerics\") and exclusively commissioned and paid for by the Company for the purposes of the Issue, and any reliance on information from the Report for making an investment decision in the Issue is subject to inherent risks."
+  },
+  {
+   "id": 21,
+   "desc": "The company insurance coverage may not be adequate to protect it against all potential losses to which we may be subject, and this may have a material effect on the company business and financial condition."
+  },
+  {
+   "id": 22,
+   "desc": "A small portion of the company revenue come through export of services."
+  },
+  {
+   "id": 23,
+   "desc": "The company faces competition in Its business from organized and unorganized players, which may adversely affect the company business operation and financial condition."
+  },
+  {
+   "id": 24,
+   "desc": "Its require several approvals, NOCs, licenses, registrations and permits in the ordinary course of the company business, any failure or delay in obtaining the same in a timely manner may adversely affect its operations."
+  },
+  {
+   "id": 25,
+   "desc": "The average cost of acquisition of Equity Shares by the company Promoters is lower than the Issue Price."
+  },
+  {
+   "id": 26,
+   "desc": "Its Independent Directors does not has qualification related to the business of the Company."
+  },
+  {
+   "id": 27,
+   "desc": "The company cannot assure you that the Objects of the Issue will be achieved within the expected time frame, or at all, and any variation in the utilisation of the Net Proceeds would be subject to certain compliance requirements, including prior shareholders' approval."
+  },
+  {
+   "id": 28,
+   "desc": "Its Promoters and Promoters Group will continue to exercise control post completion of the Issue and will have considerable influence over the outcome of matters."
+  },
+  {
+   "id": 29,
+   "desc": "In addition to normal remuneration, other benefits and reimbursement of expenses of some of the company Directors (Including the company Promoters) and Key Management Personnel are interested in the Company to the extent of their shareholding and dividend entitlement in the Company."
+  },
+  {
+   "id": 30,
+   "desc": "The determination of the Issue Price is based on various factors and assumptions and the Issue Price of the Equity Shares may not be indicative of the market price of the Equity Shares after the Issue."
+  },
+  {
+   "id": 31,
+   "desc": "There is no monitoring agency appointed by the Company and the deployment of funds are at the discretion of the company Management and its Board of Directors, though it shall be monitored by the company Audit Committee."
+  },
+  {
+   "id": 32,
+   "desc": "The Equity Shares of the Company may not be listed on the SME Platform of BSE, which may restrict investors from realizing the value of their investment."
+  }
+ ],
+ "about": "We offer customized holiday packages for leisure travellers and provide end-to-end travel solutions, including domestic and international flight bookings, hotel and resort reservations, cruises, luxury car rentals, sightseeing, and destination management services. Our offerings are designed for both individual travellers and groups, including corporate bookings. In addition to core travel services, we also provide value-added services such as travel insurance, passport and visa assistance. Our focus remains on delivering tailored travel solutions that fulfil customer aspirations and create memorable journeys.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 283200
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 283200
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3600,
+   "amt": 424800
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 8400,
+   "amt": 991200
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 9600,
+   "amt": 1132800
+  }
+ ],
+ "slug": "helloji-holidays-ltd"
+}

@@ -1,0 +1,379 @@
+{
+ "compDetails": {
+  "ipoId": 95606,
+  "compName": "Bai-Kakaji Polymers Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1IJQ01026",
+  "slug": "bai-kakaji-polymers-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2025-12-23",
+  "endDt": "2025-12-26",
+  "listedDt": "2025-12-31",
+  "allotDt": "2025-12-29",
+  "creditOfShares": "2025-12-30",
+  "initiationOfRefunds": "2025-12-30",
+  "compCategory": "SME",
+  "lowLt": 177,
+  "uppLt": 186,
+  "lotSize": 600,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 105.17
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 280.56,
+    "totalProfit": 26.98,
+    "totalRevenue": 364.69
+   },
+   {
+    "year": 2025,
+    "totalAssets": 201.71,
+    "totalProfit": 18.17,
+    "totalRevenue": 325.37
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 234.7,
+    "totalProfit": 26.33,
+    "totalRevenue": 354.15
+   },
+   {
+    "year": 2025,
+    "totalAssets": 201.71,
+    "totalProfit": 18.17,
+    "totalRevenue": 325.37
+   },
+   {
+    "year": 2024,
+    "totalAssets": 98,
+    "totalProfit": 9.38,
+    "totalRevenue": 294.81
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2025-12-23",
+   "qib": 7.87890625,
+   "nii": 6.06057268722467,
+   "employee": 0,
+   "retail": 3.55867346938775,
+   "total": 5.38
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "In-house manufacturing facilities."
+  },
+  {
+   "id": 2,
+   "desc": "Widespread reach in domestic market."
+  },
+  {
+   "id": 3,
+   "desc": "Experienced Promoters and Directors with strong management team having domain knowledge."
+  },
+  {
+   "id": 4,
+   "desc": "Stable and Consistent financial performance."
+  },
+  {
+   "id": 5,
+   "desc": "Long standing association with customers."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company derives a significant portion of the Company's revenue from the sale of its key product i.e. Pet Preforms. Any decline in\r\nthe sales of our key product could have an adverse effect on the Company's business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 2,
+   "desc": "The company generates its major portion of turnover from the Company's operations in certain geographical regions and any adverse\r\ndevelopments affecting its operations in these regions could have an adverse impact on the Company's revenue and results of\r\noperations."
+  },
+  {
+   "id": 3,
+   "desc": "The company is primarily dependent upon few key suppliers within limited geographical location for procurement of raw\r\nmaterials. Any disruption in the supply of the raw materials or fluctuations in their prices could have a material\r\nadverse effect on its business operations and financial conditions."
+  },
+  {
+   "id": 4,
+   "desc": "Increase in the prices of raw materials and fluctuations may adversely impact its business, financial condition and\r\noperational results."
+  },
+  {
+   "id": 5,
+   "desc": "There are outstanding legal proceedings involving the Company, its Directors and the Company's Promoters. Any adverse\r\ndecisions could impact its cash flows and profit or loss to the extent of demand amount, interest and penalty, divert\r\nmanagement time and attention and have an adverse effect on the Company's business, prospects, results of operations and\r\nfinancial condition."
+  },
+  {
+   "id": 6,
+   "desc": "The Company's business is subject to season volatility due to packaged mineral water and soft drinks sales in summer and\r\nwinter seasons."
+  },
+  {
+   "id": 7,
+   "desc": "The Company's Business is dependent on its factory. Any disruption, breakdown or failures of machinery, disruption to power\r\nsources or any temporary shutdown of the Company's factory, may has a material adverse effect on its business, results of\r\noperations, financial condition and cash flows."
+  },
+  {
+   "id": 8,
+   "desc": "The Company's requires certain approvals or licenses in the ordinary course of business, and the failures to renew, obtain, or\r\nretain them in a timely manner, or at all, may adversely affect its operations."
+  },
+  {
+   "id": 9,
+   "desc": "The Company's net cash flows from financing and investing activities has been negative in some years in the past. Any\r\nnegative cash flow in the future may affect its liquidity and financial condition."
+  },
+  {
+   "id": 10,
+   "desc": "The restated financial statements has been provided by peer reviewed chartered accountants who is not statutory\r\nauditor of the company."
+  },
+  {
+   "id": 11,
+   "desc": "The company has to update the name of the company in some of the statutory approvals and certificates due to the\r\nacquisition of Proprietorship firm into the Company, and any failures to efficiently integrate and operate the\r\nacquired business could adversely affect its results of operations and financial condition."
+  },
+  {
+   "id": 12,
+   "desc": "The company has certain inaccuracy in relation to regulatory filings to be made with the RoC."
+  },
+  {
+   "id": 13,
+   "desc": "Under-utilization of the company manufacturing capacities and/or an inability to effectively utilize its existing\r\nmanufacturing capacities in future could has an adverse effect on the Company's business, future prospects and future\r\nfinancial performance."
+  },
+  {
+   "id": 14,
+   "desc": "The Company's insurance coverage may not be adequate to protect it against all potential losses to which the company may be subject\r\nand this may have a material effect on its business and financial condition."
+  },
+  {
+   "id": 15,
+   "desc": "The Company's logo is not registered as on Red Herring Prospectus. The may be unable to protect its intellectual\r\nproperty against third party infringement or are found to infringe on the intellectual property rights of others, it\r\ncould have a material adverse effect on the Company's business, result of operations, and financial conditions."
+  },
+  {
+   "id": 16,
+   "desc": "The Company's failures to adapt to technological developments or industry trends could affect the performance and features of\r\nour products, and reduce its attractiveness to the Company's customers."
+  },
+  {
+   "id": 17,
+   "desc": "The Company's business is working capital intensive and Inventories and trade receivables form a major part of its current\r\nassets. Failures to manage its inventory and trade receivables could have an adverse effect on the Company's sales,\r\nprofitability, cash flow and liquidity."
+  },
+  {
+   "id": 18,
+   "desc": "Extensive government regulation and the impact of plastics on the environment could have a severe impact on its\r\nability to continue the Company's business operations, which could adversely affect its business, results of operations and\r\nfinancial condition."
+  },
+  {
+   "id": 19,
+   "desc": "The Company's eligibility for and receipt of subsidies under the Packaged Scheme of Incentives (PSI) -2019 is subject to\r\nvarious conditions, and any delay, shortfall, or non-receipt of such subsidies may adversely affect its business,\r\nfinancial condition, and results of operations."
+  },
+  {
+   "id": 20,
+   "desc": "Adverse publicity regarding the Company's products could negatively impact it."
+  },
+  {
+   "id": 21,
+   "desc": "The company has in the past entered into related party transactions and may continue to does so in the future."
+  },
+  {
+   "id": 22,
+   "desc": "The Company's contingent liabilities and commitments as stated in its Restated Financial Statements could affect the Company's\r\nfinancial condition."
+  },
+  {
+   "id": 23,
+   "desc": "The Company's industry is labour intensive and its business operations may be materially adversely affected by strikes, work\r\nstoppages or increased wage demands by the Company's employees or those of the Company's suppliers."
+  },
+  {
+   "id": 24,
+   "desc": "The company is heavily dependent on its Promoter and Key Management Personnel for the continued success of the Company's\r\nbusiness through their continuing services and strategic guidance and support."
+  },
+  {
+   "id": 25,
+   "desc": "None of the Company's Directors possess experience of being on the board of any listed company."
+  },
+  {
+   "id": 26,
+   "desc": "The company is exposed to foreign currency fluctuation risks, particularly in relation to import of raw materials, which may\r\nadversely affect the Company's results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 27,
+   "desc": "The company is subject to strict quality requirements and are consequently required to incur significant expenses to\r\nmaintain its service quality. Any failures to comply with such quality standards may lead to cancellation of existing\r\nand future orders which may adversely affect the Company's reputation, financial conditions, cash flows and results of\r\noperations."
+  },
+  {
+   "id": 28,
+   "desc": "The Company's historical performance is not indicative of its future growth or financial results and the company may not be able to\r\nsustain its historical growth rates."
+  },
+  {
+   "id": 29,
+   "desc": "Any variation in the utilization of the Net Proceeds as disclosed in this Red Herring Prospectus shall be subject to\r\ncertain compliance requirements, including prior approval of the shareholders of the Company."
+  },
+  {
+   "id": 30,
+   "desc": "The Company's Proposed investment in a solar power project, which forms part of the Objects of the Issue, is subject to\r\nregulatory, pricing, and operational risks that may adversely affect its financial performance."
+  },
+  {
+   "id": 31,
+   "desc": "The company is subject to competition from both organized and unorganized players in the market, which may significantly\r\naffect the fixation and realisation of the price for its product, which may adversely affect the Company's business operation\r\nand financial condition."
+  },
+  {
+   "id": 32,
+   "desc": "Unsecured loans taken by it can be recalled at any time."
+  },
+  {
+   "id": 33,
+   "desc": "The average cost of acquisition of Equity Shares by the Company's Promoters, is lower than the face value of Equity Share."
+  },
+  {
+   "id": 34,
+   "desc": "The company has issued Equity Shares in the last 12 months at a price which could be lower than the Issue Price."
+  },
+  {
+   "id": 35,
+   "desc": "Dependence upon transportation services for supply and transportation of the Company's products are subject to various\r\nuncertainties and risks, and delays in delivery may result in rejection of products by customer."
+  },
+  {
+   "id": 36,
+   "desc": "The Promoters (including Promoter Group) and Directors hold almost 100% of the Equity Shares of the Company\r\nand are therefore interested in the Company's performance in addition to their remuneration and reimbursement\r\nof expenses."
+  },
+  {
+   "id": 37,
+   "desc": "The company has incurred indebtedness which exposes it to various risks which may have an effect on its business and\r\nresults of operations."
+  },
+  {
+   "id": 38,
+   "desc": "Technology failures or Cyber-attacks or other security breaches could have a material adverse effect on the Company's\r\nbusiness, results of operation or financial condition."
+  },
+  {
+   "id": 39,
+   "desc": "Delays or defaults in client payments could affect its operations."
+  },
+  {
+   "id": 40,
+   "desc": "Loans availed by the company has been secured on personal guarantees of its directors & promoters. The Company's\r\nbusiness, financial condition, results of operations, cash flows and prospects may be adversely affected in case of\r\ninvocation of any personal guarantees provided by its directors."
+  },
+  {
+   "id": 41,
+   "desc": "The Company's Promoters and the Promoter Group will jointly continue to retain majority shareholding in the Company after\r\nthe issue, which will allow them to determine the outcome of the matters requiring the approval of shareholders."
+  },
+  {
+   "id": 42,
+   "desc": "The company has not identified any alternate source of funding and hence any failures or delay on its part to mobilize the\r\nrequired resources or any shortfall in the Issue proceeds may delay the implementation schedule."
+  },
+  {
+   "id": 43,
+   "desc": "The Issue Price of its Equity Shares may not be indicative of the market price of the Company's Equity Shares after the Issue\r\nand the market price of its Equity Shares may decline below the Issue Price and you may not be able to sell your\r\nEquity Shares at or above the Issue Price."
+  },
+  {
+   "id": 44,
+   "desc": "Fraud, theft, employee negligence or similar incidents may adversely affect the Company's results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 45,
+   "desc": "The company could be harmed by employee misconduct or errors that are difficult to detect and any such incidences could\r\nadversely affect its financial condition, results of operations and reputation."
+  },
+  {
+   "id": 46,
+   "desc": "The company may not be able to sustain effective implementation of its business and growth strategy."
+  },
+  {
+   "id": 47,
+   "desc": "The Company's lenders have charge over properties in respect of finance availed by it."
+  },
+  {
+   "id": 48,
+   "desc": "There are certain delays noticed in some statutory fillings with EPFO, ESIC and other statutory authorities. Any\r\nPenalty or demand raised by statutory authorities in future will affect the Company's financial position of the Company."
+  },
+  {
+   "id": 49,
+   "desc": "The company is subject to the risk of failures of, or a material weakness in, its internal control systems. If the company are\r\nunable to establish and maintain an effective system of internal controls and compliances business and reputation\r\ncould be adversely affected."
+  },
+  {
+   "id": 50,
+   "desc": "The Company's ability to pay dividends in the future will depend upon its future earnings, financial condition, cash flows,\r\nworking capital requirements, capital expenditure and restrictive covenants in the Company's financing arrangements."
+  },
+  {
+   "id": 51,
+   "desc": "The Objects of the Issue for which funds are being raised, are based on the Company's management estimates and have not\r\nbeen appraised by any bank or financial institution or any independent agency. Any variation between the\r\nestimation and actual expenditure as estimated by the management could result in execution delays or influence\r\nits profitability."
+  },
+  {
+   "id": 52,
+   "desc": "The company may undertake acquisitions, investments, joint ventures or other strategic alliances, which may have\r\na material adverse effect on ability to manage business, and such undertakings may be unsuccessful."
+  },
+  {
+   "id": 53,
+   "desc": "The Company's actual results could differ from the estimates and projections used to prepare its financial statements."
+  },
+  {
+   "id": 54,
+   "desc": "There is no guarantee that the Equity Shares issued pursuant to the issue will be listed on the SME Platform of\r\nBSE in a timely manner or at all."
+  },
+  {
+   "id": 55,
+   "desc": "Industry information included in this Red Herring Prospectus has been derived from industry sources. There can\r\nbe no assurance that such third-party statistical, financial and other industry information is complete, reliable or\r\naccurate."
+  },
+  {
+   "id": 56,
+   "desc": "The Equity Shares have never been publicly traded, and, after the Issue, the Equity Shares may experience price\r\nand volume fluctuations, and an active trading market for the Equity Shares may not develop. Further, the price\r\nof the Equity Shares may be volatile, and you may be unable to resell the Equity Shares at or above the Issue Price,\r\nor at all."
+  },
+  {
+   "id": 57,
+   "desc": "Significant differences exist between Indian GAAP and other accounting principles, such as Ind AS, IFRS and\r\nU.S. GAAP, which may be material to investors' assessments of the Company's financial condition, result of operations and\r\ncash flows."
+  },
+  {
+   "id": 58,
+   "desc": "Certain key performance indicators for certain listed industry peers included in this Red Herring Prospectus have\r\nbeen sourced from public sources and there is no assurance that such financial and other industry information is\r\ncomplete."
+  },
+  {
+   "id": 59,
+   "desc": "Any future issuance of Equity Shares may dilute your shareholdings, and sale of the Equity Shares by the Company's major\r\nshareholders may adversely affect the trading price of our Equity Shares."
+  },
+  {
+   "id": 60,
+   "desc": "Certain data mentioned in this Red Herring Prospectus has not been independently verified."
+  },
+  {
+   "id": 61,
+   "desc": "QIBs and Non-Institutional Bidders are not permitted to withdraw or lower their Bids (in terms of quantity of Equity\r\nShares or the Bid Amount) at any stage after submitting a Bid and Individual Investors are not permitted to\r\nwithdraw their Bids after Bid/Issue Closing Date."
+  },
+  {
+   "id": 62,
+   "desc": "The company may be subject to surveillance measures, such as the Additional Surveillance Measures (ASM) and the Graded\r\nSurveillance Measures (GSM) by the Stock Exchanges which may adversely affect trading price of its Equity\r\nShares."
+  }
+ ],
+ "about": "The Company is primarily engaged in the business of manufacturing of PET preforms, Plastic caps and closures. These are important parts of packaging used in many consumer products. its product portfolio include specialized closures such as Alaska closures (Commonly used in packaged drinking water), Carbonated Soft Drinks (CSD) cap (1881 neck finish), and wide range of PET preforms designed for different bottling needs. Its products find diverse applications across various industries including packaged drinking water, carbonated beverages, juices and dairy products.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 1200,
+   "amt": 223200
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 1200,
+   "amt": 223200
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 1800,
+   "amt": 334800
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 8,
+   "shares": 4800,
+   "amt": 892800
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 9,
+   "shares": 5400,
+   "amt": 1004400
+  }
+ ],
+ "slug": "bai-kakaji-polymers-ltd"
+}

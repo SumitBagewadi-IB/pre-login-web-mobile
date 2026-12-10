@@ -1,0 +1,398 @@
+{
+ "compDetails": {
+  "ipoId": 34784,
+  "compName": "Aequs Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE947N01017",
+  "slug": "aequs-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2025-12-03",
+  "endDt": "2025-12-05",
+  "listedDt": "2025-12-10",
+  "allotDt": "2025-12-08",
+  "creditOfShares": "2025-12-09",
+  "initiationOfRefunds": "2025-12-09",
+  "compCategory": "Mainboard",
+  "lowLt": 118,
+  "uppLt": 124,
+  "lotSize": 120,
+  "exchange": [
+   "NSE",
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 921.81
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 2745.44,
+    "totalProfit": -113.25,
+    "totalRevenue": 1230.44
+   },
+   {
+    "year": 2025,
+    "totalAssets": 1921.04,
+    "totalProfit": -102.35,
+    "totalRevenue": 924.61
+   },
+   {
+    "year": 2024,
+    "totalAssets": 1877.85,
+    "totalProfit": -10.84,
+    "totalRevenue": 965.07
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 2004.18,
+    "totalProfit": 49.8,
+    "totalRevenue": 123.86
+   },
+   {
+    "year": 2025,
+    "totalAssets": 1060.14,
+    "totalProfit": -74.08,
+    "totalRevenue": 92.24
+   },
+   {
+    "year": 2024,
+    "totalAssets": 1136.49,
+    "totalProfit": -130.31,
+    "totalRevenue": 74.24
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2025-12-03",
+   "qib": 120.922637728273,
+   "nii": 80.6201860797456,
+   "employee": 35.8481662787898,
+   "retail": 78.0464226894353,
+   "total": 101.63
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Advanced and vertically integrated precision manufacturing capabilities."
+  },
+  {
+   "id": 2,
+   "desc": "Operations in unique, engineering-led vertically-integrated precision manufacturing ecosystems."
+  },
+  {
+   "id": 3,
+   "desc": "Manufacturing presence across three continents with strategic proximity to end customers."
+  },
+  {
+   "id": 4,
+   "desc": "Comprehensive precision product portfolio across high value segments."
+  },
+  {
+   "id": 5,
+   "desc": "Long-standing relationships with high entry barrier global customers."
+  },
+  {
+   "id": 6,
+   "desc": "Founder-led business supported by an experienced management team and a qualified employee base."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company derives a significant portion of the company net external revenue from the Aerospace Segment (88.23% for the six months period ended September 30, 2025, 86.00% for the six months period ended September 30, 2024, 89.19% for the Financial Year 2025, 78.44% for the Financial Year 2024 and 72.06% for the Financial Year 2023). Any decrease in demand of products within the Aerospace Segment or any development that makes the sale of products within the Aerospace Segments less economically\r\nbeneficial may adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 2,
+   "desc": "We are dependent on our ten largest customer groups, which comprise a significant portion of our\r\nrevenue from operations (82.51% for the six months period ended September 30, 2025, 85.56% for the\r\nsix months period ended September 30, 2024, 88.57% for the Financial Year 2025, 86.51% for the\r\nFinancial Year 2024 and 86.48% for the Financial Year 2023). Any failure to maintain our relationship\r\nwith these customer groups or any adverse changes affecting their financial condition will have an\r\nadverse effect on our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 3,
+   "desc": "Our contractual arrangements with our OEM customer groups are typically requirement-based\r\ncontracts which do not obligate our customers to place a fixed quantity of orders with us within a fixed\r\ntime frame, and any termination of such contracts or decline in the production requirements of any of\r\nour customers, may adversely affect our business, results of operations, financial condition and cash\r\nflows."
+  },
+  {
+   "id": 4,
+   "desc": "Our business requires significant capital expenditure to maintain or upgrade equipment and\r\nmachinery across our existing manufacturing clusters and facilities. If we are unable to have access\r\nto capital, it may adversely affect our business, results of operations, financial condition and cash\r\nflows."
+  },
+  {
+   "id": 5,
+   "desc": "While we intend to use a portion of the Net Proceeds to purchase and install machinery and equipment\r\nfor our Company and our Subsidiary, AeroStructures Manufacturing India Private Limited, to expand\r\nour existing capacities, we cannot assure you that we will be able to maintain the existing levels of\r\ncapacity utilization within the segments of our manufacturing clusters we operate in or facilities,\r\nwhich may adversely affect our results of operations. Further, a slowdown or shutdown in our\r\nmanufacturing operations could have an adverse effect on our business, results of operations,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 6,
+   "desc": "Our business is subject to fluctuations in the prices and disruptions in the availability of raw materials,\r\nwhich may have an adverse effect on our business, results of operations, financial condition and cash\r\nflows."
+  },
+  {
+   "id": 7,
+   "desc": "All the units in the manufacturing clusters that we operate in, in India are located in the state of\r\nKarnataka, which may expose us to regional risks that could adversely affect our business, results of\r\noperations, financial condition, and cash flows."
+  },
+  {
+   "id": 8,
+   "desc": "Our Company and certain of our Subsidiaries have had negative operating cash flows in the past and\r\nmay continue to have negative operating cash flows in the future, which could adversely affect our\r\nresults of operations and financial condition."
+  },
+  {
+   "id": 9,
+   "desc": "A downgrade in our credit rating could adversely affect our ability to raise capital in the future."
+  },
+  {
+   "id": 10,
+   "desc": "Our business and results of operations may be adversely affected if we are unable to maintain or\r\nimprove capacity utilization following the installation of additional plant and machinery from the\r\nproceeds of the Offer."
+  },
+  {
+   "id": 11,
+   "desc": "The units in the manufacturing clusters we operate in and facilities are subject to periodic inspections\r\nand audits by regulatory authorities. We may be recipient of adverse observations from such visits\r\nwhich may damage our business and reputation leading to an adverse effect on our business, results\r\nof operations, financial condition and cash flows."
+  },
+  {
+   "id": 12,
+   "desc": "Our inability to effectively execute our business plan and growth strategies could adversely affect our\r\nbusiness, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 13,
+   "desc": "We have incurred losses of Rs.(169.77) million, Rs.(717.00) million, Rs.(1,023.46) million, Rs.(142.44) million\r\nand Rs.(1,094.95) million for the six months period ended September 30, 2025 and 2024, and the\r\nFinancial Years 2025, 2024 and 2023, respectively and we have made provisions for impairment of\r\ngoodwill in our Subsidiaries. We may continue to experience losses in the future and may be required\r\nto make similar provisions for impairment, which could result in an adverse effect on our business,\r\nresults of operations, financial condition and cash flows."
+  },
+  {
+   "id": 14,
+   "desc": "Certain of our Subsidiaries have incurred losses in the past and may continue to experience losses in\r\nthe future, which in turn may result in an adverse effect on our business, results of operations,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 15,
+   "desc": "If we fail to obtain, maintain or renew the statutory and regulatory licenses, permits and approvals\r\nrequired for our business and operations, our business, results of operations, financial condition and\r\ncash flows may be adversely affected."
+  },
+  {
+   "id": 16,
+   "desc": "The examination report issued by our Statutory Auditors, for our Restated Consolidated Financial\r\nInformation as of and for the Financial Years 2024 and 2023 includes references to certain emphasis\r\nof matter."
+  },
+  {
+   "id": 17,
+   "desc": "A significant portion of our revenue from operations is derived from direct and indirect exports, with\r\nonly 11.44%, 12.57%, 10.74%, 12.67% and 11.67% of our revenue from operations being derived from\r\nsales within India during six months period ended September 30, 2025 and 2024, and the Financial\r\nYears 2025, 2024 and 2023, respectively. Further, our international business exposes us to complex\r\nmanagement, legal, tax and economic risks, which could adversely affect our business, results of\r\noperations, financial condition and cash flows."
+  },
+  {
+   "id": 18,
+   "desc": "Certain of the units in the manufacturing clusters in which we operate, in Belagavi, Karnataka and\r\nKoppal, Karnataka are located in SEZs, and the manufacturing cluster, we operate in, located in\r\nHubballi, Karnataka is operating under Export Oriented Unit (EOU) Scheme. We are subject to\r\ncertain regulations and receive certain tax benefits as a result of such operations, and we cannot assure\r\nyou that we will be able to comply with such regulations or that we will continue to receive such tax\r\nbenefits in the future."
+  },
+  {
+   "id": 19,
+   "desc": "We have entered into, and may continue to enter into related party transactions. We cannot assure you\r\nthat such transactions, individually or in the aggregate, will not have an adverse effect on our business,\r\nresults of operations, financial condition and cash flows."
+  },
+  {
+   "id": 20,
+   "desc": "Non-compliance with and changes in, corporate affairs, safety, environmental and labour laws and\r\nother applicable regulations, may adversely affect our business, results of operations, financial\r\ncondition and cash flows."
+  },
+  {
+   "id": 21,
+   "desc": "We are subject to a variety of threats and challenges affecting the manufacturing sector in India,\r\nwhich may adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 22,
+   "desc": "Our reliance on third parties for certain aspects of our operations, including on-site job work,\r\ntransport and logistics may affect the quality of our products and our ability to meet delivery timelines\r\nto our customers, which may adversely affect our business, results of operations, financial condition\r\nand cash flows."
+  },
+  {
+   "id": 23,
+   "desc": "Fluctuations in the exchange rate between the Indian Rupee and foreign currencies may have an\r\nadverse effect on the value of our Equity Shares, independent of our operating results."
+  },
+  {
+   "id": 24,
+   "desc": "We have a significant amount of foreign exchange borrowings, including foreign exchange\r\nborrowings which are unhedged or subject to variable rates, which may expose us to currency and\r\ninterest rate fluctuations, and in turn adversely affecting our business, results of operations, financial\r\ncondition and cash flows."
+  },
+  {
+   "id": 25,
+   "desc": "If we are unable to adequately protect our intellectual property rights, our competitive position and\r\nbusiness may be adversely affected."
+  },
+  {
+   "id": 26,
+   "desc": "Our Company and our Individual Promoter have extended guarantees in respect of borrowings availed\r\nby certain of our Subsidiaries and Joint Ventures, and any invocation of such guarantees may\r\nadversely affect our financial condition."
+  },
+  {
+   "id": 27,
+   "desc": "Our Company, Subsidiaries, Promoters, Key Managerial Personnel, Senior Management and\r\nDirectors are involved in certain legal proceedings. Any adverse decision in such proceedings may\r\nrender our Company, Subsidiaries, Promoters, Key Managerial Personnel, Senior Management and\r\nDirectors liable to liabilities/penalties and may adversely affect our business, financial condition,\r\nresults of operations and cash flows."
+  },
+  {
+   "id": 28,
+   "desc": "We are subject to risks associated with product liability and recall if our products are found to be\r\ndefective, which may arise from our products failing to perform as expected or meet the stringent\r\nquality or qualification standards, which may adversely affect our reputation, business, results of\r\noperations, financial condition and cash flows."
+  },
+  {
+   "id": 29,
+   "desc": "We have not yet placed orders for purchasing additional machinery and equipment required in the\r\nunits in the manufacturing clusters we operate in. If there is any delay in placing such orders or if the\r\nvendors are not able to supply the additional machinery and equipment in a timely manner, or at all,\r\nthis may result in time and cost overruns, which may adversely affect our business, results of\r\noperations, financial condition and cash flows."
+  },
+  {
+   "id": 30,
+   "desc": "If our Net Proceeds to be utilised towards inorganic growth through unidentified acquisitions and\r\nstrategic initiatives are insufficient for the cost of our inorganic acquisitions and strategic initiatives,\r\nwe may have to seek alternative forms of funding."
+  },
+  {
+   "id": 31,
+   "desc": "Our inability to meet our obligations, including financial and restrictive covenants, under our\r\nfinancing arrangements could adversely affect our business, results of operations, financial condition\r\nand cash flows."
+  },
+  {
+   "id": 32,
+   "desc": "Our operations are labour intensive and could be adversely affected by strikes, labour unrest or labour\r\nunions. Further, we appoint contract labour through independent contractors for carrying out certain\r\nof our operations and we may be held responsible for paying the wages of such workers if the\r\nindependent contractors through whom such workers are hired default on their obligations, and such\r\nobligations could have an adverse effect on our business, results of operations, financial condition and\r\ncash flows."
+  },
+  {
+   "id": 33,
+   "desc": "The company's failures to identify and understand evolving industry trends and preferences and to adopt new technologies and develop new products to meet customer demands may adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 34,
+   "desc": "Certain of our Promoters, Directors, Key Managerial Personnel and Senior Management may be\r\ninterested in our Company other than in terms of remuneration and reimbursement of expenses, and\r\nthis may result in conflict of interest with us. Our Promoters and certain of our Directors may be\r\ninvolved in ventures which are engaged in the same line of activity or business as that of our Company\r\nand this may result in conflicts of interest with us."
+  },
+  {
+   "id": 35,
+   "desc": "Pricing pressure from OEM customers may adversely affect our profitability, which may in turn have\r\nan adverse effect on our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 36,
+   "desc": "Our failure to keep our technical knowledge confidential could erode our competitive advantage."
+  },
+  {
+   "id": 37,
+   "desc": "We regularly work with hazardous materials and activities in our operations can be dangerous, which\r\nmay cause injuries to people or property."
+  },
+  {
+   "id": 38,
+   "desc": "Any difficulties in identifying, consummating and integrating acquisitions, investments or alliances or\r\nundertaking any internal restructuring may expose us to potential risks and have an adverse effect on\r\nour business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 39,
+   "desc": "We are unable to trace certain of our historical corporate and secretarial records including forms filed\r\nwith the RoC. We cannot assure you that regulatory proceedings or actions will not be initiated against\r\nus in the future which may impact our financial condition and reputation and we will not be subject\r\nto any penalty imposed by the competent regulatory authority in this regard."
+  },
+  {
+   "id": 40,
+   "desc": "Our consumer business is subject to seasonality, which may contribute to fluctuations in our results\r\nof operations and financial condition."
+  },
+  {
+   "id": 41,
+   "desc": "An inability to compete effectively in the competitive aerospace and consumer industries could result\r\nin the loss of customers, which could have an adverse effect on our business, results of operations,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 42,
+   "desc": "We are exposed to counterparty credit risk and any delay in receiving payments or non-receipt of\r\npayments may adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 43,
+   "desc": "Any disruptions in the availability of electricity, fuel and water at the units in the manufacturing\r\nclusters we operate in or facilities may adversely affect our business operations."
+  },
+  {
+   "id": 44,
+   "desc": "We have contingent liabilities and commitments, and our financial condition could be adversely\r\naffected if these contingent liabilities or commitments materialize."
+  },
+  {
+   "id": 45,
+   "desc": "The success of our business depends substantially on our management team and operational\r\nworkforce. Our inability to attract or retain such manpower could adversely affect our business and\r\noperations."
+  },
+  {
+   "id": 46,
+   "desc": "Significant disruptions of information technology systems or breaches of data security could have an\r\nadverse effect on our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 47,
+   "desc": "Any delay in payment of statutory dues by our Company in the future, may result in the imposition of\r\npenalties and in turn may have an adverse effect on our Company's business, financial condition,\r\nresults of operation and cash flows."
+  },
+  {
+   "id": 48,
+   "desc": "We track certain operational and key business metrics with internal systems and tools. Certain of our\r\noperational metrics are subject to inherent challenges in measurement which may adversely affect our\r\nbusiness and reputation."
+  },
+  {
+   "id": 49,
+   "desc": "We have availed loans from related parties (unsecured) which may be recalled by lenders at any time\r\nin the future. If we are unable to repay our outstanding borrowings in a timely manner or at all, our\r\nbusiness, prospects, results of operations, financial condition and cash flows will be adversely affected."
+  },
+  {
+   "id": 50,
+   "desc": "We may not be sufficiently protected or insured for certain losses that we may incur or claims that we\r\nmay face against us, which may adversely affect our business, results of operations, financial condition\r\nand cash flows."
+  },
+  {
+   "id": 51,
+   "desc": "We do not own our Registered Office and Corporate Office and certain of the units in the\r\nmanufacturing clusters we operate in and facilities, and thus we are exposed to the risks associated\r\nwith leasing real estate and any adverse developments could affect our business, results of operations,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 52,
+   "desc": "Information relating to the installed manufacturing capacity, actual production and capacity\r\nutilization of the segments in the manufacturing clusters in which we operate and facilities included\r\nin this Red Herring Prospectus are based on various assumptions and estimates and future production and capacity may vary and actual productions level and rates may differ significantly."
+  },
+  {
+   "id": 53,
+   "desc": "Our success depends on our ability to develop new products within the Aerospace Segment and\r\nConsumer Segment in accordance with our customers' niche requirements, in a timely manner. If our\r\ndesign, engineering and development, and execution efforts do not succeed in a timely manner or at\r\nall, or if the products we develop do not perform as expected, our business, financial condition, results\r\nof operations and cash flows could be adversely affected."
+  },
+  {
+   "id": 54,
+   "desc": "This Red Herring Prospectus contains information from third parties, including an industry report\r\nprepared by an independent third-party research agency, Frost & Sullivan (India) Private Limited,\r\nwhich we have commissioned and paid for purposes of confirming our understanding of the industry\r\nexclusively in connection with the Offer."
+  },
+  {
+   "id": 55,
+   "desc": "We have issued Equity Shares during the preceding 12 months at a price which may be below the Offer\r\nPrice, and we may continue to issue Equity Shares which are below the Offer Price in the future."
+  },
+  {
+   "id": 56,
+   "desc": "We cannot assure payment of dividends on the Equity Shares in the future and our ability to pay\r\ndividends in the future will depend upon future earnings, financial condition, cash flows, working\r\ncapital requirements and capital expenditures."
+  },
+  {
+   "id": 57,
+   "desc": "Any variation in the utilization of the Net Proceeds as disclosed in this Red Herring Prospectus shall\r\nbe subject to certain compliance requirements including prior approval of the shareholders of our\r\nCompany."
+  },
+  {
+   "id": 58,
+   "desc": "The holders of Equity Shares may be restricted in their ability to exercise pre-emptive rights under\r\nIndian law and thereby suffer future dilution of their ownership position."
+  },
+  {
+   "id": 59,
+   "desc": "Investors may be subject to Indian taxes arising out of capital gains on the sale of our Equity Shares\r\nand dividend received and any capital gains arising from sale of equity may be withheld by the\r\nCompany at applicable rates for payment of taxes directly on behalf of the Investors."
+  },
+  {
+   "id": 60,
+   "desc": "The determination of the Price Band is based on various factors and assumptions and the Offer Price of the Equity Shares may not be indicative of the market price of the Equity Shares after the Offer. Furthermore, the current market price of some securities listed pursuant to certain previous issues managed by the BRLMs is below their respective issue prices."
+  },
+  {
+   "id": 61,
+   "desc": "QIBs and NIBs are not permitted to withdraw or lower their Bids (in terms of quantity of Equity Shares or the Bid Amount) at any stage after submitting a Bid, and Retail Individual Bidders are not permitted to withdraw their Bids after the Bid/Offer Closing Date."
+  },
+  {
+   "id": 62,
+   "desc": "Majority of the Directors does not has prior experience of holding a directorship in a company listed on the Stock Exchanges which may subject it to adverse regulatory actions if its not able to comply with applicable laws, resulting in an impact on the price of the company Equity Shares."
+  },
+  {
+   "id": 63,
+   "desc": "Rights of shareholders of companies under Indian law may be different compared to the laws of other jurisdictions and investors may face challenges in asserting their rights as a shareholder under Indian law."
+  },
+  {
+   "id": 64,
+   "desc": "Any future issuance of Equity Shares or convertible securities or other equity linked securities by it may dilute your shareholding and sales of the Equity Shares by its major shareholders may adversely affect the trading price of the Equity Shares."
+  }
+ ],
+ "about": "We are a vertically integrated precision component manufacturer with manufacturing capabilities in the Aerospace\r\nSegment and Consumer Segment. We operate units in three engineering-led vertically-integrated precision manufacturing ecosystems, which enable us to produce complex products for our global OEM customers across the aerospace and consumer sectors. Our advanced manufacturing capabilities enable us to enter into new business segments by leveraging existing capabilities across existing business segments. Our product portfolio comprises components for engine systems, landing systems, cargo and interiors, structures, assemblies and turnings for our aerospace clients; and consumer electronics, plastics and consumer durables for our consumer clients.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 120,
+   "amt": 14880
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 1560,
+   "amt": 193440
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 1680,
+   "amt": 208320
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 67,
+   "shares": 8040,
+   "amt": 996960
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 68,
+   "shares": 8160,
+   "amt": 1011840
+  }
+ ],
+ "slug": "aequs-ltd"
+}

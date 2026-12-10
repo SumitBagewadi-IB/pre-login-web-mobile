@@ -1,0 +1,554 @@
+{
+ "compDetails": {
+  "ipoId": 95596,
+  "compName": "Watrana Rentals Ltd",
+  "ind": null,
+  "logoUrl": "http://complogosapi.cmots.com/complogodata/WATRANARENTALSLIMITED_58487236_95596.png",
+  "isin": "INE11NS01011",
+  "slug": "watrana-rentals-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-11-19",
+  "endDt": "2026-11-23",
+  "listedDt": "2026-11-27",
+  "allotDt": "2026-11-25",
+  "creditOfShares": "2026-11-26",
+  "initiationOfRefunds": "2026-11-26",
+  "compCategory": "SME",
+  "lowLt": 232,
+  "uppLt": 245,
+  "lotSize": 600,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 120.1
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 287.73,
+    "totalProfit": 29.16,
+    "totalRevenue": 211.36
+   },
+   {
+    "year": 2025,
+    "totalAssets": 202.29,
+    "totalProfit": 24.43,
+    "totalRevenue": 179.48
+   },
+   {
+    "year": 2024,
+    "totalAssets": 148.39,
+    "totalProfit": 18.05,
+    "totalRevenue": 130.12
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-11-19",
+   "qib": 161.107692307692,
+   "nii": 171.978535353535,
+   "employee": 0,
+   "retail": 108.712076583211,
+   "total": 139.761774744027
+  }
+ ],
+ "strength": [
+  {
+   "id": 6,
+   "desc": "Experienced Promoters and a senior management team with technical expertise."
+  },
+  {
+   "id": 7,
+   "desc": "We own a large and diversified fleet of MHE and AWP."
+  },
+  {
+   "id": 8,
+   "desc": "Geographical presence across multiple locations in India."
+  },
+  {
+   "id": 9,
+   "desc": "Focus on service quality, safety and training."
+  },
+  {
+   "id": 10,
+   "desc": "Skilled and experienced workforce."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "Our Company has availed secured borrowings from banks and financial institutions, and any default, delay, or non-compliance with the terms of these loan facilities may lead to enforcement actions against our charged assets, thereby adversely affecting our operations, financial condition, and creditworthiness."
+  },
+  {
+   "id": 2,
+   "desc": "Our business is substantially dependent on revenue from the rental of Material Handling Equipment and Aerial Work Platforms, and any adverse developments affecting demand for such equipment could materially and adversely affect could materially affect our business, financial condition, results of operations, and cash flows."
+  },
+  {
+   "id": 3,
+   "desc": "Our revenues are concentrated among certain customers, and the loss of, or a significant reduction in business from, one or more of our major customers may affect our business and financial performance and results of operations."
+  },
+  {
+   "id": 4,
+   "desc": "Our Company has acquired Material Handling Equipment (\"MHE\") from a Promoter Group entity without executing a formal purchase agreement and e-way bills were not generated in connection with such transactions. Any non-compliance with applicable GST laws or other regulatory requirements may adversely affect our business, financial condition and results of operations."
+  },
+  {
+   "id": 5,
+   "desc": "Our reliance on third parties for the maintenance and servicing of our Material Handling Equipment and AWP fleet may adversely affect our business, results of operations, and financial condition."
+  },
+  {
+   "id": 6,
+   "desc": "Our Promoters have interests in entities engaged in businesses similar to ours, which may result in actual or potential conflict of interest."
+  },
+  {
+   "id": 7,
+   "desc": "We rely on third-party suppliers for the procurement of Material Handling Equipment (MHE), Aerial Work Platforms (AWP) and batteries. Any disruption in the supply chain or failure by such suppliers to fulfil their obligations may adversely impact our ability to meet client requirements and affect our revenues."
+  },
+  {
+   "id": 8,
+   "desc": "Our business is significantly dependent on the performance of various industries in the Indian market, and any adverse developments in other sectors could materially affect our operations, cash flows, and financial condition."
+  },
+  {
+   "id": 9,
+   "desc": "There have been some instances of delayed filings, non-filings, and inadvertent errors in statutory filings under the Companies Act, 2013, in the past, which may subject us to penalties or regulatory action."
+  },
+  {
+   "id": 10,
+   "desc": "Our Company has availed secured loans that are subject to restrictive covenants and may be recalled upon default, which could adversely affect our operations, cash flows, and financial condition."
+  },
+  {
+   "id": 11,
+   "desc": "Our Company has unsecured loans and a secured loan which are repayable on demand."
+  },
+  {
+   "id": 12,
+   "desc": "We have in the past entered into related party transactions in the past and may continue to enter into related party transactions in the future. Certain of these transactions individually exceeded 10% of the total transactions of a similar nature. We cannot assure you that we could have achieved more favourable terms had such transactions not been entered into with related parties."
+  },
+  {
+   "id": 13,
+   "desc": "Rapid technological advancements in Material Handling Equipment may render our existing fleet obsolete, requiring significant capital investment and impacting our competitiveness."
+  },
+  {
+   "id": 14,
+   "desc": "Our revenue may be subject to fluctuations due to seasonal variations in client demand, even though our business operations are not inherently seasonal in nature."
+  },
+  {
+   "id": 15,
+   "desc": "Any inability to meet client commitments related to the timely delivery, quality, or performance of MHE and AWP may result in client claims, reputational damage, and financial losses, which could adversely affect our business and results of operations."
+  },
+  {
+   "id": 16,
+   "desc": "We operate under trademarks owned by our Group Company, Watrana Traction Private Limited, and any adverse developments relating to the continued use of such trademarks may affect our brand identity, client confidence, and business operations."
+  },
+  {
+   "id": 17,
+   "desc": "The Company, Promoters, Directors and Group Company are party to certain litigations. These legal proceedings are pending at different levels of adjudication before various forums and regulatory authorities, which, if determined adversely, may impact our reputation and business operations."
+  },
+  {
+   "id": 18,
+   "desc": "Our fleet utilisation figures for equipment are based on internal management estimates and have not been independently verified, which may result in inaccurate disclosure of our operational performance and could adversely affect investment decisions."
+  },
+  {
+   "id": 19,
+   "desc": "We are dependent on the experience and expertise of certain members of our management team for implementing our business plans including the procurement and deployment of MHE, AWP and batteries. The loss or unavailability of such personnel could affect our ability to implement our business plans and growth strategies."
+  },
+  {
+   "id": 20,
+   "desc": "Absence of firm contractual commitments from our clients exposes us to uncertainties in revenue generation and may materially and adversely impact our business, financial condition, cash flows, and results of operations."
+  },
+  {
+   "id": 21,
+   "desc": "We have experienced significant growth in our PAT in the past and there is no assurance that we will be able to sustain such a rate of growth in the future."
+  },
+  {
+   "id": 22,
+   "desc": "We do not own any of the premises from which we operate. Our business activities are carried out from leave and licensed properties, and any termination, non-renewal, or adverse change in the terms of such arrangements may materially impact our operations and financial condition."
+  },
+  {
+   "id": 23,
+   "desc": "Our Promoters, Sanjeev Kumar Watrana and Rajeev Kumar Watrana have extended personal guarantees in connection with certain loan facilities availed by our Company, which may have an adverse effect on our business, operations, and financial condition in the event of any default or invocation."
+  },
+  {
+   "id": 24,
+   "desc": "None of the executive directors of the Company has experience in a listed company, exposing the Company to various regulatory and functional risks."
+  },
+  {
+   "id": 25,
+   "desc": "The company will continue to be controlled by its Promoters after the completion of the Issue, which will allow them to influence the outcome of matters submitted for approval by the company's shareholders."
+  },
+  {
+   "id": 26,
+   "desc": "Within the parameters as mentioned in the chapter titled `Objects of the Issue' beginning on page 87 the Company's management will have flexibility in applying the proceeds of this Issue. The fund requirement and deployment mentioned in the Objects of this Issue have not been appraised by any bank or financial institution."
+  },
+  {
+   "id": 27,
+   "desc": "A portion of the orders for the Material Handling Equipment (\"MHE\"), Aerial Work Platforms (\"AWP\") and batteries proposed to be purchased from the Net Proceeds of the Issue have not yet been placed, and any delay in placing such orders or procuring such equipment may affect the implementation of the company Objects of the Issue."
+  },
+  {
+   "id": 28,
+   "desc": "The company Aerial Work Platforms (\"AWPs\") rental business is at an early stage of operations, and thus there can be no assurance of the returns anticipated by the Company, which may adversely affect its business, financial condition, and results of operations."
+  },
+  {
+   "id": 29,
+   "desc": "The company is subject to strict performance and delivery standards by its customer, and any failures to meet such standards may lead to cancellation of orders and reputational harm, which could adversely impact the company's business, results of operations, and financial condition."
+  },
+  {
+   "id": 30,
+   "desc": "The company operates in a competitive market, and increased competition from domestic players may adversely impact its market share, pricing, and profitability."
+  },
+  {
+   "id": 31,
+   "desc": "The company relies on third-party transport service providers for the delivery of its MHE & AWP, and any delay, cost escalation, or mishap during transit may adversely impact the company's business operations, client satisfaction, and financial condition."
+  },
+  {
+   "id": 32,
+   "desc": "The company's Statutory Auditor have included an `Emphasis of Matter' in their report on its Restated Financial Statements regarding a change in the method of depreciation, which has materially impacted the company reported profits and may affect comparability of its financial performance."
+  },
+  {
+   "id": 33,
+   "desc": "The company is susceptible to third-party liability claims that may subject it to substantial expenditure, thereby adversely affecting the company's reputation, and if the claim is successful, could requires it to pay substantial amounts."
+  },
+  {
+   "id": 34,
+   "desc": "Failures to manage the company's inventory could have an adverse effect on its sales, profitability, cash flow, and liquidity."
+  },
+  {
+   "id": 35,
+   "desc": "The company depends on its senior management and other personnel with technical expertise, and if the company is unable to recruit and retain qualified and skilled personnel, its business and the company's ability to operates or grow its business may be adversely affected."
+  },
+  {
+   "id": 36,
+   "desc": "The company's insurance coverage may not be adequate to cover all potential losses arising from its operations, and any uninsured or underinsured losses may have a material adverse effect on the company's business, financial condition, cash flows, and results of operations."
+  },
+  {
+   "id": 37,
+   "desc": "The company is exposed to counterparty credit risk and any delay in receiving payments or non-receipt of payments may adversely impact its results of operations."
+  },
+  {
+   "id": 38,
+   "desc": "The company requires certain approvals and licenses in the ordinary course of business and are required to comply with certain rules and regulations to operates its business, and the failures to obtain, retain, and renew such approvals and licenses in timely manner or comply with such rules and regulations or at all may affect the company operations."
+  },
+  {
+   "id": 39,
+   "desc": "The company has experienced certain isolated delays in complying with its EPF obligations in the past, and any future non-compliance may result in penalties, adversely affecting the company's business and reputation."
+  },
+  {
+   "id": 40,
+   "desc": "The company may be subject to unionization, strikes, work stoppages or increased labour costs, which could adversely affect its business and results of operations."
+  },
+  {
+   "id": 41,
+   "desc": "Any fraud, theft, or embezzlement by the company's employees could adversely affect its reputation, results of operations, financial condition, and cash flows."
+  },
+  {
+   "id": 42,
+   "desc": "The Company has a limited operating history, which will make it difficult for investors to evaluate its historical performance or future prospects."
+  },
+  {
+   "id": 43,
+   "desc": "The company has not identified any alternate source of funding, and hence any failures or delay on its part to mobilize the required resources or any shortfall in the Issue proceeds may delay the implementation schedule."
+  },
+  {
+   "id": 44,
+   "desc": "The schedule of the company's estimated deployment of Net Proceeds is subject to inherent uncertainties."
+  },
+  {
+   "id": 45,
+   "desc": "Its Promoters hold Equity Shares in the Company and is therefore interested in the Company's performance in addition to their remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 46,
+   "desc": "Failures or security breaches in the company's IT systems and infrastructure may disrupt its operations and affect the company's business, results of operations, financial condition, and cash flows."
+  },
+  {
+   "id": 47,
+   "desc": "Any non-compliance, default or regulatory action on any person or entity belonging to the Promoter Group could adversely affect the company's business reputation and operations."
+  },
+  {
+   "id": 48,
+   "desc": "One of the company's Promoters,  Neha Watrana, does not have prior experience in the specific industry in which the Company operates."
+  },
+  {
+   "id": 49,
+   "desc": "The company has certain contingent liabilities and commitments that if materialized, could adversely affect its financial condition."
+  },
+  {
+   "id": 50,
+   "desc": "The company has received customer complaints in the past pertaining to its services, and any failures to address such complaints effectively in the future may adversely affect the company's reputation, customer satisfaction, and business performance."
+  },
+  {
+   "id": 51,
+   "desc": "The company could be harmed by employee misconduct or errors that are difficult to detect, and any such incidences could adversely affect its financial condition, results of operations, and reputation."
+  },
+  {
+   "id": 52,
+   "desc": "Inability to protect, strengthen, and enhance the company existing reputation could adversely affect its business prospects and financial performance."
+  },
+  {
+   "id": 53,
+   "desc": "There can be no assurance that the company's Equity Shares will be listed or permitted to trade on NSE Emerge in a timely manner or at all, which may adversely affect investor confidence, liquidity, and the trading price of the company's Equity Shares."
+  },
+  {
+   "id": 54,
+   "desc": "Any future issuance of equity shares by the Company may dilute your shareholding, and any sale of equity shares by the company's Promoters after the expiry of the statutory lock-in period may adversely affect the trading price of its Equity Shares."
+  },
+  {
+   "id": 55,
+   "desc": "The company's ability to pay dividends in the future will depends on its earnings, financial condition, working capital requirements, capital expenditures and restrictive covenants of the company's financing arrangements."
+  },
+  {
+   "id": 56,
+   "desc": "The Company has not made provisions for any potential decline in the value of investments."
+  },
+  {
+   "id": 57,
+   "desc": "The company has not independently verified the industry-related data in this Red Herring Prospectus."
+  },
+  {
+   "id": 58,
+   "desc": "The company operations are exposed to risks of accidents, equipment failures, or other unforeseen events, which may cause injury, loss of life, property damage, or business disruption, and could materially impact the company's results of operations and financial condition."
+  },
+  {
+   "id": 59,
+   "desc": "The Company has availed secured loans that are subject to restrictive covenants and may be recalled\r\nupon default, which could adversely affect its operations, cash flows, and financial condition."
+  },
+  {
+   "id": 60,
+   "desc": "The Company has unsecured loans and a secured loan which are repayable on demand."
+  },
+  {
+   "id": 61,
+   "desc": "The company has in the past entered into related party transactions in the past and may continue to enters\r\ninto related party transactions in the future. Certain of these transactions individually exceeded 10%\r\nof the total transactions of a similar nature. The company cannot assure you that its could have achieved more\r\nfavourable terms had such transactions not been entered into with related parties."
+  },
+  {
+   "id": 62,
+   "desc": "Rapid technological advancements in Material Handling Equipment may render the company's existing fleet\r\nobsolete, requiring significant capital investment and impacting its competitiveness."
+  },
+  {
+   "id": 63,
+   "desc": "The company's revenue may be subject to fluctuations due to seasonal variations in client demand, even though\r\nits business operations are not inherently seasonal in nature."
+  },
+  {
+   "id": 64,
+   "desc": "Any inability to meet client commitments related to the timely delivery, quality, or performance of\r\nMHE and AWP may result in client claims, reputational damage, and financial losses, which could\r\nadversely affect the company's business and results of operations."
+  },
+  {
+   "id": 65,
+   "desc": "The company operates under trademarks owned by its Group Company, Watrana Traction Private Limited,\r\nand any adverse developments relating to the continued use of such trademarks may affect the company's brand\r\nidentity, client confidence, and business operations."
+  },
+  {
+   "id": 66,
+   "desc": "The Company and its Director are party to certain litigations. These legal proceedings are pending\r\nat different levels of adjudication before various forums and regulatory authorities, which, if\r\ndetermined adversely, may impact its reputation and business operations."
+  },
+  {
+   "id": 67,
+   "desc": "The company's fleet utilisation figures for equipment are based on internal management estimates and have not\r\nbeen independently verified, which may result in inaccurate disclosure of its operational\r\nperformance and could adversely affect investment decisions."
+  },
+  {
+   "id": 68,
+   "desc": "The company is dependent on the experience and expertise of certain members of its management team for\r\nimplementing the company's business plans including the procurement and deployment of MHE, AWP and\r\nbatteries. The loss or unavailability of such personnel could affect its ability to implement the company's\r\nbusiness plans and growth strategies."
+  },
+  {
+   "id": 69,
+   "desc": "The company has not received No Objection Certificates (\"NOCs\") from certain of its lenders in relation to\r\nthe Issue, and any delay in obtaining such NOCs may requires the company to take appropriate measures in\r\naccordance with the terms of its financing arrangements."
+  },
+  {
+   "id": 70,
+   "desc": "Absence of firm contractual commitments from the company's clients exposes it to uncertainties in revenue\r\ngeneration and may materially and adversely impact the company's business, financial condition, cash flows,\r\nand results of operations."
+  },
+  {
+   "id": 71,
+   "desc": "The company has experienced significant growth in its PAT in the past and there is no assurance that the company will\r\nbe able to sustain such a rate of growth in the future."
+  },
+  {
+   "id": 72,
+   "desc": "The company does not own any of the premises from which its operates. The company's business activities are carried out\r\nfrom leave and licensed properties, and any termination, non-renewal, or adverse change in the\r\nterms of such arrangements may materially impact its operations and financial condition."
+  },
+  {
+   "id": 73,
+   "desc": "The company's success is dependent on its ability to attract, retain, and effectively manage a skilled workforce,\r\nand any attrition or failures to retain key employees could adversely affect the company operations, financial\r\nperformance, and business continuity."
+  },
+  {
+   "id": 74,
+   "desc": "The company's Promoters, Sanjeev Kumar Watrana and Rajeev Kumar Watrana have extended personal\r\nguarantees in connection with certain loan facilities availed by the Company, which may have an\r\nadverse effect on its business, operations, and financial condition in the event of any default or\r\ninvocation."
+  },
+  {
+   "id": 75,
+   "desc": "None of the executive directors of the Company has experience in a listed company, exposing the company\r\n to various regulatory and functional risks."
+  },
+  {
+   "id": 76,
+   "desc": "The company will continue to be controlled by its Promoters after the completion of the Issue, which will allow\r\nthem to influence the outcome of matters submitted for approval by the company's shareholders."
+  },
+  {
+   "id": 77,
+   "desc": "Within the parameters as mentioned in the chapter titled `Objects of the Issue' beginning on page 85\r\nthe Company's management will have flexibility in applying the proceeds of this Issue. The fund\r\nrequirement and deployment mentioned in the Objects of this Issue have not been appraised by any\r\nbank or financial institution."
+  },
+  {
+   "id": 78,
+   "desc": "A portion of the orders for the Material Handling Equipment (\"MHE\"), Aerial Work Platforms\r\n(\"AWP\") and batteries proposed to be purchased from the Net Proceeds of the Issue have not yet\r\nbeen placed, and any delay in placing such orders or procuring such equipment may affect the\r\nimplementation of the company's Objects of the Issue."
+  },
+  {
+   "id": 79,
+   "desc": "The company's Aerial Work Platforms (\"AWPs\") rental business is at an early stage of operations, and thus\r\nthere can be no assurance of the returns anticipated by the Company, which may adversely affect\r\nits business, financial condition, and results of operations."
+  },
+  {
+   "id": 80,
+   "desc": "The company is subject to strict performance and delivery standards by its customer, and any failures to\r\nmeet such standards may lead to cancellation of orders and reputational harm, which could\r\nadversely impact the company's business, results of operations, and financial condition."
+  },
+  {
+   "id": 81,
+   "desc": "The company operates in a competitive market, and increased competition from domestic players may adversely\r\nimpact its market share, pricing, and profitability."
+  },
+  {
+   "id": 82,
+   "desc": "The company relies on third-party transport service providers for the delivery of its MHE & AWP, and any\r\ndelay, cost escalation, or mishap during transit may adversely impact the company's business operations, client\r\nsatisfaction, and financial condition."
+  },
+  {
+   "id": 83,
+   "desc": "The company's Statutory Auditor have included an `Emphasis of Matter' in their report on its Restated\r\nFinancial Statements regarding a change in the method of depreciation, which has materially\r\nimpacted the company's reported profits and may affect comparability of its financial performance."
+  },
+  {
+   "id": 84,
+   "desc": "The company is susceptible to third-party liability claims that may subject it to substantial expenditure,\r\nthereby adversely affecting the company's reputation, and if the claim is successful, could requires it to pay\r\nsubstantial amounts."
+  },
+  {
+   "id": 85,
+   "desc": "Failures to manage the company's inventory could have an adverse effect on its sales, profitability, cash flow,\r\nand liquidity."
+  },
+  {
+   "id": 86,
+   "desc": "The company depends on its senior management and other personnel with technical expertise, and if the company is\r\nunable to recruit and retain qualified and skilled personnel, its business and the company's ability to operates\r\nor grow its business may be adversely affected."
+  },
+  {
+   "id": 87,
+   "desc": "The company's insurance coverage may not be adequate to cover all potential losses arising from its operations,\r\nand any uninsured or underinsured losses may have a material adverse effect on the company's business,\r\nfinancial condition, cash flows, and results of operations."
+  },
+  {
+   "id": 88,
+   "desc": "The company is exposed to counterparty credit risk and any delay in receiving payments or non-receipt of\r\npayments may adversely impact its results of operations."
+  },
+  {
+   "id": 89,
+   "desc": "The company requires certain approvals and licenses in the ordinary course of business and is required to\r\ncomply with certain rules and regulations to operates its business, and the failures to obtain, retain,\r\nand renew such approvals and licenses in timely manner or comply with such rules and regulations\r\nor at all may affect the company operations."
+  },
+  {
+   "id": 90,
+   "desc": "The company has experienced certain isolated delays in complying with its EPF obligations in the past, and\r\nany future non-compliance may result in penalties, adversely affecting the company's business and reputation."
+  },
+  {
+   "id": 91,
+   "desc": "The company may be subject to unionization, strikes, work stoppages or increased labour costs, which could\r\nadversely affect its business and results of operations."
+  },
+  {
+   "id": 92,
+   "desc": "Any fraud, theft, or embezzlement by the company's employees could adversely affect its reputation, results\r\nof operations, financial condition, and cash flows."
+  },
+  {
+   "id": 93,
+   "desc": "The Company has a limited operating history, which will make it difficult for investors to evaluate its historical performance or future prospects."
+  },
+  {
+   "id": 94,
+   "desc": "The company has not identified any alternate source of funding, and hence any failures or delay on its part\r\nto mobilize the required resources or any shortfall in the Issue proceeds may delay the\r\nimplementation schedule."
+  },
+  {
+   "id": 95,
+   "desc": "The schedule of the company's estimated deployment of Net Proceeds is subject to inherent uncertainties."
+  },
+  {
+   "id": 96,
+   "desc": "Its Promoters hold Equity Shares in the Company and are therefore interested in its\r\nperformance in addition to their remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 97,
+   "desc": "Failures or security breaches in the company IT systems and infrastructure may disrupt its operations and\r\naffect the company's business, results of operations, financial condition, and cash flows."
+  },
+  {
+   "id": 98,
+   "desc": "Any non-compliance, default or regulatory action on any person or entity belonging to the Promoter\r\nGroup could adversely affect the company's business reputation and operations."
+  },
+  {
+   "id": 99,
+   "desc": "One of the company's Promoters,  Neha Watrana, does not have prior experience in the specific industry in\r\nwhich the Company operates."
+  },
+  {
+   "id": 100,
+   "desc": "The company has certain contingent liabilities and commitments that if materialized, could adversely affect\r\nits financial condition."
+  },
+  {
+   "id": 101,
+   "desc": "The company has received customer complaints in the past pertaining to its services, and any failures to\r\naddress such complaints effectively in the future may adversely affect the company's reputation, customer\r\nsatisfaction, and business performance."
+  },
+  {
+   "id": 102,
+   "desc": "The company could be harmed by employee misconduct or errors that are difficult to detect, and any such\r\nincidences could adversely affect its financial condition, results of operations, and reputation."
+  },
+  {
+   "id": 103,
+   "desc": "Inability to protect, strengthen, and enhance the company's existing reputation could adversely affect its\r\nbusiness prospects and financial performance."
+  },
+  {
+   "id": 104,
+   "desc": "There can be no assurance that the company's Equity Shares will be listed or permitted to trade on NSE Emerge\r\nin a timely manner or at all, which may adversely affect investor confidence, liquidity, and the\r\ntrading price of the company's Equity Shares."
+  },
+  {
+   "id": 105,
+   "desc": "Any future issuance of equity shares by the Company may dilute your shareholding, and any sale of\r\nequity shares by its Promoters after the expiry of the statutory lock-in period may adversely affect\r\nthe trading price of the company's Equity Shares."
+  },
+  {
+   "id": 106,
+   "desc": "The company's ability to pay dividends in the future will depends on its earnings, financial condition, working\r\ncapital requirements, capital expenditures and restrictive covenants of the company's financing arrangements."
+  },
+  {
+   "id": 107,
+   "desc": "The Company has not made provisions for any potential decline in the value of investments."
+  },
+  {
+   "id": 108,
+   "desc": "The company has not independently verified the industry-related data in this Draft Red Herring Prospectus."
+  },
+  {
+   "id": 109,
+   "desc": "The company operations are exposed to risks of accidents, equipment failures, or other unforeseen events,\r\nwhich may cause injury, loss of life, property damage, or business disruption, and could materially\r\nimpact the company's results of operations and financial condition."
+  }
+ ],
+ "about": "We are engaged in the business of providing material handling equipment (\"MHE\") on a rental basis and trading of new and used MHE and batteries used in MHE. We cater to customers operating across various industries, including automotive, tyre, beverage, glass, paper, logistics &amp; warehouse.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 1200,
+   "amt": 294000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 1200,
+   "amt": 294000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 1800,
+   "amt": 441000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 6,
+   "shares": 3600,
+   "amt": 882000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 7,
+   "shares": 4200,
+   "amt": 1029000
+  }
+ ],
+ "slug": "watrana-rentals-ltd"
+}

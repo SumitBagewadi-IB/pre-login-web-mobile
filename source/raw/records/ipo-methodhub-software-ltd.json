@@ -1,0 +1,377 @@
+{
+ "compDetails": {
+  "ipoId": 95905,
+  "compName": "Methodhub Software Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0QZR01017",
+  "slug": "methodhub-software-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2025-12-05",
+  "endDt": "2025-12-09",
+  "listedDt": "2025-12-12",
+  "allotDt": "2025-12-10",
+  "creditOfShares": "2025-12-11",
+  "initiationOfRefunds": "2025-12-11",
+  "compCategory": "SME",
+  "lowLt": 190,
+  "uppLt": 194,
+  "lotSize": 600,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 103.02
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 343.67,
+    "totalProfit": 31.84,
+    "totalRevenue": 332.88
+   },
+   {
+    "year": 2025,
+    "totalAssets": 93.75,
+    "totalProfit": 11.5,
+    "totalRevenue": 135.12
+   },
+   {
+    "year": 2024,
+    "totalAssets": 45.14,
+    "totalProfit": 5.41,
+    "totalRevenue": 56.8
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 154.83,
+    "totalProfit": 9.08,
+    "totalRevenue": 62.57
+   },
+   {
+    "year": 2025,
+    "totalAssets": 61.38,
+    "totalProfit": 6.52,
+    "totalRevenue": 58.55
+   },
+   {
+    "year": 2024,
+    "totalAssets": 40.98,
+    "totalProfit": 5.41,
+    "totalRevenue": 49.67
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2025-12-05",
+   "qib": 27.5541690300624,
+   "nii": 35.7614095898325,
+   "employee": 0,
+   "retail": 21.5371237458194,
+   "total": 26.97
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Long-term Client Relationships."
+  },
+  {
+   "id": 2,
+   "desc": "Experienced Leadership and skilled workforce."
+  },
+  {
+   "id": 3,
+   "desc": "Scalable Business Model."
+  },
+  {
+   "id": 4,
+   "desc": "Continuous Innovation."
+  },
+  {
+   "id": 5,
+   "desc": "Catering to diversified industrial verticals."
+  },
+  {
+   "id": 6,
+   "desc": "Robust financial performance."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company generate a significant portion of its revenue from operations from the company top client and top 10 clients who for the six months period ended September 30, 2025 represented 32.09% and 91.95% of its revenue from operations, respectively. Any loss or reduction of business from these clients or customers could reduce the company revenue and adversely affect its business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 2,
+   "desc": "The company derive significant portion of its revenue from customers operating in BFSI, Healthcare and life science, automotive and transport, oil & gas and energy and telecom and tech infra industry. Any decline in demand from these industries or change in requirements from customers in these industries may result in an adverse effect on its business, revenue from operations and financial conditions."
+  },
+  {
+   "id": 3,
+   "desc": "The company success hinges on its ability to adapt to changing customer needs and technological advancements. If its fail to provide innovative solutions and services to keep pace with industry trends and technological advancement, it could adversely impact the company business, results of operations and cash flows."
+  },
+  {
+   "id": 4,
+   "desc": "The company relies on the company key suppliers for various aspects of the company information technology infrastructure. its Top 10 suppliers accounted for 32.09%, 65.94%, 72.13% and 56.72% of the company total expenses for the six months period ended September 30, 2025, Fiscals 2025 and 2024 on a consolidated basis and for 2023 on a standalone basis, respectively. Any failures on part of its suppliers to supply in a timely manner or if they ceased supplying products/services to it and the company were unable to find a supplier to replace it, it could has an adverse effect on its business, financial condition, results of operations, and cash flows."
+  },
+  {
+   "id": 5,
+   "desc": "If its fail to integrate or mange acquired companies or businesses efficiently, or if the acquired companies or businesses are difficult to integrate, divert management resources or does not perform to the company expectations its may not be able to realise the benefits envisioned for such acquisitions, and the company overall profitability and growth plans could be adversely affected."
+  },
+  {
+   "id": 6,
+   "desc": "Data networks are vulnerable to attacks, unauthorized access and disruptions. Any unauthorized access to the company network or data, including internal breaches, cyberattacks or system vulnerabilities, could harm its reputation, create additional liability and adversely affect the company financial condition, results of operations and cash flows. Additionally, losses or liabilities that are incurred as a result of any of the foregoing or failure of its IT systems could adversely affect the company business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 7,
+   "desc": "If its fail to attract and retain employees, the company may not has the necessary resources to properly staff projects, and failure to successfully compete for such employees could adversely affect its business, cash flows, financial conditions and results of operations."
+  },
+  {
+   "id": 8,
+   "desc": "The company success depends substantially on the continuing services of its Senior Management, and Key Managerial Personnel (\"KMPs\"). If the company unable to attract and retain them, its may not be able to maintain client relationship and grow effectively, which may adversely affect the company business, result of operations, cash flows and financial condition."
+  },
+  {
+   "id": 9,
+   "desc": "The implementation process of solutions may in some cases be time consuming, and any failure to satisfy the company customers or perform as desired could harm its business, results of operations, and financial condition."
+  },
+  {
+   "id": 10,
+   "desc": "The company has negative cash flows in the past and may has negative cash flows in the future."
+  },
+  {
+   "id": 11,
+   "desc": "The company's operate in a rapidly evolving industry, which makes it difficult to evaluate the company future prospects and may increase the risk that its will not continue to be successful which could adversely affect the company business, reputation, results of operations, cash flows and financial conditions."
+  },
+  {
+   "id": 12,
+   "desc": "The company profitability will suffer if its not able to maintain utilization rates of the company employees."
+  },
+  {
+   "id": 13,
+   "desc": "ZORTech Solutions Inc. (Canada), one of the company material subsidiary, has a loss for the six months period ended September 30, 2025 and for Fiscal 2025. There can be no assurance that ZORTech Solutions Inc. (Canada) will not incur a loss for in the future. If  Solutions Inc. (Canada) were to experience a loss for the year over continuous fiscal years, especially if the losses were large, its ability operate its business as a going concern may be adversely affected, which may require it to raise additional financing, which may not be available, and it would adversely affect its consolidated financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 14,
+   "desc": "The company growth, in part, depends on its ability to maintain successful relationship with the company technology and business collaboration partners and any breakdown of such relationships could adversely affect its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 15,
+   "desc": "If its unable to collect the company receivables from its customers, the company results of operations, cash flows and financial conditions could be adversely affected."
+  },
+  {
+   "id": 16,
+   "desc": "The company faces intense competition from onshore and offshore IT services companies. Increased competition, its inability to compete successfully against competitors, pricing pressures or loss of market share could adversely affect the company business, cash flows, results of operations and financial conditions."
+  },
+  {
+   "id": 17,
+   "desc": "The company's is a company with global operations and subject to risks and uncertainties of conducting business outside India. Additionally, international operations may expose it to complex management, legal, tax and economic risks. the company operations may be governed by the laws of foreign jurisdictions and disputes arising from contracts in such jurisdictions may be subject to the exclusive jurisdiction of foreign courts."
+  },
+  {
+   "id": 18,
+   "desc": "If its not successful in executing the company strategy to increase its sales to larger clients, the company results of operations may suffer."
+  },
+  {
+   "id": 19,
+   "desc": "The company has applied for registration of certain trademarks which are pending with the authority. Any inability to protect its intellectual property or any claims that the company infringe on the intellectual property rights of others could has a material adverse effect on it. Further any misuse of trademarks under trademark licenses agreement entered into by it with third parties may result in loss of business revenue. Any deterioration in the reputation and market perception of the company brands, or if its sales and marketing efforts are ineffective, it could adversely affect the company sales, profitability and the implementation of its growth strategy."
+  },
+  {
+   "id": 20,
+   "desc": "All of its offices, including the company Registered Office are located on leased premises. If these leases are terminated or not renewed on terms acceptable to it, it could has a material adverse effect on its business, financial condition and results of operations."
+  },
+  {
+   "id": 21,
+   "desc": "The company international sales and operations subject it to many uncertainties and the company exposed to foreign currency exchange rate fluctuations. the company has partially hedged or in some cases not hedged its foreign currency exposure, which may cause a negative impact to its business and financial conditions in case of fluctuations of foreign currency."
+  },
+  {
+   "id": 22,
+   "desc": "Its inability to modify the company pricing models to retain existing clients and attract prospective clients may has an adverse impact on its business, financial condition and results of operations."
+  },
+  {
+   "id": 23,
+   "desc": "The company has in past entered into related party transactions and its may continue to does so in the future."
+  },
+  {
+   "id": 24,
+   "desc": "There are outstanding litigation proceedings against the Company. Any adverse outcome in such proceedings may has an adverse impact on its reputation, business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 25,
+   "desc": "In the event its found to be non-compliant with any applicable regulations in relation to the regulatory filings or corporate actions, its may be subject to regulatory actions or penalties for any such possible non-compliance and the company business, financial condition and reputation may be adversely affected."
+  },
+  {
+   "id": 26,
+   "desc": "The company required to comply with certain restrictive covenants under its financing agreements. Any non-compliance may lead to, amongst others, accelerated repayment schedule and suspension of further draw downs, which may adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 27,
+   "desc": "The company insurance coverage may be inadequate, which could has an adverse effect on its financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 28,
+   "desc": "The company has been certain delays in payment of statutory dues in the past. Any delay in payment of statutory dues in the future may result in the imposition of penalties and in turn may have an adverse effect on its business, financial conditions, results of operations and cash flows."
+  },
+  {
+   "id": 29,
+   "desc": "Its relies on third-party data centers and cloud computing providers, and any interruption or delay in service from these facilities could impair the delivery of the company products and adversely impact its business and results of operations."
+  },
+  {
+   "id": 30,
+   "desc": "Jayakumar Ammasaikutty, one of its Promoters has misplaced his documentation relating to educational qualifications and as a result, the company has not inserted details in relation to his academic qualifications which may not give accurate information about Promoter's education may raise concerns among investors regarding the completeness and accuracy of disclosures pertaining to its Promoters."
+  },
+  {
+   "id": 31,
+   "desc": "The company contingent liabilities could materially and adversely affect its business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 32,
+   "desc": "Its Subsidiaries are in businesses similar to its which may result in potential conflict of interest with it."
+  },
+  {
+   "id": 33,
+   "desc": "The company customers may terminate contracts before completion, negotiate adverse terms of the contract or choose not to renew contracts, which could adversely affect its business, results of operations, cash flows and financial conditions."
+  },
+  {
+   "id": 34,
+   "desc": "Any variation in the utilization of the Net Proceeds as disclosed in this Red Herring Prospectus shall be subject to certain compliance requirements, including prior Shareholders' approval."
+  },
+  {
+   "id": 35,
+   "desc": "Its Promoters has provided personal guarantees for loans availed by the Company. its business, financial condition, results of operations, cash flows and prospects may be adversely affected by the invocation of all or any guarantees provided by its Promoter and Promoter Group."
+  },
+  {
+   "id": 36,
+   "desc": "Failures to obtain or renew approvals, licenses, registrations and permits to operate its business in a timely manner, or at all, may adversely affect the company business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 37,
+   "desc": "The company required to maintain certain approvals or licenses required in the ordinary course of business and the failures to obtain them in a timely manner or at all may adversely affect its operations."
+  },
+  {
+   "id": 38,
+   "desc": "Failures to comply with laws and regulations applicable to its business could subject it to fines and penalties and could also cause it to lose customers or otherwise harm the company business."
+  },
+  {
+   "id": 39,
+   "desc": "In addition to the existing indebtedness of the Company, its may incur further indebtedness during the course of business."
+  },
+  {
+   "id": 40,
+   "desc": "A portion of the Net Proceeds of the Offer is proposed to be utilized towards funding unidentified inorganic acquisitions. However, as on the date of this Red Herring Prospectus, the company has partially identified certain potential acquisition targets. However, these targets are still under evaluation, and therefore, there is uncertainty regarding the timing, nature, and commercial viability of such acquisitions."
+  },
+  {
+   "id": 41,
+   "desc": "The company's ability to pay dividends in the future may be affected by any material adverse effect on the company future earnings, financial condition or cash flows."
+  },
+  {
+   "id": 42,
+   "desc": "The company's Promoters has significant control over the Company and has the ability to direct its business and affairs; their interests may conflict with your interests as a shareholder."
+  },
+  {
+   "id": 43,
+   "desc": "The information in the \"Industry\" section is derived from publicly available sources. There can be no assurance that such third-party statistical, financial and other industry information is complete or accurate and neither has the company independently verified the same. Prospective investors are advised not to place undue reliance on such information as included in this Red Herring Prospect it, when making their investment decisions."
+  },
+  {
+   "id": 44,
+   "desc": "Significant differences exist between Ind AS and other accounting principles, such as Indian GAAP, IFRS and U.S. GAAP, which may be material to investors' assessments of the company financial condition, result of operations and cash flows."
+  },
+  {
+   "id": 45,
+   "desc": "The company funding requirements and the proposed deployment of Net Proceeds has not been appraised by any bank or financial institution or any other independent agency and the company management will has broad discretion over the use of the Net Proceeds."
+  },
+  {
+   "id": 46,
+   "desc": "Its business depends on a strong brand and corporate reputation and if its not able to maintain and enhance the company brand, its ability to grow the company business and its results of operations and financial condition may be adversely affected."
+  },
+  {
+   "id": 47,
+   "desc": "Employee fraud or misconduct could harm it by impairing its ability to attract and retain customers and subject it to significant legal liability and reputational harm."
+  },
+  {
+   "id": 48,
+   "desc": "Its may not be able to successfully manage the growth of its business if its unable to maintain adequate internal systems, processes and controls."
+  },
+  {
+   "id": 49,
+   "desc": "The Equity Shares has never been publicly traded and the Offer may not result in an active or liquid market for the Equity Shares. Further, the price of the Equity Shares may be volatile, and you may be unable to resell the Equity Shares at or above the Offer Price."
+  },
+  {
+   "id": 50,
+   "desc": "Any further issuance of Equity Shares, or convertible securities or other equity linked instruments by it may dilute your shareholding."
+  },
+  {
+   "id": 51,
+   "desc": "An Investors will not be able to sell immediately on an Indian stock exchange any of the Equity Shares they purchase in the Offer."
+  },
+  {
+   "id": 52,
+   "desc": "There are restrictions on daily movements in the trading price of the Equity Shares, which may adversely affect a shareholder's ability to sell Equity Shares or the price at which Equity Shares can be sold at a particular point in time."
+  },
+  {
+   "id": 53,
+   "desc": "The determination of the Price Band and Issue Price is based on various factors and assumptions and the Issue Price of the Equity Shares may not be indicative of the market price of the Equity Shares after the Issue."
+  },
+  {
+   "id": 54,
+   "desc": "There is no guarantee that the Equity Shares will be listed on the BSE SME in a timely manner or at all."
+  },
+  {
+   "id": 55,
+   "desc": "Holders of Equity Shares may be restricted in their ability to exercise pre-emptive rights under Indian law and thereby suffer future dilution of their ownership position."
+  },
+  {
+   "id": 56,
+   "desc": "QIBs and Non-Institutional Investors are not permitted to withdraw or lower their Bids (in terms of quantity of Equity Shares or the Bid Amount) at any stage after submitting a Bid."
+  },
+  {
+   "id": 57,
+   "desc": "A third party could be prevented from acquiring control of the Company because of anti-takeover provisions under Indian law."
+  },
+  {
+   "id": 58,
+   "desc": "Investors may not be able to enforce a judgment of a foreign court against it."
+  },
+  {
+   "id": 59,
+   "desc": "The Company may be subject to pre-emptive surveillance measures like Additional Surveillance Measure (ASM) and Graded Surveillance Measures (GSM) by the Stock Exchange in order to enhance market integrity and safeguard the interest of investors, once the Equity Shares of the Company are listed."
+  }
+ ],
+ "about": "Our Company is an IT service provider with offices in four Indian cities and Subsidiaries in USA and Canada, serving around 40 customers. We offer IT and Consulting Services including Cloud Services, Data &amp; AI Services, Cybersecurity, ERP/CRM Integration, IT Infrastructure, Recruitment Delivery Services and Combined Offerings to provide bespoke IT solutions supported by dedicated IT team to ensure continuous monitoring and support according to client's specific needs. Core verticals include BFSI, Oil &amp; Gas/Energy, Healthcare and Lifesciences, Telecom &amp; Tech Infrastructure, Automotive &amp; Transport, IT Consulting, and others allowing us to deliver targeted, industry-specific solutions that meet desired needs of each sector.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 1200,
+   "amt": 232800
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 1200,
+   "amt": 232800
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 1800,
+   "amt": 349200
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 8,
+   "shares": 4800,
+   "amt": 931200
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 9,
+   "shares": 5400,
+   "amt": 1047600
+  }
+ ],
+ "slug": "methodhub-software-ltd"
+}

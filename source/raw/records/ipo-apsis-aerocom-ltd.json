@@ -1,0 +1,574 @@
+{
+ "compDetails": {
+  "ipoId": 95945,
+  "compName": "Apsis Aerocom Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1OOJ01011",
+  "slug": "apsis-aerocom-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-03-11",
+  "endDt": "2026-03-13",
+  "listedDt": "2026-03-18",
+  "allotDt": "2026-03-16",
+  "creditOfShares": "2026-03-17",
+  "initiationOfRefunds": "2026-03-17",
+  "compCategory": "SME",
+  "lowLt": 104,
+  "uppLt": 110,
+  "lotSize": 1200,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 35.77
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 63.17,
+    "totalProfit": 7.51,
+    "totalRevenue": 30.65
+   },
+   {
+    "year": 2025,
+    "totalAssets": 17.73,
+    "totalProfit": 6.6,
+    "totalRevenue": 20.49
+   },
+   {
+    "year": 2024,
+    "totalAssets": 11.99,
+    "totalProfit": 2.55,
+    "totalRevenue": 16.87
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-03-11",
+   "qib": 99.9596153846154,
+   "nii": 174.678095238095,
+   "employee": 0,
+   "retail": 100.237250554324,
+   "total": 120.235747303544
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Versatile supplier with domestic and international reach."
+  },
+  {
+   "id": 2,
+   "desc": "Strong Customer Relationships."
+  },
+  {
+   "id": 3,
+   "desc": "Modern manufacturing facility with robust capacity and focus on quality."
+  },
+  {
+   "id": 4,
+   "desc": "Experienced and complementary management team with strong implementation skills and operational effectiveness."
+  },
+  {
+   "id": 5,
+   "desc": "Reliable Power Backup through Uninterrupted Power Supply (UPS)."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company Statutory Auditors have included an Emphasis of Matter in their audit report for Fiscal 2025, which may be viewed adversely by investors."
+  },
+  {
+   "id": 2,
+   "desc": "The Company, its Directors and its Promoters are party to certain litigation and claims. These legal proceedings are pending at different levels of adjudication before various forums and regulatory authorities. Any adverse decision may make it liable to liabilities/penalties and may adversely affect its reputation, business and financial status."
+  },
+  {
+   "id": 3,
+   "desc": "The company is highly dependent on certain key customers for a substantial portion of its revenues. Loss of relationship with any of these customers may have a material adverse effect on the company profitability and results of operations."
+  },
+  {
+   "id": 4,
+   "desc": "Failures to adequately address customer grievances may result in revenue loss and reputational damage."
+  },
+  {
+   "id": 5,
+   "desc": "The company has hypothecated the company major machines in favour of lenders may adversely impact its business operations and financial condition."
+  },
+  {
+   "id": 6,
+   "desc": "Its requires certain approvals and licenses in the ordinary course of business and the failures to successfully obtain/renew such registrations would adversely affect the company operations, results of operations and financial condition."
+  },
+  {
+   "id": 7,
+   "desc": "The company has had negative cash flows from Operating, investing and financing activities in the past in some of the recent years."
+  },
+  {
+   "id": 8,
+   "desc": "The company Statutory Auditors have included an Emphasis of Matter in their audit report for Fiscal 2025, which may be viewed adversely by investors"
+  },
+  {
+   "id": 9,
+   "desc": "The company Promoters does not have formal education beyond senior secondary level, and investors should not place reliance on formal qualifications as assurance of managerial ability."
+  },
+  {
+   "id": 10,
+   "desc": "The Company does not have duly registered deeds of incorporation and amendment of the lease agreement for its immovable properties"
+  },
+  {
+   "id": 11,
+   "desc": "If the company customers reduce or discontinue outsourcing precision manufacturing, or shift to in-house production or alternate suppliers, its sales and growth prospects may be adversely affected."
+  },
+  {
+   "id": 12,
+   "desc": "The company is subject to strict quality control requirements and any failure by it to comply with quality standards may lead to cancellation of existing and future orders and product recalls, which could adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 13,
+   "desc": "Any increase in the cost or shortage in the supply of raw materials, including volatility in the pricing and availability of aerospace-grade metals and alloys, may adversely affect its cost structure, production timelines, and financial performance."
+  },
+  {
+   "id": 14,
+   "desc": "Instances of non-compliance with regulatory requirements and clerical errors in statutory filings could subject it to regulatory action and penalties."
+  },
+  {
+   "id": 15,
+   "desc": "Any lapses in corporate governance or regulatory compliance under the Companies Act and SEBI regulations may attract penalties, regulatory scrutiny, and could adversely affect its reputation and proposed listing."
+  },
+  {
+   "id": 16,
+   "desc": "Its may be unable to sufficiently obtain, maintain, protect, or enforce the company intellectual property and other proprietary rights."
+  },
+  {
+   "id": 17,
+   "desc": " The company promoters, directors, key managerial personnel, or senior management of the issuer, are interested in its, other than reimbursement of expenses incurred or normal remuneration or benefits."
+  },
+  {
+   "id": 18,
+   "desc": "The company business and profitability are substantially dependent on the availability and cost of its raw materials, and any disruption to the timely and adequate supply of raw materials, or volatility in the prices of raw materials may adversely impact the company business, results of operations and financial condition."
+  },
+  {
+   "id": 19,
+   "desc": "The company is dependents on its Promoters, Key Managerial Personnel and Senior Management for the continued success of the company business through their continuing services and strategic guidance and support."
+  },
+  {
+   "id": 20,
+   "desc": "The company manufacturing facilities are critical to its business. Any disruption in the continuous operations of the company manufacturing facilities would have a material adverse effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 21,
+   "desc": "The company has unsecured loans including loans from, which may be recalled at any time. Any recall of such loans may have an adverse effect on its business, prospects, financial condition and results of operations."
+  },
+  {
+   "id": 22,
+   "desc": "Its inability to meet the company obligations under its debt financing arrangements could adversely affect the company business, results of operations and cash flows. Financing agreements includes certain conditions and restrictive covenants. This may limit its ability to pursue business and limit flexibility in planning for, or reacting to, changes in the company business or industry."
+  },
+  {
+   "id": 23,
+   "desc": "Dependence on unsecured loans from promoters without formally executed agreements may adversely affect its financial flexibility and liquidity."
+  },
+  {
+   "id": 24,
+   "desc": "The company credit facilities are secured by Promoters' personal guarantees and their revocation could adversely affect its financial position."
+  },
+  {
+   "id": 25,
+   "desc": "The temporary omission of \"defence\" from its MoA while the company continued servicing defence customers may invite regulatory or investor scrutiny regarding the scope of the company authorised objects."
+  },
+  {
+   "id": 26,
+   "desc": "The average cost of acquisition of Equity Shares by its Promoters could be lower than the issue price."
+  },
+  {
+   "id": 27,
+   "desc": "The company has contingent liability."
+  },
+  {
+   "id": 28,
+   "desc": "The company is yet to place orders for the machinery proposed to be purchased from the Net Proceeds for the expansion of its manufacturing capacity, which may lead to delays in project implementation."
+  },
+  {
+   "id": 29,
+   "desc": "The company has entered into and may continue to enter into related party transactions, which may involve conflicts of interest."
+  },
+  {
+   "id": 30,
+   "desc": "The company business works on a longer gestation period wherein, there is considerable time gap between the receipt of order and the payment, thereby, affecting its working capital requirements and profitability of the business."
+  },
+  {
+   "id": 31,
+   "desc": "If the company is unable to anticipate, identify, understand and respond timely to rapidly evolving technological and market trends to meet its customers' demands and to adapt to major changes and shifts in the aerospace, energy and defence markets, the company business may be materially adversely affected."
+  },
+  {
+   "id": 32,
+   "desc": "The company inability to successfully implement some or all its business strategies in a timely manner or at all could have an adverse effect on the company business. Further, its failures to manage growth effectively may adversely impact the company business, results of operations and financial condition."
+  },
+  {
+   "id": 33,
+   "desc": "The company does not have firm commitment agreements with the company customers. If its customers choose not to source their requirements from it, the company business and results of operations may be adversely affected."
+  },
+  {
+   "id": 34,
+   "desc": "Information relating to the installed manufacturing capacity, actual production and capacity utilization of its manufacturing facilities included in this Draft Red Herring Prospectus are based on several assumptions and estimates and actual future results may differ."
+  },
+  {
+   "id": 35,
+   "desc": "Objects of the Fresh Issue for which the funds are being raised have not been appraised by any bank or financial institutions. Any variation in the utilization of its Net Proceeds as disclosed in this Draft Red Herring Prospectus would be subject to certain compliance requirements, including prior Shareholders' approval."
+  },
+  {
+   "id": 36,
+   "desc": "The company is subject to counterparty credit risk and any delay in receipt or non-receipt of payments may adversely impact its financial condition and results of operations."
+  },
+  {
+   "id": 37,
+   "desc": "The company insurance cover may not be adequate or its may incur uninsured losses or losses in excess of the company insurance coverage."
+  },
+  {
+   "id": 38,
+   "desc": "The company employees may engage in misconduct or other improper activities, including non-compliance with regulatory standards and requirements."
+  },
+  {
+   "id": 39,
+   "desc": "Its may be subject to industrial unrest, slowdowns and increased wage costs, which may adversely affect the company business and results of operations."
+  },
+  {
+   "id": 40,
+   "desc": "The company need to maintain sufficient inventory levels to meet customer expectations at all times. The company inability to maintain appropriate levels of inventory to meet the demands of its customers may have an adverse effect on the company results of operations and financial condition."
+  },
+  {
+   "id": 41,
+   "desc": "The company depends on the skills and experience of its Promoters, Key Managerial Personnel, Senior Management and employees with technical expertise for the company business and future growth."
+  },
+  {
+   "id": 42,
+   "desc": "The company ability to pay dividends in the future will depend upon its future earnings, financial condition, cash flows, working capital requirements, capital expenditure and restrictive covenants in the company financing arrangements."
+  },
+  {
+   "id": 43,
+   "desc": "The company Promoters will continue to exercise significant influence over it and may cause it to take actions that are not in the best interest of its other shareholders."
+  },
+  {
+   "id": 44,
+   "desc": "The Company as well as its customers operate in a highly competitive industry. Failures to compete effectively may have an adverse impact on the company business, financial condition, results of operations and prospects."
+  },
+  {
+   "id": 45,
+   "desc": "The company is dependents on third party transportation and logistics providers. Any disruptions in logistics and transportation could adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 46,
+   "desc": "Its has significant power, water and fuel requirements and any disruption to power or water sources could increase the company production costs and adversely affect its results of operations."
+  },
+  {
+   "id": 47,
+   "desc": "There is no monitoring agency appointed by the Company to monitor the utilization of the Issue proceeds."
+  },
+  {
+   "id": 48,
+   "desc": "Dependence on a limited number of customers and suppliers may adversely affect its business and financial\r\nperformance."
+  },
+  {
+   "id": 49,
+   "desc": "The company's business and profitability are substantially dependent on the availability and cost of the company's raw materials, and any disruption to the timely and adequate supply of raw materials, or volatility in the prices of raw materials may adversely impact its business, results of operations and financial condition."
+  },
+  {
+   "id": 50,
+   "desc": "Failures to adequately address customer grievances may result in revenue loss and reputational damage."
+  },
+  {
+   "id": 51,
+   "desc": "The company has hypothecated the company's major machines in favour of lenders may adversely impact its business operations and financial condition."
+  },
+  {
+   "id": 52,
+   "desc": "A significant portion of the company's manufacturing operations and revenue is concentrated in the States of Karnataka and Telangana, exposing the company to geographic concentration risks."
+  },
+  {
+   "id": 53,
+   "desc": "The company requires certain approvals and licenses in the ordinary course of business and the failures to\r\nsuccessfully obtain/renew such registrations would adversely affect its operations, results of operations\r\nand financial condition."
+  },
+  {
+   "id": 54,
+   "desc": "The company has had negative cash flows from Operating, investing and financing activities in the past in some of\r\nthe recent years."
+  },
+  {
+   "id": 55,
+   "desc": "The company's Statutory Auditors have included an Emphasis of Matter in their audit report for September 30, 2025, which may be viewed adversely by investors"
+  },
+  {
+   "id": 56,
+   "desc": "The temporary omission of \"defence\" from its MoA while the company continued servicing defence customers may invite regulatory or investor scrutiny regarding the scope of the company's authorised objects."
+  },
+  {
+   "id": 57,
+   "desc": "Dependence on third-party job workers for certain critical manufacturing processes"
+  },
+  {
+   "id": 58,
+   "desc": "If the company's customers reduce or discontinue outsourcing precision manufacturing, or shift to in-house production or alternate suppliers, the company's sales and growth prospects may be adversely affected."
+  },
+  {
+   "id": 59,
+   "desc": "The company is subject to strict quality control requirements and any failures by the company to comply with quality standards\r\nmay lead to cancellation of existing and future orders and product recalls, which could adversely affect its\r\nbusiness, financial condition and results of operations."
+  },
+  {
+   "id": 60,
+   "desc": "Discrepancies in Quarterly Statements of Current Assets Submitted to Lenders May Expose the Company to Regulatory, Contractual and Reputational Risks."
+  },
+  {
+   "id": 61,
+   "desc": "Instances of non-compliance with regulatory requirements and clerical errors in statutory filings could\r\nsubject the company to regulatory action and penalties."
+  },
+  {
+   "id": 62,
+   "desc": "There have been certain instances of delays in payment of statutory dues by the company in the past. Any delay in payment of statutory dues by us in future, may result in the imposition of penalties and in turn may have an\r\nadverse effect on the company's business, financial condition, results of operation and cash flows."
+  },
+  {
+   "id": 63,
+   "desc": "The Company, its Directors and its Promoters are party to certain litigation and claims. These legal proceedings are pending at different levels of adjudication before various forums and regulatory authorities. Any adverse decision may make the company liable to liabilities/penalties and may adversely affect its reputation, business and financial status."
+  },
+  {
+   "id": 64,
+   "desc": "The company may be unable to sufficiently obtain, maintain, protect, or enforce our intellectual property and other proprietary rights."
+  },
+  {
+   "id": 65,
+   "desc": "The company's promoters, directors, key managerial personnel, or senior management, are interested in the Company, other than reimbursement of expenses incurred or normal remuneration or benefits."
+  },
+  {
+   "id": 66,
+   "desc": "The company is dependents on the company's Promoters, Key Managerial Personnel and Senior Management for the continued\r\nsuccess of the company's business through their continuing services and strategic guidance and support."
+  },
+  {
+   "id": 67,
+   "desc": "The company's manufacturing facilities are critical to its business. Any disruption in the continuous operations of\r\nthe company's manufacturing facilities would have a material adverse effect on the company's business, results of operations and\r\nfinancial condition."
+  },
+  {
+   "id": 68,
+   "desc": "The company's Promoters does not have formal education beyond senior secondary level, and investors should not place reliance on formal qualifications as assurance of managerial ability"
+  },
+  {
+   "id": 69,
+   "desc": "The company operates entirely from rental/leased premises, including its registered office and manufacturing unit, and any termination, non-renewal, or dispute in respect of such leases, including unregistered amendments, could materially and adversely affect the company's business."
+  },
+  {
+   "id": 70,
+   "desc": "The company has unsecured loans including loans from its directors, which may be recalled at any time. Any recall of\r\nsuch loans may have an adverse effect on the company's business, prospects, financial condition and results of operations."
+  },
+  {
+   "id": 71,
+   "desc": "The company's inability to meet its obligations under the company's debt financing arrangements could adversely affect its business, results of operations and cash flows. The financing agreements includes certain conditions and restrictive covenants that may limit the company's ability to pursue business and restrict its flexibility in planning for, or reacting to, changes in the company's business or industry."
+  },
+  {
+   "id": 72,
+   "desc": "Dependence on unsecured loans from promoters without formally executed agreements may adversely affect\r\nits financial flexibility and liquidity."
+  },
+  {
+   "id": 73,
+   "desc": "The company's credit facilities are secured by Promoters' personal guarantees and their revocation could adversely affect its financial position."
+  },
+  {
+   "id": 74,
+   "desc": "The average cost of acquisition of Equity Shares by the company's Promoters could be lower than the issue price."
+  },
+  {
+   "id": 75,
+   "desc": "The company has contingent liabilities and commitments that may adversely affect its financial condition and results of operations."
+  },
+  {
+   "id": 76,
+   "desc": "The company is yet to place orders for the machinery proposed to be purchased from the Net Proceeds for the expansion of the company's manufacturing capacity, which may lead to delays in project implementation."
+  },
+  {
+   "id": 77,
+   "desc": "The company has entered into and may continue to enter into related party transactions, which may involve conflicts of interest."
+  },
+  {
+   "id": 78,
+   "desc": "The company's business works on a longer gestation period wherein, there is considerable time gap between the receipt of order and the payment, thereby, affecting its working capital requirements and profitability of the business"
+  },
+  {
+   "id": 79,
+   "desc": "If the company is unable to anticipate, identify, understand and respond timely to rapidly evolving technological and market trends to meet its customers' demands and to adapt to major changes and shifts in the aerospace, energy and defence markets, the company's business may be materially adversely affected."
+  },
+  {
+   "id": 80,
+   "desc": "The company's inability to successfully implement some or all its business strategies in a timely manner or at all could\r\nhave an adverse effect on the company's business. Further, the company's failures to manage growth effectively may adversely\r\nimpact its business, results of operations and financial condition."
+  },
+  {
+   "id": 81,
+   "desc": "The company does not have firm commitment agreements with its customers. If the company'scustomers choose not to source\r\ntheir requirements from the company, the company's business and results of operations may be adversely affected."
+  },
+  {
+   "id": 82,
+   "desc": "Information relating to the installed manufacturing capacity, actual production and capacity utilization of the company's manufacturing facilities included in this Red Herring Prospectus are based on several assumptions and estimates and actual future results may differ."
+  },
+  {
+   "id": 83,
+   "desc": "Objects of the Fresh Issue for which the funds are being raised have not been appraised by any bank or financial institutions. Any variation in the utilization of the company's Net Proceeds as disclosed in this Red Herring Prospectus would be subject to certain compliance requirements, including prior Shareholders' approval."
+  },
+  {
+   "id": 84,
+   "desc": "The company is subject to counterparty credit risk and any delay in receipt or non-receipt of payments may adversely\r\nimpact its financial condition and results of operations."
+  },
+  {
+   "id": 85,
+   "desc": "The company's insurance cover may not be adequate or the company may incur uninsured losses or losses in excess of the company's\r\ninsurance coverage."
+  },
+  {
+   "id": 86,
+   "desc": "The company's employees may engage in misconduct or other improper activities, including non-compliance with\r\nregulatory standards and requirements"
+  },
+  {
+   "id": 87,
+   "desc": "The company may be subject to industrial unrest, slowdowns and increased wage costs, which may adversely affect\r\nits business and results of operations."
+  },
+  {
+   "id": 88,
+   "desc": "The company needs to maintain sufficient inventory levels to meet customer expectations at all times.The company's inability to maintain appropriate levels of inventory to meet the demands of its customers may have an adverse effect on the company's results of operations and financial condition."
+  },
+  {
+   "id": 89,
+   "desc": "The company depends on the skills and experience of the company's Promoters, Key Managerial Personnel, Senior Management and employees with technical expertise for its business and future growth."
+  },
+  {
+   "id": 90,
+   "desc": "The company's ability to pay dividends in the future will depends upon its future earnings, financial condition, cash\r\nflows, working capital requirements, capital expenditure and restrictive covenants in the company's financing\r\narrangements."
+  },
+  {
+   "id": 91,
+   "desc": "The company's Promoters will continue to exercise significant influence over the company and may cause the company to take actions that\r\nare not in the best interest of the company's other shareholders."
+  },
+  {
+   "id": 92,
+   "desc": "The Company operates in a competitive industry. Failures to compete effectively may have an adverse impact\r\non the company's business, financial condition, results of operations and prospects."
+  },
+  {
+   "id": 93,
+   "desc": "The company is dependents on third party transportation and logistics providers. Any disruptions in logistics and transportation could adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 94,
+   "desc": "The company has significant power, water and fuel requirements and any disruption to power or water sources could increase its production costs and adversely affect the company's results of operations."
+  },
+  {
+   "id": 95,
+   "desc": "There is no monitoring agency appointed by the Company to monitor the utilization of the Issue proceeds."
+  },
+  {
+   "id": 96,
+   "desc": "The company's profit margins have fluctuated in the past and may continue to fluctuate in the future, which could adversely affect its financial performance and results of operations."
+  },
+  {
+   "id": 97,
+   "desc": "Withdrawal or suspension of the company's AS9100D and ISO 9001:2015 aerospace quality management certification could adversely affect its eligibility to undertake the company's business operations or commitments in aerospace and defence sector."
+  },
+  {
+   "id": 98,
+   "desc": "Dependence on continued compliance with defence sector procurement policies and potential changes in indigenous manufacturing requirements and offset obligations."
+  },
+  {
+   "id": 99,
+   "desc": "The company's products may be liable to risks of recall in case of any defect in the manufacturing of the company's products exposing the company to negative financial implications associated with rectifying such a defect."
+  },
+  {
+   "id": 100,
+   "desc": "Technology Obsolescence due to rapid advancements in Additive Manufacturing and Industry 4.0 Technologies"
+  },
+  {
+   "id": 101,
+   "desc": "Changes in GST rates, customs duties on imported aerospace-grade materials, or withdrawal of tax-linked incentives may increase its costs, although current exposure is limited."
+  },
+  {
+   "id": 102,
+   "desc": "Non-fulfilment of export obligations under the EPCG Scheme may result in repayment of duty benefits, interest liabilities and potential invocation of bank guarantees."
+  },
+  {
+   "id": 103,
+   "desc": "The company will be subject to stringent disclosure, compliance, and insider trading regulations, and any failures to adhere to these requirements may attract regulatory action and adversely affect its reputation."
+  },
+  {
+   "id": 104,
+   "desc": "Extended production cycles and customer payment terms may impact working capital."
+  },
+  {
+   "id": 105,
+   "desc": "The company is subject to risks arising from interest rate fluctuations which could adversely affect its results of operations, planned expenditures and cash flows."
+  },
+  {
+   "id": 106,
+   "desc": "The company's future capacity expansion plans are based on certain assumptions and estimates regarding demand, and any deviation from these projections may affect the timing, scale, or necessity of the proposed expansion."
+  },
+  {
+   "id": 107,
+   "desc": "The Company may encounter execution and deployment risks relating to the proposed investment of Rs.2,702.01 lakhs in machinery procurement without confirmed customer orders."
+  },
+  {
+   "id": 108,
+   "desc": "Debt covenant compliance risks and potential breach of financial ratios required by lenders, which may result in accelerated repayment demands"
+  },
+  {
+   "id": 109,
+   "desc": "Quantum and adequacy of the company's insurance coverage, including absence of business interruption insurance and gaps in product liability insurance, may expose the company to potential financial losses"
+  },
+  {
+   "id": 110,
+   "desc": "Cybersecurity vulnerabilities in the company's CAD/CAM design systems may lead to data breaches or loss of customer proprietary information."
+  },
+  {
+   "id": 111,
+   "desc": "Failures, disruption or cyber-attack on the company's information technology (\"IT\") and/or enterprise resource planning systems may adversely affect its business, financial condition, results of operations and future prospects."
+  },
+  {
+   "id": 112,
+   "desc": "Impact of geopolitical tensions, including india-china relations, on the global supply of rare earth minerals and critical aerospace-grade materials."
+  },
+  {
+   "id": 113,
+   "desc": "Global supply chain disruptions arising from geopolitical tensions, pandemic impacts, and evolving nearshoring trends may affect material availability and costs."
+  },
+  {
+   "id": 114,
+   "desc": "Concentration of the company's manufacturing operations at a single location increases its exposure to localised operational and environmental risks."
+  }
+ ],
+ "about": "The Company is engaged in the field of precision engineering, with primary focus on manufacture of components and allied services for the aerospace, defence and healthcare industries. Driven by modern manufacturing techniques, the company provides engineering and precision machining services, offering end-to-end solutions ranging from design support to final product delivery.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 264000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 264000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3600,
+   "amt": 396000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 8400,
+   "amt": 924000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 9600,
+   "amt": 1056000
+  }
+ ],
+ "slug": "apsis-aerocom-ltd"
+}

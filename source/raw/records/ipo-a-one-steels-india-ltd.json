@@ -1,0 +1,466 @@
+{
+ "compDetails": {
+  "ipoId": 94335,
+  "compName": "A-One Steels India Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0OTC01025",
+  "slug": "a-one-steels-india-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-09-24",
+  "endDt": "2026-09-28",
+  "listedDt": "2026-10-01",
+  "allotDt": "2026-09-29",
+  "creditOfShares": "2026-09-30",
+  "initiationOfRefunds": "2026-09-30",
+  "compCategory": "Mainboard",
+  "lowLt": 385,
+  "uppLt": 405,
+  "lotSize": 37,
+  "exchange": [
+   "NSE",
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 405
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 3191.32,
+    "totalProfit": 126.49,
+    "totalRevenue": 4148.57
+   },
+   {
+    "year": 2025,
+    "totalAssets": 2753.07,
+    "totalProfit": 8.49,
+    "totalRevenue": 3542.22
+   },
+   {
+    "year": 2024,
+    "totalAssets": 2422.55,
+    "totalProfit": 37.74,
+    "totalRevenue": 3834.21
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2025,
+    "totalAssets": 2222.08,
+    "totalProfit": 46.72,
+    "totalRevenue": 3004.31
+   },
+   {
+    "year": 2024,
+    "totalAssets": 1953.52,
+    "totalProfit": 26.19,
+    "totalRevenue": 3489.76
+   },
+   {
+    "year": 2023,
+    "totalAssets": 1604.68,
+    "totalProfit": 88.35,
+    "totalRevenue": 2829.65
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-09-24",
+   "qib": 7.30478937259587,
+   "nii": 24.509362918994,
+   "employee": 4.87311749600944,
+   "retail": 8.63798269315437,
+   "total": 11.61
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Backward integrated steel products manufacturer in southern India with a diversified product portfolio."
+  },
+  {
+   "id": 2,
+   "desc": "Business operations capitalizing on the strategic location advantage."
+  },
+  {
+   "id": 3,
+   "desc": "Diversified sales channels and customer base."
+  },
+  {
+   "id": 4,
+   "desc": "Well-positioned in an industry characterized by high entry barriers, with access to cost-efficient manufacturing inputs."
+  },
+  {
+   "id": 5,
+   "desc": "Brand Presence supported by product quality, diversified offerings and targeted marketing initiatives."
+  },
+  {
+   "id": 6,
+   "desc": "Use of green energy for the manufacture of steel products and certified green product portfolio."
+  },
+  {
+   "id": 7,
+   "desc": "Experienced Promoters supported by a strong management and execution team."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "Our profitability and margins have fluctuated in the past, and we may not be able to sustain the improvement in our profitability and margins recorded in Fiscal 2026."
+  },
+  {
+   "id": 2,
+   "desc": "Our proposed expansion and infrastructure initiatives may involve significant capital outlay, operational complexity, and regulatory dependencies, and may not yield the expected benefits, which could adversely affect our business, financial condition, cash flows, and growth prospects."
+  },
+  {
+   "id": 3,
+   "desc": "We enter into certain related party transactions in the ordinary course of our business and we cannot assure you that such transactions will not adversely affect our business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 4,
+   "desc": "Between Fiscal 2021 to 2025, the Registrar of Companies and/or the Regional Director have levied penalties against the Company, its Directors and the Promoters, for violation of certain provisions of the Companies Act, 2013."
+  },
+  {
+   "id": 5,
+   "desc": "We derive a substantial portion of our revenue i.e. 61.61%, 67.74% and 60.84%, of our Revenue from Operations, during Fiscal 2026, Fiscal 2025 and Fiscal 2024, respectively, from the sale of three key products; (i) Pipes and Tubes; (ii) TMT Bars; (iii) Sponge Iron. Any loss of sales due to reduction in demand for these products could adversely affect our business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 6,
+   "desc": "More than 50% of our Revenue from Operations has historically been concentrated in the State of Karnataka. Any adverse developments in this region may have a significant adverse impact on our business, financial condition and cash flows."
+  },
+  {
+   "id": 7,
+   "desc": "Our business is dependent on the performance of the key industries in which our customers operate. Economic cyclicality, reduction in demand and availability of substitute materials in these industries, in India or globally, could adversely affect our business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 8,
+   "desc": "The Offer Price of our Equity Shares and price-to-earnings(P/E), may not reflect the trading price of our Equity Shares upon listing on the Stock Exchanges subsequent to the Issue and, as a result, you may lose a significant part or all of your investment."
+  },
+  {
+   "id": 9,
+   "desc": "Certain deficiencies were identified in relation to the enablement, operation and preservation of audit trail records in the accounting software used by our Company and certain of our Subsidiaries, which may expose us to regulatory action and adversely affect our financial reporting and internal control framework."
+  },
+  {
+   "id": 10,
+   "desc": "We are highly dependent on our Promoters, our Key Managerial Personnel and our Senior Management. Any inability on our part to retain or recruit skilled personnel could adversely affect our business, results of operations and financial condition."
+  },
+  {
+   "id": 11,
+   "desc": "Our business is dependent on certain key customers. A decrease in the Revenue from Operation we earn from such customers could adversely affect our business, Revenue from Operation, cash flows and financial condition."
+  },
+  {
+   "id": 12,
+   "desc": "Our significant dependency on our top 10 suppliers for more than 49% of our total purchases may be detrimental to the interest of the Company, and any disruption in such supply may impact the production cycle and availability of the finished products to our customers."
+  },
+  {
+   "id": 13,
+   "desc": "We have been subject to past and ongoing proceedings by certain regulatory and statutory authorities and any adverse outcome may impact our reputation, business operations, and compliance standing."
+  },
+  {
+   "id": 14,
+   "desc": "The demand and pricing in the steel industry is volatile and sensitive to the cyclical nature of the industries it serves. A decrease in steel prices may have a material adverse effect on our business, results of operations, prospects and financial condition."
+  },
+  {
+   "id": 15,
+   "desc": "All of our existing manufacturing facilities are concentrated in two regions i.e. Karnataka and Andhra Pradesh, and any adverse changes in the conditions affecting the above states can adversely impact our business, results of operations, profitability and margins, cash flows and financial condition, and thus we face geographical concentration related risks."
+  },
+  {
+   "id": 16,
+   "desc": "As of July 15, 2026, our Promoters and certain members of the Promoter Group have provided unsecured loans amounting to Rs.13,766.80 lakhs and personal guarantees aggregating to Rs.6,28,584 lakhs for certain borrowings obtained by our Company and Subsidiaries, and any failure or default by our Company and Subsidiaries to repay such loans could trigger obligations under such guarantees for our Promoters and certain members of the Promoter Group, which may impact their ability to effectively service their obligations and thereby, adversely impact our business and operations.\r\n"
+  },
+  {
+   "id": 17,
+   "desc": "Trade receivables and inventories form a substantial part of our current assets. Failure to manage our inventory could have an adverse effect on our business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 18,
+   "desc": "Our business is dependent on our distribution network spread across the domestic market. An inability to expand or effectively manage our distributor network, or any disruptions in our distribution network may have an adverse effect on our business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 19,
+   "desc": "Our inability to collect receivables and any payment defaults by our customers could result in the reduction of our profits and adversely affect our cash flows."
+  },
+  {
+   "id": 20,
+   "desc": "The Company and its Subsidiaries, in the past have received certain adverse remarks from their respective auditors, in terms of Companies (Auditor's Report) Order, 2020 (CARO 2020), and any recurrence of, or failure to adequately address, such matters could adversely affect our business, operations and financial condition."
+  },
+  {
+   "id": 21,
+   "desc": "A portion of the Company's plant and machinery is held under lease agreements and accounted for as Right-of-Use (\"RoU\") assets in the financial statements for the Fiscal 2026, Fiscal 2025 and Fiscal 2024"
+  },
+  {
+   "id": 22,
+   "desc": "We own plant & machinery, resulting in increased fixed costs to our Company. In the event we are not able to generate adequate cash flows, it may have a material adverse impact on our operations."
+  },
+  {
+   "id": 23,
+   "desc": "Our operations are subject to environmental and workers' health and safety laws. Any instances of non-compliance with such laws may have a material adverse effect on our business, results of operations, cash flows and financial conditions."
+  },
+  {
+   "id": 24,
+   "desc": "A portion of our Revenue from Operations is derived from trading sales, which may generally involve lower margins than our manufactured products and is subject to fluctuations in commodity prices and inventory risks. Any material increase in the proportion of trading sales or adverse price movements in traded products could affect our profitability, margins, working capital and financial condition."
+  },
+  {
+   "id": 25,
+   "desc": "We will continue to be controlled by our Promoters, members of the Promoter Group and/or Directors, after the completion of the Offer and there may be a conflict of interest between the interests of our Promoters, members of the Promoter Group, Directors and other shareholders."
+  },
+  {
+   "id": 26,
+   "desc": "There are outstanding legal proceedings involving our Company, our Subsidiaries and our Promoters. Any adverse outcome in such proceedings may adversely affect our reputation, business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 27,
+   "desc": "We are subject to risks arising from interest rate fluctuations, which could reduce our profitability and adversely affect our business, cash results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 28,
+   "desc": "Disruption of third-party mining operations could adversely impact our ability to obtain raw materials at reasonable prices and may have a significant adverse impact on our business and results of operations."
+  },
+  {
+   "id": 29,
+   "desc": "Our lenders have created charges over our movable and immovable properties in respect of certain borrowings availed by us."
+  },
+  {
+   "id": 30,
+   "desc": "Our Subsidiaries have provided corporate guarantees aggregating to ?18,500 lakhs in respect of borrowings of the Company, and any invocation of such guarantees could adversely affect the financial condition, operations and liquidity of such subsidiaries and, in turn, our consolidated financial position."
+  },
+  {
+   "id": 31,
+   "desc": "Our Company has provided corporate guarantees in relation to certain borrowings availed by our Subsidiaries and our Group Company and any invocation of such guarantees could adversely affect our cash flows and financial condition."
+  },
+  {
+   "id": 32,
+   "desc": "Under-utilization of our manufacturing capacities the last three Fiscals and an inability to effectively utilize our existing and expanded manufacturing capacities could have an adverse effect on our business, future prospects and future financial performance."
+  },
+  {
+   "id": 33,
+   "desc": "If we are unable to successfully increase our installed manufacturing capacities or implement our expansion plans in a timely and cost-effective manner, our results of operations and financial condition could be adversely affected."
+  },
+  {
+   "id": 34,
+   "desc": "One of our Group Companies i.e. A-One Gold Retail Private Limited is engaged in businesses that are similar to our business, and although non-compete arrangements have been entered into, any breach, non-enforcement or invalidation of such arrangements could result in conflicts of interest and increased competition, which may adversely affect our business and results of operations."
+  },
+  {
+   "id": 35,
+   "desc": "Our average cost of raw materials consumed as a percentage of Revenue from Operations for Fiscal 2026, Fiscal 2025 and Fiscal 2024 was 84.05%, 86.22% and 88.53% respectively. We are exposed to volatility in the availability and prices of raw materials such as iron ore, coal and scrap due to supply chain disruptions or market fluctuations which could adversely affect our profitability, business operations, cash flows, and financial condition, especially if we are unable to pass on such cost increases to our customers."
+  },
+  {
+   "id": 36,
+   "desc": "We have experienced negative cash flows from investing and financing activities in the recent past, and we may have negative cash flows in the future."
+  },
+  {
+   "id": 37,
+   "desc": "Inability to diversify into new product lines may adversely affect our business, Revenue from Operations, cash flows and financial condition."
+  },
+  {
+   "id": 38,
+   "desc": "Our existing manufacturing facilities are critical to our business operations. The unexpected shutdown or slowdown of operations at any of our manufacturing facilities could have a material adverse effect on our business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 39,
+   "desc": "We have significant power, fuel, water and electricity requirements for our business operations and any disruption or shortage of essential utilities could disrupt our manufacturing operations and increase our production costs, which could adversely affect our results of operations."
+  },
+  {
+   "id": 40,
+   "desc": "The Objects of the Offer have not been appraised by any bank or financial institution. We cannot assure you that the Objects of the Offer will be achieved within the expected time frame, and any variation in the utilisation of the Net Proceeds from Fresh Issue would be subject to certain compliance requirements, including prior Shareholders' approval or providing an exit opportunity to the Shareholder who do not agree to such variation."
+  },
+  {
+   "id": 41,
+   "desc": "We have certain contingent liabilities and commitments which, if materialised, may adversely affect our financial condition."
+  },
+  {
+   "id": 42,
+   "desc": "The company sell products branded as \"A-ONE GOLD\", \"Jindal\" through licensing arrangement and also as unbranded. The value of its brand \"A-ONE GOLD\" may be diluted if low quality counterfeit products under the company's brand name is sold in its markets."
+  },
+  {
+   "id": 43,
+   "desc": "The company's Subsidiary, Vanya Steels Private Limited has been issued various notices in relation to environmental non-compliances and any adverse regulatory action may adversely affect its operations and the company's consolidated business and financial condition."
+  },
+  {
+   "id": 44,
+   "desc": "The company's business is working capital intensive, and its current working capital requirement is Rs. 47,228.02 lakhs, as of March 31, 2026. If the company experience insufficient cash flows to meet required payments on its working capital requirements, there may be an adverse effect on the results of the company operations."
+  },
+  {
+   "id": 45,
+   "desc": "There have been certain instances of delay in filing of certain e-form with RoC by the Company in the past. Consequently, its may be subject to regulatory actions and penalties."
+  },
+  {
+   "id": 46,
+   "desc": "The company is required to obtain, renew or maintain statutory and regulatory permits, licenses and approvals to operates its business, any instances of non-compliance with such permits, licenses and approvals may have a material adverse effect on the company's business, results of operations, cash flows and financial conditions."
+  },
+  {
+   "id": 47,
+   "desc": "If the company does not continue to invest in new technologies and equipment, its technologies and equipment may become obsolete and the company's cost of processing may increase relative to its competitors, which may have an adverse impact on the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 48,
+   "desc": "As of July 15,2026, the company's total outstanding borrowings amount is Rs. 1,15,813.83 lakhs. Its financing arrangements contains restrictive covenants, that may limit the company operational and financial flexibility."
+  },
+  {
+   "id": 49,
+   "desc": "Information relating to the installed capacity, actual production and capacity utilization of the company's manufacturing facilities included in this Red Herring Prospectus are based on various assumptions and estimates and future production and capacity may vary."
+  },
+  {
+   "id": 50,
+   "desc": "Any failures to protect and leverage the company's intellectual property rights could adversely affect its competitive position, business, financial condition and results of operation. The company may also inadvertently infringe on the intellectual property rights of others and infringement claims could subject it to significant liability for damages and potentially injunctive action."
+  },
+  {
+   "id": 51,
+   "desc": "The company faces substantial competition from domestic steel producers, which may affect its business. Development in the competitive environment in the steel industry, such as consolidation among the company's competitors, could have a material adverse effect on its competitive position and hence the company's business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 52,
+   "desc": "A reduction in import duties on steel products in India may lead to increased competition from foreign companies, reduce the company's market share and reduce margins on its products."
+  },
+  {
+   "id": 53,
+   "desc": "Under-utilisation of the company's manufacturing capacities and excess capacity in the steel industry may result in higher per-unit costs and pricing pressure, which could adversely affect the company profitability."
+  },
+  {
+   "id": 54,
+   "desc": "There have been certain instances of delays in payment of statutory dues by the Company in the past. Any delay in payment of statutory dues by the Company in future, may result in imposition of penalties and in turn may have an adverse effect on the Company's business, results of operations, cash flows and financial conditions."
+  },
+  {
+   "id": 55,
+   "desc": "The Company will not receive any proceeds from the Offer for Sale."
+  },
+  {
+   "id": 56,
+   "desc": "The average cost of acquisition of Equity Shares by the Promoter Selling Shareholders may be less than the Offer Price."
+  },
+  {
+   "id": 57,
+   "desc": "While a majority of the company's products are currently sold in the domestic market and exports constitute a small percentage of its Revenue from Operations, the company's inability to grow its business in new geographic markets may adversely affect the company's growth, business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 58,
+   "desc": "The company depends on its product quality and reputation and the company failures to maintain or enhance its product quality could have a material adverse effect on the company's business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 59,
+   "desc": "Orders placed by customers may be delayed, modified or cancelled, which may have an adverse effect on the company's business, financial condition and results of operations. Further any defaults or delays in payment by a significant portion of its customers, may have an adverse effect on cash flows, results of operations and financial condition."
+  },
+  {
+   "id": 60,
+   "desc": "The company operations are labour intensive and its manufacturing operations may be subject to strikes, work stoppages or increased wage demands by the company's employees or the employees of its sub-contractors."
+  },
+  {
+   "id": 61,
+   "desc": "The company may suffer losses for rejection of its insurance claims and the company's insurance coverage may not be adequate to protect it against all material."
+  },
+  {
+   "id": 62,
+   "desc": "The company appoint contract labour for carrying out certain of its operations. The company may be held responsible for paying the wages of such workers, if the independent contractors through whom such workers are hired default on their obligations, and such obligations could have an adverse effect on the company's results of operations and financial condition."
+  },
+  {
+   "id": 63,
+   "desc": "The company is heavily dependent on machinery for its operations and any disruption to the same may cause interruption in business."
+  },
+  {
+   "id": 64,
+   "desc": "The steel industry is characterized by volatility in the prices of raw materials which could adversely affect the company profitability."
+  },
+  {
+   "id": 65,
+   "desc": "The company's Promoters, certain of its Directors, Key Managerial Personnel and Senior Management Personnel may have interests in the company other than reimbursement of expenses incurred and normal remuneration or benefits."
+  },
+  {
+   "id": 66,
+   "desc": "This Red Herring Prospectus includes certain Non-GAAP Measures, financial and operational performance indicators and other industry measures related to the company operations and financial performance. The Non-GAAP Measures and industry measures may vary from any standard methodology that is applicable across the Indian steel industry and, therefore, may not be comparable with financial or industry related statistical information of similar nomenclature computed and presented by other companies."
+  },
+  {
+   "id": 67,
+   "desc": "Industry information included in this Red Herring Prospectus has been derived from the CRISIL Report, which was prepared by CRISIL Market Intelligence & Analytics and exclusively commissioned and paid for by the Company for the purposes of the Offer, and any reliance on information from the CRISIL Report for making an investment decision in the Offer is subject to inherent risks."
+  },
+  {
+   "id": 68,
+   "desc": "Any disruption or failures of the company's technology systems may adversely affect its business and operations. Additionally, challenges in implementation of new technologies for the company operations could be significant."
+  },
+  {
+   "id": 69,
+   "desc": "The company has unsecured loans that may be recalled by the lenders at any time and its may not have adequate funds to make timely payments or at all."
+  },
+  {
+   "id": 70,
+   "desc": "The company may be subject to legal challenges in relation to acquisition of Basai Steels and Power Private Limited and the proposed amalgamation of Basai Steels and Power Private Limited and A-One Gold Pipes and Tubes Private Limited with the Company."
+  },
+  {
+   "id": 71,
+   "desc": "The company's inorganic growth strategy includes acquiring financially distressed or stressed manufacturing businesses and assets. Such acquisitions may involve significant risks, including integration challenges, undisclosed liabilities and an inability to achieve the anticipated operational or financial benefits."
+  },
+  {
+   "id": 72,
+   "desc": "The company's strategy to strengthen backward integration includes commencement of mining operations pursuant to rights acquired in relation to a manganese ore mining lease. The company is yet to commence mining operations and is in the process of completing requisite regulatory formalities and obtaining approvals, and there can be no assurance that such operations will commence as contemplated."
+  },
+  {
+   "id": 73,
+   "desc": "The company's Registered and Corporate Office and some of its manufacturing facilities are located on rented/leased premises. There can be no assurance that these lease agreements shall be renewed upon termination or that the company shall be able to obtain other premises on lease on same or similar commercial terms, which could adversely affect its business, results from operations, financial conditions and cash flows."
+  },
+  {
+   "id": 74,
+   "desc": "The company has entered into certain power purchase agreements (PPAs) for meeting its power demand. Any disruption or termination of such agreements could adversely affect the company's business, financial condition, and results of operations."
+  },
+  {
+   "id": 75,
+   "desc": "The company's right to distribute steel products under the \"Jindal\" trademark for certain specific products in Karnataka is subject to contractual limitations and termination risk, and any adverse change in this arrangement could materially impact its business and brand positioning."
+  },
+  {
+   "id": 76,
+   "desc": "The company has put option rights under share subscription and shareholders agreements entered into by the Company in relation to Radiance KA Sunshine Five Private Limited, and under the shareholders agreement in relation to FP Suraj Private Limited and the enforceability of such rights may be subject to legal, regulatory, and other contractual limitations."
+  },
+  {
+   "id": 77,
+   "desc": "The company may not be able to utilise, transition or obtain refund of accumulated input tax credit of GST Compensation Cess aggregating to approximately Rs.2,239.51 lakhs, which could adversely affect the company's cash flows, working capital and financial condition."
+  },
+  {
+   "id": 78,
+   "desc": "The company has not declared or paid any dividends on Equity Shares during the last three Fiscals. The company's ability to pay dividends in the future will depends on its earnings, cash flows, financial condition, capital requirements and other factors, and there can be no assurance that the company will pay dividends in the future."
+  },
+  {
+   "id": 79,
+   "desc": "While the company has undertaken bonus issues of Equity Shares in the past, there can be no assurance that its will undertake any bonus issue of Equity Shares in the future."
+  },
+  {
+   "id": 80,
+   "desc": "All of the company's Directors does not have prior experience of serving in listed companies, and the Company has not previously operated as a listed entity. Its transition to a listed company may requires enhanced governance processes, systems and management attention."
+  }
+ ],
+ "about": "We are a backward vertically integrated steel manufacturer based in southern India, with a diversified product portfolio comprising long and flat steel products, as well as industrial products used in steel manufacturing. As on date of this Red Herring Prospectus, our manufactured product portfolio consists of 10 steel products and industrial products. As per CRISIL Report, an integrated steel manufacturing setup allows a company to operate across the value chain, from raw material processing to steelmaking and downstream products.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 37,
+   "amt": 14985
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 481,
+   "amt": 194805
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 518,
+   "amt": 209790
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 66,
+   "shares": 2442,
+   "amt": 989010
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 67,
+   "shares": 2479,
+   "amt": 1003995
+  }
+ ],
+ "slug": "a-one-steels-india-ltd"
+}

@@ -1,0 +1,350 @@
+{
+ "compDetails": {
+  "ipoId": 96135,
+  "compName": "Himalayan Solar Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1B7I01014",
+  "slug": "himalayan-solar-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-09-25",
+  "endDt": "2026-09-29",
+  "listedDt": "2026-10-05",
+  "allotDt": "2026-09-30",
+  "creditOfShares": "2026-10-01",
+  "initiationOfRefunds": "2026-10-01",
+  "compCategory": "SME",
+  "lowLt": 98,
+  "uppLt": 103,
+  "lotSize": 1200,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 68.03
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 158.31,
+    "totalProfit": 20.67,
+    "totalRevenue": 170.34
+   },
+   {
+    "year": 2025,
+    "totalAssets": 93.82,
+    "totalProfit": 16.43,
+    "totalRevenue": 142.44
+   },
+   {
+    "year": 2024,
+    "totalAssets": 84.16,
+    "totalProfit": 4.94,
+    "totalRevenue": 138.32
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-09-25",
+   "qib": 1.66348448687351,
+   "nii": 0.951682953311618,
+   "employee": 0,
+   "retail": 1.26299694189602,
+   "total": 1.17982366208735
+  }
+ ],
+ "strength": [
+  {
+   "id": 7,
+   "desc": "Experienced promoters having deep knowledge to scale up the business."
+  },
+  {
+   "id": 8,
+   "desc": "Established and proven track record."
+  },
+  {
+   "id": 9,
+   "desc": "Leveraging the experience of our Promoters."
+  },
+  {
+   "id": 10,
+   "desc": "Experienced management team and a motivated and efficient work force."
+  },
+  {
+   "id": 11,
+   "desc": "Cordial relations with our customers."
+  },
+  {
+   "id": 12,
+   "desc": "Quality Assurance & Control."
+  }
+ ],
+ "risks": [
+  {
+   "id": 56,
+   "desc": "The Company, Directors, Promoters and Group Companies are parties to certain legal proceedings. Any adverse\r\ndecision in such proceedings may have a material adverse effect on the company's business, results of operations and\r\nfinancial condition."
+  },
+  {
+   "id": 57,
+   "desc": "Risk of Low-Capacity Utilization Levels and Potential Underutilization of Expanded Manufacturing Facilities,\r\nWhich May Adversely Impact the company Operational Efficiency, Profitability, and Return on Investment."
+  },
+  {
+   "id": 58,
+   "desc": "Potential Adverse Impact on Business Operations Due to Obsolescence of Existing Manufacturing Facility and\r\nRisks Associated with Relocation and Commissioning of New Manufacturing Unit with New Machinery."
+  },
+  {
+   "id": 59,
+   "desc": "Adverse changes in government policies, industry standards, or regulatory requirements governing the company's products\r\nhave impacted its past operations and may adversely affect the company's future business prospects and financial\r\nperformance."
+  },
+  {
+   "id": 60,
+   "desc": "The company's Restated Financial Statements are Prepared and Signed by the Peer Review Chartered Accountant who is\r\nnot Statutory Auditors of the Company."
+  },
+  {
+   "id": 61,
+   "desc": "The company has not taken any steps to order the machinery/equipment required for the Expansion and upgradation of\r\nthe manufacturing facility. In the event of any delay in placing the orders, or in the event the vendors are not\r\nable to provide the equipment/machinery in a timely manner, or at all, the same may result in time and cost overruns."
+  },
+  {
+   "id": 62,
+   "desc": "The Company is dependent on a few customers for sales. Loss of any of these large customers may affect its\r\nrevenues and profitability."
+  },
+  {
+   "id": 63,
+   "desc": "The company highly depends on its major raw materials and a few key suppliers who help it procure the same. The\r\nCompany has not entered into long-term agreements with its suppliers for the supply of raw materials. In the\r\nevent the company is unable to procure adequate amounts of raw materials, at competitive prices its business, results of\r\noperations and financial condition may be adversely affected."
+  },
+  {
+   "id": 64,
+   "desc": "The majority of the company's state- wise revenues from operations for the last 3 years are dependent mainly on Haryana.\r\nAny adverse developments affecting its operations in these states could have an adverse impact on the company's revenue\r\nand results of operations."
+  },
+  {
+   "id": 65,
+   "desc": "The company's business operations may faces less sales in unfavourable solar weather conditions could have a material\r\nadverse effect on its business, financial condition and results of operations."
+  },
+  {
+   "id": 66,
+   "desc": "The company has certain contingent liabilities, which, if materialized, may affect its financial condition and results of\r\noperations."
+  },
+  {
+   "id": 67,
+   "desc": "The outstanding orders in the company order book may be delayed, modified or cancelled which may have an adverse\r\nimpact on its business, results of operations and cash flows."
+  },
+  {
+   "id": 68,
+   "desc": "The reduction, modification or elimination of government and economic incentives may reduce the economic\r\nbenefits of the company's existing renewable energy projects and its opportunities to develop or acquire new renewable\r\nenergy projects."
+  },
+  {
+   "id": 69,
+   "desc": "There has been an instance of non-compliance for failures to open a separate bank account for the receipt of\r\nshare application money in compliance with Section 42 of the Companies Act, 2013. Due to such lapse, the\r\nCompany may be held liable to penal actions by the regulatory authorities under the Companies Act which may\r\nhave impact on its financial position."
+  },
+  {
+   "id": 70,
+   "desc": "With the proceeds of the IPO, the Company intends to further expand and upgrade its facility to 160 MW by\r\nacquiring additional machinery with an installed capacity of 100 MW; the company cannot assure you that the proposed\r\nexpansion of the manufacturing facility will become operational as scheduled or at all, or operates as efficiently\r\nas planned. If the company is unable to commission its new facility in a timely manner or without cost overruns, it may\r\nadversely affect the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 71,
+   "desc": "The company faces competition in its business from domestic competitors. Such competition would have an adverse impact\r\non the company's business and financial performance."
+  },
+  {
+   "id": 72,
+   "desc": "There are certain discrepancies and non-compliances noticed in some of the company's corporate records relating to forms\r\nfiled with the Registrar of Companies, taxation authorities and other public authorities."
+  },
+  {
+   "id": 73,
+   "desc": "There have been some instances of delayed filing of returns and depositing of statutory dues with regulatory\r\nauthorities."
+  },
+  {
+   "id": 74,
+   "desc": "The Company's proposed expansion and modernization plans may be adversely affected if the existing utilities\r\nsuch as power, water, and other infrastructural facilities are not sufficient to meet the increased operational\r\nrequirements."
+  },
+  {
+   "id": 75,
+   "desc": "The company has experienced negative cash flows in the past. Any such negative cash flows in the future could adversely\r\naffect its business, results of operations and prospects."
+  },
+  {
+   "id": 76,
+   "desc": "The company does not own the premises in which its Registered Office, Manufacturing unit, Branch Office and Warehouses\r\nare located and the same are on lease arrangement. Any termination of such lease/license and/or non-renewal\r\nthereof and attachment by Property Owner could adversely affect the company operations."
+  },
+  {
+   "id": 77,
+   "desc": "The Company has availed unsecured loan which are repayable on demand. Any demand from the lenders for\r\nrepayment of such unsecured loan may affect its financial condition."
+  },
+  {
+   "id": 78,
+   "desc": "The company is engaged in assembling of solar water pumping system and beneficiaries receives subsidy from\r\nState/Central Government. Any reduction or discontinuation of such subsidy will results in reduction in number\r\nof potential consumers."
+  },
+  {
+   "id": 79,
+   "desc": "The company's business activities are exposed to fluctuations in the prices of raw materials."
+  },
+  {
+   "id": 80,
+   "desc": "The average cost of acquisition of Equity Shares by the company's promoter is lower than the issue price."
+  },
+  {
+   "id": 81,
+   "desc": "The company's Promoter Manjeet Singh plays a key role in its functioning and the company heavily relies on his knowledge and\r\nexperience in operating its business and therefore, it is critical for the company's business that its promoter remain\r\nassociated with the company."
+  },
+  {
+   "id": 82,
+   "desc": "The company requires certain approvals, licenses, registrations and permits for its business and the failures to obtain or\r\nrenew them in a timely manner may adversely affect the company operations."
+  },
+  {
+   "id": 83,
+   "desc": "The company's Promoters and members of the Promoter Group will continue jointly to retain majority control over the\r\nCompany even after the Issue which will allow them to determine the outcome of matters submitted to\r\nshareholders for approval."
+  },
+  {
+   "id": 84,
+   "desc": "Government may commence assembling the solar water pumps/products and may start providing products at\r\ncheaper rates."
+  },
+  {
+   "id": 85,
+   "desc": "The company's success will depends on its ability to attract and retain the company's key managerial personnel and senior managerial\r\npersonnel, its design and engineering team and other key personnel. Failures to do so may have a material\r\nadverse effect on the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 86,
+   "desc": "The company operations may cause injury to people or property and therefore could subject it to significant disruptions in\r\nthe company's business, legal and regulatory actions, costs and liabilities which could materially and adversely affect its\r\nbusiness, financial condition and results of operations."
+  },
+  {
+   "id": 87,
+   "desc": "The company's insurance coverage may not be adequate to protect it against certain operating hazards and this may have a\r\nmaterial adverse effect on the company's business."
+  },
+  {
+   "id": 88,
+   "desc": "Lack of experience of the company's Promoters, Directors, KMPs with any listed entity may impact the business operations\r\nand performance of the Company."
+  },
+  {
+   "id": 89,
+   "desc": "The Issue price of the company's Equity Shares may not be indicative of the market price of its Equity Shares after the\r\nIssue and the market price of the company's Equity Shares may decline below the issue price and you may not be able to sell\r\nyour Equity Shares at or above the Issue Price."
+  },
+  {
+   "id": 90,
+   "desc": "If the company fails to maintain an effective system of internal controls, its may not be able to successfully manage or\r\naccurately report the company's financial risks."
+  },
+  {
+   "id": 91,
+   "desc": "The company's business operations requires its to evolve in accordance with the specific requirements of the company's\r\ncustomers and emerging industry trends. Any failures to adapt to such requirements or trends may affect its\r\nbusiness operations."
+  },
+  {
+   "id": 92,
+   "desc": "The company may not be able to adequately protect its intellectual property rights which could harm the company's competitiveness."
+  },
+  {
+   "id": 93,
+   "desc": "Any variation in the utilization of the Net Proceeds as disclosed in this Red Herring Prospectus shall be subject to\r\ncertain compliance requirements, including prior approval of the shareholders of the Company."
+  },
+  {
+   "id": 94,
+   "desc": "Cyber security risks, breaches and/or malfunction of any of the company's systems could disrupt its operations and could\r\nmaterially and adversely affect the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 95,
+   "desc": "The company's lenders have charge over its movable and immovable properties in respect of the finance availed by the company."
+  },
+  {
+   "id": 96,
+   "desc": "Any future issuance of Equity Shares may dilute your shareholdings, and sale of the Equity Shares by the company's major\r\nshareholders may adversely affect the trading price of its Equity Shares."
+  },
+  {
+   "id": 97,
+   "desc": "The company will not receive any proceeds from the Offer for Sale portion."
+  },
+  {
+   "id": 98,
+   "desc": "Failures to successfully implement the company's business strategies may materially and adversely affect its business,\r\nprospects, financial condition and results of operations."
+  },
+  {
+   "id": 99,
+   "desc": "The company has not declared any dividends in the last three Financial Year and its cannot assure you that the company will be\r\nable to pay dividends on its Equity Shares in the future."
+  },
+  {
+   "id": 100,
+   "desc": "In the event there is any delay in the completion of the Issue, there would be a corresponding delay in the\r\ncompletion of the objects of this Issue which would in turn affect the company's revenue and results of operations."
+  },
+  {
+   "id": 101,
+   "desc": "There is no guarantee that the company's Equity Shares will be listed on the Emerge Platform of National Stock Exchange\r\nof India Limited in a timely manner or at all."
+  },
+  {
+   "id": 102,
+   "desc": "The Issue Price of the company's Equity Shares may not be indicative of the market price of its Equity Shares after the\r\nIssue."
+  },
+  {
+   "id": 103,
+   "desc": "After this Issue, the price of the company's Equity Shares may be volatile, or an active trading market for its Equity Shares\r\nmay not be sustained."
+  },
+  {
+   "id": 104,
+   "desc": "The investors will not be able to sell immediately on an Indian stock exchange any of the Equity Shares they\r\npurchase in the Issue."
+  },
+  {
+   "id": 105,
+   "desc": "There are restrictions on daily movements in the price of the Equity Shares, which may adversely affect a\r\nshareholder's ability to sell, or the price at which it can sell, Equity Shares at a particular point in time."
+  },
+  {
+   "id": 106,
+   "desc": "Any future issuance of Equity Shares may dilute the investors shareholdings or sales of the company's Equity Shares by\r\nits Promoters or Promoter Group may adversely affect the trading price of the company's Equity Shares."
+  },
+  {
+   "id": 107,
+   "desc": "The company's ability to pay dividends in the future will depends on its earnings, financial condition, working capital\r\nrequirements, capital expenditures and restrictive covenants of the company's financing arrangements."
+  },
+  {
+   "id": 108,
+   "desc": "You may be subject to Indian taxes arising out of capital gains on sale of Equity Shares."
+  },
+  {
+   "id": 109,
+   "desc": "None of the bidders can withdraw or lower the size of their bids at any stage.\r\n"
+  },
+  {
+   "id": 110,
+   "desc": "The investors may be restricted in their ability to exercise pre-emptive rights under Indian law and may be\r\nadversely affected by future dilution of their ownership position."
+  },
+  {
+   "id": 111,
+   "desc": "Rights of shareholders under Indian law may be more limited than under the laws of other jurisdictions."
+  },
+  {
+   "id": 112,
+   "desc": "The company's Equity Shares are quoted in Indian Rupees in India, and therefore investors may be subject to potential\r\nlosses arising out of exchange rate risk on the Indian Rupee and risks associated with the conversion of Indian\r\nRupee proceeds into foreign currency."
+  }
+ ],
+ "about": "Our company, specializes in providing integrated turnkey solar energy solutions offering services including design, manufacturing, supply, installation, and commissioning of wide range of solar products, with a primary focus on Solar Water Pumping Systems. Additionally, we provide solar energy solutions for Solar Inverter Charge Systems and Solar Rooftop Power Systems. As on March 31, 2026, we have a qualitative experience in implementation of more than 85000 HP capacity of Solar Water Pumping Systems as part of Government Projects in India.. We cater to various projects across India and are proudly empanelled as an esteemed Solar Partner with several State Government Departments including.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 247200
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 247200
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3600,
+   "amt": 370800
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 8,
+   "shares": 9600,
+   "amt": 988800
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 9,
+   "shares": 10800,
+   "amt": 1112400
+  }
+ ],
+ "slug": "himalayan-solar-ltd"
+}

@@ -1,0 +1,336 @@
+{
+ "compDetails": {
+  "ipoId": 96357,
+  "compName": "Tonbo Imaging India Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0LDG01026",
+  "slug": "tonbo-imaging-india-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-10-15",
+  "endDt": "2026-10-19",
+  "listedDt": "2026-10-23",
+  "allotDt": "2026-10-21",
+  "creditOfShares": "2026-10-22",
+  "initiationOfRefunds": "2026-10-22",
+  "compCategory": "Mainboard",
+  "lowLt": 665,
+  "uppLt": 700,
+  "lotSize": 21,
+  "exchange": [
+   "NSE",
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 852.09
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 782.49,
+    "totalProfit": 50.88,
+    "totalRevenue": 362.65
+   },
+   {
+    "year": 2025,
+    "totalAssets": 726.37,
+    "totalProfit": 72.76,
+    "totalRevenue": 469.08
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 779.29,
+    "totalProfit": 50.06,
+    "totalRevenue": 360.61
+   },
+   {
+    "year": 2025,
+    "totalAssets": 724.55,
+    "totalProfit": 72.7,
+    "totalRevenue": 469.08
+   },
+   {
+    "year": 2024,
+    "totalAssets": 577.25,
+    "totalProfit": 68.54,
+    "totalRevenue": 428.19
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-10-15",
+   "qib": 293.556937906069,
+   "nii": 170.94318936276,
+   "employee": 54.33,
+   "retail": 31.067530510334,
+   "total": 135.9
+  }
+ ],
+ "strength": [
+  {
+   "id": 7,
+   "desc": "Leading defence technology solutions provider with pioneering proprietary technologies."
+  },
+  {
+   "id": 8,
+   "desc": "Driving innovation in defence electronics through in-house R&D with an asset light business model."
+  },
+  {
+   "id": 9,
+   "desc": "Among the few defence electronics OEMs with a wide acceptability across the globe."
+  },
+  {
+   "id": 10,
+   "desc": "Diversified defence product portfolio with deployability across all domains."
+  },
+  {
+   "id": 11,
+   "desc": "Sound financials with healthy performance."
+  },
+  {
+   "id": 12,
+   "desc": "Experienced and dedicated promoters and key managerial personnel with extensive domain knowledge."
+  }
+ ],
+ "risks": [
+  {
+   "id": 96,
+   "desc": "The company's business is cyclical in nature on account of it being geopolitically driven and subject to\r\ngovernment budget cycles. Further, tender-based procurement cycle results in poor revenue visibility,\r\nwhich may have an adverse impact on the company's business, financial stability, results of operations, investor\r\nconfidence, and the ability to secure financing for growth or innovation."
+  },
+  {
+   "id": 97,
+   "desc": "While the company is not dependent on a single customer and its typically have short term, non recurring\r\ncontracts with a majority of the company's customers which are based on tenders, some of its customers have\r\ncontributed significantly to the company's revenue from operations in the three months ended June 30, 2026 and\r\nthe last three Fiscals. If its customers choose not to source their requirements from the company or to terminate\r\nits contracts or purchase orders or tenders, the company's business, cash flows, financial condition and results\r\nof operations may be adversely affected."
+  },
+  {
+   "id": 98,
+   "desc": "The company's top ten suppliers contributed to a significant portion of its total expenses; 164.00%, 68.77 %,\r\n35.46%, and 67.49% of the company's total expenses in the three months ended June 30, 2026 and the Fiscals\r\n2026, 2025 and 2024, respectively. The company is dependent on its top ten suppliers and failures to maintain\r\nthe company's relationship with its suppliers could adversely affect the company's business, financial condition, results of\r\noperations and prospects."
+  },
+  {
+   "id": 99,
+   "desc": "The company is dependent on limited global suppliers for critical components and other raw materials. The\r\nscarcity and cost of such critical components and raw materials could adversely affect its business,\r\nfinancial condition, results of operations and prospects."
+  },
+  {
+   "id": 100,
+   "desc": "As a global defence electronics OEM, the company's business is dependent on exports and the performance of\r\ngeographies where its supply the company's products. In Fiscal 2025 and 2024, 65.52% and 48.61% of its\r\nrevenue from operations was from exports and in particular from exports to Europe. Any adverse\r\nchanges in the geographies where the company's supply its products could have an adverse impact on the company's\r\nbusiness, cash flows, results of operations and financial condition."
+  },
+  {
+   "id": 101,
+   "desc": "The company operates in an industry which is highly regulated and are subject to stringent government\r\nregulations. If the company fails to comply with the applicable regulations and rules prescribed by the\r\nGovernment of India and the relevant statutory or regulatory bodies or fails to obtain, maintain or\r\nrenew its statutory and regulatory licenses, permits and approvals required for the company's business, its\r\nresults of operations and cash flows may be adversely affected."
+  },
+  {
+   "id": 102,
+   "desc": "The company is measured against high quality standards and stringent performance requirements by its\r\ncustomers. Any failures by the company to comply with these standards or performance requirements may lead\r\nto the cancellation of existing and future orders, recalls, liquidated damages or warranty and\r\nindemnity or liability claims, which could adversely affect the company's reputation, business, results from\r\noperations, financial conditions and cash flows."
+  },
+  {
+   "id": 103,
+   "desc": "The company may be required to issue performance bank guarantees for quality defects or delay in delivery,\r\nwhich could adversely affect its reputation, business, results from operations, financial conditions\r\nand cash flows."
+  },
+  {
+   "id": 104,
+   "desc": "Any failures to protect or enforce the company's rights to own or use trademarks and brand name and identity\r\ncould have an adverse effect on its business, goodwill and competitive position."
+  },
+  {
+   "id": 105,
+   "desc": "The company derives a significant portion of its revenues from the sale of tactical systems, which represented\r\n59.55%, 58.37, 77.24%, 83.90%of the company's revenue from operations for the three months ended June 30,\r\n2026 and Fiscals 2026, 2025, 2024, respectively. Any decline in the demand for its tactical systems\r\nwould have an adverse effect on the company's business, financial condition, results of operations and cash\r\nflows."
+  },
+  {
+   "id": 106,
+   "desc": "The company has in the past entered into related party transactions, inter alia, sale of goods, purchase of project\r\nmaterials, technical support services - payables, remuneration paid to directors, reimbursement of\r\nexpenses, etc and may continue to do so in the future."
+  },
+  {
+   "id": 107,
+   "desc": "The company has a history of negative cash flows from operating activities and decrease in cash and cash\r\nequivalents. The company had negative net cash flow (used in) operating activities of Rs.(146.83) million, Rs.(632.16)\r\nmillion and Rs.(1,361.19) million and net decrease in cash and cash equivalents of Rs.(98.59) million,\r\nRs.(632.91) million and Rs.(137.49) million in the three months ended June 30, 2026 and Fiscals 2026 and\r\n2025, respectively. If the company is unable to generates adequate revenue and manage its cash flows and\r\nexpenses, it may have an impact on the company's results of operations, business and cash flows.\r\n"
+  },
+  {
+   "id": 108,
+   "desc": "The company operations are dependent on research and development (\"R&D\"), thus its inability to introduce\r\nnew products and respond to changing customer preferences in a timely and effective manner, may\r\nhave an adverse effect on the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 109,
+   "desc": "Any shutdown of the company's existing research centre or other production problems caused by unforeseen\r\nevents may reduce sales and adversely affect its business, cash flows, results of operations and\r\nfinancial condition."
+  },
+  {
+   "id": 110,
+   "desc": "Post the filing of the Previous DRHP, certain complaints have been made against the Company by\r\ncertain persons including anonymous person/ person using pseudonym to, inter alia, SEBI, the\r\nBRLMs, Stock Exchanges, the Ministry of Defence, Government of India and the Department for\r\nPromotion of Industry and Internal Trade, as applicable. Such complaints may adversely affect the company's\r\nreputation, business and if they result in legal claims against the company, it could requires the company to incur\r\nexpenditure and management attention in defending such legal claims. There is no assurance that\r\nthere will not be further complaints against the Company which might divert the time, attention and\r\nresources of its management."
+  },
+  {
+   "id": 111,
+   "desc": "The company's business works on a longer gestation period wherein, there is considerable time gap between the\r\nreceipt of order and the payment, thereby affecting its working capital requirements and profitability\r\nof the business. Any failures in arranging adequate working capital for the company operations or furnishing\r\nperformance bank guarantees may adversely affect its business, results of operations, cash flows and\r\nfinancial condition."
+  },
+  {
+   "id": 112,
+   "desc": "The company is dependent on its contract manufacturers for the large scale manufacturing of most of the company's\r\nproducts and this subjects it to risk which, if realized, could materially and adversely affect the company's\r\nbusiness, results of operations and financial condition. Further, any delays, quality issues, or\r\ndisruptions can adversely impact its business."
+  },
+  {
+   "id": 113,
+   "desc": "The company may not qualify for or win bids to further expand its business, which may have an adverse effect\r\non the company's business, financial condition, results of operations and prospects. Further, the number of\r\norders the company has received in the past, its current order book and the company's growth rate may not be indicative\r\nof the number of orders its will receive in future. Any delays in execution of the company orders expose it to\r\nrevenue volatilities adversely impacting the company's revenue from operations, cash flows and financial\r\nconditions."
+  },
+  {
+   "id": 114,
+   "desc": "The company has delayed in making certain regulatory filings required to be made with the RoC under\r\napplicable law in the three months ended June 30, 2026 and Fiscals 2026, 2025 and 2024. Any delay\r\nin regulatory filings by the company in the future, may result in the imposition of penalties and in turn may have\r\nan adverse effect on its business, financial condition, results of operation and cash flows."
+  },
+  {
+   "id": 115,
+   "desc": "Certain rights granted to the company's investors under the Shareholders Agreement may affect its operations\r\npost-listing, and certain provisions of the Shareholders Agreement will continue to survive the listing\r\nof the Equity Shares."
+  },
+  {
+   "id": 116,
+   "desc": "The company depends on its Promoters, Key Managerial Personnel, and other senior management and skilled\r\nand qualified personnel with technical expertise, and if the company is unable to recruit and retain them, its\r\nbusiness and the company's ability to operates or grow its business may be adversely affected."
+  },
+  {
+   "id": 117,
+   "desc": "Failures to compete effectively against the company's competitors and new entrants to the industry may adversely\r\naffect its business, financial condition and results of operations."
+  },
+  {
+   "id": 118,
+   "desc": "The company's products are complex and technologically advanced and could have unknown defects or errors\r\nwhich could lead to accidents and injury of other aerial or ground objects, including living beings,\r\nwhich in turn may have an adverse effect on the company's business, financial condition and results of\r\noperations."
+  },
+  {
+   "id": 119,
+   "desc": "The company could incur losses under its fixed price contracts as a result of cost overruns, delays in delivery\r\nor failures to meet contract specifications which may have an adverse effect on the company's business, financial\r\ncondition and results of operations."
+  },
+  {
+   "id": 120,
+   "desc": "If the company is unable to maintain its relationships with the company's system integrators or if any of them change\r\nthe terms of their arrangements with the company, its business could be adversely affected."
+  },
+  {
+   "id": 121,
+   "desc": "The company has significant employee benefit expenses, such as salaries and bonus, gratuity, staff welfare\r\nexpenses, expense on ESOP and contribution to provident and other funds. In case the company faces an increase\r\nin employee benefit expenses that the company is unable to pass on to its customers, the company may be prevented\r\nfrom maintaining its competitive advantage and the company profitability may be impacted."
+  },
+  {
+   "id": 122,
+   "desc": "The Company will not receive any proceeds from the Offer for Sale. The company's Selling Shareholders will\r\nreceive the proceeds from the Offer for Sale."
+  },
+  {
+   "id": 123,
+   "desc": "Security breach in classified government systems could adversely affect the company's business."
+  },
+  {
+   "id": 124,
+   "desc": "The company operations involve activities and materials which are hazardous in nature and could result in a\r\nsuspension of operations, injury to its personnel, emission of pollutants and/or the imposition of civil\r\nor criminal liabilities which could adversely affect the company's business, results of operations, cash flow and\r\nfinancial condition."
+  },
+  {
+   "id": 125,
+   "desc": "An inability to effectively manage the company's growth, implement its strategies and expansion plan may have\r\nan adverse effect on the company's business prospects and future financial performance."
+  },
+  {
+   "id": 126,
+   "desc": "The company is dependent on third party transportation and logistics service providers. Any increase in the\r\ncharges of these entities or any defect, damage or destruction caused to its products during the\r\nprocess of delivery could adversely affect the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 127,
+   "desc": "The Company is involved in certain outstanding legal and regulatory proceedings. Further, one of\r\nthe company's Directors is involved in certain outstanding legal proceedings. Any adverse decision in such\r\nproceedings may have an adverse effect on its business, financial condition, cash flows and results\r\nof operations."
+  },
+  {
+   "id": 128,
+   "desc": "The company has incurred indebtedness and an inability to obtain further financing or to comply with repayment and\r\nother covenants in its financing agreements could adversely affect the company's business, results of operations, cash flows\r\nand financial condition."
+  },
+  {
+   "id": 129,
+   "desc": "The industry in which the company operates are subject to significant technical, competitive, operational and\r\nregulatory challenges globally and in India, which could adversely affect the company's business, results of\r\noperations, financial condition and cash flows."
+  },
+  {
+   "id": 130,
+   "desc": "The company's Registered Office (which is also its research centre) and Corporate Office are not located on\r\nland owned by it and the company has only leasehold rights. In the event its lose or are unable to renew such\r\nleasehold rights, the company's business, financial condition and results of operations may be adversely affected."
+  },
+  {
+   "id": 131,
+   "desc": "The company's Corporate Office has been leased to it by one of the company's Promoters. Its cannot assure you that the company\r\ncould not have achieved more favorable terms had such transactions been entered into with unrelated\r\nparties and that such transactions, will not have an adverse effect on its business, results of\r\noperations, financial condition and cash flows."
+  },
+  {
+   "id": 132,
+   "desc": "If the company is unable to establish and maintain an effective internal controls and compliance system, its\r\nbusiness and reputation could be adversely affected."
+  },
+  {
+   "id": 133,
+   "desc": "Technology failures could disrupt the company operations and adversely affect its business operations and\r\nfinancial performance."
+  },
+  {
+   "id": 134,
+   "desc": "There have been certain instances of delays in payment of statutory dues by the company in the past. Any delay\r\nin payment of statutory dues by the company in future, may result in the imposition of penalties and in turn may\r\nhave an adverse effect on its business, financial condition, results of operation and cash flows."
+  },
+  {
+   "id": 135,
+   "desc": "The loss of certain independent certification and accreditation of the company's products and the manufacturing\r\npractices that the company has adopted could harm its business."
+  },
+  {
+   "id": 136,
+   "desc": "Exchange rate fluctuations may adversely affect the company's business, financial conditions, cash flows and\r\nresults of operations."
+  },
+  {
+   "id": 137,
+   "desc": "The company has certain contingent liabilities that have been disclosed in its financial statements, which if\r\nthey materialize, may adversely affect the company's results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 138,
+   "desc": "The company may be unable to detect, deter and prevent all instances of fraud or negligence or other misconduct\r\ncommitted by its employees, customers or other third parties, which may have a material adverse\r\neffect on the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 139,
+   "desc": "The company's insurance coverage may not be adequate or its may incur uninsured losses or losses in excess of\r\nthe company's insurance coverage which may impact its financial condition, cash flows and results in\r\noperations."
+  },
+  {
+   "id": 140,
+   "desc": "Certain sections of this Red Herring Prospectus disclose information from the industry report titled\r\n\"Assessment of Global and Indian Defence Electronics and Technology Industry\" which is a paid\r\nreport and commissioned and paid for by the company exclusively in connection with the Offer and any reliance\r\non such information for making an investment decision in the Offer is subject to inherent risks."
+  },
+  {
+   "id": 141,
+   "desc": "The company's Promoters, its Directors and, certain Key Managerial Personnel and Senior Management may\r\nhave interests in the Company in addition to their remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 142,
+   "desc": "Most of the company's Directors does not have prior experience of holding a directorship in a company listed on\r\nthe Stock Exchanges which may subject it to adverse regulatory actions if the company is not able to comply\r\nwith applicable laws, resulting in an impact on the price of its Equity Shares."
+  },
+  {
+   "id": 143,
+   "desc": "Certain non-GAAP financial measures and certain other statistical information relating to the company\r\noperations and financial performance have been included in this Red Herring Prospectus. These non-\r\nGAAP financial measures are not measures of operating performance or liquidity defined by Ind AS\r\nand may not be comparable."
+  },
+  {
+   "id": 144,
+   "desc": "Any downgrade in the company's credit rating may restrict its access to capital and thereby adversely affect the company's\r\nbusiness, financial conditions, cash flows and results of operations."
+  },
+  {
+   "id": 145,
+   "desc": "The Company has recently undertaken a bonus issue and a sub-division of the face value of the Equity\r\nShares. There may be historical per-share financial metrics not adjusted for these corporate actions,\r\nwhich will not be comparable with the data presented in this RHP and should not be relied upon."
+  }
+ ],
+ "about": "Its a global defence electronics original equipment manufacturer (\"OEM\"). We design, develop and manufacture sensing, processing, communication and guidance systems for surveillance, reconnaissance, targeting, and control. The company has developed a diversified product portfolio including thermal imaging cores, weapon sights, hand-held thermal imaging binoculars, targeting systems, missile seekers, fire control systems, missile guidance systems amongst others to enable autonomy on the battlefield.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 21,
+   "amt": 14700
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 273,
+   "amt": 191100
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 294,
+   "amt": 205800
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 68,
+   "shares": 1428,
+   "amt": 999600
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 69,
+   "shares": 1449,
+   "amt": 1014300
+  }
+ ],
+ "slug": "tonbo-imaging-india-ltd"
+}

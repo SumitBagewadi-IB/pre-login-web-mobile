@@ -1,0 +1,354 @@
+{
+ "compDetails": {
+  "ipoId": 67414,
+  "compName": "Fractal Analytics Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE212S01015",
+  "slug": "fractal-analytics-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-02-09",
+  "endDt": "2026-02-11",
+  "listedDt": "2026-02-16",
+  "allotDt": "2026-02-12",
+  "creditOfShares": "2026-02-13",
+  "initiationOfRefunds": "2026-02-13",
+  "compCategory": "Mainboard",
+  "lowLt": 857,
+  "uppLt": 900,
+  "lotSize": 16,
+  "exchange": [
+   "NSE",
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 2833.9
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 4437.3,
+    "totalProfit": 286.8,
+    "totalRevenue": 3299.7
+   },
+   {
+    "year": 2025,
+    "totalAssets": 2873.5,
+    "totalProfit": 220.6,
+    "totalRevenue": 2765.4
+   },
+   {
+    "year": 2024,
+    "totalAssets": 2392,
+    "totalProfit": -54.7,
+    "totalRevenue": 2196.3
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 3771.8,
+    "totalProfit": 186.5,
+    "totalRevenue": 1866.2
+   },
+   {
+    "year": 2025,
+    "totalAssets": 2312.1,
+    "totalProfit": 132.1,
+    "totalRevenue": 1436.6
+   },
+   {
+    "year": 2024,
+    "totalAssets": 1961.8,
+    "totalProfit": 121.8,
+    "totalRevenue": 1159
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-02-09",
+   "qib": 4.18,
+   "nii": 1.06,
+   "employee": 0.61,
+   "retail": 1.03,
+   "total": 2.66
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Leading Player in a large and growing AI market."
+  },
+  {
+   "id": 2,
+   "desc": "Long-standing and growing relationships with marquee, global clients contributing to a diversified\r\nrevenue base."
+  },
+  {
+   "id": 3,
+   "desc": "Deep and integrated technical, domain, and functional expertise."
+  },
+  {
+   "id": 4,
+   "desc": "Track record of inventing and investing to benefit clients."
+  },
+  {
+   "id": 5,
+   "desc": "Experienced founders-led management team focused on building Fractal for the long term."
+  }
+ ],
+ "risks": [
+  {
+   "id": 53,
+   "desc": "Security breaches, cyber-attacks, computer viruses and hacking activities may cause material adverse\r\neffects on the company's business, financial performance and results of operations and expose the company to liability, which\r\ncould adversely affect its business and  the company's reputation."
+  },
+  {
+   "id": 54,
+   "desc": "The company's success depends on its ability to attract, retain and expand relationships with the company's clients.The company\r\nderived 54.2% of its revenue from operations in the company's Fractal.ai segment from the company's top-10 clients, of\r\nwhich one client contributed 8.2% of its revenue, in the six months ended September 30, 2025. The company also\r\nderived 79.6% of its revenue from operations in the company's Fractal.ai segment from its existing \"Must Win\r\nClients\" (\"MWC\") in the six months ended September 30, 2025. If the company cannot maintain and expand its\r\nrelationships with the company's  existing client base or add new clients, the company's  business, financial condition, cash\r\nflows and results of operations may be adversely affected."
+  },
+  {
+   "id": 55,
+   "desc": "The company's focus industries - consumer packaged goods and retail (\"CPGR\"), technology, media and telecom\r\n(\"TMT\"), healthcare and life sciences (\"HLS\"), and banking, financial services and insurance\r\n(\"BFSI\") contributed 37.5%, 27.2%, 17.0%, and 12.2%, respectively in the six months ended September\r\n30, 2025 to the company's  revenue from operations in the Fractal.ai segment. Any decrease in demand for AI\r\nsolutions in these industries could adversely affect its business, financial condition and results of\r\noperations."
+  },
+  {
+   "id": 56,
+   "desc": "The company's had a net loss in Fiscal 2024 and losses before exceptional items and tax expense in Fiscals 2024\r\nand 2023. There is no assurance that the company will not incur losses in the future as the company expands the company's  operations."
+  },
+  {
+   "id": 57,
+   "desc": "The Company, Subsidiaries, and two of its Directors are involved in certain legal proceedings. Any\r\nadverse decision in such proceedings may render the company/them liable to liabilities/penalties and may adversely\r\naffect its business, cash flows and reputation."
+  },
+  {
+   "id": 58,
+   "desc": "The company deriveds 64.9%, 64.1%, 65.2%, 61.9% and 66.0% of its revenue from operations from the United\r\nStates of America for the six months ended September 30, 2025, six months ended September 30, 2024,\r\nFiscal 2025, Fiscal 2024 and Fiscal 2023 respectively. The company's global operations involve challenges and\r\nrisks that could increase its expenses, adversely affect the company's results of operations and require increased\r\ntime and attention from its management."
+  },
+  {
+   "id": 59,
+   "desc": "The company's business depends on the quality and successful implementation of its AI solutions. Delays or\r\nfailures in meeting contractual timelines or the expectation of the company's clients may result in cost overrun, loss\r\nof business and disputes which in turn could adversely impact its business, financial condition and\r\nresults of operations."
+  },
+  {
+   "id": 60,
+   "desc": "The company has incurred negative cash flows in the past. There is no assurance that the company will not incur losses in\r\nthe future as the company expands the company's  operations."
+  },
+  {
+   "id": 61,
+   "desc": "The company may be adversely affected by the evolving laws and regulations governing its business and the\r\nintroduction of any new applicable laws and regulations in the jurisdictions the company operates in. Failures to\r\ncomply with the existing, and changes to, laws and regulations applicable to the company's business could subject\r\nthe Company to enforcement actions and penalties and otherwise harm its business."
+  },
+  {
+   "id": 62,
+   "desc": "The company's Statutory Auditor has noted certain observations in auditor's report under \"Report on Other Legal\r\nand Regulatory Requirements\" and in their reporting under the Companies (Auditor's Report) Order,\r\n2020."
+  },
+  {
+   "id": 63,
+   "desc": "The company's success depends on its ability to adapt to changes in client or market preferences and to adopt new\r\ntechnologies. The company's failures to does so could adversely affect its business and results of operations."
+  },
+  {
+   "id": 64,
+   "desc": "The development and use of AI, including Gen AI, requires the company to retain skilled talent. If the company fails to attract,\r\nretain, train and optimally utilize these professionals, or if there is an increase in employee costs, the company's\r\nbusiness may be unable to grow and its results of operations and profitability could decline."
+  },
+  {
+   "id": 65,
+   "desc": "Internal or external fraud or misconduct by the company's employees or consultants could adversely affect its\r\nreputation and the company's results of operations."
+  },
+  {
+   "id": 66,
+   "desc": "The company's cash flows and results of operations may be adversely affected if the company is unable to collect on billed\r\nand unbilled receivables from clients and the company may not be able to recognize revenues, which may cause\r\nthe company's margins to fluctuate."
+  },
+  {
+   "id": 67,
+   "desc": "One of its Promoters, Rupa Krishnan Agrawal, does not possess adequate experience in the industry\r\nin which the company operates."
+  },
+  {
+   "id": 68,
+   "desc": "The company is required to comply with certain restrictive covenants under its financing agreements. Any noncompliance\r\nunder these agreements may lead to, amongst others, accelerated repayment schedules and\r\nsuspension of further drawdowns, which may adversely affect the company's business, results of operations,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 69,
+   "desc": "The company intend to utilize a portion of the Net Proceeds for funding its capital expenditure requirements for\r\npurchase of laptops for which the company has not entered into any definitive agreement and there may be delay\r\nin placement of such orders."
+  },
+  {
+   "id": 70,
+   "desc": "There have been certain instances of delays in the payment of statutory dues by the Company and\r\nSubsidiaries in the past. Any delay in payment of statutory dues by the company in future, may result in the\r\nimposition of penalties and in turn may have an adverse effect on the Company's business, financial\r\ncondition, results of operation and cash flows."
+  },
+  {
+   "id": 71,
+   "desc": "The company intend to utilize a portion of the Net Proceeds for setting up new office premises in India for which\r\nthe company has not entered into any definitive arrangements and there may be delay in deployment of the Net\r\nProceeds."
+  },
+  {
+   "id": 72,
+   "desc": "The company has certain contingent liabilities in  the company's Restated Consolidated Financial Information, which may\r\nadversely affect its financial condition if they materialize."
+  },
+  {
+   "id": 73,
+   "desc": "The company has included certain operational metrics and non-GAAP measures related to its operations and\r\nfinancial performance. These operational metrics and non-GAAP measures may not be comparable\r\nwith financial or operational information of similar nomenclature computed and presented by other\r\ncompanies."
+  },
+  {
+   "id": 74,
+   "desc": "The company's business is subject to evolving laws regarding AI, privacy, data protection and other related matters.\r\nMany of these laws are subject to change and could result in claims, changes to its business practices,\r\nmonetary penalties, increased cost of operations, which may harm the company's business."
+  },
+  {
+   "id": 75,
+   "desc": "The company's pricing structures may not accurately anticipate the cost, complexity and duration of its work,\r\nwhich could consequently impact the company's profitability."
+  },
+  {
+   "id": 76,
+   "desc": "Exchange rate fluctuations may adversely affect the company's results of operations as a significant portion of its\r\nrevenues are denominated in foreign currencies and may adversely affect the value of the company's Equity\r\nShares."
+  },
+  {
+   "id": 77,
+   "desc": "The company faces ethical and reputational risks associated with the use of  the company's AI (including Gen AI) technology\r\nand algorithms, and instances of negative publicity can affect its business, financial condition, results\r\nof operations and cash flows."
+  },
+  {
+   "id": 78,
+   "desc": "The company may not be able to prevent unauthorized use of its proprietary tools and other information and the company's\r\nintellectual property rights may not be adequate to protect its business and competitive position. The company\r\nmay also be subject to claims by third parties, which are extremely costly to defend, could require the company to\r\npay damages and could limit its ability to use certain technologies, thereby adversely impacting the company's\r\nresults of operations and profitability."
+  },
+  {
+   "id": 79,
+   "desc": "The company depends on the effectiveness of its marketing efforts to enhance sales of the company's AI solutions. Any failures\r\nin the company's marketing efforts could adversely impact its business and financial condition. Further, the company's\r\nbusiness depends on a strong brand and corporate reputation and if the company is not able to maintain and\r\nenhance its brand, the company's ability to grow its business and our results of operations and financial\r\ncondition may be adversely affected."
+  },
+  {
+   "id": 80,
+   "desc": "The company faces intense competition in the company's markets, and the company may lack sufficient financial or other resources to\r\nmaintain or improve the company's competitive position and may experience reduced operating margins and loss\r\nof market share."
+  },
+  {
+   "id": 81,
+   "desc": "If the company faces immigration or work permit restrictions in any country where the company has operations, then he company's\r\nbusiness, financial condition, results of operations and prospects may be adversely affected."
+  },
+  {
+   "id": 82,
+   "desc": "The company may fails to identify or successfully acquire target businesses and he company's acquisitions could prove\r\ndifficult to integrate which could disrupt its business and strain he company's resources."
+  },
+  {
+   "id": 83,
+   "desc": "Artificial general intelligence may disrupt the market and adversely affect the company's business model and ability\r\nto compete."
+  },
+  {
+   "id": 84,
+   "desc": "The company's ability to implement AI solutions depends in part on its ability to operate with third-party services\r\nand any failures to does so could adversely impact its operations."
+  },
+  {
+   "id": 85,
+   "desc": "The company depends on computing infrastructure operated by third parties to support some of its clients and any\r\nerrors, disruption, performance problems, or failures in their or he company's operational infrastructure could\r\nadversely affect its business, financial condition, and results of operations."
+  },
+  {
+   "id": 86,
+   "desc": "If open source software programmers, many of whom the company does not employ, or he company's own internal\r\nprogrammers do not continue to develop and enhance open source technologies, the company may be unable to\r\ndevelop new technologies, adequately enhance its existing technologies or meet client requirements for\r\ninnovation, quality and price, thereby adversely affecting he company's business, results of operations and\r\nfinancial condition."
+  },
+  {
+   "id": 87,
+   "desc": "Failures to obtain or renew the company's statutory and regulatory licenses, approvals, consents, registrations and\r\npermissions to carry out its operations in a timely manner, or at all, may adversely affect he company's business,\r\nfinancial condition, cash flows and results of operations."
+  },
+  {
+   "id": 88,
+   "desc": "There have been inadvertent inaccuracies in certain of he company's regulatory filings and the company has either lost or\r\nbeen unable to locate certain of its historical regulatory filings and corporate records. The company cannot\r\nassure you that no legal or regulatory actions will be initiated against the company in the future in relation to any\r\nsuch discrepancies/ inconsistencies."
+  },
+  {
+   "id": 89,
+   "desc": "Any failures to offer quality maintenance and support services for the company's clients may harm its relationships\r\nwith he company's clients and, consequently, he company's business."
+  },
+  {
+   "id": 90,
+   "desc": "One of its Promoters, and also he company's Whole-time Director and group chief executive and executive vicechairman,\r\nSrikanth Velamakanni, had pledged some of his Equity Shares in favor of 360 ONE Prime\r\nLimited. In the event that any encumbrance is enforced, it may dilute the shareholding of its Promoter,\r\nwhich could adversely affect the company's business and reputation. Additionally, post Offer, the company's Promoters will\r\nhold less than 20% of the post-Offer Equity Share capital of the Company and the shortfall of the\r\nminimum promoter contribution will be met by GLM Family Trust, one of he company's Shareholders."
+  },
+  {
+   "id": 91,
+   "desc": "Certain of its Promoters, he company's Directors, Key Managerial Personnel, and members of its Senior\r\nManagement have interests in the Company in addition to their remuneration and reimbursement of\r\nexpenses which may lead them to make decisions that is in their best individual interest which may not\r\nalways be in the best interest of the Company."
+  },
+  {
+   "id": 92,
+   "desc": "Certain Directors of the Company may be associated with ventures which may be engaged in\r\noverlapping line of business that are an alternative to he company's AI solutions. Any conflict of interest which\r\nmay occur between  the company's business and the activities undertaken by such companies, could adversely affect\r\nits business, prospects, results of operations and financial condition."
+  },
+  {
+   "id": 93,
+   "desc": "The has entered into, and will continue to enter into, related party transactions that may potentially\r\ninvolve conflicts of interest and may be subject to additional approvals and compliances under\r\napplicable law."
+  },
+  {
+   "id": 94,
+   "desc": "The company may not be able to obtain financing on favorable terms or at all, and any failures to raise needed\r\nfunds may impact its iquidity, business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 95,
+   "desc": "Certain of its Subsidiaries have incurred losses in the six months ended September 30, 2024, and in\r\nthe last three Fiscals. If they continue to incur losses, the company may be required to continue providing financial\r\nsupport to them which may adversely affect the company's consolidated cash flows, results of operations and\r\nfinancial condition. The company cannot assure you that its investments will enhance their profitability or yield\r\nintended results."
+  },
+  {
+   "id": 96,
+   "desc": "The company relies primarily on third-party insurance policies to insure its operations-related risks. If the company's\r\ninsurance coverage is insufficient for the needs of its business or the company's insurance providers are unable\r\nto meet their obligations, the company may not be able to mitigate the risks facing its business, which could\r\nadversely affect the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 97,
+   "desc": "The Company will not receive the entire proceeds from the Offer. Some of  the company's Shareholders are selling\r\nEquity Shares in the Offer and will receive proceeds as part of the Offer for Sale."
+  },
+  {
+   "id": 98,
+   "desc": "After the completion of the Offer, certain of its existing and future Shareholders may be able to exert\r\nsignificant influence over the Company which may limit your ability to influence the outcome of matters\r\nsubmitted for approval of its Shareholders."
+  },
+  {
+   "id": 99,
+   "desc": "The company is potentially subject to anti-corruption, anti-bribery, anti-money laundering, financial and\r\neconomic sanctions and similar laws, and non-compliance with such laws can subject the company to\r\nadministrative, civil and criminal fines and penalties, all of which could adversely affect its business,\r\nprospects, financial condition, results of operations, and cash flows."
+  },
+  {
+   "id": 100,
+   "desc": "The Company has issued securities during the preceding one year at a price that may be below the Offer\r\nPrice."
+  },
+  {
+   "id": 101,
+   "desc": "Certain sections of this Red Herring Prospectus contain information from the Everest Report which has\r\nbeen commissioned and paid for by the company and any reliance on such information for making an investment\r\ndecision in this offering is subject to inherent risks."
+  },
+  {
+   "id": 102,
+   "desc": "The valuation reports obtained for acquisitions or divestments of business/undertakings, mergers,\r\namalgamations, any revaluations of assets, etc. in the last 10 years are based on various assumptions\r\nand may not be indicative of the true value of the subject matter to which they relate."
+  },
+  {
+   "id": 103,
+   "desc": "If the company is unable to establish and maintain effective internal controls and compliance systems, the company\r\nbusiness and reputation could be adversely affected."
+  },
+  {
+   "id": 104,
+   "desc": "The company's offices, including the company's Registered Office are located on leased premises or in co-working spaces. If\r\nthese leases are terminated or not renewed on terms acceptable to the company, it could have a material adverse\r\neffect on its business, financial condition and results of operations."
+  },
+  {
+   "id": 105,
+   "desc": "If the Company is classified as a passive foreign investment company for U.S. federal income tax\r\npurposes, U.S. investors in the Offered Shares may be subject to adverse U.S. federal income tax\r\nconsequences."
+  },
+  {
+   "id": 106,
+   "desc": "U.S. persons who hold 10% or more of the total voting power or value of the Company may be subject\r\nto U.S. federal income taxation on its undistributed earnings."
+  }
+ ],
+ "about": "Founded in 2000, we are a globally recognized enterprise AI company with a vision to power human decisions in our clients' enterprises. We support large global enterprises with data-driven insights and assist them in their decision making through our end-to-end AI solutions, which we build by leveraging our technical, domain and functional capabilities developed over our operating history of over 25 years. As of\r\nSeptember 30, 2025, our full suite of AI solutions is organized under two segments: Fractal.ai (comprising AI services and AI products primarily hosted on Cogentiq, an agentic AI platform designed to help enterprises accelerate their business transformation and decision systems through a pre-built suite of agents, tools, and connectors with inter-operability features) and Fractal Alpha (comprising independent AI businesses, either incubated or acquired, providing subscription or licensable offerings).",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 16,
+   "amt": 14400
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 208,
+   "amt": 187200
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 224,
+   "amt": 201600
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 69,
+   "shares": 1104,
+   "amt": 993600
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 70,
+   "shares": 1120,
+   "amt": 1008000
+  }
+ ],
+ "slug": "fractal-analytics-ltd"
+}

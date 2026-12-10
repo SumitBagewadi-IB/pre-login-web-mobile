@@ -1,0 +1,389 @@
+{
+ "compDetails": {
+  "ipoId": 94357,
+  "compName": "Sunshine Pictures Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1B3O01011",
+  "slug": "sunshine-pictures-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-08-18",
+  "endDt": "2026-08-20",
+  "listedDt": "2026-08-25",
+  "allotDt": "2026-08-21",
+  "creditOfShares": "2026-08-24",
+  "initiationOfRefunds": "2026-08-24",
+  "compCategory": "Mainboard",
+  "lowLt": 342,
+  "uppLt": 360,
+  "lotSize": 41,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 282.14
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2025,
+    "totalAssets": 131.69,
+    "totalProfit": 34.46,
+    "totalRevenue": 103.33
+   },
+   {
+    "year": 2024,
+    "totalAssets": 97.58,
+    "totalProfit": 53.35,
+    "totalRevenue": 133.8
+   },
+   {
+    "year": 2023,
+    "totalAssets": 38.57,
+    "totalProfit": 2.31,
+    "totalRevenue": 26.51
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 179.8,
+    "totalProfit": 40.02,
+    "totalRevenue": 74.44
+   },
+   {
+    "year": 2025,
+    "totalAssets": 131.32,
+    "totalProfit": 35.08,
+    "totalRevenue": 103.33
+   },
+   {
+    "year": 2024,
+    "totalAssets": 96.75,
+    "totalProfit": 52.45,
+    "totalRevenue": 133.8
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-08-18",
+   "qib": 123.52,
+   "nii": 197.04,
+   "employee": 0,
+   "retail": 56.6,
+   "total": 105.81
+  }
+ ],
+ "strength": [
+  {
+   "id": 4,
+   "desc": "Experienced Promoters supported by senior management team."
+  },
+  {
+   "id": 5,
+   "desc": "Establishes Track Record and long-standing relationships in the industry."
+  },
+  {
+   "id": 6,
+   "desc": "Differentiated and Robust Business Model."
+  }
+ ],
+ "risks": [
+  {
+   "id": 64,
+   "desc": "The company's success is primarily dependent on audience acceptance of its film, web series and TV serials, which is extremely difficult to predict and therefore inherently risky."
+  },
+  {
+   "id": 65,
+   "desc": "The company is dependent on the Indian box office success of its films from which a significant portion of the company's revenue is derived and its ability to exploit and monetize the company's project is limited to the rights that its retain or own."
+  },
+  {
+   "id": 66,
+   "desc": "The company's Promoters and members of the Promoter Group will continue jointly to retain majority control over the Company after the Offer, which will allow them to determine the outcome of matters submitted to shareholders for approval."
+  },
+  {
+   "id": 67,
+   "desc": "The company derives the majority of its revenue from the company's top 5 customers i.e., the Studios and independent distributors. Any loss of these customers or loss of revenue from any of these customers could have a material adverse effect on its business, financial condition, results of operations and cash flow."
+  },
+  {
+   "id": 68,
+   "desc": "Some viewers or civil society organisations may find the company's film content objectionable."
+  },
+  {
+   "id": 69,
+   "desc": "The company has in past entered into related party transactions and its may continue to do so in the future."
+  },
+  {
+   "id": 70,
+   "desc": "The company's ability to successfully complete its own productions, to enter into co-productions and to acquires content depends on its ability to maintain cordial relationships with creative talent and other industry participants."
+  },
+  {
+   "id": 71,
+   "desc": "The company has sustained negative cash flows from operating activities in the past and may experience earnings declines or operating losses or negative cash flows from operating activities in the future."
+  },
+  {
+   "id": 72,
+   "desc": "The company's business is working capital intensive. If the company experiences insufficient cash flows to enable it to make required payments on its debt or fund working capital requirements, there may be an adverse effect on the company's results of operations."
+  },
+  {
+   "id": 73,
+   "desc": "The company does not own the hardware or equipment required for its content production."
+  },
+  {
+   "id": 74,
+   "desc": "Delays, cost overruns, cancellation or abandonment of the completion or release of films, web series or television serial may have an adverse effect on the company's business."
+  },
+  {
+   "id": 75,
+   "desc": "The average cost of acquisition of Equity Shares by the company's Promoters could be lower than the floor price."
+  },
+  {
+   "id": 76,
+   "desc": "The company's Promoter, Vipul Amrutlal Shah, holds interest in the company's Promoter Group entity which is authorised to undertake business activities which are similar to the business conducted by the Company."
+  },
+  {
+   "id": 77,
+   "desc": "The company may not be able to collect receivables due from its clients, in a timely manner, or at all, which may adversely affect the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 78,
+   "desc": "The Company and its Promoters Directors are involved in litigation proceedings that may have a material adverse outcome."
+  },
+  {
+   "id": 79,
+   "desc": "The company may has certain contingent liabilities, and its financial condition and profitability may be adversely affected if any of these contingent liabilities materialize."
+  },
+  {
+   "id": 80,
+   "desc": "The company's Promoters will retain majority shareholding and control over the Company post Offer and therefore exercise significant control over the Company, including its Board, and its may faces challenges in managing and executing the company's growth strategies, which may adversely affect its business, financial condition, results of operations and future prospects."
+  },
+  {
+   "id": 81,
+   "desc": "The company has a limited global market penetration and its operations are concentrated to India."
+  },
+  {
+   "id": 82,
+   "desc": "The company does not own the premises of its Registered Office and storage facility."
+  },
+  {
+   "id": 83,
+   "desc": "The company's business model is project-based and its revenue streams are inherently volatile, which may adversely affect the company's financial performance."
+  },
+  {
+   "id": 84,
+   "desc": "The company has taken on lease the premises used as its Registered Office from the company's Promoter, and any adverse changes to the terms of such lease arrangement could disrupt its operations and adversely affect the company's business."
+  },
+  {
+   "id": 85,
+   "desc": "Any future bonus issuances of Equity Shares are dependent upon adequate availability of reserves. However, investors should not place any reliance on the Company making bonus share issuances in the future or issuing bonus shares in large ratios."
+  },
+  {
+   "id": 86,
+   "desc": "The company is subject to restrictive covenants under its financing agreements that could limit the company's flexibility in managing its business or to use cash or other assets."
+  },
+  {
+   "id": 87,
+   "desc": "The company has entered into certain credit facilities that are repayable on demand. Any unexpected demand for repayment of such facilities by the lenders may adversely affect its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 88,
+   "desc": "Inability to successfully compete for audiences with films released by other producers and distributors, and with other consumer leisure and entertainment activities."
+  },
+  {
+   "id": 89,
+   "desc": "The company's films are required to be certified by the Central Board of Film Certification."
+  },
+  {
+   "id": 90,
+   "desc": "Piracy of the company's content may adversely impact its revenues and business."
+  },
+  {
+   "id": 91,
+   "desc": "The Offer price of the company's Equity Shares may not be indicative of the market price of its Equity Shares after the Offer and the market price of the company's Equity Shares may decline below the Offer Price and you may not be able to sell your Equity Shares at or above the Offer Price."
+  },
+  {
+   "id": 92,
+   "desc": "The company is dependent on its Promoters and senior management and also on availability of experienced third-party heads of department for the company's projects. Any loss of, or its inability to attract or retain such persons could adversely affect the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 93,
+   "desc": "There may have been certain instances where the company has not filed certain forms in the past in compliance with certain statutory provisions of the Companies Act 1956/2023 which have resulted into non-compliances. Consequently, the company may be subject to regulatory actions and penalties."
+  },
+  {
+   "id": 94,
+   "desc": "TRP Ratings may affect the time slot as well as the extension of the television serial produced by the company."
+  },
+  {
+   "id": 95,
+   "desc": "The company's growth and launch of new businesses within the industry in which its operates may strain the company's resources."
+  },
+  {
+   "id": 96,
+   "desc": "The company cannot be certain that its services and products does not infringe upon the intellectual property rights of third parties."
+  },
+  {
+   "id": 97,
+   "desc": "Intensified competition may result in content price escalation which may restrict the company's ability to access content and/or talent."
+  },
+  {
+   "id": 98,
+   "desc": "The company's insurance policies may not be adequate to cover all losses incurred in the company's business. An inability to maintain adequate insurance cover to protect it from material adverse incidents in connection with the company's business may adversely affect its operations and profitability."
+  },
+  {
+   "id": 99,
+   "desc": "The company's ability to remain competitive may be adversely affected by rapid technological changes and its ability to access such technology."
+  },
+  {
+   "id": 100,
+   "desc": "The company's production budgets is subject to escalation which may adversely impact its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 101,
+   "desc": "The company may not be paid the full amount of box office revenues to which the company is entitled.\r\n"
+  },
+  {
+   "id": 102,
+   "desc": "The company could be adversely affected by strikes or other union job actions."
+  },
+  {
+   "id": 103,
+   "desc": "The company's financial position and results of operations fluctuate from period-to-period due factors such as commercial success or failures of film during such period and may not be indicative of results for future periods."
+  },
+  {
+   "id": 104,
+   "desc": "The company's Co-production agreement with reputed studios may contain restrictive clauses which may restrict its rights to an extent."
+  },
+  {
+   "id": 105,
+   "desc": "The company is required to obtain, renew or maintain statutory and regulatory permits, licenses and approvals to operate the company's business, and any delay or inability in obtaining, renewing or maintaining such permits, licenses and approvals could result in an adverse effect on its results of operations."
+  },
+  {
+   "id": 106,
+   "desc": "The Book Running Lead Manager to this Offer has limited experience in managing public issues on the Main Board of stock exchanges."
+  },
+  {
+   "id": 107,
+   "desc": "The company's funding requirements and the deployment of Net Proceeds are based on management estimates and have not been independently appraised."
+  },
+  {
+   "id": 108,
+   "desc": "Any variation in the utilisation of Net Proceeds of the Fresh Issue as disclosed in this Red Herring Prospectus shall be subject to compliance requirements, including prior shareholders' approval."
+  },
+  {
+   "id": 109,
+   "desc": "The company's operations may be adversely affected in case of accidents and similar risks at its shooting sites, which could expose it to material liabilities, loss in revenues and increased expenses."
+  },
+  {
+   "id": 110,
+   "desc": "Certain sections of this Red Herring Prospectus disclose information from the D&B Report which have been commissioned and paid for by the company exclusively in connection with the Offer and any reliance on such information for making an investment decision in the Offer is subject to inherent risks."
+  },
+  {
+   "id": 111,
+   "desc": "Any delay in payment of statutory dues or non-payment of statutory dues in dispute may attract financial penalties from the respective government authorities, which may have an adverse impact on the company's financial condition and cash flows."
+  },
+  {
+   "id": 112,
+   "desc": "The success of the company's Projects, to an extent also depends upon reviews."
+  },
+  {
+   "id": 113,
+   "desc": "Employee misconduct, errors or fraud could expose the company to business risks or losses that could adversely affect business prospects, results of operations and financial condition."
+  },
+  {
+   "id": 114,
+   "desc": "The company may not be able to successfully manage the growth of its operations and execute the company's growth strategies which may have an adverse effect on the company's business, financial condition, results of operations and future prospects."
+  },
+  {
+   "id": 115,
+   "desc": "The company's Promoters has provided personal guarantee for its borrowings to secure the company's credit facilities."
+  },
+  {
+   "id": 116,
+   "desc": "The Company will not receive any proceeds from the Offer for Sale."
+  },
+  {
+   "id": 117,
+   "desc": "The company's Promoter Directors is interested in the Company, in addition to regular remuneration or benefits and reimbursement of expenses."
+  },
+  {
+   "id": 118,
+   "desc": "If the company is unable to establish and maintain an effective internal controls and compliance system, its business and reputation could be adversely affected."
+  },
+  {
+   "id": 119,
+   "desc": "The company has declared dividends during the Fiscal 2024 whereas not declared in Fiscal 2025. Its ability to pay dividends in the future will depends upon its future earnings, financial condition, cash flows, working capital requirements and capital expenditures there is no assurance that the company would have sufficient profitability and cash flow to pay dividends to the Shareholders."
+  },
+  {
+   "id": 120,
+   "desc": "There are entities in India using the name \"Sunshine\" that are unrelated to the Company. Any failures to differentiate between the company and other unrelated entities by third parties may have an adverse effect on its business."
+  },
+  {
+   "id": 121,
+   "desc": "The company does not have adequate documents evidencing the past work experience of one of its Independent Director, Paresh Ganatra."
+  },
+  {
+   "id": 122,
+   "desc": "Subsequent to the listing of the Equity Shares, the company may be subject to surveillance measures, such as the Additional Surveillance Measures and the Graded Surveillance Measures by the Stock Exchanges in order to enhance the integrity of the market and safeguard the interest of investors."
+  },
+  {
+   "id": 123,
+   "desc": "The Equity Shares have never been publicly traded, and, after the Offer, the Equity Shares may experience price and volume fluctuations, and an active trading market for the Equity Shares may not develop. Further, the price of the Equity Shares may be volatile, and you may be unable to resell the Equity Shares at or above the Offer Price, or at all."
+  },
+  {
+   "id": 124,
+   "desc": "Any future issuance of Equity Shares, or convertible securities or other equity linked securities by the Company may dilute your shareholding and any sale of Equity Shares by its Promoters or members of the company's Promoter Group may adversely affect the trading price of the Equity Shares."
+  },
+  {
+   "id": 125,
+   "desc": "Fluctuation in the exchange rate between the Indian Rupee and foreign currencies may have an adverse effect on the value of the company's Equity Shares, independent of its operating results."
+  },
+  {
+   "id": 126,
+   "desc": "Rights of shareholders under Indian laws may be more limited than under the laws of other jurisdictions."
+  },
+  {
+   "id": 127,
+   "desc": "QIB and Non-Institutional Investors are not permitted to withdraw or lower their Bids (in terms of quantity of Equity Shares or the Bid Amount) at any stage after submitting a Bid."
+  },
+  {
+   "id": 128,
+   "desc": "The company has in this Red Herring Prospectus included certain non-GAAP financial measures and certain other industry measures related to its operations and financial performance. These non-GAAP measures and industry measures may vary from any standard methodology that is applicable across the India industry, and therefore may not be comparable with financial or industry related statistical information of similar nomenclature computed and presented by other companies."
+  }
+ ],
+ "about": "$2c",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 41,
+   "amt": 14760
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 533,
+   "amt": 191880
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 574,
+   "amt": 206640
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 67,
+   "shares": 2747,
+   "amt": 988920
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 68,
+   "shares": 2788,
+   "amt": 1003680
+  }
+ ],
+ "slug": "sunshine-pictures-ltd"
+}

@@ -1,0 +1,354 @@
+{
+ "compDetails": {
+  "ipoId": 97454,
+  "compName": "Bench Mark Infotech Services Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE2OKU01014",
+  "slug": "bench-mark-infotech-services-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-09-25",
+  "endDt": "2026-09-29",
+  "listedDt": "2026-10-05",
+  "allotDt": "2026-09-30",
+  "creditOfShares": "2026-10-01",
+  "initiationOfRefunds": "2026-10-01",
+  "compCategory": "SME",
+  "lowLt": 104,
+  "uppLt": 110,
+  "lotSize": 1200,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 42.44
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 74.07,
+    "totalProfit": 10.22,
+    "totalRevenue": 60.53
+   },
+   {
+    "year": 2025,
+    "totalAssets": 60.39,
+    "totalProfit": 5.83,
+    "totalRevenue": 50.04
+   },
+   {
+    "year": 2024,
+    "totalAssets": 39.33,
+    "totalProfit": 1.48,
+    "totalRevenue": 34.1
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-09-25",
+   "qib": 88.6153846153846,
+   "nii": 101.624193548387,
+   "employee": 0,
+   "retail": 96.9009345794393,
+   "total": 95.9734897870491
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Long Standing Customer Relationships with Repeat Order Flow."
+  },
+  {
+   "id": 2,
+   "desc": "Established Track Record of Execution Across Diverse Project Segments."
+  },
+  {
+   "id": 3,
+   "desc": "Integrated Business Model with End-to-End Service Capabilities Under One Roof."
+  },
+  {
+   "id": 4,
+   "desc": "Relationships with OEMs and Vendors."
+  },
+  {
+   "id": 5,
+   "desc": "Experienced Promoter with Strong Industry Expertise."
+  }
+ ],
+ "risks": [
+  {
+   "id": 52,
+   "desc": "We are dependent on certain key customers for a substantial portion of our revenues. Loss of\r\nrelationship with any of these customers may have an adverse effect on our profitability and results of\r\noperations."
+  },
+  {
+   "id": 53,
+   "desc": "We are dependent on a few vendors/ suppliers who are our OEM partners and we typically do not enter\r\ninto long-term contracts or arrangements with them. Any loss of such suppliers or any increase in the\r\nprice will have an adverse impact on our business and our revenue."
+  },
+  {
+   "id": 54,
+   "desc": "Significant proportion of our orders are from government related entities which award the contract\r\nthrough the process of tender. Tenders, typically, are awarded to the lower bidder once all other\r\neligibility criteria are met. Our performance could be adversely affected if we are not able to\r\nsuccessfully bid for these contracts or required to lower our bid value."
+  },
+  {
+   "id": 55,
+   "desc": "We generate a significant percentage of our revenue from operations from customers in Bihar, Odisha\r\nand West Bengal in India. If our operations in these states are negatively affected, our financial results\r\nand future prospects would be adversely impacted."
+  },
+  {
+   "id": 56,
+   "desc": "Our working capital requirements have fluctuated in the past and may continue to fluctuate in the\r\nfuture. Any inability to efficiently manage our working capital requirements, including timely\r\nrealization of trade receivables, may adversely affect our business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 57,
+   "desc": "Our financial condition could be materially and adversely affected if we fail to secure new government\r\nand PSU projects."
+  },
+  {
+   "id": 58,
+   "desc": "Any increase in the cost of, or a shortfall in the supply of IT Equipment's, may adversely affect the\r\npricing and supply of our products and have an adverse effect on our business, results of operations and\r\nfinancial condition."
+  },
+  {
+   "id": 59,
+   "desc": "Our success depends largely upon the knowledge and experience of our Promoters. Any loss of our\r\nPromoters and key managerial personnel or our ability to attract and retain them could adversely affect\r\nour business, operations and financial condition."
+  },
+  {
+   "id": 60,
+   "desc": "A significant portion of our assets comprises trade receivables. Any delay in realization, inability to\r\nrecover outstanding dues, or deterioration in the creditworthiness of our customers may adversely affect\r\nour liquidity, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 61,
+   "desc": "Our competitive position and future growth depend on our ability to adapt to evolving technologies and\r\ncustomer requirements in a highly competitive IT infrastructure and solutions market."
+  },
+  {
+   "id": 62,
+   "desc": "We have experienced negative cash flows in the past three financial years. Any negative cash flows in\r\nthe future would adversely affect our results of operations and financial condition."
+  },
+  {
+   "id": 63,
+   "desc": "Our Company's success depends largely upon its skilled professionals and its ability to attract and retain\r\nthese personnel. The industry where our Company operates requires highly skilled and technical\r\nemployee."
+  },
+  {
+   "id": 64,
+   "desc": "Our Registered Office and our Branch Office from where we operate is not owned by us."
+  },
+  {
+   "id": 65,
+   "desc": "Our business and revenue from leasing/renting of fibre infrastructure are dependent on our continued\r\ncompliance with applicable telecom regulations and maintenance of our IP-I registration"
+  },
+  {
+   "id": 66,
+   "desc": "Our Company has identified certain historical non-compliances, deficiencies and clerical errors in its\r\nstatutory records, financial statement filings and secretarial compliances under the Companies Act,\r\n2013. Any adverse regulatory action, penalties, compounding fees or other proceedings in relation to\r\nsuch matters may adversely affect our business, financial condition, results of operations, cash flows\r\nand reputation."
+  },
+  {
+   "id": 67,
+   "desc": "Failure to offer customer support in a timely and effective manner may adversely affect our relationship\r\nwith our customers."
+  },
+  {
+   "id": 68,
+   "desc": "We are required to furnish bank guarantees in the ordinary course of our business, and any inability to\r\narrange such guarantees or invocation thereof could adversely affect our cash flows, financial condition,\r\nand business operations."
+  },
+  {
+   "id": 69,
+   "desc": "Our Promoters have provided personal guarantee to certain loan facilities availed by us, which if\r\nrevoked may require alternative guarantees, repayment of amounts due or termination of the facilities."
+  },
+  {
+   "id": 70,
+   "desc": "Delays in payments to MSMEs may result in additional interest liabilities and tax implications, which\r\nmay adversely affect our cash flows, working capital position and profitability"
+  },
+  {
+   "id": 71,
+   "desc": "Our failure to fulfil the payment and development requirements in relation to our leasehold industrial\r\nproperty may result in financial loss and operational uncertainty."
+  },
+  {
+   "id": 72,
+   "desc": "Our Company has taken unsecured loans from the promoters that may be recalled at any time and our\r\nCompany may not have adequate working capital to make timely payments or at all."
+  },
+  {
+   "id": 73,
+   "desc": "We have in the past entered into related party transactions and may continue to do so in the future."
+  },
+  {
+   "id": 74,
+   "desc": "Our Company is party to certain legal proceedings. Any adverse decision in such proceedings may have\r\na material adverse effect on our business, results of operations and financial condition."
+  },
+  {
+   "id": 75,
+   "desc": "Delays in filing and compliance issues noticed in corporate records relating to forms filed with taxation\r\nand other public authorities."
+  },
+  {
+   "id": 76,
+   "desc": "Our financing arrangements contain financial and other covenants, and any failure to comply with\r\nsuch covenants could adversely affect our business and financial condition."
+  },
+  {
+   "id": 77,
+   "desc": "Certain members of our Board have limited experience serving as directors of listed companies in India."
+  },
+  {
+   "id": 78,
+   "desc": "We require certain approvals and licenses in the ordinary course of business and are required to comply\r\nwith certain rules and regulations to operate our business, any failure to obtain, retain and renew such\r\napprovals and licences or comply with such rules and regulations may adversely affect our operations."
+  },
+  {
+   "id": 79,
+   "desc": "Regulatory, legislative or self-regulatory developments regarding privacy and data security matters\r\ncould adversely affect our ability to conduct our business and impact our financial condition."
+  },
+  {
+   "id": 80,
+   "desc": "Failure to meet the quality standards and specifications required by our customers may result in\r\ncancellation of orders, warranty claims and monetary liabilities."
+  },
+  {
+   "id": 81,
+   "desc": "Our Company has delayed in compliances with some statutory provisions of the Companies Act and\r\ndelayed compliance may attract penalties against our company which could impact the financial\r\nposition of us to that extent."
+  },
+  {
+   "id": 82,
+   "desc": "Negative publicity could adversely affect our reputation, business and financial results"
+  },
+  {
+   "id": 83,
+   "desc": "We may not be able to achieve or maintain the growth rates achieved in the past."
+  },
+  {
+   "id": 84,
+   "desc": "Our current order book may not be indicative of our future growth and may be subject to delay or\r\nmodification."
+  },
+  {
+   "id": 85,
+   "desc": "Our business is dependent on technology and IT infrastructure, and any damage, malfunction or\r\ndisruption to our systems or cybersecurity may adversely affect our business and financial performance."
+  },
+  {
+   "id": 86,
+   "desc": "We may be unable to sufficiently obtain, maintain, protect, or enforce our intellectual property and\r\nother proprietary rights."
+  },
+  {
+   "id": 87,
+   "desc": "Certain of our Group Companies are authorised to carry on business activities similar to those of our\r\nCompany, which may give rise to potential conflicts of interest."
+  },
+  {
+   "id": 88,
+   "desc": "Our insurance coverage may not be adequate to protect us against all potential losses to which we may\r\nbe subject and this may have an adverse effect on our business and financial condition."
+  },
+  {
+   "id": 89,
+   "desc": "Our marketing and advertising campaigns may not be successful in increasing the popularity of our\r\nservices and offerings. If our marketing initiatives are not effective, this may adversely affect our\r\nbusiness and results of operations."
+  },
+  {
+   "id": 90,
+   "desc": "If we fail to maintain an effective system of internal controls, we may not be able to successfully manage,\r\nor accurately report, our financial risks."
+  },
+  {
+   "id": 91,
+   "desc": "Our ability to pay dividends in the future will depend upon our future earnings, financial condition,\r\ncash flows, working capital requirements and restrictive covenants in our financing arrangements."
+  },
+  {
+   "id": 92,
+   "desc": "In addition to normal remuneration or benefits and reimbursement of expenses, some of our Promoters\r\nand/ or Directors are interested in our Company to the extent of their shareholding and dividend\r\nentitlement thereon in our Company."
+  },
+  {
+   "id": 93,
+   "desc": "Our Promoters and Promoter Group will continue to exercise significant influence over us and may\r\ncause us to take actions that are not in the best interest of our other shareholders."
+  },
+  {
+   "id": 94,
+   "desc": "The Objects of the Offer for which funds are being raised, are based on the company's management estimates and\r\nany bank or financial institution or any independent agency has not appraised the same. The\r\ndeployment of funds in the project is entirely at its discretion, based on the parameters as mentioned in\r\nthe chapter titles \"Objects of the Offer\"."
+  },
+  {
+   "id": 95,
+   "desc": "Any variation in the utilization of the Net Proceeds as disclosed in this Red Herring Prospectus shall be\r\nsubject to certain compliance requirements, including prior approval of the shareholders of the\r\nCompany."
+  },
+  {
+   "id": 96,
+   "desc": "The company could be harmed by employee misconduct or errors that are difficult to detect and any such\r\nincidences could adversely affect its financial condition, results of operations and reputation."
+  },
+  {
+   "id": 97,
+   "desc": "The deployment of funds raised through this Offer shall not be subject to any Monitoring Agency and\r\nshall be purely dependent on the discretion of the management of the Company."
+  },
+  {
+   "id": 98,
+   "desc": "The company will not receive any proceeds from the Offer for Sale. The Promoter Selling Shareholder will receive\r\nthe Net Proceeds from the Offer for Sale."
+  },
+  {
+   "id": 99,
+   "desc": "The company has not independently verified certain data in this Red Herring Prospectus."
+  },
+  {
+   "id": 100,
+   "desc": "The average cost of acquisition of Equity Shares by the company's Promoters could be lower than the Offer price."
+  },
+  {
+   "id": 101,
+   "desc": "The company has issued Equity Shares in the last twelve months at price lower than the Offer Price."
+  },
+  {
+   "id": 102,
+   "desc": "The company has not identified any alternate source of funding and hence any failures or delay on its part to\r\nmobilize the required resources or any shortfall in the Offer proceeds may delay the implementation\r\nschedule."
+  },
+  {
+   "id": 103,
+   "desc": "The company's Equity Shares have never been publicly traded and may experience price and volume fluctuations\r\nfollowing the completion of the Offer, an active trading market for the Equity Shares may not develop,\r\nthe price of its Equity Shares may be volatile and you may be unable to resell your Equity Shares at or\r\nabove the Offer Price or at all."
+  },
+  {
+   "id": 104,
+   "desc": "The company cannot assure you that its Equity Shares will be listed on the NSE EMERGE in a timely manner or\r\nat all, which may restrict your ability to dispose of the equity shares."
+  },
+  {
+   "id": 105,
+   "desc": "Any future issuance of Equity Shares or convertible securities, including options under any stock option\r\nplan or other equity linked securities may dilute your shareholding, and significant sales of Equity\r\nShares by the company's major shareholders, may adversely affect the trading price of its Equity Shares."
+  },
+  {
+   "id": 106,
+   "desc": "There are restrictions on daily movements in the price of the Equity Shares, which may adversely affect\r\na shareholder's ability to sell, or the price at which it can sell, Equity Shares at a particular point in\r\ntime."
+  },
+  {
+   "id": 107,
+   "desc": "After this Offer, the price of the Equity Shares may be highly volatile, or an active trading market for\r\nthe Equity Shares may not develop."
+  },
+  {
+   "id": 108,
+   "desc": "Any of the bidders are not permitted to withdraw or lower their Bids (in terms of quantity of Equity\r\nShares or the Bid Amount) at any stage after submitting a Bid."
+  },
+  {
+   "id": 109,
+   "desc": "Rights of shareholders under Indian laws may be more limited than under the laws of other\r\njurisdictions."
+  },
+  {
+   "id": 110,
+   "desc": "You may be subject to Indian taxes arising out of capital gains on the sale of the Equity Shares."
+  }
+ ],
+ "about": "We are an integrated IT and digital infrastructure solutions company with over 19 years of experience in providing technology infrastructure solution to government departments, public sector undertakings, institutional customers and private sector clients across India. Operating as a single-window partner, we design, supply, install, commission and maintain the networks, communication systems, surveillance and connectivity backbone on which our customers rely to build, manage and scale their technology ecosystems.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 264000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 264000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3600,
+   "amt": 396000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 8400,
+   "amt": 924000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 9600,
+   "amt": 1056000
+  }
+ ],
+ "slug": "bench-mark-infotech-services-ltd"
+}

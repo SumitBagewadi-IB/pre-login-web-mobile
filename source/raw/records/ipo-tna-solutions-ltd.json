@@ -1,0 +1,320 @@
+{
+ "compDetails": {
+  "ipoId": 97521,
+  "compName": "TNA Solutions Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE10VL01011",
+  "slug": "tna-solutions-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-09-30",
+  "endDt": "2026-10-06",
+  "listedDt": "2026-10-09",
+  "allotDt": "2026-10-07",
+  "creditOfShares": "2026-10-08",
+  "initiationOfRefunds": "2026-10-08",
+  "compCategory": "SME",
+  "lowLt": 66,
+  "uppLt": 70,
+  "lotSize": 2000,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 37.86
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 94.27,
+    "totalProfit": 9.58,
+    "totalRevenue": 104.59
+   },
+   {
+    "year": 2025,
+    "totalAssets": 57.48,
+    "totalProfit": 6.66,
+    "totalRevenue": 81.49
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-09-30",
+   "qib": 35.6393762183236,
+   "nii": 75.8393881453155,
+   "employee": 0,
+   "retail": 46.1666666666667,
+   "total": 51.39
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Diversified home textile product portfolio."
+  },
+  {
+   "id": 2,
+   "desc": "Geographically diversified, export-oriented revenue base."
+  },
+  {
+   "id": 3,
+   "desc": "Experienced, hands-on promoter management."
+  },
+  {
+   "id": 4,
+   "desc": "Multi-stage in-house quality control system."
+  },
+  {
+   "id": 5,
+   "desc": "Technology-enabled, integrated operations."
+  }
+ ],
+ "risks": [
+  {
+   "id": 54,
+   "desc": "The company's revenue from operations is significantly dependent on its sheeting segment, and any adverse change in demand,\r\nconsumer preferences, or market conditions affecting this segment could adversely affect the company's business, financial\r\ncondition, results of operations and cash flows."
+  },
+  {
+   "id": 55,
+   "desc": "The company's business operations are dependent on its manufacturing facility. Any slowdown or shutdown in the company's manufacturing\r\noperations or strikes, work stoppages or increased wage demands by its employees that could interfere with the company operations\r\ncould have an adverse effect on its business, financial condition and results of operations."
+  },
+  {
+   "id": 56,
+   "desc": "A substantial majority of the company's revenue from operations is derived from its B2B manufacturing segment. Any reduction in\r\ndemand from the company's B2B customers or its inability to expand the company's B2C business may adversely affect its business, financial\r\ncondition, results of operations and cash flows."
+  },
+  {
+   "id": 57,
+   "desc": "Any shortage, delay or disruption in the operations or any failures on the part of third-party job workers or processing\r\npartners may adversely affect the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 58,
+   "desc": "The Company is dependent on a limited number of suppliers for the procurement of raw materials used in its operations.\r\nAny disruption in supplies from such suppliers or the company's inability to maintain its relationships with them may adversely\r\naffect the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 59,
+   "desc": "A substantial portion of the company's revenue from operations is derived from a limited number of customers. The loss of any such\r\ncustomer, a reduction or cancellation of its orders, or the company's inability to maintain these relationships could adversely affect\r\nits business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 60,
+   "desc": "The company has significant receivables on its books from the company's customers. Such receivables not realized and turned NPA or any\r\ndelay in the receivables can have significant impact on the working capital cycle and the overall financial health of the\r\ncompany."
+  },
+  {
+   "id": 61,
+   "desc": "A significant portion of the company's revenue from operations is derived from export sales. Adverse developments in its export\r\nmarkets, including changes in tariffs, foreign exchange rates, trade restrictions, geopolitical conditions or logistics\r\navailability, could materially and adversely affect the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 62,
+   "desc": "There have been instances of delays in statutory filings by the company in the past. In case of any delay in filing of said\r\nstatutory filings in the future by the Company, the Regulatory Authorities may impose monetary penalties on the company or take\r\ncertain punitive actions against the Company in relation to the same which may have adverse impact on its business,\r\nfinancial condition and results of operations."
+  },
+  {
+   "id": 63,
+   "desc": "One of the objects of the Issue is to utilise the net proceeds towards funding of capital expenditure requirement towards\r\ncivil construction of the new manufacturing unit and purchase of plant and machinery. Any delay or inability in\r\ncompleting the said capital expenditure within the anticipated timelines may adversely affect the company's financial projections,\r\nbusiness operations, and results of operations."
+  },
+  {
+   "id": 64,
+   "desc": "The company intends to utilise a portion of the Net Proceeds towards setting up a new manufacturing unit, which will substantially\r\nincrease its manufacturing capacity. Any delay in implementation of the project, cost overruns or the company's inability to\r\neffectively utilise the additional manufacturing capacity may adversely affect its business, financial condition, results of\r\noperations and cash flows."
+  },
+  {
+   "id": 65,
+   "desc": "There have been instances of delays in payment of statutory dues, i.e. GST, ESIC, PF by the Company. In case of any\r\ndelay in payment of statutory due in future by the Company, the regulatory authorities may impose monetary penalties on\r\nit or take certain punitive actions against the Company in relation to the same which may have adverse impact on its\r\nbusiness, financial condition and results of operations."
+  },
+  {
+   "id": 66,
+   "desc": "The Company has experienced negative cash flows from operating and investing activities in the past and may experience\r\nnegative cash flows in the future, which could adversely affect its liquidity, business, financial condition and results of\r\noperations."
+  },
+  {
+   "id": 67,
+   "desc": "Any conflict of interest which could occur between the company's business and any other similar business activities pursued by its\r\nDirectors and Promoters could have a material adverse effect on the company's business and results of operations."
+  },
+  {
+   "id": 68,
+   "desc": "The company's revenue has grown rapidly, and such growth may not be sustained. The company's inability to manage the resulting strain on\r\nworking capital, systems, controls, personnel and management resources, or to successfully implement its growth\r\nstrategies, could adversely affect the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 69,
+   "desc": "The company's business requires significant working capital. Negative operating cash flows, a longer receivables cycle or the company's inability\r\nto obtain adequate working capital financing on acceptable terms could adversely affect its business, financial condition,\r\nresults of operations and cash flows."
+  },
+  {
+   "id": 70,
+   "desc": "The Company does not own the premises through which its conduct the company's business operations, and its dependence on leased\r\nproperties without long-term lease agreements may expose the company to risks related to lease renewals, rental costs and continued\r\naccess to such premises. If the company is unable to comply with the terms of the lease or license agreements, renew its agreements\r\nor enters into new agreements on favourable terms, or at all, the company's business, results of operations and financial condition and\r\ncash flows may be adversely affected."
+  },
+  {
+   "id": 71,
+   "desc": "The company has not yet placed orders for the civil construction, plant and machinery proposed to be funded from the Net Proceeds.\r\nAny delay in placing or executing such orders, vendor non-performance, change in specifications or cost escalation may\r\nresult in time or cost overruns, delay implementation of the company's expansion plans and adversely affect its business, prospects,\r\nfinancial condition and results of operations."
+  },
+  {
+   "id": 72,
+   "desc": "The Company in the past has entered into related party transactions and may continue to do so in the future, which may\r\npotentially involve conflicts of interest with the equity shareholders."
+  },
+  {
+   "id": 73,
+   "desc": "Information relating to the installed manufacturing capacity, production and capacity utilisation of the company's manufacturing\r\nfacility included in this Red Herring Prospectus is based on certain assumptions and estimates of an independent Chartered\r\nEngineer. Under-utilisation of the company's manufacturing capacity or its inability to efficiently utilise the company's existing or expanded\r\ncapacity may adversely affect its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 74,
+   "desc": "The company's business is manpower intensive. It may be adversely affected by work stoppages, increased wage demands by its\r\nemployees, or an increase in minimum wages, and if the company is unable to engages new employees at commercially attractive\r\nterms, it could adversely affect the company's business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 75,
+   "desc": "The company has availed secured and unsecured borrowings. Any inability to service or comply with the terms and conditions of\r\nsuch borrowings may adversely affect its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 76,
+   "desc": "The company generates a significant portion of its domestic revenue from the company operations from the states of Haryana, Madhya Pradesh\r\nand Maharashtra. Any adverse developments affecting its operations in these regions could have an adverse impact on the company's\r\nrevenue and results of operations."
+  },
+  {
+   "id": 77,
+   "desc": "The home textile industry is highly competitive, and the company's inability to compete effectively may adversely affect its\r\nbusiness, results of operations and financial condition."
+  },
+  {
+   "id": 78,
+   "desc": "Certain operating expenses may not decrease immediately or proportionately in response to a decline in production or\r\nrevenue, which could adversely affect the company's margins, business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 79,
+   "desc": "The company's business is subject to stringent quality standards. Any failures to maintain the required quality standards of the company's products\r\nor any failures by its suppliers, processing partners or job workers to meet such standards may adversely affect the company's business,\r\nreputation, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 80,
+   "desc": "The company requires certain approvals and licenses in the ordinary course of business and the failures to successfully obtain/renew\r\nsuch registrations would adversely affect its operations, results of operations and financial condition."
+  },
+  {
+   "id": 81,
+   "desc": "In addition to the company's existing indebtedness, its may incur further indebtedness to meet the company's business requirements. Any inability\r\nto service its existing or future indebtedness may adversely affect the company's business, financial condition, results of operations\r\nand cash flows."
+  },
+  {
+   "id": 82,
+   "desc": "Some of the Directors of the Company does not have prior experience as directors of a listed company."
+  },
+  {
+   "id": 83,
+   "desc": "The company is dependent on third party transportation providers for delivery of raw materials to the company from its suppliers\r\nand delivery of the company's finished products to its customers. The company has not entered into any formal contracts with its transport\r\nproviders and any failures on part of such service providers to meet their obligations could adversely affect the company's business,\r\nfinancial condition and results of operation."
+  },
+  {
+   "id": 84,
+   "desc": "The company has limited operational experience and as such its may not be able to evaluate the company's business on the basis of\r\npast performance and compete in the industry due to limited history of the company."
+  },
+  {
+   "id": 85,
+   "desc": "Failures, disruption or unauthorised access to the company's information technology systems, including cyberattacks, loss of data or\r\ninadequate backup and disaster recovery arrangements, may adversely affect its business, financial condition, results of\r\noperations, cash flows and reputation."
+  },
+  {
+   "id": 86,
+   "desc": "Failures or disruption of the company's information technology systems may adversely affect its business, financial condition, results\r\nof operations, cash flows and prospects."
+  },
+  {
+   "id": 87,
+   "desc": "Any employee/Labor misconduct or errors that are difficult to detect and any such incidences could adversely affect the company's\r\nfinancial condition, results of operations and reputation."
+  },
+  {
+   "id": 88,
+   "desc": "Any changes in the regulatory framework could adversely affect the company operations and growth prospects."
+  },
+  {
+   "id": 89,
+   "desc": "If the company is unable to raise additional capital for its business, it may delay the Company's growth plan and have a material\r\nadverse effect on its business and financial condition."
+  },
+  {
+   "id": 90,
+   "desc": "If the company is unable to maintain an optimal level of inventory, its business, results of operations and financial condition may\r\nbe adversely affected."
+  },
+  {
+   "id": 91,
+   "desc": "Certain trademarks used by the company is pending registration and/or under process of change in proprietorship, address details.\r\nAny failures to obtain registration of, or adequately protect, its intellectual property rights, or any infringement of third party intellectual property rights, may adversely affect the company's business, reputation and results of operations."
+  },
+  {
+   "id": 92,
+   "desc": "The company is subject to certain covenants under its financing and novation agreements and in case of any breach of covenants\r\nin the future, such non-compliance, if not waived, could adversely affect the company's business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 93,
+   "desc": "Orders placed by customers may be delayed, modified or cancelled, which may have an adverse effect on the company's business,\r\nfinancial condition and results of operations."
+  },
+  {
+   "id": 94,
+   "desc": "The average cost of acquisition of Equity shares by the company's Promoters is lower than the Offer price."
+  },
+  {
+   "id": 95,
+   "desc": "In addition to normal remuneration or benefits and reimbursement of expenses, some of its directors and key managerial\r\npersonnel are interested in the Company to the extent of their shareholding and dividend entitlement in the Company."
+  },
+  {
+   "id": 96,
+   "desc": "The Objects of the Offer for which funds are being raised have not been appraised by any bank or financial institution.\r\nThe deployment of funds is entirely at the discretion of the company's management and as per the details mentioned in the section titled \"Objects of the Offer\". Any revision in the estimates may requires it to reschedule the company's expenditure and may have a\r\nbearing on its expected revenues and earnings."
+  },
+  {
+   "id": 97,
+   "desc": "The company's success largely depends on its Board and Key Managerial Personnel and the company's ability to attract and retain them. Any\r\nloss of its director and key managerial personnel could adversely affect the company's business, operations and financial condition."
+  },
+  {
+   "id": 98,
+   "desc": "The company's continued success is dependent upon its ability to hire, retain and utilize qualified personnel."
+  },
+  {
+   "id": 99,
+   "desc": "Industry information included in this Red Herring Prospectus has been derived from independent reports and information\r\navailable on various third-party websites. As such, the company cannot guarantee the accuracy or completeness of facts and other\r\nstatistics with respect to the industry information contained in this Red Herring Prospectus and reliability on the same\r\ncould adversely impact its operations."
+  },
+  {
+   "id": 100,
+   "desc": "The company has not made any alternate arrangements for meeting its capital requirements for the Objects of the Offer. Further\r\nthe company has not identified any alternate source of financing the \"Objects of the Offer\". Any shortfall in raising / meeting the\r\nsame could adversely affect its growth plans, operations and financial performance."
+  },
+  {
+   "id": 101,
+   "desc": "The company's Promoters, together with its Promoter Group, will continue to retain majority shareholding in the Company after\r\nthe proposed Initial Public Offer, which will allow them to exercise significant control over the company. Its cannot assure you that\r\nthe company's Promoters and Promoter Group members will always act in the best interests of the Company."
+  },
+  {
+   "id": 102,
+   "desc": "The company's ability to pay dividends in the future will depends upon its future earnings, financial condition, cash flows, working\r\ncapital requirements, capital expenditure and restrictive covenants in the company's financing arrangements."
+  },
+  {
+   "id": 103,
+   "desc": "Any future issuance of Equity Shares may dilute the shareholding of individual investors, and sales of the Equity Shares\r\nby the company's major shareholders may adversely affect the trading price of its Equity Shares."
+  },
+  {
+   "id": 104,
+   "desc": "The price of the company's Equity Shares may be volatile, and an active trading market for its Equity Shares may not develop\r\nfollowing the listing of the company's Equity Shares on the Stock Exchanges."
+  },
+  {
+   "id": 105,
+   "desc": "There is no guarantee that the company's Equity Shares will be listed on the BSE in a timely manner or at all."
+  }
+ ],
+ "about": "TNA Solutions Limited (\"TNA\" or the \"Company\") is engaged in the manufacturing of home textile products for domestic and\r\ninternational customers. We manufacture a range of value-added home furnishing products including sheet sets, pillow\r\nshells/covers, towels, and top of bed products (comforters, mattress protectors, quilts) using greige fabric procured from\r\nweavers and finished fabric which we procure from mills, processing houses and stockists. Our manufacturing facility is located in Indore, Madhya Pradesh, where the procured fabric undergoes cutting, stitching, embroidery, finishing, quality assurance, packaging and dispatch as finished products.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 4000,
+   "amt": 280000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 4000,
+   "amt": 280000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 6000,
+   "amt": 420000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 14000,
+   "amt": 980000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 16000,
+   "amt": 1120000
+  }
+ ],
+ "slug": "tna-solutions-ltd"
+}

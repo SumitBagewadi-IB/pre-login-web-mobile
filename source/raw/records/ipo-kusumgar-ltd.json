@@ -1,0 +1,361 @@
+{
+ "compDetails": {
+  "ipoId": 87607,
+  "compName": "Kusumgar Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0ISX01025",
+  "slug": "kusumgar-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-07-08",
+  "endDt": "2026-07-10",
+  "listedDt": "2026-07-15",
+  "allotDt": "2026-07-13",
+  "creditOfShares": "2026-07-14",
+  "initiationOfRefunds": "2026-07-14",
+  "compCategory": "Mainboard",
+  "lowLt": 398,
+  "uppLt": 419,
+  "lotSize": 35,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 650
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 924.08,
+    "totalProfit": 98.2,
+    "totalRevenue": 692
+   },
+   {
+    "year": 2025,
+    "totalAssets": 649.54,
+    "totalProfit": 111.99,
+    "totalRevenue": 779
+   },
+   {
+    "year": 2024,
+    "totalAssets": 597.11,
+    "totalProfit": 84.4,
+    "totalRevenue": 467.91
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 1012,
+    "totalProfit": 88.13,
+    "totalRevenue": 675.71
+   },
+   {
+    "year": 2025,
+    "totalAssets": 747.33,
+    "totalProfit": 108.91,
+    "totalRevenue": 805.73
+   },
+   {
+    "year": 2024,
+    "totalAssets": 585.3,
+    "totalProfit": 81.14,
+    "totalRevenue": 474.14
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-07-08",
+   "qib": 284.100096560424,
+   "nii": 165.457688673941,
+   "employee": 10.478710855361,
+   "retail": 26.4683212958608,
+   "total": 128.85
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "The Company operates in markets with high entry barriers."
+  },
+  {
+   "id": 2,
+   "desc": "Its technical capabilities allow it to develop and supply unique solutions for its customers."
+  },
+  {
+   "id": 3,
+   "desc": "The Company has a diversified presence across multiple end-use segments, each of which has independent growth\r\ndrivers."
+  },
+  {
+   "id": 4,
+   "desc": "The Company has long-standing relationships with key customers."
+  },
+  {
+   "id": 5,
+   "desc": "Its track record has given it access to technology and markets through partnerships."
+  },
+  {
+   "id": 6,
+   "desc": "The Company has experienced and visionary Promoters supported by a professional management team. Its\r\nculture promotes innovation and quality."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company derived 31.67%, 24.43% and 22.97% of its revenue from contracts with customers for Fiscal 2026\r\nfrom the company Aerospace and Defence Fabrics, Industrial and Automotive Fabrics, and Aerospace and\r\nDefence Solutions market segments, respectively. If there is any decline in demand for aerospace and\r\ndefence fabrics, industrial and automotive fabrics, and aerospace and defence solutions, it could has a material adverse effect on the company business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 2,
+   "desc": "The company's top customer and its top 10 customers contributed 11.13% and 59.52%, respectively, of the company revenue\r\nfrom contracts with customers for Fiscal 2026. Any decrease in sales to such customers or the loss of\r\nsuch customers could has an adverse effect on its business, results of operations, financial condition\r\nand cash flows."
+  },
+  {
+   "id": 3,
+   "desc": "All six of the company manufacturing facilities are in the state of Gujarat. Any significant social, political,\r\neconomic or seasonal disruption, natural calamities or civil disruptions in Gujarat could has an adverse\r\neffect on its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 4,
+   "desc": "The Company, Directors and Promoters are involved in certain legal and regulatory proceedings. Any\r\nadverse decision in such proceedings may has an adverse effect on its business, results of operations,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 5,
+   "desc": "The company incurred negative cash flows from operating activities in Fiscal 2025 and may continue to incur\r\nnegative cash flows in the future. Continued negative cash flows from operating activities could\r\nadversely affect its business, results of operations, and financial condition."
+  },
+  {
+   "id": 6,
+   "desc": "In order to get better pricing by buying in larger volumes, the company generally buy the primary materials its\r\nneed from a few suppliers. For Fiscal 2026, the company cost of materials consumed purchased from its top 10\r\nsuppliers represented 51.42% of the company cost of materials consumed. Its has not entered into long-term\r\nagreements with these suppliers and if any of the company top 10 suppliers ceased selling its the materials the company \r\nrequires in the quantities its need, and the company were unable to find a supplier to replace it, it could has a material adverse effect on its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 7,
+   "desc": "Certain observations has been included in the Statutory Auditor's report on the company audited standalone\r\nfinancial statements for the years ended March 31, 2026, March 31, 2025 and March 31, 2024 as\r\nrequired under the Companies (Auditor's Report) Order, 2020."
+  },
+  {
+   "id": 8,
+   "desc": "Any shortfall in the supply of materials or significant increases in material prices could has an adverse\r\neffect on the company business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 9,
+   "desc": "There has been certain instances of delays in payment of statutory dues by the company in the past. Any delay in\r\npayment of statutory dues by its in future could result in the imposition of penalties, which could has \r\nan adverse effect on the company financial condition, results of operation and cash flows."
+  },
+  {
+   "id": 10,
+   "desc": "If the company is unable to respond to changing customer preferences in a timely and effective manner, it could\r\nhas an adverse effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 11,
+   "desc": "Failures to keep the company technical knowledge confidential or to protect its intellectual property could erode\r\nthe company competitive advantage and has a material adverse effect on its business, financial condition,\r\nresults of operations and cash flows."
+  },
+  {
+   "id": 12,
+   "desc": "The company exports accounted for 39.99% of revenue from contracts with customers for Fiscal 2026. Any\r\nchanges in government regulations or policies affecting international trade or any downturn in the\r\nmacroeconomic environment or geopolitical risks in India, the United States or the European Union\r\nmay has an adverse effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 13,
+   "desc": "The company operates in a competitive business environment. Failures to compete effectively against its \r\ncompetitors would has a material adverse effect on the company business, financial condition, results of\r\noperations and cash flows."
+  },
+  {
+   "id": 14,
+   "desc": "The company is required to obtain and maintain a number of statutory and regulatory approvals for carrying out\r\nits business. A failures to obtain, keep and renew such licences, registrations, permits and approvals\r\ncould has a material adverse effect on the company business, financial condition, results of operation and cash\r\nflows."
+  },
+  {
+   "id": 15,
+   "desc": "The company operations is significantly dependent on its manufacturing facilities. Any breakdown or\r\nshutdown of any of the company manufacturing facilities could has a material adverse effect on its business,\r\nresults of operations, financial condition and cash flows."
+  },
+  {
+   "id": 16,
+   "desc": "The company operates a working capital intensive business. Any failures to secure funds to meet its working capital\r\nrequirements could has a material adverse effect on the company business, results of operations, financial\r\ncondition and cash flows."
+  },
+  {
+   "id": 17,
+   "desc": "The audit trail functionality of the company accounting software for Fiscals 2025 and 2024 was not in compliance\r\nwith Rule 11(g) of the Companies (Audit and Auditors) Rules."
+  },
+  {
+   "id": 18,
+   "desc": "The company Promoters may be engaged in ventures that could lead to conflicts of interest with its Company. While\r\nthe company has adequate measures in place to prevent such conflicts of interest, in the event its Promoters conduct\r\nany business in those ventures, it may adversely affect the company business, financial condition, results of\r\noperations and cash flows."
+  },
+  {
+   "id": 19,
+   "desc": "The company is exposed to counterparty credit risk of its customers and any significant delay in receiving\r\npayments or non-receipt of payments could has a material adverse effect on the company financial condition,\r\nresults of operations and cash flows."
+  },
+  {
+   "id": 20,
+   "desc": "The company financing agreements contain covenants that limit its flexibility in operating the company business. Any\r\nfuture failures to meet the conditions under its financing arrangements or obtain any consents\r\nthereunder could has a material adverse effect on the company business, financial condition, results of\r\noperations and cash flows."
+  },
+  {
+   "id": 21,
+   "desc": "The company Promoters has provided personal guarantees for loan facilities obtained by its Company, and any\r\nfailures or default by the Company to repay such loans in accordance with the terms and conditions of\r\nthe financing documents could trigger repayment obligations on them, which may adversely affect their\r\nability to effectively service their obligations and thereby adversely affect its business and operations."
+  },
+  {
+   "id": 22,
+   "desc": "The company has contingent liabilities that has not been provided for in its financial statements, which if they\r\nmaterialise could adversely affect the company financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 23,
+   "desc": "The Company does not meet the required minimum expenditure on CSR activities for Fiscals 2026, 2025\r\nand 2024, as is required under the Companies Act, 2013 and there was a delay in transferring such\r\nunspent amounts to a special account within a period of 30 days from the end of the respective fiscal\r\nyear as mandated under the Companies Act, 2013. The unspent amounts has been transferred to the\r\nunspent CSR account and are required to be used for the purposes of CSR activities within three Fiscals\r\nfrom the date of transfer. Any failures to does so may result in penalties and has an adverse effect on its\r\nreputation, financial condition and results of operations."
+  },
+  {
+   "id": 24,
+   "desc": "The company has been unable to locate certain of its historical corporate records."
+  },
+  {
+   "id": 25,
+   "desc": "The company generally does not have long-term agreements for the sale of its products. If the company customers choose\r\nnot to source their requirements from its, it could has a material adverse effect on the company business,\r\nfinancial condition, results of operations and cash flows."
+  },
+  {
+   "id": 26,
+   "desc": "Increases in interest rates would increase the interest payable on the company floating rate borrowings and would\r\nadversely affect its financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 27,
+   "desc": "The company ability to obtain financing on commercially acceptable terms depends on its credit ratings. A\r\ndowngrade in the company credit ratings could increase the cost of future borrowings and could restrict its \r\naccess to borrowings on commercially acceptable terms and thereby adversely affect the company business,\r\nfinancial condition, results of operations and cash flows."
+  },
+  {
+   "id": 28,
+   "desc": "The success of the company business depends substantially on its Promoters, Key Managerial Personnel and\r\nSenior Management. The loss of such persons, particularly the company Promoters, could adversely affect its \r\nbusiness, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 29,
+   "desc": "The company has entered into, and will continue to enter into, related party transactions. Its cannot assure you\r\nthat the company could not has achieved more favourable terms had such transactions not been entered into with\r\nrelated parties."
+  },
+  {
+   "id": 30,
+   "desc": "Pricing pressure from the company customers could adversely affect its margins, which could in turn has a\r\nmaterial adverse effect on the company results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 31,
+   "desc": "The success of the company business depends on its ability to effectively manage the company business and implement\r\nits strategies. The company may not be successful in implementing its growth strategies, which could has a\r\nmaterial adverse effect on the company business, financial condition, results of operations and cash flows. There can also be no assurance that its growth strategies, if completed or implemented, will result in the\r\nanticipated growth in the company revenues or improvement in its results of operations. In pursuing the company growth\r\nstrategies, its will requires significant capital investments, which could has a material adverse effect on\r\nthe company financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 32,
+   "desc": "The company currently avail benefits under certain export promotion schemes, subject to its export of goods of a\r\ndefined amount. Any failures by the company to meet the scheme requirements could adversely affect its financial\r\ncondition, results of operations and cash flows."
+  },
+  {
+   "id": 33,
+   "desc": "The company is subject to strict quality requirements, customer inspections and audits, and any failures to comply\r\nwith quality standards could lead to the cancellation of orders, product recalls and the payment of\r\ndamages, which could negatively affect its reputation, business, financial condition, results of\r\noperations and cash flows. Further, given some of its products find use in a range of high-risk\r\nsituations (including involving armed forces), any defect in quality standards of the company products could have\r\nsignificantly adverse outcomes, including injury and/or the death of the end-user, and its could be liable\r\nfor damages in relation thereto, which could has an adverse effect on its reputation, business,\r\nfinancial condition, results of operations and cash flows."
+  },
+  {
+   "id": 34,
+   "desc": "The company and the Book Running Lead Managers has relied on declarations and affidavits furnished by some of\r\nits Directors and Promoters for details of their educational qualifications included in this Red Herring\r\nProspectus."
+  },
+  {
+   "id": 35,
+   "desc": "If the company is unable to maintain the existing level of capacity utilisation rate at its manufacturing facilities,\r\nthe company margins and profitability could be adversely affected."
+  },
+  {
+   "id": 36,
+   "desc": "The company import certain machinery which its operations are reliant on. Any significant increases in the prices\r\nof such machinery or restrictions on the company import of such machinery could has an adverse effect on its \r\nbusiness, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 37,
+   "desc": "The company could be subject to industrial unrest, which could adversely affect its business, financial condition,\r\nresults of operations and cash flows."
+  },
+  {
+   "id": 38,
+   "desc": "Material increases in employee benefits expense as a percentage of the company revenue from operations could\r\nhas an adverse effect on its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 39,
+   "desc": "If the company cannot secure skilled and unskilled contract labour at reasonable rates, it will adversely affect its \r\nbusiness and results of operations. In addition, if independent contractors default on wages payments,\r\nthe company could be required to fund the wages of the engaged workers, which could has an adverse effect on\r\nits cash flows until such amount is recovered from the contractor and on the company results of operations and\r\nfinancial condition in the event its is unable to recover such amount from the independent contractor."
+  },
+  {
+   "id": 40,
+   "desc": "Failures or disruption of the company information technology (\"IT\") systems or breach of data security could\r\nadversely affect its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 41,
+   "desc": "The company is subject to numerous health, safety and environmental laws and regulations in India, which\r\ngovern, among others, air emissions and waste management. If its fail to comply with environmental\r\nlaws, regulations and permits, the company could be subject to penalties, fines and/or restrictions on its \r\nmanufacturing operations, any of which could has a material adverse effect on the company business, financial\r\ncondition, results of operations and cash flows."
+  },
+  {
+   "id": 42,
+   "desc": "The company operations involve activities and materials that are hazardous in nature. Serious mishaps could\r\nresult in a suspension of operations, injury to its or their personnel and/or the imposition of civil or\r\ncriminal liabilities, any of which could adversely affect its business, results of operations, cash flows\r\nand financial condition."
+  },
+  {
+   "id": 43,
+   "desc": "The company outsource certain processes, such as weaving, knitting, finishing and fabrication, and any\r\ninterruptions in its ability to obtain outsourced products on a timely and cost-effective basis, especially\r\nif alternative suppliers cannot be immediately obtained, could disrupt the company production and has an\r\nadverse effect on its  business, financial condition, results of operations and cash flows. In addition, the company \r\ncould be liable for breaches of environmental laws by third-party contractors."
+  },
+  {
+   "id": 44,
+   "desc": "The company insurance coverage may not be adequate to protect its against all losses, which could has an\r\nadverse effect on the company business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 45,
+   "desc": "The company Promoters and the Promoter Group together hold 90.48% of the paid-up equity share capital of its \r\nCompany as on date of this Red Herring Prospectus. The company Promoters will continue to exercise significant\r\ninfluence over its Company after the completion of the Offer, which could prevent a change in control of the Company and could make some transactions more difficult or impossible without the support of\r\nits Promoters."
+  },
+  {
+   "id": 46,
+   "desc": "The company has only leasehold rights to the land on which its registered and corporate office and all the company \r\nmanufacturing facilities are located. In the event its lose or are unable to renew such leasehold rights,\r\nthe company business, financial condition, results of operations and cash flows could be adversely affected."
+  },
+  {
+   "id": 47,
+   "desc": "If the company fails to maintain an effective system of internal controls, its may not be able to prepare reliable\r\nfinancial reports and effectively avoid frauds."
+  },
+  {
+   "id": 48,
+   "desc": "The company might unintentionally infringe upon the intellectual property rights of others, any misappropriation\r\nof which could harm its competitive position."
+  },
+  {
+   "id": 49,
+   "desc": "A shortage or unavailability of electricity or water could affect the company manufacturing operations and has\r\nan adverse effect on its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 50,
+   "desc": "The company cannot assure payment of dividends on the Equity Shares in the future and its ability to pay\r\ndividends in the future will depends upon future earnings, financial condition, cash flows, working\r\ncapital requirements, capital expenditures and restrictive covenants in the company financing agreements."
+  },
+  {
+   "id": 51,
+   "desc": "The company may be subject to fraud, theft or such similar incidents, which may has an adverse effect on its \r\nfinancial condition, results of operations and cash flows."
+  },
+  {
+   "id": 52,
+   "desc": "Some of the company Promoters and Directors and their relatives could has interest in its other than normal\r\nremuneration benefits or reimbursements of expenses incurred."
+  },
+  {
+   "id": 53,
+   "desc": "Its foreign currency exchange risks arise primarily from the company's foreign currency receivables, which could\r\nmaterially and adversely affect the company's financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 54,
+   "desc": "The company has included certain non-GAAP financial measures and certain operational metrics related to its\r\nbusiness, financial condition, results of operations and cash flows in this Red Herring Prospectus. These\r\nnon-GAAP financial measures and operational metrics could vary from any standard methodology that\r\nis applicable across the manufacturing industry, and therefore may not be comparable with non-GAAP\r\nfinancial measures or operational metrics of similar nomenclature computed and presented by other\r\ncompanies."
+  },
+  {
+   "id": 55,
+   "desc": "Statistical and industry data in this Red Herring Prospectus are derived from the 1Lattice Report, which\r\nwas commissioned and paid for by its for the purpose of the Offer. Reliance on information from the\r\n1Lattice Report for making an investment decision in the Offer is subject to inherent risks."
+  }
+ ],
+ "about": "The Company is a manufacturer of woven, coated and laminated synthetic fabrics, referred to as engineered fabrics. It offers engineered fabrics and solutions focusing on polyamides and polyester filaments and polyurethane chemistry that cater to the high-performance requirements of its customers. Its expertise is manufacturing fabrics where critical performance parameters include tensile strength, tear strength, abrasion resistance, comfort, airpermeability, and water proofing, among others. It has leveraged its process knowledge and product development expertise to manufacture over 1,000 unique fabric configurations (referred to as stock keeping units, or \"SKUs\") as at March 31, 2026, to build a niche around synthetic functional and performance fabrics, addressing growing demand in the aerospace and defence, industrial and automotive, and outdoor and lifestyle segments.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 35,
+   "amt": 14665
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 455,
+   "amt": 190645
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 490,
+   "amt": 205310
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 68,
+   "shares": 2380,
+   "amt": 997220
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 69,
+   "shares": 2415,
+   "amt": 1011885
+  }
+ ],
+ "slug": "kusumgar-ltd"
+}

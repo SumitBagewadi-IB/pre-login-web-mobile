@@ -1,0 +1,401 @@
+{
+ "compDetails": {
+  "ipoId": 96150,
+  "compName": "Manilam Industries India Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1ERK01013",
+  "slug": "manilam-industries-india-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-02-20",
+  "endDt": "2026-02-24",
+  "listedDt": "2026-02-27",
+  "allotDt": "2026-02-25",
+  "creditOfShares": "2026-02-26",
+  "initiationOfRefunds": "2026-02-26",
+  "compCategory": "SME",
+  "lowLt": 65,
+  "uppLt": 69,
+  "lotSize": 2000,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 39.95
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 171.79,
+    "totalProfit": 2.06,
+    "totalRevenue": 104.28
+   },
+   {
+    "year": 2025,
+    "totalAssets": 160.22,
+    "totalProfit": 6.37,
+    "totalRevenue": 140.03
+   },
+   {
+    "year": 2024,
+    "totalAssets": 151.96,
+    "totalProfit": 3.14,
+    "totalRevenue": 137.9
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 171.67,
+    "totalProfit": 2,
+    "totalRevenue": 104.16
+   },
+   {
+    "year": 2025,
+    "totalAssets": 160.17,
+    "totalProfit": 6.27,
+    "totalRevenue": 140.03
+   },
+   {
+    "year": 2024,
+    "totalAssets": 152.01,
+    "totalProfit": 3.1,
+    "totalRevenue": 137.9
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-02-20",
+   "qib": 2.23550724637681,
+   "nii": 9.49285714285714,
+   "employee": 0,
+   "retail": 5.84647302904564,
+   "total": 5.86994219653179
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Technology Driven Business Model."
+  },
+  {
+   "id": 2,
+   "desc": "Cordial relations with our customers."
+  },
+  {
+   "id": 3,
+   "desc": "Quality Deliverables."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company's products are subject to frequent changes in designs, patterns, and customer preferences, and\r\nfailing to meet these evolving demands could affect its business."
+  },
+  {
+   "id": 2,
+   "desc": "Potential conflicts of interest may arise due to the involvement of the company's Promoters, Directors,\r\nSubsidiary, and certain Group Companies in businesses similar to that of the Company."
+  },
+  {
+   "id": 3,
+   "desc": "The company has entered into related party transactions in the past and may continue to do so in the future."
+  },
+  {
+   "id": 4,
+   "desc": "The company has certain contingent liabilities which, if materialized, may adversely affect its financial\r\ncondition."
+  },
+  {
+   "id": 5,
+   "desc": "The company's manufacturing factory are concentrated in a single region. Any inability to operate and grow its\r\nbusiness in this particular region may have an adverse effect on the company's business, financial condition,\r\nresults of operations, cash flows, and future business prospects."
+  },
+  {
+   "id": 6,
+   "desc": "Regulatory proceedings involving one of the company's Promoters may affect its reputation and present future\r\nrisks to the Company's business and market perception."
+  },
+  {
+   "id": 7,
+   "desc": "The property used by the company as its registered office, factory, godowns, and experience centers\r\nis not owned by the company. Any termination of the relevant lease or rent agreements could adversely\r\naffect its operations and disrupt the continuity of the company's business activities."
+  },
+  {
+   "id": 8,
+   "desc": "The company procures the company's raw materials from various local suppliers across India, and any disruption in these\r\nsupply regions could materially and adversely affect its business operations, financial condition, and\r\nresults of operations."
+  },
+  {
+   "id": 9,
+   "desc": "The company's business is working capital intensive, and fluctuations or inadequate financing of its working\r\ncapital requirements may adversely affect the company's business, financial condition, and results of operations."
+  },
+  {
+   "id": 10,
+   "desc": "The Company, Promoters, Directors, KMPs, SMPs, and Group Entities are parties to certain legal\r\nproceedings. Any adverse decision in such proceedings may have a material adverse effect on the company's\r\nbusiness, results of operations and financial condition."
+  },
+  {
+   "id": 11,
+   "desc": "The Company is yet to place orders for all the plant & machineries for its proposed object, as\r\nspecified in the Objects of the Issue. Any delay in placing orders, procurement of plant & machineries\r\nmay delay the company's implementation schedule and may also lead to increase in price of these plant &\r\nmachineries, further affecting its revenue and profitability."
+  },
+  {
+   "id": 12,
+   "desc": "The Company may incur penalties or liabilities for non-compliances with certain provisions of the\r\nGST Act, Income Tax Act, and other applicable laws."
+  },
+  {
+   "id": 13,
+   "desc": "The company derives a significant portion of the company's revenue from a single product, namely laminates. Therefore,\r\nany factors that negatively impact the demand for laminates or affect the company's position and reputation in\r\nthe market could adversely affect its business and financial performance."
+  },
+  {
+   "id": 14,
+   "desc": "The company derives a significant portion of the company's revenue from operations from its top ten customers. Loss of\r\nany of these customers or a reduction in purchases by any of them could adversely affect the company's business,\r\nresults of operations, cash flows and financial condition."
+  },
+  {
+   "id": 15,
+   "desc": "Any inability on the company's part to maintain quality standards could adversely impact the company's  business, results\r\nof operations and financial conditions. Quality control is a vital element for its sector."
+  },
+  {
+   "id": 16,
+   "desc": "The Company has a substantial level of indebtedness, which may limit its operational flexibility and\r\nimpact the company's ability to meet financial obligations."
+  },
+  {
+   "id": 17,
+   "desc": "The company has experienced a relatively high rate of employee attrition in the past, which may adversely\r\naffect its business operations, productivity, and future growth."
+  },
+  {
+   "id": 18,
+   "desc": "Change in technology, evolving customer requirements and emerging industry trends may affect the company's\r\nbusiness, may render its current technologies obsolete and may require the company to make substantial\r\ncapital investments."
+  },
+  {
+   "id": 19,
+   "desc": "The Company has not placed orders for the equipment required for the proposed modernisation. Any\r\ndelay in placing the orders/or supply of plant and machinery may affect its profitability."
+  },
+  {
+   "id": 20,
+   "desc": "The company intends to use a portion of the Net Proceeds to prepay / repay in full or in part, of certain borrowings\r\navailed by the Company."
+  },
+  {
+   "id": 21,
+   "desc": "The company relies on a trademark licence agreement with its Corporate Promoter, Manilam Retail India\r\nPrivate Limited, to use the Manilam logo. Any termination of the company's rights to use the Manilam logo or\r\nany reputational harm to the Manilam Retail India Private Limited brand could materially and\r\nadversely affect its brand recognition, business, financial condition and results of operations."
+  },
+  {
+   "id": 22,
+   "desc": "The company is highly dependent on the company's top 5 and top 10 suppliers for the uninterrupted supply of raw\r\nmaterials. Any disruption in the supply of raw materials from these suppliers could negatively impact\r\nits operations."
+  },
+  {
+   "id": 23,
+   "desc": "Any variation in the utilization of the Net Proceeds as disclosed in this Red Herring Prospectus shall\r\nbe subject to certain compliance requirements, including prior approval of the shareholders of the \r\nCompany."
+  },
+  {
+   "id": 24,
+   "desc": "Loans availed by the Company have been secured on personal guarantees of its Individual\r\nPromoter, Corporate Promoter, Members of the Promoter Group, and the company's Subsidiary. The company's business,\r\nfinancial condition, results of operations, cash flows and prospects may be adversely affected in case\r\nof invocation of any personal guarantees provided by its Promoters and Directors."
+  },
+  {
+   "id": 25,
+   "desc": "The company's present promoters of the Company are first generation entrepreneurs."
+  },
+  {
+   "id": 26,
+   "desc": "Absence of an in-house research and development (R&D) team may limit its ability to innovate,\r\nadapt to industry changes, and maintain competitiveness."
+  },
+  {
+   "id": 27,
+   "desc": "Information relating to the installed manufacturing facility, actual production and capacity\r\nutilization of the company's manufacturing units included in this Red Herring Prospectus is based on various\r\nassumptions and estimates, and future production and capacity may vary."
+  },
+  {
+   "id": 28,
+   "desc": "Lack of Formal Higher Education of the company's Promoter  Umesh Kumar Nemani and the company's Non-\r\nExecutive Director  Sanjay Kumar Agarwal."
+  },
+  {
+   "id": 29,
+   "desc": "The company may not be successful in implementing its business and growth strategies."
+  },
+  {
+   "id": 30,
+   "desc": "The Company have made delays in compliance with certain statutory provisions of the Companies\r\nAct, 2013. Such non- compliances/delayed filings may attract penalties and prosecution against the\r\nCompany and its directors which could impact the financial position of the Company to that extent."
+  },
+  {
+   "id": 31,
+   "desc": "Due to the dependence of the Company on IT-based systems for its business operations there is a risk\r\nof cybersecurity related incidences resulting in loss of confidential data."
+  },
+  {
+   "id": 32,
+   "desc": "The company's failures to keep the company'stechnical knowledge confidential could erode its competitive advantage."
+  },
+  {
+   "id": 33,
+   "desc": "The company has experienced negative cash flows in the past. Any such negative cash flows in the future could\r\naffect its business, results of operations and prospects."
+  },
+  {
+   "id": 34,
+   "desc": "Unsecured loans taken by the Company can be recalled by the lenders at any time."
+  },
+  {
+   "id": 35,
+   "desc": "The company faces intense competition since the Company operates in a competitive industry, and competition\r\nmay have a negative impact on the company's business prospects, future performance, and financial condition."
+  },
+  {
+   "id": 36,
+   "desc": "The company relies significantly on the company's Dealers/Distributors and Agents network in the market for the sale of\r\nits products."
+  },
+  {
+   "id": 37,
+   "desc": "Some of the Company's Board of Directors does not have experience with listed companies."
+  },
+  {
+   "id": 38,
+   "desc": "The company's growth and the company's financial results may be affected by factors influencing the demand for the company's\r\nproducts."
+  },
+  {
+   "id": 39,
+   "desc": "Fluctuations in raw material prices and availability may adversely affect its business, profitability,\r\nand results of operations."
+  },
+  {
+   "id": 40,
+   "desc": "The requirements of being a listed company may strain its resources and distract management."
+  },
+  {
+   "id": 41,
+   "desc": "Any slowdown or shutdown in the company's manufacturing operations or under-utilization at the company's\r\nmanufacturing facilities, including due to labour unrest or any inability to obtain adequate electricity\r\n& fuel with respect to such operations, could have an adverse effect on the company's business, results of\r\noperations, financial condition and cash flows."
+  },
+  {
+   "id": 42,
+   "desc": "In addition to normal remuneration, other benefits and reimbursement of expenses of some of the company's\r\ndirectors and Key Management Personnel who are interested in the Company to the extent of their\r\nshareholding and dividend entitlement in the Company."
+  },
+  {
+   "id": 43,
+   "desc": "The company's ability to access capital depends on the company's credit ratings. Non-availability of credit ratings or any\r\ndowngrade of its credit rating could restrict our access to capital and adversely affect the company's business,\r\nfinancial conditions, cash flows and results of operations."
+  },
+  {
+   "id": 44,
+   "desc": "The company's success depends largely upon the services of its Directors, Promoters, Key Managerial\r\nPersonnel and Senior Management Personnel and the company's ability to attract and retain them. Demand for\r\nKey Managerial Personnel and Senior Management Personnel in the industry is intense and the company's\r\ninability to attract and retain Key Managerial Personnel and Senior Management Personnel may\r\naffect the operations of the Company."
+  },
+  {
+   "id": 45,
+   "desc": "The company's major operations may be adversely affected in the case of industrial accidents or fire hazards,\r\nresulting in financial loss to the Company."
+  },
+  {
+   "id": 46,
+   "desc": "Certain Agreements, deeds or licenses, statutory approvals and certificates may be in the previous\r\nname of the company, the company has to update the name of the company in all the statutory approvals and\r\ncertificates due to the conversion of the Company."
+  },
+  {
+   "id": 47,
+   "desc": "The company's marketing and advertising initiatives may not achieve the intended results, which could adversely\r\naffect its brand visibility, customer engagement, and business growth."
+  },
+  {
+   "id": 48,
+   "desc": "If the company fails to maintain an effective system of internal controls, the company may not be able to successfully\r\nmanage or accurately report its financial risk."
+  },
+  {
+   "id": 49,
+   "desc": "The company has issued Equity Shares during the last one year at a price that may be below the Issue Price."
+  },
+  {
+   "id": 50,
+   "desc": "Dependence on third-party logistics transportation providers may adversely affect its business,\r\nfinancial condition, and results of operations."
+  },
+  {
+   "id": 51,
+   "desc": "The company's business operations are subject to extensive environmental, health, and safety regulations, and\r\nany failures to comply with such regulations could adversely affect its business, financial condition\r\nand results of operations."
+  },
+  {
+   "id": 52,
+   "desc": "Compliance with stringent environmental, health, and safety laws may lead to higher capital\r\nexpenditures."
+  },
+  {
+   "id": 53,
+   "desc": "The company's insurance coverage may not be adequate to protect the company against all potential losses to which the company\r\nmay be subject, and this may have a material effect on the company's business and financial condition."
+  },
+  {
+   "id": 54,
+   "desc": "The company may be unable to seek compensation from its suppliers for defective components or raw\r\nmaterials."
+  },
+  {
+   "id": 55,
+   "desc": "The company's ability to pay dividends in the future will depend upon its future earnings, financial condition,\r\ncash flows, working capital requirements, capital expenditure, and restrictive covenants in the company's\r\nfinancing arrangements."
+  },
+  {
+   "id": 56,
+   "desc": "The company's business operations relies on the availability of labour, and any shortage or unavailability of labour\r\ncould disrupt its operations and adversely impact the company's performance."
+  },
+  {
+   "id": 57,
+   "desc": "Subsequent to the listing of the Equity Shares, the company may be subject to surveillance measures, such as\r\nAdditional Surveillance Measures and Graded Surveillance Measures by the Stock Exchanges in\r\norder to enhance the integrity of the market and safeguard the interest of investors."
+  },
+  {
+   "id": 58,
+   "desc": "Any changes in international trade policies and increased trade tariffs including possibility of\r\neconomic or trade sanctions by the U.S. could adversely affect its business, financial condition and\r\nresults of operations."
+  },
+  {
+   "id": 59,
+   "desc": "The company's future fund requirements, in the form of the issue of capital or securities and/or loans taken by\r\nthe company, may be prejudicial to the interests of the shareholders depending upon the terms on which they\r\nare eventually raised."
+  },
+  {
+   "id": 60,
+   "desc": "Delays or defaults in client payments may adversely impact its liquidity, operations, and financial\r\nperformance."
+  },
+  {
+   "id": 61,
+   "desc": "The company's future operating results are difficult to predict and may fluctuate significantly or deviate\r\nadversely from its past performance."
+  },
+  {
+   "id": 62,
+   "desc": "The Company has not appointed a monitoring agency to monitor the utilization of issue proceeds in\r\ncompliance with SEBI Regulations."
+  },
+  {
+   "id": 63,
+   "desc": "This Red Herring Prospectus contains information from third parties, including an industry report\r\nprepared by an independent third-party research agency, Dun & Bradstreet Information Services\r\nIndia Private Limited (\"D&B\"), which the company has commissioned and paid for purposes of confirming\r\nits understanding of the industry exclusively in connection with the Offer."
+  },
+  {
+   "id": 64,
+   "desc": "The shortage or non-availability of power facilities may adversely affect its manufacturing processes\r\nand have an adverse impact on the company's results of operations and financial condition."
+  },
+  {
+   "id": 65,
+   "desc": "One of the company's Group Entity have incurred losses in the financial years ended March 31, 2024, and\r\nMarch 31, 2023."
+  },
+  {
+   "id": 66,
+   "desc": "The company's Promoters and members of the Promoter Group will continue jointly to retain majority control\r\nover the Company after the Offer, which will allow them to determine the outcome of matters\r\nsubmitted to shareholders for approval."
+  },
+  {
+   "id": 67,
+   "desc": "Any IT system failures or lapses on the part of any of the company's employees may lead to operational\r\ninterruption, liabilities, or reputational harm."
+  },
+  {
+   "id": 68,
+   "desc": "The proceeds from the Offer for Sale will be paid to the Selling Shareholders."
+  }
+ ],
+ "about": "The Company, Manilam Industries India Limited, is engaged in the manufacturing and sale of decorative laminates, with a product range that includes laminates in various thicknesses ranging from 0.7 mm to 1 mm. Its collections, including the Artistica Collection, the Vogue Collection, the Dwar Collection\r\nand the Magnificent Collection. These collections cater to both residential and commercial applications, offering a range of designs and finishes. In addition to laminates, the Company is involved in the trading of plywood, available in different grades and sizes, primarily serving industrial and commercial sectors.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 4000,
+   "amt": 276000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 4000,
+   "amt": 276000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 6000,
+   "amt": 414000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 14000,
+   "amt": 966000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 16000,
+   "amt": 1104000
+  }
+ ],
+ "slug": "manilam-industries-india-ltd"
+}

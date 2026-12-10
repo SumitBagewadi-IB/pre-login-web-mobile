@@ -1,0 +1,297 @@
+{
+ "compDetails": {
+  "ipoId": 94304,
+  "compName": "Sundrex Oil Company Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0CTB01014",
+  "slug": "sundrex-oil-company-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2025-12-22",
+  "endDt": "2025-12-24",
+  "listedDt": "2025-12-30",
+  "allotDt": "2025-12-26",
+  "creditOfShares": "2025-12-29",
+  "initiationOfRefunds": "2025-12-29",
+  "compCategory": "SME",
+  "lowLt": 81,
+  "uppLt": 86,
+  "lotSize": 1600,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 32.25
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 61.48,
+    "totalProfit": 5.32,
+    "totalRevenue": 100.49
+   },
+   {
+    "year": 2025,
+    "totalAssets": 30.62,
+    "totalProfit": 5.29,
+    "totalRevenue": 57.35
+   },
+   {
+    "year": 2024,
+    "totalAssets": 24.15,
+    "totalProfit": 2.57,
+    "totalRevenue": 48.31
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 61.48,
+    "totalProfit": 5.32,
+    "totalRevenue": 100.49
+   },
+   {
+    "year": 2025,
+    "totalAssets": 30.62,
+    "totalProfit": 5.29,
+    "totalRevenue": 57.35
+   },
+   {
+    "year": 2024,
+    "totalAssets": 18.84,
+    "totalProfit": 2.38,
+    "totalRevenue": 39.37
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2025-12-22",
+   "qib": 1,
+   "nii": 1.00908173562059,
+   "employee": 0,
+   "retail": 1.90045941807044,
+   "total": 1.50554607508532
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Distinctive Brand Identity and Innovative Design."
+  },
+  {
+   "id": 2,
+   "desc": "Experience of our Promoters and senior management team."
+  },
+  {
+   "id": 3,
+   "desc": "Quality assurance."
+  },
+  {
+   "id": 4,
+   "desc": "Efficient Inventory Management."
+  },
+  {
+   "id": 5,
+   "desc": "Safety, Security and Surveillance Systems."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company's business is substantially dependent on certain key customers, from whom the company derive a significant portion of the revenue. The loss of any significant customer may has a material and adverse effect on the business and results of operations."
+  },
+  {
+   "id": 2,
+   "desc": "The company business is highly dependent on their suppliers for uninterrupted supply of Raw-Materials. Any shortfall in the supply of the raw materials, or an increase in the raw material costs and other input costs, may adversely affect the pricing and supply of the products with subsequently having an adverse effect on the business, results of operations and financial conditions of the company."
+  },
+  {
+   "id": 3,
+   "desc": "The pricing of the company base oil, which is its primary raw material, is tied to international indices. These indices are influenced by exchange rates, so any significant depreciation in the currency can lead to an increase in the company raw material costs."
+  },
+  {
+   "id": 4,
+   "desc": "Significant portion of the company's revenue has been generated from Eastern states of India, any loss of business from these states may adversely affect their revenues and profitability."
+  },
+  {
+   "id": 5,
+   "desc": "The Company operations require significant amount of working capital for a continuing growth. its inability to meet the company working capital requirements may adversely affect its results of operations."
+  },
+  {
+   "id": 6,
+   "desc": "The company raw materials are derived from crude oil, making it vulnerable to price spikes or supply disruptions from events like wars, directly impacting costs. Price increases are slow to pass through, squeezing margins and limiting ROI due to restricted working capital."
+  },
+  {
+   "id": 7,
+   "desc": "Fraud, theft, employee negligence or similar incidents may adversely affect the company results of operations and financial condition."
+  },
+  {
+   "id": 8,
+   "desc": "The company dependent on its promoters and senior management and other key personnel, and the loss of, or the company inability to attract or retain, such persons could affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 9,
+   "desc": "The company's dependent on third party transportation providers for the delivery of the company raw material and products. Accordingly, continuing increase in transportation costs or unavailability of transportation services for them, as well the extent and reliability of Indian infrastructure may has an adverse effect on its business, financial condition, results of operations and prospects."
+  },
+  {
+   "id": 10,
+   "desc": "The company has taken guarantees from Promoters and members of Promoter Group in relation to debt facilities provided to it."
+  },
+  {
+   "id": 11,
+   "desc": "The Company has negative cash flows from its operating activities majorly in the prior period, details of which are given below. Sustained negative cash flow could impact its growth and business."
+  },
+  {
+   "id": 12,
+   "desc": "The company has been several instances of delay in filing of GST, EPF and ESIC returns by the Company and its subsidiaries in the past."
+  },
+  {
+   "id": 13,
+   "desc": "Trade Receivables forms a major part of the company current assets. Failures to manage its trade receivables could has an adverse effect on its sales, profitability, cash flow and liquidity."
+  },
+  {
+   "id": 14,
+   "desc": "There are outstanding legal proceedings involving the Company, its subsidiaries, its Directors, the company Promoters and Promoter Group, and Group Companies. Any adverse decisions could impact its cash flows and profit or loss to the extent of demand amount, interest and penalty, divert management time and attention and has an adverse effect on its business, prospects, results of operations and financial condition."
+  },
+  {
+   "id": 15,
+   "desc": "NSE may not grant in- principle approval for listing of equity shares of the Company."
+  },
+  {
+   "id": 16,
+   "desc": "If the government delays issuing Extended Producer Responsibility (EPR) norms, it hampers timely compliance and environmental protection efforts which results in uncertainty for producers and may slow down waste management initiatives."
+  },
+  {
+   "id": 17,
+   "desc": "The company income and sales are subject to seasonal fluctuations and lower income in a peak season may has a disproportionate effect on its results of operations."
+  },
+  {
+   "id": 18,
+   "desc": "The Objects of the Offer for which funds are being raised has not been appraised by any bank or financial institution."
+  },
+  {
+   "id": 19,
+   "desc": "The company has not commissioned an industry report for the disclosures made in the chapter titled \"Industry Overview\" and made disclosures on the basis of the data available from the online source."
+  },
+  {
+   "id": 20,
+   "desc": "There is no monitoring agency appointed by the Company and the deployment of funds are at the discretion of its Management and the company Board of Directors, though it shall be monitored by the Audit Committee."
+  },
+  {
+   "id": 21,
+   "desc": "The company derives majority of the company income from its customers within India. Therefore, factors that adversely affect the demand for the company manufacturing and services in India may adversely affect its business."
+  },
+  {
+   "id": 22,
+   "desc": "Its business is dependent on the company manufacturing facilities and its subject to certain risks in the company manufacturing process. Obsolescence, destruction, theft, breakdowns of its machinery or failures to repair affect its business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 23,
+   "desc": "The company also sell its products through network of distributors, dealers and depots, and any inability to expand or effectively manage or growing distribution and sales network may have an adverse effect on the company financial condition."
+  },
+  {
+   "id": 24,
+   "desc": "Any delay or default in payment from the company distributors and customers could result in the reduction of its profits and affect The company cash flows."
+  },
+  {
+   "id": 25,
+   "desc": "The company success depends on its ability to develop and commercialize new or customized products in a timely manner. If such new or customized products are not developed successfully its business, growth and financial condition may be adversely affected."
+  },
+  {
+   "id": 26,
+   "desc": "Detention charges are levied by transporters upon the company for any delays in loading lubricant products beyond the agreed-upon time."
+  },
+  {
+   "id": 27,
+   "desc": "Delayed deliveries specially PSUs, can lead to potential penalties. Timely deliveries are crucial to maintaining customer trust and sustaining future partnerships."
+  },
+  {
+   "id": 28,
+   "desc": "The risk of fire and other hazardous events could potentially disrupt plant operations, leading to significant downtime and severely impacting the business."
+  },
+  {
+   "id": 29,
+   "desc": "The company has been certain instances of delay in statutory filing of forms with ROC as per Companies Act, 2013. Any adverse order passed or penalty imposed by regulators on it, may adversely affect its business and results of operations."
+  },
+  {
+   "id": 30,
+   "desc": "The company manufacturing activities require deployment of labour and availability of labour. In case of unavailability of such labour, its business operations could be affected."
+  },
+  {
+   "id": 31,
+   "desc": "The company manufacturing facilities are located on leased premises and its corporate office and warehouses are availed on rent. If its unable to renew these leases or relocate on commercially suitable terms, it may has a material adverse effect on its business, results of operation and financial condition."
+  },
+  {
+   "id": 32,
+   "desc": "Fluctuation in foreign currency exchange rates could affect the company financial condition and results of operations."
+  },
+  {
+   "id": 33,
+   "desc": "The company has significant power requirements for continuous running of its factory. Any disruption to the company operations on account of interruption in power supply or any irregular or significant hike in their tariffs may has an effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 34,
+   "desc": "The company appoint contract labors for carrying out certain operations and its may be held responsible for paying the wages of such workers, if the independent contractors through whom such workers are hired default on their obligations, and such obligations could has an adverse effect on its results of operations and financial condition."
+  },
+  {
+   "id": 35,
+   "desc": "The company business is substantially dependent on its ability to accurately carry out the pre-bidding studies for potential contracts. Any deviation during the execution of the contract as compared to the company pre-bid estimates could has a material adverse effect on its cash flows, results of operations and financial condition."
+  },
+  {
+   "id": 36,
+   "desc": "The demand of Its specialty oils and lubricants products in foreign countries is subject to international market conditions and regulatory risks that could adversely affect its business and results of operations."
+  },
+  {
+   "id": 37,
+   "desc": "Delays or defaults in payments to vendors can lead to strained relationships and supply chain disruptions, ultimately affecting operational continuity and financial stability."
+  },
+  {
+   "id": 38,
+   "desc": "A capital-intensive business faces significant financial risk due to high upfront investment costs, which can lead to liquidity challenges, slower return on investment, and increased vulnerability to market fluctuations or economic downturns."
+  },
+  {
+   "id": 39,
+   "desc": "Larger competitors can leverage economies of scale, superior marketing, and extensive distribution networks to overshadow smaller players and capture market share."
+  },
+  {
+   "id": 40,
+   "desc": "Aggressive competitor pricing, raw material cost fluctuations, and supply-demand imbalances can force businesses to cut prices, reducing profit margins and financial flexibility. Customer focus on cost over quality can escalate price wars, further impacting profitability and limiting investment in innovation and efficiency."
+  }
+ ],
+ "about": "The Company prides itself as one well-established ISO 9001:2015 certified public limited company catering to lubrication needs of industries across India and foreign countries (Nepal, Bhutan, Bangladesh and UAE).\r\n\r\nThe Company is a manufacturer and wholesaler of lubricants, greases, and a wide range of industrial products, serving both B2B and B2C markets across India. The company's revenue profile is predominantly concentrated in the Business-to-Business (B2B) segment, which accounts for approximately 99% of the total revenue whereas the remaining 1% of revenue is generated from the Business-to-Customer (B2C) segment.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 3200,
+   "amt": 275200
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 3200,
+   "amt": 275200
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 4800,
+   "amt": 412800
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 11200,
+   "amt": 963200
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 12800,
+   "amt": 1100800
+  }
+ ],
+ "slug": "sundrex-oil-company-ltd"
+}

@@ -1,0 +1,357 @@
+{
+ "compDetails": {
+  "ipoId": 65238,
+  "compName": "GRE Renew Enertech Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0U8P01015",
+  "slug": "gre-renew-enertech-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-01-13",
+  "endDt": "2026-01-16",
+  "listedDt": "2026-01-21",
+  "allotDt": "2026-01-19",
+  "creditOfShares": "2026-01-20",
+  "initiationOfRefunds": "2026-01-19",
+  "compCategory": "SME",
+  "lowLt": 100,
+  "uppLt": 105,
+  "lotSize": 1200,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 39.56
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 94.45,
+    "totalProfit": 12.08,
+    "totalRevenue": 115.35
+   },
+   {
+    "year": 2025,
+    "totalAssets": 35.25,
+    "totalProfit": 7,
+    "totalRevenue": 79.66
+   },
+   {
+    "year": 2024,
+    "totalAssets": 49.13,
+    "totalProfit": 9.91,
+    "totalRevenue": 90.34
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 94.45,
+    "totalProfit": 12.08,
+    "totalRevenue": 115.35
+   },
+   {
+    "year": 2025,
+    "totalAssets": 35.25,
+    "totalProfit": 7,
+    "totalRevenue": 79.66
+   },
+   {
+    "year": 2024,
+    "totalAssets": 39.68,
+    "totalProfit": 8.05,
+    "totalRevenue": 76.03
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-01-13",
+   "qib": 14.6857142857143,
+   "nii": 18.4606557377049,
+   "employee": 0,
+   "retail": 14.0952380952381,
+   "total": 15.43
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Comprehensive end-to-end EPC solutions provider with a global execution track record."
+  },
+  {
+   "id": 2,
+   "desc": "Strong relationship with customers and other key stakeholders."
+  },
+  {
+   "id": 3,
+   "desc": "Well-equipped with advance technology."
+  },
+  {
+   "id": 4,
+   "desc": "Experienced Promoters and Technically Sound Operation Team."
+  },
+  {
+   "id": 5,
+   "desc": "Track record of growth and profitability."
+  },
+  {
+   "id": 6,
+   "desc": "Long term relationship with clients and repeat business."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company may be unable to accurately estimate costs under fixed-price EPC contracts, fails to maintain the quality\r\nand performance guarantees under its EPC contracts, The company may experience delays in completing the\r\nconstruction of solar power projects, which may increase its construction costs and working capital\r\nrequirements and thus may have a material adverse effect on the company financial condition, cash flow and results\r\nof operations."
+  },
+  {
+   "id": 2,
+   "desc": "The company operates in a competitive industry and as such its may not be successful in bidding for and winning bids\r\nfor solar power projects to grow the company business at national level, which may have a material adverse effect its\r\nbusiness, financial condition, results of operations and prospects."
+  },
+  {
+   "id": 3,
+   "desc": "The company has projects mainly concentrated in one state - Gujarat. Any geographical disturbance in Gujarat can\r\nheavily adversely affect its business."
+  },
+  {
+   "id": 4,
+   "desc": "The company business operations relies on consistent solar weather conditions and unfavourable solar weather\r\nconditions could have a material adverse effect on its business, financial condition and results of\r\noperations."
+  },
+  {
+   "id": 5,
+   "desc": "The company, inter-alia, bid for projects funded by the Central and State Governments and derives its revenues from\r\nthe work orders awarded to the company. Any reduction in budgetary allocation to its industry sector may affect the\r\nnumber of projects that the government authorities/bodies may plan to develop in a particular period."
+  },
+  {
+   "id": 6,
+   "desc": "The company relies on its in-house designing and engineering team for project execution."
+  },
+  {
+   "id": 7,
+   "desc": "The company Order Book may not be representative of its future results and the company actual income may be significantly\r\nless than the estimates reflected in its Order Book, which could adversely affect the company results of operations."
+  },
+  {
+   "id": 8,
+   "desc": "Delays in the completion of current and future projects could lead to termination of engineering,\r\nprocurement and construction (\"EPC\") agreements or cost overruns, which could have an adverse effect on\r\nthe company cash flows, business, results of operations and financial condition."
+  },
+  {
+   "id": 9,
+   "desc": "The Objects of the Issue for which funds are being raised, are based on the company management estimates and any\r\nbank or financial institution or any independent agency has not appraised the same."
+  },
+  {
+   "id": 10,
+   "desc": "The company has experienced negative operating cash flows in the past. Any operating losses or negative cash flows\r\nin the future could adversely affect its results of operations and financial conditions."
+  },
+  {
+   "id": 11,
+   "desc": "Increase in the prices of raw materials and labour could have an adverse effect on the company business, results of\r\noperations and financial condition."
+  },
+  {
+   "id": 12,
+   "desc": "Additionally, the company does not have long-term contracts with suppliers of Solar PV module and all other raw\r\nmaterials and therefore, are susceptible to potential unavailability of raw materials."
+  },
+  {
+   "id": 13,
+   "desc": "The company actual cost in executing Projects may vary substantially from the assumptions underlying its bid or\r\nestimates. The company may be unable to recover all or some of the additional costs and expenses, which may have a\r\nmaterial adverse effect on its results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 14,
+   "desc": "The company business is operating under various laws which requires its to obtain approvals from the concerned\r\nstatutory/regulatory authorities in the ordinary course of business and the company's inability to obtain, maintain or\r\nrenew requisite statutory and regulatory permits and approvals for its business operations could materially\r\nand adversely affect the company business, prospects, results of operations and financial condition."
+  },
+  {
+   "id": 15,
+   "desc": "The company contracts with government authorities/bodies usually contain terms that favour them and they may\r\nterminate its contracts prematurely under various circumstances beyond its control and as such, the company has\r\nlimited ability to negotiate terms of these contracts and may have to accept restrictive or onerous provisions."
+  },
+  {
+   "id": 16,
+   "desc": "The company business is exposed to various implementation risk and other uncertainties which may adversely affect\r\nits business, results of operations and financial condition."
+  },
+  {
+   "id": 17,
+   "desc": "The company may not be able to grow its portfolio of renewable energy power projects as the company relies on highly competitive\r\nrenewable energy power project auctions."
+  },
+  {
+   "id": 18,
+   "desc": "The company is dependent on its Power Purchase Agreements (\"PPA\") to sell power and generate the company revenue from\r\noperations. Further, the terms of its PPAs may expose the company to certain risks that may affect its future results\r\nof operations and cash flows."
+  },
+  {
+   "id": 19,
+   "desc": "Exceptional growth rates in the company business could indicate volatility, and its high dependence on the solar\r\nsegment may expose the company to potential risks."
+  },
+  {
+   "id": 20,
+   "desc": "The Company has in the past entered into related party transactions and may continue to does so in the future.\r\nThere can be no assurance that such transactions, individually or in the aggregate, will not have an adverse\r\neffect on its Company's financial condition and results of operations."
+  },
+  {
+   "id": 21,
+   "desc": "There have been instances of delays in filings of certain forms which were required to be filed as per the\r\nreporting requirements under the Companies Act, 2013 to RoC."
+  },
+  {
+   "id": 22,
+   "desc": "The Company, in the past has delayed in payment of statutory dues. Any Penalty or demand raised by statutory\r\nauthorities in future will affect its financial position of the Company."
+  },
+  {
+   "id": 23,
+   "desc": "If the company are unable to establish and maintain an effective system of internal controls and compliances, its\r\nbusiness and reputation could be adversely affected"
+  },
+  {
+   "id": 24,
+   "desc": "The company may be unable to sufficiently obtain, maintain, protect, or enforce its intellectual property and other\r\nproprietary rights."
+  },
+  {
+   "id": 25,
+   "desc": "The company may not be able to grow its portfolio of solar power projects as the company relies on highly competitive central\r\nand state government solar power project auctions."
+  },
+  {
+   "id": 26,
+   "desc": "The company has not independently verified certain data in this Red Herring prospectus."
+  },
+  {
+   "id": 27,
+   "desc": "Implementing the company growth strategy requires significant capital expenditure and will depends to a significant\r\nextent on its ability to obtain the necessary funding and on acceptable terms."
+  },
+  {
+   "id": 28,
+   "desc": "The company operates in a competitive industry and as such its may not be successful in bidding for and winning bids\r\nfor solar power projects to grow the company business globally, which may have a material adverse effect its \r\nbusiness, financial condition, results of operations and prospects."
+  },
+  {
+   "id": 29,
+   "desc": "Orders in the company order book may be delayed, modified or cancelled and letters of intent may be withdrawn or\r\nmay not translate to confirmed orders, which may have a material adverse effect on its business, results of\r\noperations and financial condition."
+  },
+  {
+   "id": 30,
+   "desc": "Its business operations relies on consistent solar weather conditions and unfavorable solar weather\r\nconditions could have a material adverse effect on the company business, financial condition and results of\r\noperations."
+  },
+  {
+   "id": 31,
+   "desc": "The average cost of acquisition of Equity Shares by its Promoters could be lower than the issue price."
+  },
+  {
+   "id": 32,
+   "desc": "The company Promoters and members of the Promoter Group will continue jointly to retain majority control over its \r\nCompany even after the Issue which will allow them to determine the outcome of matters submitted to\r\nshareholders for approval."
+  },
+  {
+   "id": 33,
+   "desc": "There may be potential conflicts of interest if its Promoters or Directors get involved in any business\r\nactivities that compete with or are in the same line of activity as the company business operations."
+  },
+  {
+   "id": 34,
+   "desc": "Several of the company key raw materials and components are sourced from a limited group of third-party suppliers\r\ngiving rise to supplier concentration risks. Any restrictions in supply or defects in quality could cause delays\r\nin project construction or implementation and impair its ability to provide the company services to customers at a\r\nprice that is profitable to its, which could have a material adverse effect on the company business, financial condition\r\nand results of operations."
+  },
+  {
+   "id": 35,
+   "desc": "The company success will depends on its ability to attract and retain the company key managerial personnel, its design\r\nand engineering team and other key personnel. Failures to does so may have a material adverse effect on\r\nthe company business, financial condition and results of operations."
+  },
+  {
+   "id": 36,
+   "desc": "Change in technology, evolving customer requirements and emerging industry trends may affect the company \r\nbusiness, may render its current technologies obsolete and may requires the company to make substantial capital\r\ninvestments."
+  },
+  {
+   "id": 37,
+   "desc": "The company insurance coverage may not be adequate to protect its against certain operating hazards and this may\r\nhave a material adverse effect on the company business."
+  },
+  {
+   "id": 38,
+   "desc": "An inability to protect the company intellectual property rights, or any exposure to misappropriation and\r\ninfringement claims by third parties, could have an adverse effect on its business, reputation, financial\r\ncondition and results."
+  },
+  {
+   "id": 39,
+   "desc": "The company operations may cause injury to people or property and therefore could subject its to significant\r\ndisruptions in the company business, legal and regulatory actions, costs and liabilities which could materially and\r\nadversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 40,
+   "desc": "The company business, financial condition and results of operations could be materially and adversely affected by\r\nstrikes, work stoppages and/or increased wages demands by its employees or any other kind of dispute with\r\nthe company employees and other workers."
+  },
+  {
+   "id": 41,
+   "desc": "In addition to normal remuneration, other benefits and reimbursement of expenses some of the company Promoters\r\nwho are directors as well, hold Equity Shares in its Company and may be interested in the Company to the\r\nextent of interest received on loan given, their shareholding and dividend entitlement in its Company"
+  },
+  {
+   "id": 42,
+   "desc": "The company has not made any dividend payments in the past and the company ability to pay dividends in the future will\r\ndepends upon future earnings, financial condition, cash flows, working capital requirements, capital\r\nexpenditures and restrictive covenants in the company financing arrangements."
+  },
+  {
+   "id": 43,
+   "desc": "The Issue price of the company Equity Shares may not be indicative of the market price of its Equity Shares after\r\nthe Issue and the market price of the company Equity Shares may decline below the issue price and you may not be\r\nable to sell your Equity Shares at or above the Issue Price."
+  },
+  {
+   "id": 44,
+   "desc": "Lockdown and suspension of commercial operations will affect the growth of the company business and cash flows."
+  },
+  {
+   "id": 45,
+   "desc": "The company growth will depends on its ability to build the company brand and failures to does so will negatively impact its \r\nability to effectively compete in this industry."
+  },
+  {
+   "id": 46,
+   "desc": "The company Subsidiary are involved in a business which is of same line of business/unit as that of its Company."
+  },
+  {
+   "id": 47,
+   "desc": "You may be subject to Indian taxes arising out of capital gains on sale of Equity Shares."
+  },
+  {
+   "id": 48,
+   "desc": "The price of the company Equity Shares may be volatile, or an active trading market for its Equity Shares may not\r\ndevelop."
+  },
+  {
+   "id": 49,
+   "desc": "If the company is unable to attract new clients or its existing clients does not renew their contract, the growth of the company \r\nbusiness and cash flows will be adversely affected."
+  },
+  {
+   "id": 50,
+   "desc": "The Objects of the Issue for which funds are being raised, are based on the company management estimates and any\r\nbank or financial institution or any independent agency has not appraised the same. The deployment of\r\nfunds in the project is entirely at its discretion, based on the parameters as mentioned in the chapter titles\r\n\"Objects of the Issue\"."
+  },
+  {
+   "id": 51,
+   "desc": "The company cannot assure you that its equity shares will be listed on the SME platform of BSE in a timely manner\r\nor at all, which may restrict your ability to dispose of the equity shares."
+  },
+  {
+   "id": 52,
+   "desc": "Sale of Equity Shares by the company Promoters or other significant shareholder(s) may adversely affect the trading\r\nprice of the Equity Shares."
+  },
+  {
+   "id": 53,
+   "desc": "After this Issue, the price of the Equity Shares may be highly volatile, or an active trading market for the\r\nEquity Shares may not develop."
+  },
+  {
+   "id": 54,
+   "desc": "In case of any inability arise to source business opportunities effectively, the company may not achieve its financial\r\nobjectives."
+  }
+ ],
+ "about": "$2c",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 252000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 252000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3600,
+   "amt": 378000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 8400,
+   "amt": 882000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 9600,
+   "amt": 1008000
+  }
+ ],
+ "slug": "gre-renew-enertech-ltd"
+}

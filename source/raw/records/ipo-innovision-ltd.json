@@ -1,0 +1,609 @@
+{
+ "compDetails": {
+  "ipoId": 93632,
+  "compName": "Innovision Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0ADB01012",
+  "slug": "innovision-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-03-10",
+  "endDt": "2026-03-17",
+  "listedDt": "2026-03-23",
+  "allotDt": "2026-03-18",
+  "creditOfShares": "2026-03-20",
+  "initiationOfRefunds": "2026-03-20",
+  "compCategory": "Mainboard",
+  "lowLt": 494,
+  "uppLt": 519,
+  "lotSize": 27,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 319.25
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 474.17,
+    "totalProfit": 36.93,
+    "totalRevenue": 980.78
+   },
+   {
+    "year": 2025,
+    "totalAssets": 220.39,
+    "totalProfit": 29.47,
+    "totalRevenue": 893.13
+   },
+   {
+    "year": 2024,
+    "totalAssets": 157.24,
+    "totalProfit": 10.37,
+    "totalRevenue": 510.33
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 476.69,
+    "totalProfit": 37.56,
+    "totalRevenue": 979.4
+   },
+   {
+    "year": 2025,
+    "totalAssets": 222,
+    "totalProfit": 30.7,
+    "totalRevenue": 893
+   },
+   {
+    "year": 2024,
+    "totalAssets": 157.27,
+    "totalProfit": 11.32,
+    "totalRevenue": 510.33
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-03-10",
+   "qib": 13.75,
+   "nii": 8.26,
+   "employee": 0,
+   "retail": 0.58,
+   "total": 3.32
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Wide geographical reach and locations across India."
+  },
+  {
+   "id": 2,
+   "desc": "Diverse portfolio of manpower services."
+  },
+  {
+   "id": 3,
+   "desc": "Established systems and processes leading to a scalable business model."
+  },
+  {
+   "id": 4,
+   "desc": "Experienced management and operational team."
+  },
+  {
+   "id": 5,
+   "desc": "Recruitment capability, domain knowledge and knowledge of labour regulations."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company has a large workforce deployed across workplaces and client premises, consequently its may be exposed to service-related claims and losses or employee disruptions that could have an adverse effect on its reputation, business, results of operations and financial condition."
+  },
+  {
+   "id": 2,
+   "desc": "The company businesses are manpower intensive and its inability to attract and retain skilled manpower could have an adverse impact on its growth, business and financial condition."
+  },
+  {
+   "id": 3,
+   "desc": "Operational risks are present in its business as it includes providing services in different business environments. A failures to manage such risks including any errors, defects or disruption in its service or inability to meet expected or agreed service standards, could have an adverse impact on its business, cash flows, results of operations and financial condition."
+  },
+  {
+   "id": 4,
+   "desc": "Its business revenue from operations is concentrated in a few segments."
+  },
+  {
+   "id": 5,
+   "desc": "The company relies on its top 10 clients for majority of its evenue. Any loss of such clients or a significant reduction in purchase by such clients may impact its business and financials."
+  },
+  {
+   "id": 6,
+   "desc": "If the company fails to qualify for or win new contracts for toll plaza management and skill development segments its business, financial condition, results of operations, prospects and cash flows could be adversely affected."
+  },
+  {
+   "id": 7,
+   "desc": "Its business significantly depends on projects awarded by government or government-owned clients, which subjects it to a variety of risks. In case of any change in government policy, budget or criteria, it may impact the availability of such projects and affect its business operations."
+  },
+  {
+   "id": 8,
+   "desc": "There are pending litigations against the Company. Any adverse decision in such proceedings may render it/them liable to liabilities/penalties and may adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 9,
+   "desc": "The company business could be adversely affected if its clients fail to renew their contracts with us or the company fails to acquire new clients."
+  },
+  {
+   "id": 10,
+   "desc": "The company has filed applications for compounding for non-compliance with certain provisions. Consequently, its may be subject to adverse regulatory actions and penalties for any past or future non-compliance and the company business, financial condition and reputation may be adversely affected."
+  },
+  {
+   "id": 11,
+   "desc": "For its revenue from Toll Plaza Management' the company is dependent on single client. In case of loss of this client, its Toll Plaza Management segment would be severely affected and adversely affect its results of operation."
+  },
+  {
+   "id": 12,
+   "desc": "The Company has negative cash flows from its investing activities, operating activities well as financing activities in the past years, details of which are given below. Sustained negative cash flow could impact on its growth and business."
+  },
+  {
+   "id": 13,
+   "desc": "The company may be required to receive or renew certain approvals or licenses required in the ordinary course of business or to commence new businesses. Failures to obtain or maintain or renew licenses, registrations, permits and approvals may adversely affect its business, cash flows and results of operations."
+  },
+  {
+   "id": 14,
+   "desc": "A significant portion of its revenues are derived from a few geographical regions and any adverse developments affecting such regions could have an adverse effect on its business, cash flows, results of operation and financial condition."
+  },
+  {
+   "id": 15,
+   "desc": "The company is dependent on a number of key personnel, including its senior management, and the loss of, or the company inability to attract or retain, such persons could adversely affect its business, cash flows, results of operations and financial condition."
+  },
+  {
+   "id": 16,
+   "desc": "The company revenues and profitability vary across its business segments, thereby making its cash flows fluctuate from financial reporting period to period."
+  },
+  {
+   "id": 17,
+   "desc": "The industries in which the company operates are intensely competitive and have low barriers to entry in certain instances. Its inability to compete effectively may adversely affect the company business, cash flows, results of operations and financial condition."
+  },
+  {
+   "id": 18,
+   "desc": "The company investments in drone business may not yield intended results."
+  },
+  {
+   "id": 19,
+   "desc": "The company is subject to risks associated with its contracts, including the company ability to correctly assess pricing terms, employee costs and other financial obligations, the increased complexity of its contracts and the potential early termination or change of scope of contracts by clients."
+  },
+  {
+   "id": 20,
+   "desc": "The company derives a significant portion of its total revenue from the company manpower services and toll plaza management operations. Any decrease in the demand for its such services may have an adverse impact on the company business, financial condition and result of operations."
+  },
+  {
+   "id": 21,
+   "desc": "The company ability to service contracts with public sector undertakings or governmental may be affected by political and administrative decisions."
+  },
+  {
+   "id": 22,
+   "desc": "There has been delays in payment of statutory dues i.e. dues in respect of employees provident fund and employee state insurance scheme."
+  },
+  {
+   "id": 23,
+   "desc": "There have been emphasis of matter in its audited financial statements for Fiscal 2023."
+  },
+  {
+   "id": 24,
+   "desc": "Certain of its Group Companies and Subsidiaries have incurred losses during the three months period June 30, 2024 and in the last three financial years and may continue to do so, which could have an adverse effect on its financial condition and results of operations on a consolidated basis."
+  },
+  {
+   "id": 25,
+   "desc": "The nature of its operations exposes the company to additional public scrutiny, consequently, any accidents or incidents, which may occur, may be reported widely, adversely affecting its reputation."
+  },
+  {
+   "id": 26,
+   "desc": "Its client agreements include certain restrictive covenants which may limit the company ability to carry out its business operations. Certain of the company client agreements may be terminated without cause, which could have an adverse impact on its business."
+  },
+  {
+   "id": 27,
+   "desc": "The company may be unable to perform background verification procedures on its personnel as well as on the company billable employees prior to placing them with its clients, resulting in complaints, fines, action and / or loss of reputation."
+  },
+  {
+   "id": 28,
+   "desc": "The company clients may delay or default in making payments for services rendered by it. If the company is unable to collect its receivables from the company clients, its profits, cash flows and liquidity could be adversely affected."
+  },
+  {
+   "id": 29,
+   "desc": "The company has in the past entered into related party transactions and may continue to do so in the future, which may potentially involve conflicts of interest with the Shareholders."
+  },
+  {
+   "id": 30,
+   "desc": "Its business requires significant amounts of working capital. The company may not be able to obtain future financing on favourable terms or at all or furnish bank guarantees in the future. If its experience insufficient cash flows from the company operations or are unable to borrow funds to meet its working capital requirements, it may materially and adversely affect the company business and results of operations."
+  },
+  {
+   "id": 31,
+   "desc": "Its working capital requirements its deployment as specified in objects of the Offer' have not been appraised by any bank or financial institution or any other independent agency and its management will have broad discretion over the use of the same."
+  },
+  {
+   "id": 32,
+   "desc": "Significant disruptions of information technology systems or breaches of data security could adversely affect its business."
+  },
+  {
+   "id": 33,
+   "desc": "The company is subject to risks arising from interest rate fluctuations, which could reduce its profitability and adversely affect the company business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 34,
+   "desc": "In the event the Company is unable to obtain sufficient funding, it may delay its growth plans and have a material adverse effect on the company business, cash flows and financial condition."
+  },
+  {
+   "id": 35,
+   "desc": "Its financial results are subject to seasonality, which may affect the company business."
+  },
+  {
+   "id": 36,
+   "desc": "Its financing agreements contain covenants that limit the company flexibility in operating its business. The company inability to meet its obligations, including financial and other covenants under its debt financing arrangements could adversely affect the company business, cash flows, results of operations and financial condition."
+  },
+  {
+   "id": 37,
+   "desc": "Its insurance coverage may not adequately protect the company against all losses or the insurance cover may not be available for all the losses as per the insurance policy, which could adversely affect business, financial condition and results of operations."
+  },
+  {
+   "id": 38,
+   "desc": "Any variation in the utilisation of its Net Proceeds would be subject to certain compliance requirements, including prior Shareholders' approval."
+  },
+  {
+   "id": 39,
+   "desc": "The company has not paid any dividends in the past and its ability to pay dividends in the future will depends on its earnings, financial condition, working capital requirements, the performance of its acquired businesses, capital expenditures and restrictive covenants of the company financing arrangements."
+  },
+  {
+   "id": 40,
+   "desc": "The premises for its registered office, training centre and offices, used by its are held by the company on a leasehold basis, which subjects it to certain risks, like non-renewal, increased rent and / or relocation."
+  },
+  {
+   "id": 41,
+   "desc": "Its inability to identify, obtain and retain intellectual property rights, or to protect or use them, could harm our business. Further, its may infringe upon the intellectual property rights of others, any misappropriation of which could adversely affect its business and reputation."
+  },
+  {
+   "id": 42,
+   "desc": "Certain sections of this Draft Red Herring Prospectus contain information from CARE Report, which has been commissioned and paid for by the Company and any reliance on such information for making an investment decision in the Offer is subject to inherent risks."
+  },
+  {
+   "id": 43,
+   "desc": "The company has certain contingent liabilities, which if materialise, may adversely affect its financial condition."
+  },
+  {
+   "id": 44,
+   "desc": "If the comppany fails to maintain an effective system of internal controls, its may not be able to successfully manage, or accurately report, the company financial risks."
+  },
+  {
+   "id": 45,
+   "desc": "Its may need to change the company pricing models as and when necessary to compete successfully and an inability to do so could have an adverse effect on its business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 46,
+   "desc": "The Company will not receive any proceeds from the Offer for Sale."
+  },
+  {
+   "id": 47,
+   "desc": "Its funding requirements and the proposed deployment of Net Proceeds have not been appraised by any bank or financial institution or any other independent agency and are based on management estimates."
+  },
+  {
+   "id": 48,
+   "desc": "Certain non-GAAP financial measures and certain other statistical information relating to its operations and financial performance have been included in this Draft Red Herring Prospectus. These non-GAAP financial measures are not measures of operating performance or liquidity defined by Ind AS and may not be comparable."
+  },
+  {
+   "id": 49,
+   "desc": "Certain of its Promoters, Directors, Key Managerial Personnel, and members of Senior Management may have interests in it other than reimbursement of expenses incurred and normal remuneration or benefits."
+  },
+  {
+   "id": 50,
+   "desc": "Its Promoters and Promoter Group will continue to retain control over the Company after completion of the Offer, which will allow them to influence the outcome of matters submitted for approval of its shareholders."
+  },
+  {
+   "id": 51,
+   "desc": "Any future issuance of Equity Shares, or convertible securities or other equity linked instruments by it may dilute your shareholding and sale of Equity Shares by the Promoters may adversely affect the trading price of the Equity Shares."
+  },
+  {
+   "id": 52,
+   "desc": "The requirements of being a publicly listed company may strain its resources."
+  },
+  {
+   "id": 53,
+   "desc": "After the Issue, its Equity Shares may experience price and volume fluctuations or an active trading market for its Equity Shares may not develop."
+  },
+  {
+   "id": 54,
+   "desc": "The average cost of acquisition of Equity Shares by its Promoter Selling Shareholders could be lower than the floor price."
+  },
+  {
+   "id": 55,
+   "desc": "Rights of shareholders under Indian law may be more limited than under the laws of other jurisdictions."
+  },
+  {
+   "id": 56,
+   "desc": "The company has been issued debarment notices from its clients, of which the company has challenged one debarment notice before the relevant court and on another the commpany has been penalised by the relevant client. There can be no assurance that its actions before the relevant court will be successful in the company's favour. Further, the company cannots assure you that similar orders will not be issued in future. Any such debarment related action may materially and adversely affect its cash flows, financial condition, reputation and results of operations."
+  },
+  {
+   "id": 57,
+   "desc": "NHAI issued an order dated July 25, 2025 against our Company, debarring the Company from undertaking new projects with NHAI. The said debarment order has been stayed by the Hon'ble High Court of Delhi. Continuance of said debarment order, may impact its business, and capital requirements affecting the company's ability to use funds from the Offer as per proposed schedule. Additionally, the Company has relied on certain assumptions to assess the impact of the said debarment order on business of the Company. In case these assumptions are found to be inaccurate, the company's assessment may not be correct, which may lead to rescheduling/delay in utilisation of funds raised from the Offer."
+  },
+  {
+   "id": 58,
+   "desc": "The company has a large workforce deployed across workplaces and client premises, consequently the company may be exposed to service-related claims and losses or employee disruptions that could have an adverse effect on the company's reputation, business, results of operations and financial condition."
+  },
+  {
+   "id": 59,
+   "desc": "The company's businesses are manpower intensive and the company's inability to attract and retain skilled manpower could have an adverse impact on its growth, business and financial condition."
+  },
+  {
+   "id": 60,
+   "desc": "The Promoter of the Company Lt. Col. Randeep Hundal has carried out certain expenses of personal nature from the official credit card issued to him. Any recurrence of such instances may impact financials of the Company."
+  },
+  {
+   "id": 61,
+   "desc": "QIBs will be allocated equity shares not more than 1.00% of the Offer size, rest of the equity shares are proposed to be allocated to non-institutional investor and retail investors. A lower allocation to QIB may result in volatility in the company's  shares"
+  },
+  {
+   "id": 62,
+   "desc": "Pricing pressure from clients, statutory payments and competitive bidding process may effect profit margin and ability to increase the company's prices, which in turn may adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 63,
+   "desc": "None of the company's Directors have prior experience in managing listed entities, which may require additional time for them to fully understand their roles and responsibilities. This could potentially affect its corporate governance standards, investor confidence, and operational performance."
+  },
+  {
+   "id": 64,
+   "desc": "Operational risks are present in the company's business as it includes providing services in different business environments. A failures to manage such risks including any errors, defects or disruption in the company's service or inability to meet expected or agreed service standards, could have an adverse impact on the company's business, cash flows, results of operations and financial condition. Further the nature of its business exposes the company to additional public scrutiny."
+  },
+  {
+   "id": 65,
+   "desc": "Certain of the company's client contracts can be terminated by its clients without cause, which could negatively impact the company's revenue and profitability."
+  },
+  {
+   "id": 66,
+   "desc": "The company's business requires significant amounts of working capital. The company may not be able to obtain future financing on favourable terms or at all or furnish bank guarantees in the future. If the company experiences insufficient cash flows from its operations or are unable to borrow funds to meet the company's working capital requirements, it may materially and adversely affect its business and results of operations."
+  },
+  {
+   "id": 67,
+   "desc": "For the company's revenue from `Toll Plaza Management' the company is dependent on single client i.e. NHAI. In case the company fails to win bids from NHAI, the company's Toll Plaza Management segment would be severely affected and adversely affect its results of operation."
+  },
+  {
+   "id": 68,
+   "desc": "A significant portion of revenue is concentrated in a few segments i.e. manpower services and toll plaza management operations. Any decrease in the demand for the company's such services may have an adverse impact on its business, financial condition and result of operations."
+  },
+  {
+   "id": 69,
+   "desc": "The company relies on the company's top 10 clients for majority of the company's revenue. Also, 80.43% of its revenue from operations in the Fiscal 2025, is from one of the company's top client. Any loss of such clients or a significant reduction in purchase by such clients may impact its business and financials."
+  },
+  {
+   "id": 70,
+   "desc": "The Company is involved in labour disputes for delayed or non-payment of salaries, which could affect its operations."
+  },
+  {
+   "id": 71,
+   "desc": "The company may be unable to perform background verification procedures on the company's personnel as well as on its billable employees prior to placing them with its clients, resulting in complaints, fines, action and / or loss of reputation."
+  },
+  {
+   "id": 72,
+   "desc": "If the company fails to qualify for or win new contracts for toll plaza management and skill development segments the company's business, financial condition, results of operations, prospects and cash flows could be adversely affected."
+  },
+  {
+   "id": 73,
+   "desc": "There has been emphasis of matter in the company's audited financial statements for Fiscal 2023."
+  },
+  {
+   "id": 74,
+   "desc": "The company's business significantly depends on projects awarded by government or government-owned clients, which subjects the company to a variety of risks. Also, the company's ability to service contracts with public sector undertakings or governmental may be affected by political and administrative decisions. In case of any change in government policy, budget, criteria, political and / or administrative factors, it may impact the availability of such projects and affect its business operations."
+  },
+  {
+   "id": 75,
+   "desc": "The Company has negative cash flows from its investing activities, operating activities well as financing activities in the past years, details of which are given below. Sustained negative operating cash flow could impact the Company's ability to pay interest, debt and other payments necessary for operations of the Company and the same may impact on the company's growth and business."
+  },
+  {
+   "id": 76,
+   "desc": "There are pending litigations against the Company. Any adverse decision in such proceedings may render the company/them liable to liabilities/penalties and may adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 77,
+   "desc": "The company's business could be adversely affected if its clients fail to renew their contracts with the company or the company fails to acquire new clients."
+  },
+  {
+   "id": 78,
+   "desc": "The company has filed applications for compounding for non-compliance with certain provisions. Consequently, the company may be subject to adverse regulatory actions and penalties for any past or future non-compliance and the company's business, financial condition and reputation may be adversely affected."
+  },
+  {
+   "id": 79,
+   "desc": "There have been delays in filing of GST Returns. In case such delays are continued or such instances are repeated, same may expose the company to penalties by relevant authorities."
+  },
+  {
+   "id": 80,
+   "desc": "The Company has faced declining ROCE in the past. In case ROCE continue to decline in future, it will impact profitability of the Company."
+  },
+  {
+   "id": 81,
+   "desc": "The company has in the past entered into related party transactions and may continue to do so in the future, which may potentially involve conflicts of interest with the Shareholders."
+  },
+  {
+   "id": 82,
+   "desc": "The company may be required to receive or renew the approvals or licenses required in the ordinary course of business or to commence new businesses. Failures to obtain or maintain or renew licenses, registrations, permits and approvals may adversely affect its business, cash flows and results of operations."
+  },
+  {
+   "id": 83,
+   "desc": "A significant portion of the company's revenues are derived from a few geographical regions, especially Northern India and any adverse developments affecting such regions could have an adverse effect on the company's business, cash flows, results of operation and financial condition."
+  },
+  {
+   "id": 84,
+   "desc": "The free cash flows being generated by the Company from its current business may not be sufficient for the company's operations. Also, the company's toll plaza management operations may not be always profitable. If the company continues to faces insufficient free cash flows, it may impact business, operations and financial condition of the Company."
+  },
+  {
+   "id": 85,
+   "desc": "The company is dependent on a number of key personnel, including its senior management, and the loss of, or the company's inability to attract or retain, such persons could adversely affect its business, cash flows, results of operations and financial condition."
+  },
+  {
+   "id": 86,
+   "desc": "The company's revenues and profitability vary across its business segments, thereby making the company's cash flows fluctuate from financial reporting period to period."
+  },
+  {
+   "id": 87,
+   "desc": "The premises for the company's registered office, training centre and offices, used by the company is held by the company on a leasehold basis, which subjects the company to certain risks, like non-renewal, increased rent and / or relocation."
+  },
+  {
+   "id": 88,
+   "desc": "The industries in which the company operates is intensely competitive and have low barriers to entry in certain instances. The company's inability to compete effectively may adversely affect its business, cash flows, results of operations and financial condition."
+  },
+  {
+   "id": 89,
+   "desc": "The company's investments in drone business may not yield intended results."
+  },
+  {
+   "id": 90,
+   "desc": "The company is subject to risks associated with its contracts, including the company's ability to correctly assess pricing terms, employee costs and other financial obligations, the increased complexity of the company's contracts and the potential early termination or change of scope of contracts by clients."
+  },
+  {
+   "id": 91,
+   "desc": "The company's revenues are substantially dependent on the size of various contracts the company enters into for various business verticals. Any decrease in contract size by a single or a group of customers, may impact the sustainability of the company's revenues and also impact its financial conditions."
+  },
+  {
+   "id": 92,
+   "desc": "There has been delays in payment of statutory dues i.e. dues in respect of employees provident fund and employee state insurance scheme."
+  },
+  {
+   "id": 93,
+   "desc": "The company's Group Companies and Subsidiaries have incurred losses during the last three financial years and may continue to do so, which could have an adverse effect on the company's financial condition and results of operations on a consolidated basis."
+  },
+  {
+   "id": 94,
+   "desc": "The company's client agreements include certain restrictive covenants which may limit its ability to carry out the company's business operations. In case, the company fails to comply with such covenants it may impact its business and financials."
+  },
+  {
+   "id": 95,
+   "desc": "The company's clients may delay or default in making payments for services rendered by the company. If the company is unable to collect its receivables from the company's clients, the company's profits, cash flows and liquidity could be adversely affected."
+  },
+  {
+   "id": 96,
+   "desc": "The company's working capital requirements its deployment as specified in `Object of the Offer' have not been appraised by any bank or financial institution or any other independent agency and the company's management will have broad discretion over the use of the same."
+  },
+  {
+   "id": 97,
+   "desc": "The company is subject to several labour legislations and regulations governing welfare, benefits and training of its employees."
+  },
+  {
+   "id": 98,
+   "desc": "Significant disruptions of information technology systems or breaches of data security could adversely affect its business."
+  },
+  {
+   "id": 99,
+   "desc": "The company is subject to risks arising from interest rate fluctuations, which could reduce its profitability and adversely affect the company's business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 100,
+   "desc": "In the event the Company is unable to obtain sufficient funding, it may delay its growth plans and have a material adverse effect on the company's business, cash flows and financial condition."
+  },
+  {
+   "id": 101,
+   "desc": "The company's financial results are subject to seasonality, which may affect its business."
+  },
+  {
+   "id": 102,
+   "desc": "The company's financing agreements contain covenants that limit its flexibility in operating the company's business. The company's inability to meet its obligations, including financial and other covenants under its debt financing arrangements could adversely affect the company's business, cash flows, results of operations and financial condition."
+  },
+  {
+   "id": 103,
+   "desc": "The company's insurance coverage may not adequately protect the company against all losses or the insurance cover may not be available for all the losses as per the insurance policy, which could adversely affect business, financial condition and results of operations."
+  },
+  {
+   "id": 104,
+   "desc": "Any variation in the utilisation of its Net Proceeds would be subject to certain compliance requirements, including prior Shareholders' approval."
+  },
+  {
+   "id": 105,
+   "desc": "The company has not paid any dividends in the past and the company's ability to pay dividends in the future will depend on the company's earnings, financial condition, working capital requirements, the performance of the company's acquired businesses, capital expenditures and restrictive covenants of its financing arrangements."
+  },
+  {
+   "id": 106,
+   "desc": "The company's inability to identify, obtain and retain intellectual property rights, or to protect or use them, could harm its business. Further, the company may infringe upon the intellectual property rights of others, any misappropriation of which could adversely affect its business and reputation."
+  },
+  {
+   "id": 107,
+   "desc": "Certain sections of this Red Herring Prospectus contain information from CARE Report, which has been commissioned and paid for by the Company and any reliance on such information for making an investment decision in the Offer is subject to inherent risks."
+  },
+  {
+   "id": 108,
+   "desc": "The company has certain contingent liabilities, which if materialise, may adversely affect its financial condition."
+  },
+  {
+   "id": 109,
+   "desc": "If the company fails to maintain an effective system of internal controls, the company may not be able to successfully manage, or accurately report, the company's financial risks."
+  },
+  {
+   "id": 110,
+   "desc": "The company may need to change its pricing models as and when necessary to compete successfully and an inability to do so could have an adverse effect on the company's business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 111,
+   "desc": "The Company will not receive any proceeds from the Offer for Sale."
+  },
+  {
+   "id": 112,
+   "desc": "Certain non-GAAP financial measures and certain other statistical information relating to the company's operations and financial performance have been included in this Red Herring Prospectus. These non-GAAP financial measures are not measures of operating performance or liquidity defined by Ind AS and may not be comparable."
+  },
+  {
+   "id": 113,
+   "desc": "The company's Promoters and Promoter Group will continue to retain control over the Company after completion of the Offer, which will allow them to influence the outcome of matters submitted for approval of the company's shareholders. Further some of the company's Promoters, Directors, Key Managerial Personnel, and members of Senior Management may have interests in the company other than reimbursement of expenses incurred and normal remuneration or benefits."
+  },
+  {
+   "id": 114,
+   "desc": "Any future issuance of Equity Shares, or convertible securities or other equity linked instruments by the company may dilute your shareholding and sale of Equity Shares by the Promoters may adversely affect the trading price of the Equity Shares."
+  },
+  {
+   "id": 115,
+   "desc": "The requirements of being a publicly listed company may strain its resources."
+  },
+  {
+   "id": 116,
+   "desc": "After the Offer, the company's Equity Shares may experience price and volume fluctuations or an active trading market for its Equity Shares may not develop."
+  },
+  {
+   "id": 117,
+   "desc": "The average cost of acquisition of Equity Shares by the company's Promoter Selling Shareholders could be lower than the floor price."
+  },
+  {
+   "id": 118,
+   "desc": "Rights of shareholders under Indian law may be more limited than under the laws of other jurisdictions."
+  }
+ ],
+ "about": "The Company is in the business of providing manpower services, toll plaza management and skill development training to its clients across India. As on June 30, 2024, the company has its operations in 22 states and 5 union territories of India. The Company started its business with a single service domain of providing manned private security services to our clients in the year 2007 and has gradually diversified its business to provide a suite of manpower services. The Company commenced offering skill development services from Fiscal 2014 and toll plaza management services from Fiscal 2019.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 27,
+   "amt": 14013
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 14,
+   "shares": 378,
+   "amt": 196182
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 15,
+   "shares": 405,
+   "amt": 210195
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 71,
+   "shares": 1917,
+   "amt": 994923
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 72,
+   "shares": 1944,
+   "amt": 1008936
+  }
+ ],
+ "slug": "innovision-ltd"
+}

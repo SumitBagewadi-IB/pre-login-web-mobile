@@ -1,0 +1,282 @@
+{
+ "compDetails": {
+  "ipoId": 95975,
+  "compName": "Seemax Resources Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1EVO01017",
+  "slug": "seemax-resources-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-06-30",
+  "endDt": "2026-07-02",
+  "listedDt": "2026-07-07",
+  "allotDt": "2026-07-03",
+  "creditOfShares": "2026-07-06",
+  "initiationOfRefunds": "2026-07-06",
+  "compCategory": "SME",
+  "lowLt": 134,
+  "uppLt": 141,
+  "lotSize": 1000,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 19.74
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 23.01,
+    "totalProfit": 1.75,
+    "totalRevenue": 13.74
+   },
+   {
+    "year": 2025,
+    "totalAssets": 18.46,
+    "totalProfit": 2.36,
+    "totalRevenue": 14.42
+   },
+   {
+    "year": 2024,
+    "totalAssets": 16.66,
+    "totalProfit": 1.43,
+    "totalRevenue": 11.34
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-06-30",
+   "qib": 17.1857142857143,
+   "nii": 3.78767123287671,
+   "employee": 0,
+   "retail": 1.51666666666667,
+   "total": 3.48
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Comprehensive Rental Solutions with Value-Added Services."
+  },
+  {
+   "id": 2,
+   "desc": "Skilled and Dedicated Workforce."
+  },
+  {
+   "id": 3,
+   "desc": "Quality Assurance of Our Services."
+  },
+  {
+   "id": 4,
+   "desc": "Experienced Promoters and Senior Management with Technical Expertise"
+  },
+  {
+   "id": 5,
+   "desc": "Authorised Dealership Network."
+  }
+ ],
+ "risks": [
+  {
+   "id": 42,
+   "desc": "The Company's borrowings is secured by a charge over its assets, and the company significant dependence on external debt\r\n(secured and unsecured) financing exposes its to risks that may materially and adversely affect the company business operations,\r\nfinancial condition, cash flows, and credit worthiness."
+  },
+  {
+   "id": 43,
+   "desc": "The company business relies significantly on revenue from the rental of Material Handling Equipment, and any negative\r\ndevelopments in this segment could has a material impact on its financial performance, operations, and cash flows."
+  },
+  {
+   "id": 44,
+   "desc": "A significant portion of the company revenue is derived from a limited number of clients. Loss of one or more such key clients or\r\na reduction in demand from them could affect its business, financial condition, cash flows, and results of operations."
+  },
+  {
+   "id": 45,
+   "desc": "Certain delays, discrepancies and Omissions has been detected in the company statutory records, as well as in records related to\r\nthe submission of returns to the concerned Registrar of Companies."
+  },
+  {
+   "id": 46,
+   "desc": "The company revenues is highly dependent on its operations in geographical region of state of Gujarat. Any adverse development\r\naffecting the company operations in this region could has an adverse impact on its business, financial condition and results of\r\noperations."
+  },
+  {
+   "id": 47,
+   "desc": "Non-Compliance with Section 185 of the Companies Act, 2013 Relating to Loan to a Related Party."
+  },
+  {
+   "id": 48,
+   "desc": "The company relies on third-party supplier for the procurement of Material Handling Equipment (MHE). Any disruption in the\r\nsupply chain or failures by such suppliers to fulfil their obligations may adversely impact its ability to meet client\r\nrequirements and affect the company revenues."
+  },
+  {
+   "id": 49,
+   "desc": "The company success is dependent on its ability to attract, retain, and effectively manage a skilled workforce, and any attrition or\r\nfailures to retain key employees could adversely affect the company operations, financial performance, and business continuity."
+  },
+  {
+   "id": 50,
+   "desc": "The company Registered and Workshop is not owned by its. In the event that the company lose such rights or are required to renegotiate\r\narrangements for such rights, its business results of operations, profitability and margins, cash flows and financial\r\ncondition could be adversely affected."
+  },
+  {
+   "id": 51,
+   "desc": "Rapid technological advancements in Material Handling Equipment may render the company existing fleet obsolete, requiring\r\nsignificant capital investment and impacting its competitiveness."
+  },
+  {
+   "id": 52,
+   "desc": "There are outstanding legal matters involving the Company, Promoters, Directors and SMP & KMP. Any adverse\r\ndecisions could divert management time and attention and has an adverse effect on its business, prospects, results of\r\noperations and financial condition."
+  },
+  {
+   "id": 53,
+   "desc": "The company may not be able to protect its trademark \"SEEMAX\" and from infringement."
+  },
+  {
+   "id": 54,
+   "desc": "The company has not commissioned an industry report for the disclosures made in the section titled `Industry Overview'. These\r\ndisclosures are based on publicly available data from the internet, which has not been independently verified by the company."
+  },
+  {
+   "id": 55,
+   "desc": "The company is dependent on its promoters and senior management and other key personnel, and the loss of, or the company inability to\r\nattract or retain, such persons could affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 56,
+   "desc": "The company has in the past entered into related party transactions and may continue to does so in the future, which may potentially\r\ninvolve conflicts of interest."
+  },
+  {
+   "id": 57,
+   "desc": "The company has taken guarantees from Promoters/Directors in relation to debt facilities provided to the company."
+  },
+  {
+   "id": 58,
+   "desc": "Any inability to meet client commitments related to the timely delivery, quality, or performance of MHE may result in\r\nclient claims, reputational damage, and financial losses, which could adversely affect the company business and results of\r\noperations."
+  },
+  {
+   "id": 59,
+   "desc": "None of the company directors has prior experience serving as directors in any other listed company in India."
+  },
+  {
+   "id": 60,
+   "desc": "The Company requires significant amounts of working capital for continued growth. Its inability to meet the company working\r\ncapital requirements may has an adverse effect on its results of operations."
+  },
+  {
+   "id": 61,
+   "desc": "The company could be harmed by employee or contractor/operator misconduct, negligence, fraud or errors which may be difficult\r\nto prevent or detect-and any such incidents could materially and adversely affect its reputation, business operations,\r\nresults of operations, cash flows and financial condition."
+  },
+  {
+   "id": 62,
+   "desc": "The company may be subject to unionization, strikes, work stoppage or increased labour costs, which could adversely affect its \r\nbusiness and results of operations."
+  },
+  {
+   "id": 63,
+   "desc": "The company indebtedness, including various conditions and restrictive covenants imposed on its under the company financing agreements\r\nand could adversely affect its ability to grow the company business or react to changes in its business environment."
+  },
+  {
+   "id": 64,
+   "desc": "The company insurance coverage may not be sufficient or may not adequately protect its against any or all hazards, which may\r\nadversely affect the company business, results of operations and financial condition."
+  },
+  {
+   "id": 67,
+   "desc": "The company is exposed to counterparty credit risk and any delay in receiving payments or non-receipt of payments may adversely\r\nimpact its results of operations."
+  },
+  {
+   "id": 68,
+   "desc": "The company requires certain approvals and licenses in the ordinary course of business and is required to comply with certain\r\nrules and regulations to operates its business, and the failures to obtain, retain, and renew such approvals and licenses in\r\ntimely manner or comply with such rules and regulations or at all may affect the company operations."
+  },
+  {
+   "id": 69,
+   "desc": "The company Promoters and the Promoter Group will jointly continue to retain majority shareholding in its Company after the\r\nIssue, which will allow them to determine the outcome of the matters requiring the approval of shareholders."
+  },
+  {
+   "id": 70,
+   "desc": "Some of the company Directors (including its Promoters) and Key Management Personnel & Senior Management are interested\r\nin the Company to the extent of their shareholding and dividend entitlement in its Company, in addition to normal\r\nremuneration, other benefits and reimbursement of expenses."
+  },
+  {
+   "id": 71,
+   "desc": "The company intend to utilize a portion of the Net Proceeds for funding its capital expenditure requirements. The company is yet to place\r\norders 100% of the capital expenditure, as specified in the Objects of the Issue chapter. Any delay in procurement of such\r\ncapital expenditure may delay the schedule of implementation and may also lead to increase in cost of these capital\r\nexpenditure, further affecting the company revenue and profitability."
+  },
+  {
+   "id": 72,
+   "desc": "The schedule of the company estimated deployment of Net Proceeds is subject to inherent uncertainties."
+  },
+  {
+   "id": 73,
+   "desc": "The objects of the Issue has not been appraised by any bank or financial institution and its cannot assure you that the\r\nobjects of the Issue will be achieved within the expected time frame, or at all, and any variation in the utilisation of the\r\nNet Proceeds would be subject to certain compliance requirements, including prior shareholders' approval."
+  },
+  {
+   "id": 74,
+   "desc": "The company has not declared any dividends till Financial Year 2024-25 and Nine months period ended on December 31, 2025\r\nand its cannot assure you that the company will be able to pay dividends on its Equity Shares in the future."
+  },
+  {
+   "id": 75,
+   "desc": "Any variation in the utilisation of the Net Proceeds would be subject to certain compliance requirements, including prior\r\nshareholders' approval."
+  },
+  {
+   "id": 76,
+   "desc": "A Portion of the Net Proceeds is Proposed to be Utilised for General Corporate Purposes, the Exact Deployment of Which\r\nis at the Discretion of the company Management."
+  },
+  {
+   "id": 77,
+   "desc": "There are restrictions on daily, weekly and monthly price movement of the equity shares, which may adversely affect the\r\nshareholder's ability to sell their shares at desired price at a particular point in time."
+  },
+  {
+   "id": 78,
+   "desc": "The company cannot assure you that its equity shares will be listed on the SME platform of BSE in a timely manner or at all, which\r\nmay restrict your ability to dispose of the equity shares."
+  },
+  {
+   "id": 79,
+   "desc": "The requirements of being a public listed company may strain the company resources and impose additional obligations."
+  },
+  {
+   "id": 80,
+   "desc": "Pursuant to listing of the Equity Shares, the company may be subject to pre-emptive surveillance measures like Additional\r\nSurveillance Measure (ASM) and Graded Surveillance Measures (GSM) by the Stock Exchanges in order to enhance\r\nmarket integrity and safeguard the interest of investors."
+  },
+  {
+   "id": 81,
+   "desc": "After this Issue, the price of the Equity Shares may be subject to change, or an active trading market for the Equity Shares\r\nmay not develop."
+  },
+  {
+   "id": 82,
+   "desc": "QIBs and Non-Institutional Investors is not permitted to withdraw or lower their Bids (in terms of quantity of Equity\r\nShares or the Bid Amount) at any stage after submitting a Bid, and Individual investor who applies for minimum\r\napplication size is not permitted to withdraw their Bids after Bid/Issue Closing Date."
+  },
+  {
+   "id": 83,
+   "desc": "There are restrictions on daily movements in the trading price of the Equity Shares, which may adversely affect a\r\nshareholder's ability to sell Equity Shares or the price at which Equity Shares can be sold at a particular point in time."
+  },
+  {
+   "id": 84,
+   "desc": "The Issue price of the company Equity Shares may not be indicative of the market price of its Equity Shares after the Issue and the\r\nmarket price of the company Equity Shares may decline below the issue price and you may not be able to sell your Equity Shares at\r\nor above the Issue Price."
+  }
+ ],
+ "about": "Our business model is structured to serve a broad spectrum of industries, including automotive, steel, Glass, cement, textiles, engineering goods, warehousing and logistics, retail and e-commerce, ports and shipping, construction and infrastructure, as well as aviation and railways. Each of these sectors has distinct requirements for efficient material movement and handling, and we design our solutions to address their specific operational needs.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 282000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 282000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3000,
+   "amt": 423000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 7000,
+   "amt": 987000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 8000,
+   "amt": 1128000
+  }
+ ],
+ "slug": "seemax-resources-ltd"
+}

@@ -1,0 +1,525 @@
+{
+ "compDetails": {
+  "ipoId": 16968,
+  "compName": "Skyways Air Services Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0PX301025",
+  "slug": "skyways-air-services-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-08-24",
+  "endDt": "2026-08-27",
+  "listedDt": "2026-09-01",
+  "allotDt": "2026-08-28",
+  "creditOfShares": "2026-08-31",
+  "initiationOfRefunds": "2026-08-31",
+  "compCategory": "Mainboard",
+  "lowLt": 131,
+  "uppLt": 138,
+  "lotSize": 100,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 582.8
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 1512.22,
+    "totalProfit": 41.01,
+    "totalRevenue": 2812.9
+   },
+   {
+    "year": 2025,
+    "totalAssets": 1326.38,
+    "totalProfit": 39.17,
+    "totalRevenue": 2247.82
+   },
+   {
+    "year": 2024,
+    "totalAssets": 730.93,
+    "totalProfit": 31.25,
+    "totalRevenue": 1289.11
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 922.98,
+    "totalProfit": 33.61,
+    "totalRevenue": 1415.19
+   },
+   {
+    "year": 2025,
+    "totalAssets": 849.31,
+    "totalProfit": 32.65,
+    "totalRevenue": 1347.05
+   },
+   {
+    "year": 2024,
+    "totalAssets": 592.05,
+    "totalProfit": 23.32,
+    "totalRevenue": 932.37
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-08-24",
+   "qib": 139.688567362429,
+   "nii": 87.2356886453807,
+   "employee": 0,
+   "retail": 25.4034121621622,
+   "total": 71.25
+  }
+ ],
+ "strength": [
+  {
+   "id": 6,
+   "desc": "Comprehensive Range of Logistics Solutions."
+  },
+  {
+   "id": 7,
+   "desc": "Broad network of partners that enhances our reach."
+  },
+  {
+   "id": 8,
+   "desc": "Ability to serve multiple industries."
+  },
+  {
+   "id": 9,
+   "desc": "Information Technology and its Infrastructure driving Operational Effectiveness."
+  },
+  {
+   "id": 10,
+   "desc": "Long-standing business relationships with the clientele."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "Our dependence on carriers for cargo transportation exposes us to risks related to capacity\r\navailability, cost fluctuations, and service disruptions. Our entire revenue is dependent upon the\r\navailability of the carriers and any disruption will materially and adversely affect our business,\r\nresults of operations, and financial condition."
+  },
+  {
+   "id": 2,
+   "desc": "We rely on limited number of suppliers and procure 32.08%, 38.29%, 39.12 and 39.52% of our cost\r\nof service for the nine months period ended December 31, 2024, Financial Year 2024, 2023 and\r\n2022 respectively from our Top 5 suppliers and 47.05%, 54.31%, 52.69% and 50.87% of our cost of\r\nservice from our top 10 suppliers for the nine months period ended December 31, 2024, Financial\r\nYear 2024, 2023 and 2022 respectively. Any failure of us to maintain good business relations and\r\ncontinued arrangements with such suppliers may adversely affect our results of operations and\r\nfinancial condition."
+  },
+  {
+   "id": 3,
+   "desc": "Some of our subsidiaries including step down subsidiary(ies), including the ones acquired by us,\r\nhave incurred, or continue to incur, losses, which could negatively impact our financial\r\nperformance."
+  },
+  {
+   "id": 4,
+   "desc": "Any adverse developments affecting trade volumes and freight rates may have an adverse effect\r\non our business, results of operations, and financial condition."
+  },
+  {
+   "id": 5,
+   "desc": "We have significant working capital requirements which have historically been funded through\r\nborrowings. Any inability to access adequate working capital loans on commercially reasonable\r\nterms may adversely effect our business, financial condition and results of operations."
+  },
+  {
+   "id": 6,
+   "desc": "We have had negative cash flows in the past. Sustained negative cash flow could adversely impact\r\nour business, financial condition and growth."
+  },
+  {
+   "id": 7,
+   "desc": "The agreements governing our indebtedness contain conditions and restrictions on our operations,\r\nadditional financing, and capital structure."
+  },
+  {
+   "id": 8,
+   "desc": "If we are not able to sell container space that we purchase from sea shipping lines, we will not be\r\nable to recover our costs and our profitability may suffer."
+  },
+  {
+   "id": 9,
+   "desc": "We enter into certain related party transactions in the ordinary course of our business and we\r\ncannot assure you that such transactions will not have an adverse effect on our results of\r\noperations and financial condition."
+  },
+  {
+   "id": 10,
+   "desc": "We are highly dependent on our workforce, which is a key asset for our logistics operations, and\r\nany inability to attract, retain or effectively manage our personnel may adversely affect our\r\nbusiness and results of operations."
+  },
+  {
+   "id": 11,
+   "desc": "We have contingent liabilities that have not been provided for in our Company's financials which if\r\nmaterialised, could adversely affect our financial condition."
+  },
+  {
+   "id": 12,
+   "desc": "High employee attrition rates may adversely impact our business operations, continuity, and\r\nfinancial performance."
+  },
+  {
+   "id": 13,
+   "desc": "Our agreements with air carriers include tonnage-based incentive structures and any inability enter\r\ninto or renew these agreements may adversely affect our profitability."
+  },
+  {
+   "id": 14,
+   "desc": "We have pledged or have agreed to pledge and will continue to pledge a significant portion of our\r\ncash and cash equivalents and fixed deposits in favor of lenders, who may exercise their rights\r\nunder the respective pledge agreements in the event of a default."
+  },
+  {
+   "id": 15,
+   "desc": "Our revenue is heavily reliant on our operations within certain geographical regions. Any adverse\r\ndevelopments, such as economic downturns, political instability, or natural disasters, in these\r\nregions could significantly impact our revenue and overall financial performance."
+  },
+  {
+   "id": 16,
+   "desc": "We and certain of our Subsidiaries are involved in ongoing proceedings pertaining to direct and\r\nindirect taxes involving an aggregate disputed demand of approximately ? 3,868.06 lakhs. These\r\ndemands exceed the thresholds of materiality based on our Restated Consolidated Financial\r\nStatements. Any adverse outcome in these proceedings may have a material adverse effect on our\r\nfinancial condition, results of operations and cash flows."
+  },
+  {
+   "id": 17,
+   "desc": "Our Company proposes to invest a portion of the Net Proceeds of the Fresh Issue in our material\r\nsubsidiary, Forin Container Line Private Limited (FCLPL), for repayment or prepayment of its\r\noutstanding borrowings. Any adverse performance by FCLPL may affect its ability to meet residual\r\nobligations and may also result in the loss of value of the proceeds deployed by us, which could\r\nadversely impact our business, financial condition and results of operations."
+  },
+  {
+   "id": 18,
+   "desc": "We may be unable to fully realize the anticipated benefits of recent acquisitions and investments\r\nor any future acquisitions and investments successfully or within our intended timeframe that may\r\nadversely affect our business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 19,
+   "desc": "Misconduct or errors by manpower engaged by us could expose us to business risks or losses that\r\ncould adversely affect our business prospects, results of operations and financial condition."
+  },
+  {
+   "id": 20,
+   "desc": "We may face claims relating to loss or damage to cargo shipment, personal injury claims or other\r\noperating risks that are not adequately insured and our insurance coverage could prove inadequate\r\nto satisfy potential claims or be insufficient to cover all losses associated with our business\r\noperations, which may have a material adverse effect on our business, results of operations,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 21,
+   "desc": "Certain secured loan facilities availed by our Company have been backed by personal guarantees\r\nfrom our Promoters and a member of our Promoter Group. Any default in repayment by our\r\nCompany may result in enforcement of such guarantees, which could adversely affect our\r\nPromoters and consequently, our business and operations."
+  },
+  {
+   "id": 22,
+   "desc": "Certain immovable properties occupied by our Company are situated on 'Lal Dora' lands in New\r\nDelhi and are not registered in the name of our Company. Any inability to perfect title or comply\r\nwith applicable regulatory requirements may adversely affect our business operations."
+  },
+  {
+   "id": 23,
+   "desc": "Majority of our offices, including our registered office, are located on premises which are occupied\r\neither on lease or on leave and license basis. Any failure to comply with the terms of these leases\r\nor leave and licenses, inability to renew existing agreements or enter into new agreements on"
+  },
+  {
+   "id": 24,
+   "desc": "An inability to renew quality accreditations in a timely manner or at all, or any deficiencies in the\r\nquality of our services may give rise to service liability claims and negatively affect our business\r\nprospects and financial performance."
+  },
+  {
+   "id": 25,
+   "desc": "There have been discrepancies in filings with the Registrar of Companies (RoC) and other noncompliances\r\nunder the Companies Act in the past, which may result in penalties."
+  },
+  {
+   "id": 26,
+   "desc": "Our obligations under corporate guarantees provided in respect of credit facilities availed by our\r\nSubsidiaries may expose us to financial liabilities, and any invocation of such guarantees may\r\nimpact our financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 27,
+   "desc": "Our inability to obtain certain statutory registrations for one of our branch offices located in Kerala\r\nmay expose us to regulatory actions and penalties."
+  },
+  {
+   "id": 28,
+   "desc": "We have not complied with the applicable requirements under the Labour Welfare Fund Act(s) in\r\nvarious states, and such non-compliance may expose us to penalties and other regulatory actions."
+  },
+  {
+   "id": 29,
+   "desc": "Instances of delays in payment of employee-related statutory dues in the past may expose us to\r\nregulatory action, including imposition of penalties."
+  },
+  {
+   "id": 30,
+   "desc": "Our Company, Subsidiaries, certain Promoters, Key Managerial Personnel and Senior Managerial\r\nPersonnel are involved in certain legal and regulatory proceedings. Any adverse decision in such\r\nproceedings may have a material adverse effect on our business, financial condition, cash flows,\r\nand results of operations."
+  },
+  {
+   "id": 31,
+   "desc": "We are required to obtain, renew or maintain certain statutory and regulatory permits and approvals required to operate our business and if we fail to do so in a timely manner or at all and\r\nour business, financial conditions, results of operations and cash flows may be adversely affected."
+  },
+  {
+   "id": 32,
+   "desc": "Our Company has made overseas investments and is subject to regulatory requirements under\r\nFEMA. While such investments have been undertaken in compliance with applicable laws, any\r\nfuture or inadvertent non-compliance may subject us to regulatory actions or penalties."
+  },
+  {
+   "id": 33,
+   "desc": "Our business is dependent on technology and any disruption or failure of our technology systems\r\nmay affect our operations."
+  },
+  {
+   "id": 34,
+   "desc": "Our management will deploy net proceeds from the Fresh Issue pending utilization for Objects to\r\nOffer in scheduled commercial banks and financial institutions and there is no assurance that the\r\nobjects of the Offer will be achieved within the time frame expected. Any variation in the utilisation\r\nof the Net Proceeds in terms as disclosed in the Draft Red Herring Prospectus would be subject to\r\ncertain compliance requirements, including prior shareholders' approval."
+  },
+  {
+   "id": 35,
+   "desc": "Our business strategies and expansion plans may be subject to various unfamiliar risks and may\r\nnot be successful."
+  },
+  {
+   "id": 36,
+   "desc": "Certain sections of this Draft Red Herring Prospectus disclose information from the industry report\r\nwhich has been commissioned and paid for by us exclusively in connection with the Offer and any\r\nreliance on such information for making an investment decision in the Offer is subject to inherent\r\nrisks."
+  },
+  {
+   "id": 37,
+   "desc": "Certain secretarial records and documents filed by us with the Registrar of Companies are not\r\ntraceable."
+  },
+  {
+   "id": 38,
+   "desc": "The schedule of our estimated deployment of Net Proceeds is subject to inherent uncertainties."
+  },
+  {
+   "id": 39,
+   "desc": "We have included certain non-GAAP financial and operational measures related to our operations\r\nand financial performance that may vary from any standard methodology that may be applicable\r\nacross the industry in which we operate, and which may not be comparable with financial,\r\noperational or industry related statistical information of similar nomenclature computed and\r\npresented by similar companies."
+  },
+  {
+   "id": 40,
+   "desc": "If we fail to maintain an effective system of internal controls, we may not be able to successfully\r\nmanage, or accurately report, our financial risks."
+  },
+  {
+   "id": 41,
+   "desc": "Our Promoter, also being the Managing Director, and some other Directors and Key Managerial\r\nPersonnel and Senior Managerial Personnel of our Company, hold Equity Shares in our Company\r\nand are therefore interested in the Company's performance in addition to their remuneration and\r\nreimbursement of expenses."
+  },
+  {
+   "id": 42,
+   "desc": "We have allotted shares in the last one year, which may be at a price below the Offer Price."
+  },
+  {
+   "id": 43,
+   "desc": "Our ability to pay dividends in the future will depend upon our future earnings, financial condition,\r\ncash flows, working capital requirements and capital expenditures and lender consents and we\r\ncannot assure you that we will be able to pay dividends in the future."
+  },
+  {
+   "id": 44,
+   "desc": "Geopolitical tensions, conflicts, and global instability, including the Russian invasion of Ukraine,\r\nthe Israel-Hamas war, the Iran-Israel conflict, and any future such hostilities or wars, may adversely\r\nimpact the global economy, supply chains, and our business and operations."
+  },
+  {
+   "id": 45,
+   "desc": "Failure to maintain confidential information of our customers could adversely affect our\r\nreputation, business, results of operations and financial condition."
+  },
+  {
+   "id": 46,
+   "desc": "If we are unable to collect our receivables from our clients, our results of operations and cash flows\r\ncould be adversely affected."
+  },
+  {
+   "id": 47,
+   "desc": "We operate in a highly fragmented and competitive industry, and increased competition or\r\nimproved performance by our competitors may adversely affect our business, financial condition,\r\nresults of operations, and cash flows."
+  },
+  {
+   "id": 48,
+   "desc": "Any downgrade of our credit ratings could increase borrowing costs and constrain our access to\r\ncapital and lending markets and, as a result, could negatively affect our net interest margin and\r\nour business."
+  },
+  {
+   "id": 98,
+   "desc": "The company 100% dependency on carriers for cargo transportation exposes it to risks related to capacity availability, cost fluctuations, and service disruptions. The company's entire revenue is dependent upon the availability of the carriers and any disruption will materially and adversely affect its business, results of operations, and financial condition."
+  },
+  {
+   "id": 99,
+   "desc": "Geopolitical tensions, conflicts, and global instability, including the Russian invasion of Ukraine, the Israel-Hamas war, the Iran-Israel conflict, and any future such hostilities or wars, may adversely impact the global economy, supply chains, and the company's business and operations."
+  },
+  {
+   "id": 100,
+   "desc": "Any adverse developments affecting trade volumes and freight rates may have an adverse effect on the company's business, results of operations, and financial condition."
+  },
+  {
+   "id": 101,
+   "desc": "The company relies on limited number of suppliers and procure 36.01%, 31.20% and 38.29% of its cost of service for the Financial Years ended on March 31, 2026, 2025 and 2024 respectively from the company Top 5 suppliers and 49.00%, 46.93% and 54.31% of its cost of service from the company top 10 suppliers for the Financial Years ended on March 31, 2026, 2025 and 2024 respectively. Any failures to maintain good business relations and continued arrangements with such suppliers may adversely affect its results of operations and financial condition."
+  },
+  {
+   "id": 102,
+   "desc": "The company's revenue is heavily reliant on its operations within certain geographical regions. Any adverse developments, such as economic downturns, political instability, or natural disasters, in these regions could significantly impact the company's revenue and overall financial performance."
+  },
+  {
+   "id": 103,
+   "desc": "A FIR no. 172/25 at Police Station - Economic Offence Wing, Delhi has been filed jointly against its Material Subsidiary, Brace Port Logistics Limited, the Company and 7 other third parties on December 12, 2025 under Section 316(2), 316(5), 318(4), 338, 336(3), 340(2), 61(2) of Bharatiya Nyaya Sanhita 2023 (\"BNS\"). Any adverse action, against its Material Subsidiary and the Company from criminal proceeding arising out of the allegations made in the FIR, may have an adverse effect on the operations and reputation of its Material Subsidiary and the Company, and could have an adverse impact on its ability to conduct business, the company's financial condition and its results of operations."
+  },
+  {
+   "id": 104,
+   "desc": "The company has significant working capital requirements which have historically been funded through borrowings, primarily to the tune of 86.23%, 100.00% and 82.62% of the total working capital gap for the Fiscal Year 2026, 2025 and 2024 respectively. Its expect to continue to relies on such borrowings in the future. Any inability to access adequate working capital loans on commercially reasonable terms may adversely affect the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 105,
+   "desc": "Standard Risks covered under the company's insurance policies are Cargo Liabilities, Errors and Omissions, Third Party Liabilities, Fines and Duties, and other costs (Completion of Carriage, Misdirection, Investigation and Defence, Disposal, Quarantine & Disinfection, Clean-up cost, GA and Salvage, uncollected cargo etc.). The company may faces losses that are not adequately insured and its insurance coverage could prove inadequate to satisfy potential claims or be insufficient to cover all losses associated with the company's business operations, which may have a material adverse effect on its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 106,
+   "desc": "Any downgrade of the company credit ratings could increase borrowing costs and constrain its access to capital and lending markets and, as a result, could negatively affect the company net interest margin and its business."
+  },
+  {
+   "id": 107,
+   "desc": "The company has experienced negative cash flows from operating activities in the past. Sustained negative cash flow could adversely impact its business, financial condition and growth."
+  },
+  {
+   "id": 108,
+   "desc": "If the company is unable to collect its receivables from the company's clients, its results of operations and cash flows could be adversely affected."
+  },
+  {
+   "id": 109,
+   "desc": "The agreements governing the company indebtedness contain conditions and restrictions on its operations, additional financing, and capital structure."
+  },
+  {
+   "id": 110,
+   "desc": "The company has pledged or have agreed to pledge and will continue to pledge a significant portion of its cash and cash equivalents and fixed deposits in favor of lenders, who may exercise their rights under the respective pledge agreements in the event of a default."
+  },
+  {
+   "id": 111,
+   "desc": "The company is required to obtain, renew or maintain certain statutory and regulatory permits and approvals required to operate its business and if the company fails to do so in a timely manner or at all and its business, financial conditions, results of operations and cash flows may be adversely affected."
+  },
+  {
+   "id": 112,
+   "desc": "The company's contingent liabilities and commitments are Rs. 28,908.02 Lakhs as March 31, 2026, which tantamount to 86.90% of its total net worth. If these contingent liabilities and commitments materialised, it could adversely affect the company's financial condition and results of operations."
+  },
+  {
+   "id": 113,
+   "desc": "Some of the company's subsidiaries including step down subsidiary(ies), including the ones acquired by it, have incurred, or continue to incur losses, which could negatively impact the company's financial performance."
+  },
+  {
+   "id": 114,
+   "desc": "The company and certain of its Subsidiaries are involved in ongoing proceedings pertaining to direct and indirect taxes involving an aggregate disputed demand of approximately Rs. 4,393.21 lakhs. These demands exceed the thresholds of materiality based on its Restated Consolidated Financial Statements. Any adverse outcome in these proceedings may have a material adverse effect on the company's financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 115,
+   "desc": "The Company proposes to invest a portion of the Net Proceeds of the Fresh Issue in its material subsidiary, Forin Container Line Private Limited (FCLPL), for repayment or prepayment of its outstanding borrowings. Any adverse performance by FCLPL may affect its ability to meet residual obligations and may also result in the loss of value of the proceeds deployed by it, which could adversely impact the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 116,
+   "desc": "The Company has made overseas investments and is subject to regulatory requirements under FEMA. While such investments have been undertaken in compliance with applicable laws, any future or inadvertent non-compliance may subject it to regulatory actions or penalties."
+  },
+  {
+   "id": 117,
+   "desc": "Delays and non-compliances in reporting under foreign investment related transactions under Foreign Exchange Management Act, 1999 (\"FEMA\") may expose the company and certain of its Promoters and Directors to regulatory action, monetary penalties and adverse consequences."
+  },
+  {
+   "id": 118,
+   "desc": "The company is highly dependent on its workforce, which is a key asset for the company's logistics operations, and any inability to attract, retain or effectively manage its personnel may adversely affect the company's business and results of operations."
+  },
+  {
+   "id": 119,
+   "desc": "High employee attrition rates may adversely impact the company's business operations, continuity, and financial performance."
+  },
+  {
+   "id": 120,
+   "desc": "Its may be unable to fully realize the anticipated benefits of recent acquisitions and investments or any future acquisitions and investments successfully or within the company intended timeframe that may adversely affect its business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 121,
+   "desc": "The company's business is dependent on technology, and any disruption or failures of its technology systems may affect the company's operations."
+  },
+  {
+   "id": 122,
+   "desc": "The company enter into certain related party transactions in the ordinary course of its business and the company cannot assure you that such transactions will not have an adverse effect on its results of operations and financial condition."
+  },
+  {
+   "id": 123,
+   "desc": "Certain secured loan facilities availed by the Company have been backed by personal guarantees from its Promoters and a member of the company Promoter Group. Any default in repayment by its may result in enforcement of such guarantees, which could adversely affect the company's Promoters and consequently, its business and operations."
+  },
+  {
+   "id": 124,
+   "desc": "The company's obligations under corporate guarantees provided in respect of credit facilities availed by its Subsidiaries may expose the company to financial liabilities, and any invocation of such guarantees may impact its financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 125,
+   "desc": "The Company, Subsidiaries, certain Promoters, Key Managerial Personnel and Senior Managerial Personnel are involved in certain legal and regulatory proceedings. Any adverse decision in such proceedings may have a material adverse effect on the company's business, financial condition, cash flows, and results of operations."
+  },
+  {
+   "id": 126,
+   "desc": "Certain immovable properties occupied by the Company are situated on 'Lal Dora' lands in New Delhi and are not registered in the name of the Company. Any inability to perfect title or comply with applicable regulatory requirements may adversely affect its business operations."
+  },
+  {
+   "id": 127,
+   "desc": "Majority of the company offices, including its warehouse, are located on premises which are occupied either on lease or on leave and license basis. Any failures to comply with the terms of these leases or leave and licenses, inability to renew existing agreements or enter into new agreements on commercially favourable terms, or adverse regulatory developments, may materially and adversely affect the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 128,
+   "desc": "The company's agreements with air carriers include tonnage-based incentive structures and any inability enter into or renew these agreements may adversely affect its profitability."
+  },
+  {
+   "id": 129,
+   "desc": "If the company is not able to sell container space that its purchase from sea shipping lines, the company will not be able to recover its costs and the company's profitability may suffer."
+  },
+  {
+   "id": 130,
+   "desc": "An inability to renew quality accreditations in a timely manner or at all, or any deficiencies in the quality of the company's services may give rise to service liability claims and negatively affect its business prospects and financial performance."
+  },
+  {
+   "id": 131,
+   "desc": "Misconduct or errors by manpower engaged by the company could expose it to business risks or losses that could adversely affect the company's business prospects, results of operations and financial condition."
+  },
+  {
+   "id": 132,
+   "desc": "There have been discrepancies in filings with the Registrar of Companies (RoC) and other non-compliances under the Companies Act in the past, which may result in penalties."
+  },
+  {
+   "id": 133,
+   "desc": "Certain secretarial records and documents filed by the company with the Registrar of Companies are not traceable."
+  },
+  {
+   "id": 134,
+   "desc": "Instances of delays in payment of employee-related statutory dues in the past may expose the company to regulatory action, including imposition of penalties."
+  },
+  {
+   "id": 135,
+   "desc": "The company has not complied with the applicable requirements under the Labour Welfare Fund Act(s) in various states, and such non-compliance may expose it to penalties and other regulatory actions."
+  },
+  {
+   "id": 136,
+   "desc": "The company's management will deploy net proceeds from the Fresh Issue pending utilization for Objects to Offer in scheduled commercial banks and financial institutions and there is no assurance that the objects of the Offer will be achieved within the time frame expected. Any variation in the utilisation of the Net Proceeds in terms as disclosed in the Red Herring Prospectus would be subject to certain compliance requirements, including prior shareholders' approval."
+  },
+  {
+   "id": 137,
+   "desc": "The schedule of the company's estimated deployment of Net Proceeds is subject to inherent uncertainties."
+  },
+  {
+   "id": 138,
+   "desc": "The company's business strategies and expansion plans may be subject to various unfamiliar risks and may not be successful."
+  },
+  {
+   "id": 139,
+   "desc": "Certain sections of this Red Herring Prospectus disclose information from the industry report which has been commissioned and paid for by the company exclusively in connection with the Offer is available at https://skyways-air.in/investors/#industry_report and any reliance on such information for making an investment decision in the Offer is subject to inherent risks."
+  },
+  {
+   "id": 140,
+   "desc": "The company has included certain Non-GAAP (Generally Accepted Accounting Principles) financial and operational measures related to its operations and financial performance that may vary from any standard methodology that may be applicable across the industry in which the company operates, and which may not be comparable with financial, operational or industry-related statistical information of similar nomenclature computed and presented by similar companies."
+  },
+  {
+   "id": 141,
+   "desc": "If the company fails to maintain an effective system of internal controls, its may not be able to successfully manage, or accurately report, the company's financial risks."
+  },
+  {
+   "id": 142,
+   "desc": "Its Promoter, also being the Managing Director, and some other Directors and Key Managerial Personnel and Senior Managerial Personnel of the Company, hold Equity Shares in the Company and are therefore interested in its performance in addition to their remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 143,
+   "desc": "The company has allotted shares in the last one year, which may be at a price below the Offer Price."
+  },
+  {
+   "id": 144,
+   "desc": "The company ability to pay dividends in the future will depends upon its future earnings, financial condition, cash flows, working capital requirements and capital expenditures and lender consents and the company cannot assure you that its will be able to pay dividends in the future."
+  },
+  {
+   "id": 145,
+   "desc": "Failures to maintain confidential information of the company's customers could adversely affect its reputation, business, results of operations and financial condition."
+  },
+  {
+   "id": 146,
+   "desc": "The company operates in a highly fragmented and competitive industry, and increased competition or improved performance by its competitors may adversely affect the company's business, financial condition, results of operations and cash flows."
+  }
+ ],
+ "about": "Our Company is a participant of India's air freight forwarding and logistics sector. The Company is engaged in providing air freight forwarding and custom broking services. Our Company also provides a wide range of Value-Added Services (VAS) through its network of Subsidiaries to support the diverse needs of its clientele across domestic and international markets. Our VAS encompass:\r\n\r\n*Logistics planning and management.\r\n*Logistics Solutions.\r\n*Cargo handling operations.\r\n*Warehousing solutions, supporting storage, inventory management.\r\n\r\n*Documentation and customs clearance services.\r\n\r\n\r\n*Global connectivity supported by strategic international tie-ups, network subsidiaries and collaborative arrangements with other logistics providers.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 100,
+   "amt": 13800
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 14,
+   "shares": 1400,
+   "amt": 193200
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 15,
+   "shares": 1500,
+   "amt": 207000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 72,
+   "shares": 7200,
+   "amt": 993600
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 73,
+   "shares": 7300,
+   "amt": 1007400
+  }
+ ],
+ "slug": "skyways-air-services-ltd"
+}

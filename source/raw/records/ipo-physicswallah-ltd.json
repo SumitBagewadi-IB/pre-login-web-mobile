@@ -1,0 +1,366 @@
+{
+ "compDetails": {
+  "ipoId": 77972,
+  "compName": "Physicswallah Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0LP301011",
+  "slug": "physicswallah-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2025-11-11",
+  "endDt": "2025-11-13",
+  "listedDt": "2025-11-18",
+  "allotDt": "2025-11-14",
+  "creditOfShares": "2025-11-17",
+  "initiationOfRefunds": "2025-11-17",
+  "compCategory": "Mainboard",
+  "lowLt": 103,
+  "uppLt": 109,
+  "lotSize": null,
+  "exchange": [
+   "NSE",
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 3480
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 7952,
+    "totalProfit": -22.49,
+    "totalRevenue": 3899.54
+   },
+   {
+    "year": 2025,
+    "totalAssets": 4393.12,
+    "totalProfit": -215.9,
+    "totalRevenue": 2886.64
+   },
+   {
+    "year": 2024,
+    "totalAssets": 2480.63,
+    "totalProfit": -1040.57,
+    "totalRevenue": 1940.44
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 8045.02,
+    "totalProfit": -39.92,
+    "totalRevenue": 3244.56
+   },
+   {
+    "year": 2025,
+    "totalAssets": 4411.08,
+    "totalProfit": -135.63,
+    "totalRevenue": 2333.98
+   },
+   {
+    "year": 2024,
+    "totalAssets": 2534.27,
+    "totalProfit": -1070.98,
+    "totalRevenue": 1536.48
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2025-11-11",
+   "qib": 2.7,
+   "nii": 0.48,
+   "employee": 3.49,
+   "retail": 1.06,
+   "total": 1.81
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "We had 4.46 million Total Number of Paid Users in Fiscal 2025 which grew at a CAGR of 59.19%\r\nbetween Fiscals 2023 and 2025 and we had 2.43 million Paid Users in the three months ended June 30,\r\n2025, driven by a student community-led approach."
+  },
+  {
+   "id": 2,
+   "desc": "We have a presence across 13 education categories in India with courses offered through multiple\r\nchannels."
+  },
+  {
+   "id": 3,
+   "desc": "Our proprietary technology-stack enhances students' learning experience."
+  },
+  {
+   "id": 4,
+   "desc": "Our ecosystem generates network effects driven by our community based approach."
+  },
+  {
+   "id": 5,
+   "desc": "Specialized faculty members across categories, content and well-planned curriculum leading to\r\nsuccessful results."
+  },
+  {
+   "id": 6,
+   "desc": "We have an experienced management team led by our visionary founders."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company has incurred restated loss for the period/year of Rs. 1,270.09 million, Rs. 718.12 million, Rs.2,432.58\r\nmillion, Rs.11,311.30 million and Rs.840.75 million for the three months ended June 30, 2025 and June 30,\r\n2024, and Fiscals 2025, 2024 and 2023, respectively, and have had negative net worth as at March 31,\r\n2024 and negative EBITDA in Fiscal 2024 and the three months ended June 30, 2025. If the company is unable\r\nto generate adequate revenue growth and manage its expenses and cash flows as the company grow, its may\r\ncontinue to incur losses in the future, which may negatively affect its financial condition."
+  },
+  {
+   "id": 2,
+   "desc": "Its success depends on the company ability to attract and retain students. Any failures to do so could adversely\r\nimpact its business, reputation, financial conditions and cash flows."
+  },
+  {
+   "id": 3,
+   "desc": "The company success depends on its ability to attract and retain faculty members. Any failures to do so could\r\nadversely impact its business, operations, financial condition and cash flow."
+  },
+  {
+   "id": 4,
+   "desc": "The company business depends substantially on the continued leadership of its founders (also the company Promoters),\r\nAlakh Pandey and Prateek Boob, members of its management and the company employees. Any discontinuation\r\nof their services with it could adversely impact its business."
+  },
+  {
+   "id": 5,
+   "desc": "The company's success depends on the company ability to provide updated and relevant content across Education Categories.\r\nAny failures to do so could have an adverse impact on student outcomes, student enrolments, business,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 6,
+   "desc": "26.64%, 15.63%, 12.33% and 17.61% of its Number of Unique Transacting Users (Online Channel)\r\nare enrolled for courses across NEET, JEE, Other government examinations and Foundation\r\nEducation Categories for the three months ended June 30, 2025. Its failures to offer these Education\r\nCategories or increase enrolments across its other Education Categories could have an adverse impact\r\non the company operations and cash flows."
+  },
+  {
+   "id": 7,
+   "desc": "The company derives a significant portion of its offline revenue from the offline centers located in the Indian cities\r\nof Delhi NCR, Patna in Bihar, Kota in Rajasthan, Calicut in Kerala, Lucknow in Uttar Pradesh and\r\nKolkata in West Bengal. Any failure to expand our network of offline centers could expose it to\r\nconcentration risks which could impact its business and operations."
+  },
+  {
+   "id": 8,
+   "desc": "The company has entered, and will continue to enter into, related party transactions that may potentially involve\r\nconflicts of interest."
+  },
+  {
+   "id": 9,
+   "desc": "The company is yet to identify the exact locations for the setting up its new offline centers and have not entered\r\ninto any definitive arrangements to utilize certain portions of the Net Proceeds of the Offer and the costs\r\nto be incurred in relation to such Objects are based on the quotations received from the vendors or\r\nestimates of the management."
+  },
+  {
+   "id": 10,
+   "desc": "Certain of its Subsidiaries, Xylem, Knowledge Planet and Utkarsh Classes have incurred losses in\r\nFiscals 2025 and 2024 and the three months ended June 30, 2025 and June 30, 2024 and had negative\r\nnet worth, other equity and earnings per share in the past, and portion of the Net Proceeds will be\r\ninvested in the acquisition of additional shareholding in Utkarsh Classes. If they continue to incur losses,\r\nits may be required to continue providing financial support to them which may adversely affect the company\r\nconsolidated cash flows, results of operations and financial condition."
+  },
+  {
+   "id": 11,
+   "desc": "The \"PhysicsWallah\" brand is critical to its success, and the company incur advertisement and publicity expenses\r\nto promote new courses and maintain its brand. If the company is not able to maintain its brand or reputation\r\nor its subject to negative publicity, there could be a material impact on the company reputation and operations."
+  },
+  {
+   "id": 12,
+   "desc": "The company has a limited operating history of less than six years, particularly in its offline and hybrid channels\r\nof delivery, and its business has experienced rapid growth in recent years. The company failures to continue\r\nincreasing its offline and online services could adversely impact the company business, operations, cash flows\r\nand financial condition."
+  },
+  {
+   "id": 13,
+   "desc": "If the company is unable to make strategic acquisitions, investments or alliances, or successfully integrate them\r\nwith its business, operations, reputation, results of operations, financial condition and cash flows could\r\nbe adversely affected, and the integration would require significant attention of the management."
+  },
+  {
+   "id": 14,
+   "desc": "There have been instances of procedural non-compliance of Sections 42 and 62 of the Companies Act,\r\n2013, in relation to historical allotments of equity shares by one of its Subsidiary, iNeuron."
+  },
+  {
+   "id": 15,
+   "desc": "Its proposed expansion plans relating to the opening of new offline centers are subject to the risk of\r\nunanticipated delays in implementation and cost overruns."
+  },
+  {
+   "id": 16,
+   "desc": "Failures to protect students' safety and security may negatively impact its reputation and business."
+  },
+  {
+   "id": 17,
+   "desc": "If the company is classified as a passive foreign investment company for U.S. federal income tax purposes, U.S.\r\ninvestors in Equity Shares may be subject to adverse U.S. federal income tax consequences."
+  },
+  {
+   "id": 18,
+   "desc": "The company has less control on the operations of some of its offline centers which are operated under\r\nfranchisee arrangements, which may have a material negative effect on its reputation, business, cash\r\nflows and financial condition."
+  },
+  {
+   "id": 19,
+   "desc": "The company significantly expanded into its offline channels of delivery for the three months ended June 30,\r\n2024 and June 30, 2025 and in Fiscals 2025, 2024 and 2023, and as a result face increased risks relating\r\nto its offline channels of delivery."
+  },
+  {
+   "id": 20,
+   "desc": "The Net Proceeds will be deployed over a long period of time and any delay may impact its operations\r\nand profitability."
+  },
+  {
+   "id": 21,
+   "desc": "The company's expanded into the company offerings with acquisitions such as Neuron and Preponline. However, the company did not\r\nrealize the business synergies envisaged through some of these acquisitions."
+  },
+  {
+   "id": 22,
+   "desc": "If the company does not continue to develop its technology stack or introduce new tech-backed tools, the company may not\r\nremain competitive and its business, cash flows, financial condition and results of operations could be\r\nadversely affected."
+  },
+  {
+   "id": 23,
+   "desc": "Any disruptions in the availability of its social media channels, website or apps due to systems failures\r\nor for any other reason could adversely affect its business, financial condition, cash flows and results\r\nof operations."
+  },
+  {
+   "id": 24,
+   "desc": "Examination report issued by its Statutory Auditors discloses certain qualifications included in the\r\nauditors report for certain matters specified in the Report on Other Legal and Regulatory Requirements\r\nfor Fiscal 2025, 2024 and 2023, on the Companies (Auditor's Report) Order 2020 for Fiscals 2025, 2024,\r\nand 2023, and a disclaimer on the report on internal financial controls under clause (i) of subsection 3\r\nof Section 143 of the Companies Act, 2013 for Fiscal 2023. Further, its auditors report on special\r\npurpose Ind AS financial statements for Fiscal 2023 includes an emphasis of matter. If such qualified\r\nopinions or qualifications or disclaimers or emphasis of matter are included in future audit reports, the\r\ntrading price of the Equity Shares may be adversely affected."
+  },
+  {
+   "id": 25,
+   "desc": "The company faces competition in the test preparation industry and across Education Categories from organized\r\nplayers and independent teachers. A significant increase in competition could compel it to reduce\r\ncourse fees or provide higher discounts. The company failures to compete effectively could adversely affect its\r\nbusiness, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 26,
+   "desc": "All its premises, including the company offline centers and its Registered and Corporate Office are located on\r\nleased/licensed property. If the lease/license agreements are terminated or not renewed on time or on\r\ncommercially viable terms, its business, revenues and cash flows may be materially adversely affected."
+  },
+  {
+   "id": 27,
+   "desc": "Any variation in the utilization of the Net Proceeds would be subject to certain compliance requirements,\r\nincluding prior shareholders' approval."
+  },
+  {
+   "id": 28,
+   "desc": "If the company Net Proceeds to be utilised towards inorganic growth through unidentified acquisitions are\r\ninsufficient for the cost of its proposed inorganic acquisition, the company may have to seek alternative forms of\r\nfunding."
+  },
+  {
+   "id": 29,
+   "desc": "The company engage multiple third-party service providers in connection with its operations. Any failures by these\r\nthird-parties to provide their services to it could have a material adverse impact on the company business,\r\nfinancial condition, cash flows and results of operations."
+  },
+  {
+   "id": 30,
+   "desc": "Its inability to collect receivables and default in payment from the company third-parties could result in\r\nadversely affecting its business cash flows."
+  },
+  {
+   "id": 31,
+   "desc": "The company had provision for expected credit loss of trade receivables of Rs.42.09 million, Rs.33.08 million, Rs.14.48\r\nmillion, Rs.51.46 million and Rs.37.49 million as at March 31, 2025, March 31, 2024, March 31, 2023, June\r\n30, 2025 and June 30, 2024 respectively. If its counterparties does not meet their obligations under their\r\ncontracts, its business, results of operations, cash flows and financial condition may be adversely\r\naffected."
+  },
+  {
+   "id": 32,
+   "desc": "Failures to deal effectively with any fraudulent transactions by its students, third-party service providers\r\nand the company employees could harm its business and reputation and expose it to liability. In addition,\r\nfinancial misappropriation, theft, negligence or similar incidents by its employees may adversely affect\r\nthe company results of operation and cash flows."
+  },
+  {
+   "id": 33,
+   "desc": "The company is subject to risks related to seasonality as its student enrolment depends on dates of various\r\nexaminations."
+  },
+  {
+   "id": 34,
+   "desc": "The company is subject to Governmental regulation, and any regulatory or legal framework introduced in the\r\nfuture may increase its compliance requirements and costs, which may adversely affect its business,\r\ncash flows, results of operations and prospects."
+  },
+  {
+   "id": 35,
+   "desc": "The company requires certain approvals and licenses in the ordinary course of business, and the failures to obtain\r\nor retain them in a timely manner may adversely affect its operations."
+  },
+  {
+   "id": 36,
+   "desc": "The Company and its Subsidiaries are involved in outstanding legal proceedings and any adverse\r\noutcome in any of these proceedings may adversely impact its business, reputation, financial condition,\r\ncash flows and results of operations."
+  },
+  {
+   "id": 37,
+   "desc": "The company has invested in certain non-banking financial companies, including Lord Krishna Financial\r\nServices Limited, which provides loans to students to pursue educational courses. Any delays in\r\nrepayment or non-recovery of such loans could have an adverse effect on its business, reputation,\r\nresults of operations, financial condition and cash flows."
+  },
+  {
+   "id": 38,
+   "desc": "Any actual or perceived cybersecurity, data or privacy breach could interrupt its operations and\r\nadversely affect the company reputation, brand, business, financial condition, cash flows and results of\r\noperations. Regulatory, legislative or self-regulatory/standard developments regarding privacy and data\r\nsecurity matters could adversely affect its ability to conduct the company business."
+  },
+  {
+   "id": 39,
+   "desc": "The course study material prepared by it for the company students may be plagiarized or its may be accused of\r\nplagiarism, which may have a material adverse effect on its business, cash flows and results of\r\noperations."
+  },
+  {
+   "id": 40,
+   "desc": "Failures to protect its intellectual property rights may affect the company business, cash flows and results of\r\noperations."
+  },
+  {
+   "id": 41,
+   "desc": "Its funding requirements and proposed deployment of Net Proceeds of the Offer are based on\r\nmanagement estimates and have not been independently appraised by a bank or a financial institution\r\nand if there are any delays or cost overruns, its business, financial condition, cash flows and results of\r\noperations may be adversely affected."
+  },
+  {
+   "id": 42,
+   "desc": "The company relies primarily on third-party policies to insure its operations-related risks. If our insurance coverage\r\nis inadequate, it may have an adverse effect on its business, financial condition, cash flows and results\r\nof operations."
+  },
+  {
+   "id": 43,
+   "desc": "If the company is unable to use software licensed from third parties, including open source software, its\r\nbusiness, cash flows, results of operations and financial condition may be adversely affected."
+  },
+  {
+   "id": 44,
+   "desc": "There have been certain instances of delays in the payment of statutory dues by the Company in the\r\npast. Any delay in payment of statutory dues by the Company in future, may result in the imposition of\r\npenalties and in turn may have an adverse effect on the Company's business, financial condition, results\r\nof operation and cash flows."
+  },
+  {
+   "id": 45,
+   "desc": "The company expanded its operations in the Middle East with the acquisition of Knowledge Planet in Fiscal 2023,\r\nand in the United States with the incorporation of Physics Wallah, Inc. in Fiscal 2025. The company is accordingly subject to risks associated with doing business internationally."
+  },
+  {
+   "id": 46,
+   "desc": "The company had contingent liabilities as per Ind AS 37 - Provisions, Contingent Liabilities and Contingent Assets\r\nas at the dates indicated in the table below, and its financial condition and cash flows could be adversely\r\naffected if any of these contingent liabilities materialize."
+  },
+  {
+   "id": 47,
+   "desc": "Its may requires additional capital to support the growth of the company business and this capital might not be\r\navailable on acceptable terms, if at all."
+  },
+  {
+   "id": 48,
+   "desc": "If the company is unable to comply with repayment and other covenants in its financing agreements, the company\r\nbusiness, financial condition and cash flows could be adversely affected."
+  },
+  {
+   "id": 49,
+   "desc": "Alakh Pandey, one of its Promoters, is the Whole-Time Director and Chief Executive Officer of the\r\nCompany does not have a formal higher educational degree."
+  },
+  {
+   "id": 50,
+   "desc": "The wide variety of payment methods that the company accept subjects it to third-party payment processing related\r\nrisks."
+  },
+  {
+   "id": 51,
+   "desc": "Its Directors, Key Managerial Personnel and Senior Management Personnel have interests in the\r\nCompany in addition to their remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 52,
+   "desc": "Certain sections of this Red Herring Prospectus contain information from the Redseer Report which has\r\nbeen exclusively commissioned and paid for by it in relation to the Offer and any reliance on such\r\ninformation for making an investment decision in this offering is subject to inherent risks."
+  },
+  {
+   "id": 53,
+   "desc": "The company track certain operational and non-GAAP measures with internal systems and tools and does not\r\nindependently verify such measures. Certain of its operational measures are subject to inherent\r\nchallenges in measurement and any real or perceived inaccuracies in such measures may adversely\r\naffect its business and reputation."
+  },
+  {
+   "id": 54,
+   "desc": "The company has issued specified securities during the preceding twelve months at a price which may be below\r\nthe Offer Price."
+  },
+  {
+   "id": 55,
+   "desc": "The Promoters of the Company who are substantial shareholders, will receive proceeds from the\r\nOffer."
+  },
+  {
+   "id": 56,
+   "desc": "There are no listed peers of the Company and potential investors may not have a peer to draw a\r\ncomparison with the Company."
+  }
+ ],
+ "about": "We offer test preparation courses for competitive examinations, and other courses such as for upskilling. Our channels of delivery include - (i) online, which includes our website and apps; (ii) tech-enabled offline centers (where our faculty conducts live classes in a physical center); or (iii) hybrid centers (our two-teacher model where a student attends a live online classes at a physical center and can benefit from another faculty that is present at the center to resolve questions and participate in revision classes).",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 137,
+   "amt": 14933
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 1781,
+   "amt": 194129
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 1918,
+   "amt": 209062
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 66,
+   "shares": 9042,
+   "amt": 985578
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 67,
+   "shares": 9179,
+   "amt": 1000511
+  }
+ ],
+ "slug": "physicswallah-ltd"
+}

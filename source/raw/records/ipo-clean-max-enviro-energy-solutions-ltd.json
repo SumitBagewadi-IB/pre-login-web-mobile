@@ -1,0 +1,641 @@
+{
+ "compDetails": {
+  "ipoId": 72182,
+  "compName": "Clean Max Enviro Energy Solutions Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE647U01026",
+  "slug": "clean-max-enviro-energy-solutions-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-02-23",
+  "endDt": "2026-02-25",
+  "listedDt": "2026-03-02",
+  "allotDt": "2026-02-26",
+  "creditOfShares": "2026-02-27",
+  "initiationOfRefunds": "2026-02-26",
+  "compCategory": "Mainboard",
+  "lowLt": 1000,
+  "uppLt": 1053,
+  "lotSize": 14,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 3083.83
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 23787.82,
+    "totalProfit": 94.13,
+    "totalRevenue": 1912.87
+   },
+   {
+    "year": 2025,
+    "totalAssets": 13975.63,
+    "totalProfit": 27.84,
+    "totalRevenue": 1495.7
+   },
+   {
+    "year": 2024,
+    "totalAssets": 9726.53,
+    "totalProfit": -30.99,
+    "totalRevenue": 1389.84
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 13086.41,
+    "totalProfit": 767.35,
+    "totalRevenue": 6003.29
+   },
+   {
+    "year": 2025,
+    "totalAssets": 7304.76,
+    "totalProfit": 298.13,
+    "totalRevenue": 2270.36
+   },
+   {
+    "year": 2024,
+    "totalAssets": 4933.94,
+    "totalProfit": 282.41,
+    "totalRevenue": 2106.38
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-02-23",
+   "qib": 2.82976620346883,
+   "nii": 0.537709446254072,
+   "employee": 0.104412104412104,
+   "retail": 0.0636430026657052,
+   "total": 0.94
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Comprehensive Suite of Customer-Centric Capabilities Leading to C&I Market Leadership and Strong Customer Relationships."
+  },
+  {
+   "id": 2,
+   "desc": "Timely and Cost-Effective Project Development, Execution and Management Capabilities."
+  },
+  {
+   "id": 3,
+   "desc": "Efficient capital allocation and risk management."
+  },
+  {
+   "id": 4,
+   "desc": "Its People and Culture."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "In Fiscals 2024 and 2023, the company incurred restated loss for the year of Rs.376.43 million and Rs.594.73 million respectively and generated profits in Fiscal 2025. Further, some of Subsidiaries have incurred losses in Fiscals 2025, 2024 and 2023. If the company is unable to generate adequate cash profits and make scheduled loan repayments, the company may not be able to maintain its profitability."
+  },
+  {
+   "id": 2,
+   "desc": "The company  faces risk and uncertainties when developing renewable energy projects which could cause delays to the completion of its projects, increase the company's projects costs or result in the short closing of its project capacity, thereby adversely affect the company's  cash flows, financial condition and prospects."
+  },
+  {
+   "id": 3,
+   "desc": "The company's operational projects located in the States of Karnataka and Gujarat contributed an aggregate of 78.76%, 79.71% and 66.91% of its revenue from Renewable Energy Power Sales in Fiscals 2025, 2024 and 2023, respectively. Any adverse developments including changes in the regulatory framework affecting such states may have a heightened impact on the company's business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 4,
+   "desc": "The company's top 10 customers contributed 36.16%, 45.39% and 44.32% of its Revenue from operations in Fiscals 2025, 2024 and 2023, respectively. The proportion of operational capacity attributed to our top 10 customers is expected to increase as we begin commissioning projects under construction with certain of such customers. Any failures to maintain renew or enter into new engagements with the company's  top 10 customers could have a material adverse impact on its operations and financial condition."
+  },
+  {
+   "id": 5,
+   "desc": "The company's PPAs or EAPAs may be terminated by counterparties upon the occurrence of certain events. In the event its PPAs or EAPAs are terminated, and the company is unable to secure a replacement PPA or EAPA in a timely manner or on similar terms, the company's  business, results of operations, cash flows and prospects may be adversely affected."
+  },
+  {
+   "id": 6,
+   "desc": "There are outstanding litigation proceedings involving the Company, Subsidiaries, Promoters, Directors and the company's  Key Managerial Personnel. Any adverse outcome in such proceedings may have an adverse impact on its reputation, business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 7,
+   "desc": "Land title in India can be uncertain and the company may not be able to identify or correct defects or irregularities in title to the land which we own, lease or may from time to time acquire in connection with its current or future operations."
+  },
+  {
+   "id": 8,
+   "desc": "The company's ability to deliver projects in a timely manner depends on its ability to secure key equipment from suppliers in a timely manner and the cost of solar modules and wind turbine generators, and any delays in the procurement of such equipment may result in project delays and cost overruns and subject the company to penalties."
+  },
+  {
+   "id": 9,
+   "desc": "The company is developing the company's first CTU project and ISTS project and have not commissioned a CTU project before. Any failures to develop this project successfully could have a material adverse impact on the company's expansion plans, business, results of operations, financial conditions and prospects."
+  },
+  {
+   "id": 10,
+   "desc": "Counterparties to the company's PPAs may not fulfil their obligations, including defaulting on or delaying payments owed, and failures to recover the company's trade receivables may adversely affect its business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 11,
+   "desc": "A decline in environmental or physical conditions surrounding our project sites could adversely affect the company's business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 12,
+   "desc": "The company's business depends on the regulatory and policy environment affecting the renewable energy sector in India. A change in policy including those resulting in the termination of policy benefits or curtailment of renewable energy generation may adversely affect the company's business."
+  },
+  {
+   "id": 13,
+   "desc": "The scale of the company's business has grown significantly. The company may not be able to sustain such growth rates, and its historical growth rates should not be taken as indicative of the company's future growth prospects."
+  },
+  {
+   "id": 14,
+   "desc": "The company's  Revenue from Renewable Energy Power Sales as a percentage of Revenue from operations amounted to 74.03%, 62.33% and 51.08% for Fiscals 2025, 2024 and 2023, respectively. Any disruption in the company's  Renewable Energy Power Sales Segment could adversely affect the company's  business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 15,
+   "desc": "Certain of the company's  PPAs and EAPAs may not extend through project lifespans, and challenges in renewing or replacing them on favourable terms could adversely affect its business, results of operations, cash flows, and prospects."
+  },
+  {
+   "id": 16,
+   "desc": "The company is required to provide certain bank guarantees and performance bank guarantees under specific regulatory approvals and certain power purchase agreements. As of March 31, 2025, 2024 and 2023, the company provides corporate guarantees or sponsor support for certain debt of its Subsidiaries. Breach of the conditions set forth therein could lead to the encashment of the company's guarantee which would adversely affect the company's business, results of operation, cash flows and reputation."
+  },
+  {
+   "id": 17,
+   "desc": "The company had Total Borrowings of Rs.79,736.98 million as of March 31, 2025. If the company fails to comply with financial and other covenants under any of the company's  financing agreements, the company's business, prospects, financial condition, results of operations and cash flows may be materially and adversely affected."
+  },
+  {
+   "id": 18,
+   "desc": "The company has provided corporate guarantees or sponsor support for certain loans availed by certain of its Subsidiaries from various lenders, mostly in relation to projects under construction. In the event of default by the company's Subsidiaries on their repayment obligations, the company may be required to fulfil our guarantee or sponsor obligations, which could adversely affect its business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 19,
+   "desc": "Failures to comply with conditions under captive/group captive norms as per the Electricity Rules, 2005, could lead to imposition of cross-subsidy surcharges and additional surcharges on our commercial and industrial customers, which could result in them terminating their PPAs with the company, thereby adversely affecting the company's  business, results of operations, financial condition, cash flows and reputation."
+  },
+  {
+   "id": 20,
+   "desc": "Majority of its power purchase agreements have fixed tariffs and the company does not have the flexibility to charge more if the company's  production costs increase. Thus, failure to effectively manage its costs can adversely affect the company's  business, results of operations, cash flows and prospects."
+  },
+  {
+   "id": 21,
+   "desc": "Some of the company's Promoters have encumbered certain Equity Shares of the Company held by them in favour of 360 One Prime Limited pursuant to loans availed by KEMPINC LLP from 360 One Prime Limited by way of pledge. Any exercise of such encumbrance by such pledgee could dilute the shareholding of such persons and consequently dilute the aggregate shareholding of some of its Promoters, which may adversely affect the company's  business and financial condition."
+  },
+  {
+   "id": 22,
+   "desc": "The company has pledged certain of its shareholding in the company's Subsidiaries in favour of certain lenders. If any event of default arise under the financing agreements, such lenders could invoke the relevant share pledge agreements, adversely affecting our business, results of operations, cash flows and prospects."
+  },
+  {
+   "id": 23,
+   "desc": "Failures to renew the company's lease agreements on competitive terms or early termination of such agreements would adversely affect the company's business, results of operations, cash flows and prospects."
+  },
+  {
+   "id": 24,
+   "desc": "There have been certain instances of delays in payment of statutory dues by the Company and its Subsidiaries. Any further delays in payment of statutory dues may attract financial penalties from the respective government authorities and in turn may have a material adverse impact on the company's  financial condition and cash flows."
+  },
+  {
+   "id": 25,
+   "desc": "The company may be unable to accurately estimate costs for its STU-Capex business contracts, fails to maintain the quality and performance guarantees under such contracts and the company may experience delays in completing the construction of the company's  projects, which may increase our construction costs and working capital requirements, and may have a material adverse effect on its financial condition, cash flow and results of operations."
+  },
+  {
+   "id": 26,
+   "desc": "Failures to develop and secure rights to land suitable for the development of the company's solar and wind projects, including converting agricultural land acquired or leased for non-agricultural use, could adversely affect its business, including our ability to generate electricity and mortgage such land or subject us to loan recalls."
+  },
+  {
+   "id": 27,
+   "desc": "The ability to deliver electricity to its various counterparties requires the availability of and access to evacuation infrastructure and transmission systems."
+  },
+  {
+   "id": 28,
+   "desc": "Operational problems may reduce energy production below our expectations. The company performs O&M periodically across all the company's  plants. Any significant increase in the company's operation maintenance expenses or any failures to repair operational problems could require the company to expend significant amounts of capital and disrupt the company's operations, which could have a material adverse effect on its business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 29,
+   "desc": "The company is required to obtain certain approvals, licenses, registrations and permissions for operating the company's business, and any delay or failures to obtain, renew or maintain necessary such approvals, licenses, registrations and permissions would adversely affect the operation of the company's  projects."
+  },
+  {
+   "id": 30,
+   "desc": "The company's assets and operations are subject to certain risks and hazards. The company's  insurance coverage may not be adequate, and the company may become subject to higher insurance premiums or less favourable terms under its insurance policies."
+  },
+  {
+   "id": 31,
+   "desc": "The company may suffer significant construction delays and finance or construction cost increases in excess of the company's  expectations, leading to time and cost overruns, or the company may not be able to acquire the required land rights which could have a material adverse effect on its business, cash flows, financial condition, results of operations and reputation."
+  },
+  {
+   "id": 32,
+   "desc": "The company operates in a highly competitive industry. The company's failures to continue managing competition could have a material adverse impact on the company's  business, financial condition and results of operations."
+  },
+  {
+   "id": 33,
+   "desc": "The company's  success depends on the continuing efforts of its Key Managerial Personnel, Members of the Senior Management and other qualified personnel. If the fails to hire, retain or motivate such individuals, the company's  business could suffer."
+  },
+  {
+   "id": 34,
+   "desc": "Selling electricity on exchanges carries inherent risks due to the variability and unpredictability of market prices."
+  },
+  {
+   "id": 35,
+   "desc": "The company's Carbon business is a newer business and there is no assurance that the company will be able to grow this business or achieve expected returns."
+  },
+  {
+   "id": 36,
+   "desc": "Changes in technology may render the company's current technologies obsolete or require the company to make substantial capital investments."
+  },
+  {
+   "id": 37,
+   "desc": "The company's operating results may fluctuate from time to time and from quarter to quarter, including as a result of seasonality, which could make the company's future performance difficult to predict."
+  },
+  {
+   "id": 38,
+   "desc": "The company's operations are subject to environmental, health and safety laws and regulations. Additionally, the company is also subject to foreign exchange laws. If the company does not comply with such laws, regulations or permit requirements, the company may be required to pay penalties or fines or curtail or cease the operation of its projects. Violations of environmental and other laws, regulations and permit requirements may also result in criminal sanctions or injunctions."
+  },
+  {
+   "id": 39,
+   "desc": "The company's international operations subject the company to various risks, including unfavourable regulatory, political, currency, tax and labour conditions, which could harm its business, prospects, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 40,
+   "desc": "If the company is unsuccessful in implementing our growth strategies, which include strategic co-investments, and future collaborations, the company's business, cash flows, financial condition, and results of operations may be adversely affected."
+  },
+  {
+   "id": 41,
+   "desc": "The delay between making upfront investments in the company's  wind and solar power projects and receiving revenue could materially and adversely affect its business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 42,
+   "desc": "the company is subjecst to credit and performance risks from third party suppliers and contractors."
+  },
+  {
+   "id": 43,
+   "desc": "The company's inability to protect or use the company's intellectual property rights may adversely affect its business."
+  },
+  {
+   "id": 44,
+   "desc": "The company may be subject to labour unrest or stoppages or increased labour costs, and any disputes with its workforce could adversely affect the company's business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 45,
+   "desc": "The company relies on its technology infrastructure and any disruptions to the company's technology infrastructure could have a material adverse effect on its business operations, reputation and prospects."
+  },
+  {
+   "id": 46,
+   "desc": "The company has in the past entered into a number of related party transactions and may continue to enter into related party transactions in the future, and there can be no assurance that we could not have achieved more favourable terms if such transactions had not been entered into with related parties."
+  },
+  {
+   "id": 47,
+   "desc": "the company had contingent liabilities as of March 31, 2025. If the company's contingent liabilities materialize, it may affect its results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 48,
+   "desc": "The company's Promoters, will continue to exercise significant influence on account of its shareholding over the Company even after completion of the Offer and its interests may differ from those of the other shareholders."
+  },
+  {
+   "id": 49,
+   "desc": "Conflicts of interest may arise among the company and other affiliates of Brookfield in course of the growth of the company's  business."
+  },
+  {
+   "id": 50,
+   "desc": "The company has issued non-convertible debentures which are listed on the BSE. Any failures to comply with applicable rules and regulations may have adverse effect on the company's  business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 51,
+   "desc": "The company tracks certain operational and non-GAAP measures with internal systems and tools and do not independently verify such measures. Certain of its operational measures are subject to inherent challenges in measurement and any real or perceived inaccuracies in such measures may adversely affect the company's business and reputation."
+  },
+  {
+   "id": 52,
+   "desc": "Management judgement is used when ascertaining the company's  funding requirements and the proposed deployment of Net Proceeds. The company's funding requirements and the proposed deployment of Net Proceeds have not been appraised by any bank or financial institution or any other independent agency, and its management and Board will have broad discretion over the use of the Net Proceeds. The company has not entered into any definitive arrangements to utilize certain portions of the Net Proceeds of the Offer."
+  },
+  {
+   "id": 53,
+   "desc": "The company cannot assure payment of dividends on the Equity Shares in the future."
+  },
+  {
+   "id": 54,
+   "desc": "Certain sections of this Draft Red Herring Prospectus contain information from the CRISIL Report which has been exclusively commissioned and paid for by the company in relation to the Offer and any reliance on such information for making an investment decision in this offering is subject to inherent risks."
+  },
+  {
+   "id": 55,
+   "desc": "The Company has issued Specified Securities during the preceding twelve months at a price that may be below the Offer Price."
+  },
+  {
+   "id": 56,
+   "desc": "Certain of the company's  Promoters, Directors, Key Managerial Personnel members of Senior Management have interests in the Company in addition to their remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 57,
+   "desc": "In the past, the Company has contravened certain provisions of the Companies Act, 2013 in connection with the term of appointment of certain directors. If the company is subject to penalties in the future or other regulatory actions in relation to the non-compliance, the company's reputation, business and results of operations could be adversely affected."
+  },
+  {
+   "id": 58,
+   "desc": "The company is unable to trace certain of the company's  historical corporate filings with respect to certain corporate records and secretarial forms filled by the company with the Registrar of Companies. The company cannot assure you that no legal proceedings or regulatory actions will be initiated against the Company in the future in relation to such matters, which may adversely impact its financial condition and reputation."
+  },
+  {
+   "id": 59,
+   "desc": "Fluctuations in foreign currency exchange rates may negatively affect the company's obligation to foreign current indebtedness and could result in exchange losses."
+  },
+  {
+   "id": 60,
+   "desc": "The company is subjects to risks arising from interest rate fluctuations, which could adversely affect the company's  results of operations planned expenditures and cash flows."
+  },
+  {
+   "id": 61,
+   "desc": "A portion of the Net Proceeds is proposed to be utilized for repayment and/or pre-payment, in full or part, of all or certain borrowings of the Company from Nomura Capital (India) Private Limited and Nomura Investments (Singapore) Pte Ltd, affiliates of a certain BRLM to the Offer."
+  },
+  {
+   "id": 62,
+   "desc": "In Fiscals 2024 and 2023, the company incurreds restated loss for the year of Rs.76.43 million and Rs.594.73 million respectively\r\nand generated profits in Fiscal 2025 and during the six months ended September 30, 2025 and September 30, 2024.\r\nFurther, some of the company's Subsidiaries have incurred losses in the six months ended September 30, 2025 and Fiscals 2025,\r\n2024 and 2023. If the company is unable to generate adequate cash profits and make scheduled loan repayments, the company may not\r\nbe able to maintain its profitability."
+  },
+  {
+   "id": 63,
+   "desc": "The company's top 10 customers, all of whom are based in India, contributed 34.95%, 38.55%, 36.16%, 45.39% and 44.32% of\r\nthe company's Revenue from operations in the six months ended September 30, 2025 and September 30, 2024 and Fiscals 2025,\r\n2024 and 2023, respectively. The proportion of Operational Capacity attributed to its top 10 customers is expected to\r\nincrease as the company begins commissioning projects under construction with certain of such customers. Any failures to\r\nmaintain renew or enter into new engagements with its top 10 customers could have a material adverse impact on\r\nthe company's operations and financial condition."
+  },
+  {
+   "id": 64,
+   "desc": "Our PPAs or EAPAs may be terminated by counterparties upon the occurrence of certain events. In the event our\r\nPPAs or EAPAs are terminated, and we are unable to secure a replacement PPA or EAPA in a timely manner or on\r\nsimilar terms, our business, results of operations, cash flows and prospects may be adversely affected."
+  },
+  {
+   "id": 65,
+   "desc": "We are developing our first CTU project and ISTS project and have not commissioned a CTU project before. Any\r\nfailure to develop this project successfully could have a material adverse impact on our expansion plans, business,\r\nresults of operations, financial conditions and prospects."
+  },
+  {
+   "id": 66,
+   "desc": "Certain of our PPAs and EAPAs may not extend through project lifespans, and challenges in renewing or replacing\r\nthem on favourable terms could adversely affect our business, results of operations, cash flows, and prospects."
+  },
+  {
+   "id": 67,
+   "desc": "Some of our Promoters had encumbered certain Equity Shares of our Company held by them in favour of 360 One\r\nPrime Limited pursuant to loans availed by one of our Promoters, KEMPINC LLP, from 360 One Prime Limited by\r\nway of pledge. Such encumbrance may be created in the future as well. Further, one of our Promoter Group, BGTF\r\nFour Holdings (DIFC) Limited, has pledged its entire shareholding in one of our Promoters, BGTF One Holdings\r\n(DIFC) Limited. Any exercise of such encumbrance by such pledgee could dilute the shareholding of such persons\r\nand consequently dilute the aggregate shareholding of some of our Promoters, which may also result in change in\r\ncontrol and adversely affect our business and financial condition."
+  },
+  {
+   "id": 68,
+   "desc": "The company has pledged certain of its shareholding in its Subsidiaries in favour of certain lenders. If any event of default\r\narise under the financing agreements, such lenders could invoke the relevant share pledge agreements, adversely\r\naffecting the company's business, results of operations, cash flows and prospects."
+  },
+  {
+   "id": 69,
+   "desc": "The company may be unable to accurately estimate costs for  the company's STU-Capex business contracts, fails to maintain the quality and\r\nperformance guarantees under such contracts and the company may experience delays in completing the construction of its\r\nprojects, which may increase its construction costs and working capital requirements, and may have a material\r\nadverse effect on the company's financial condition, cash flow and results of operations."
+  },
+  {
+   "id": 70,
+   "desc": "A portion of the Net Proceeds is proposed to be utilized for repayment and/or pre-payment, in full or part, of all or\r\ncertain borrowings of our Company from Nomura Capital (India) Private Limited and Nomura Investments\r\n(Singapore) Pte. Ltd., affiliates of a certain BRLM to the Offer."
+  },
+  {
+   "id": 71,
+   "desc": "The company has in the past entered into a number of related party transactions and may continue to enter into related party\r\ntransactions in the future, and there can be no assurance that the company coulds not have achieved more favourable terms if\r\nsuch transactions had not been entered into with related parties."
+  },
+  {
+   "id": 72,
+   "desc": "Failure to develop and secure rights to land suitable for the development of our solar and wind projects, including\r\nconverting agricultural land acquired or leased for non-agricultural use, could adversely affect our business, including\r\nour ability to generate electricity and mortgage such land or subject us to loan recalls."
+  },
+  {
+   "id": 73,
+   "desc": "Land title in India can be uncertain and we may not be able to identify or correct defects or irregularities in title to the\r\nland which we own, lease or may from time to time acquire in connection with our current or future operations."
+  },
+  {
+   "id": 74,
+   "desc": "We are required to obtain certain approvals, licenses, registrations and permissions for operating our business, and\r\nany delay or failure to obtain, renew or maintain necessary such approvals, licenses, registrations and permissions\r\nwould adversely affect the operation of our projects."
+  },
+  {
+   "id": 75,
+   "desc": "We may suffer significant construction delays and finance or construction cost increases in excess of our expectations,\r\nleading to time and cost overruns, or we may not be able to acquire the required land rights which could have a material\r\nadverse effect on our business, cash flows, financial condition, results of operations and reputation."
+  },
+  {
+   "id": 76,
+   "desc": "We face risk and uncertainties when developing renewable energy projects which could cause delays to the completion\r\nof our projects, increase our projects costs or result in the short closing of our project capacity, thereby adversely affect\r\nour cash flows, financial condition and prospects."
+  },
+  {
+   "id": 77,
+   "desc": "Selling electricity on exchanges carries inherent risks due to the variability and unpredictability of market prices, and\r\nwe have limited experience in selling power through exchange."
+  },
+  {
+   "id": 78,
+   "desc": "Our operational projects located in the States of Karnataka and Gujarat contributed an aggregate of 77.16%, 78.76%,\r\n79.71% and 66.91% of our revenue from Renewable Energy Power Sales in the six months ended September 30, 2025,\r\nFiscals 2025, 2024 and 2023, respectively. Any adverse developments including changes in the regulatory framework\r\naffecting such states may have a heightened impact on our business, cash flows, financial condition and results of\r\noperations."
+  },
+  {
+   "id": 79,
+   "desc": "Our Carbon business is a newer business and there is no assurance that we will be able to grow this business or achieve\r\nexpected returns."
+  },
+  {
+   "id": 80,
+   "desc": "The delay between making upfront investments in our wind and solar power projects and receiving revenue could\r\nmaterially and adversely affect our business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 81,
+   "desc": "Conflicts of interest may arise among us and other affiliates of Brookfield in course of the growth of our business."
+  },
+  {
+   "id": 82,
+   "desc": "We have issued non-convertible debentures which are listed on the BSE. We have in the past been unable to comply\r\nwith applicable rules and regulations. Such non-compliances may have adverse effect on our business, cash flows,\r\nfinancial condition and results of operations."
+  },
+  {
+   "id": 83,
+   "desc": "In the past, our Company has contravened certain provisions of the Companies Act, 2013 in connection with the term\r\nof appointment of certain directors. If we are subject to penalties in the future or other regulatory actions in relation\r\nto the non-compliance, our reputation, business and results of operations could be adversely affected."
+  },
+  {
+   "id": 84,
+   "desc": "The company is unable to trace certain of the company's historical corporate filings with respect to certain corporate records and\r\nsecretarial forms filled by the company with the Registrar of Companies. The company cannot assure you that no legal proceedings or\r\nregulatory actions will be initiated against the Company in the future in relation to such matters, which may adversely\r\nimpact the company's financial condition and reputation."
+  },
+  {
+   "id": 85,
+   "desc": "We have provided corporate guarantees or sponsor support for certain loans availed by certain of our Subsidiaries\r\nfrom various lenders, mostly in relation to projects under construction. In the event of default by our Subsidiaries on\r\ntheir repayment obligations, we may be required to fulfil our guarantee or sponsor obligations, which could adversely\r\naffect our business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 86,
+   "desc": "There are outstanding litigation proceedings involving the Company, Subsidiaries, Promoters, Directors and  the company's Key\r\nManagerial Personnel. The monetary claims in such outstanding proceedings involving the Company disclosed in\r\naccordance with SEBI ICDR Regulations and the Materiality Policy, aggregate to approximately 11.36%, 12.86%,\r\n11.61%, 16.26%, and 24.23% of the Net Worth of the Company for the six months period ended September 30, 2025,\r\nand September 30, 2024, and the Financial Years ended March 31, 2025, March 31, 2024, and March 31, 2023,\r\nrespectively, and any adverse outcome in such proceedings may have an adverse impact on the company's reputation, business,\r\ncash flows, financial condition and results of operations."
+  },
+  {
+   "id": 87,
+   "desc": "Management judgement is used when ascertaining its funding requirements and the proposed deployment of Net\r\nProceeds. The company's funding requirements and the proposed deployment of Net Proceeds have not been appraised by any\r\nbank or financial institution or any other independent agency, and  the company's management and Board will have broad\r\ndiscretion over the use of the Net Proceeds.The company has not entered into any definitive arrangements to utilize certain\r\nportions of the Net Proceeds of the Offer. The company may incur certain pre-payment penalties for the pre-payment of\r\noutstanding borrowings from the Net Proceeds."
+  },
+  {
+   "id": 88,
+   "desc": "Our ability to deliver projects in a timely manner depends on our ability to secure key equipment from suppliers in a\r\ntimely manner and the cost of solar modules and wind turbine generators, and any delays in the procurement of such\r\nequipment may result in project delays and cost overruns and subject us to penalties. While our top-10 suppliers as of\r\nSeptember 30, 2025 are based in India, in the future, we may need to source certain supplies from outside India, which\r\nmay increase our operating and logistic costs."
+  },
+  {
+   "id": 89,
+   "desc": "Counterparties to our PPAs may not fulfil their obligations, including defaulting on or delaying payments owed, and\r\nfailure to recover our trade receivables may adversely affect our business, results of operations, cash flows and\r\nfinancial condition."
+  },
+  {
+   "id": 90,
+   "desc": "A decline in environmental or physical conditions and seasonal variability surrounding its project sites could\r\nadversely affect its business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 91,
+   "desc": "Delays or defaults in repayment of the inter-corporate deposits that will be extended by our Company to our\r\nSubsidiaries whose borrowings are proposed to be repaid from the Net Proceeds could affect our cash flows and may\r\nadversely affect our financial conditions and operations."
+  },
+  {
+   "id": 92,
+   "desc": "Our business depends on the regulatory and policy environment affecting the renewable energy sector in India. A\r\nchange in policy including those resulting in the termination of policy benefits or curtailment of renewable energy\r\ngeneration may adversely affect our business."
+  },
+  {
+   "id": 93,
+   "desc": "Our Revenue from Renewable Energy Power Sales as a percentage of Revenue from operations amounted to 77.09%,\r\n84.80%, 74.03%, 62.33% and 51.08% for the six months period ended September 30, 2025 and 2024, and Fiscals 2025,\r\n2024 and 2023, respectively. Any disruption in our Renewable Energy Power Sales Segment could adversely affect our\r\nbusiness, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 94,
+   "desc": "We are required to provide certain bank guarantees and performance bank guarantees under specific regulatory\r\napprovals and certain power purchase agreements. As of September 30, 2025 and March 31, 2025, 2024 and 2023, we\r\nprovide corporate guarantees or sponsor support for certain debt of our Subsidiaries. We have seen a period-on-period\r\nincrease in bank guarantees as a percentage of our total equity. Breach of the conditions set forth therein could lead\r\nto the encashment of our guarantee which would adversely affect our business, results of operation, cash flows and\r\nreputation."
+  },
+  {
+   "id": 95,
+   "desc": "We had Total Borrowings of Rs. 101,214.60 million as of September 30, 2025. If we fail to comply with financial and\r\nother covenants under any of our financing agreements, our business, prospects, financial condition, results of\r\noperations and cash flows may be materially and adversely affected Additionally, we have issued and allotted nonconvertible\r\ndebentures of Rs.4,000.00 million with interest rate of 10.20% per annum for the first 12 months with an\r\nincremental interest of 0.25% every quarter till maturity."
+  },
+  {
+   "id": 96,
+   "desc": "The scale of our business has grown significantly. We may not be able to sustain such growth rates, and our historical\r\ngrowth rates should not be taken as indicative of our future growth prospects."
+  },
+  {
+   "id": 97,
+   "desc": "Failures to comply with conditions under captive/group captive norms as per the Electricity Rules, 2005, could lead to\r\nimposition of cross-subsidy surcharges and additional surcharges on the company's commercial and industrial customers, which\r\ncould result in them terminating their PPAs with the company, thereby adversely affecting  the company's business, results of operations,\r\nfinancial condition, cash flows and reputation."
+  },
+  {
+   "id": 98,
+   "desc": "We aim to enter into battery energy storage systems business (\"BESS\"). Any failure to launch this offering in time or\r\nanticipate related costs and challenges could adversely impact our business and financial condition."
+  },
+  {
+   "id": 99,
+   "desc": "Majority of our power purchase agreements have fixed tariffs and we do not have the flexibility to charge more if our\r\nproduction costs increase. Thus, failure to effectively manage our costs can adversely affect our business, results of\r\noperations, cash flows and prospects."
+  },
+  {
+   "id": 100,
+   "desc": "Our dependency on leased land has been increasing year-on-year. Failure to renew our lease agreements on\r\ncompetitive terms or early termination of such agreements would adversely affect our business, results of operations,\r\ncash flows and prospects."
+  },
+  {
+   "id": 101,
+   "desc": "There have been certain instances of delays in payment of statutory dues by our Company and our Subsidiaries. Any\r\nfurther delays in payment of statutory dues may attract financial penalties from the respective government authorities\r\nand in turn may have a material adverse impact on our financial condition and cash flows."
+  },
+  {
+   "id": 102,
+   "desc": "We operate in a capital-intensive industry, requiring significant upfront investment for project development and\r\nconstruction. Any failure to source adequate funding on time or at all could adversely impact our business and financial condition."
+  },
+  {
+   "id": 103,
+   "desc": "The ability to deliver electricity to our various counterparties requires the availability of and access to evacuation\r\ninfrastructure and transmission systems."
+  },
+  {
+   "id": 104,
+   "desc": "Operational problems may reduce energy production below the company's expectations. The company perform O&M periodically across\r\nall  the company's plants. Any significant increase in the company's operation maintenance expenses or any failures to repair operational\r\nproblems could require the company to expend significant amounts of capital and disrupt its operations, which could have a\r\nmaterial adverse effect on the company's business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 105,
+   "desc": "Our assets and operations are subject to certain risks and hazards. Our insurance coverage may not be adequate, and\r\nwe may become subject to higher insurance premiums or less favourable terms under our insurance policies."
+  },
+  {
+   "id": 106,
+   "desc": "The company operates in a highly competitive industry. The company's failures to continue managing competition could have a material\r\nadverse impact on the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 107,
+   "desc": "Our operations are distinct from utility-scale renewable energy developers as we do not participate in competitive\r\ntenders with state owned distribution companies. As a result, we are exposed to risks related to contract negotiations\r\nand demand for our services."
+  },
+  {
+   "id": 108,
+   "desc": "Our success depends on continued service and performance of our Key Managerial Personnel, Members of the Senior\r\nManagement and other qualified personnel. If we fail to hire, retain or motivate such individuals, our business could\r\nsuffer."
+  },
+  {
+   "id": 109,
+   "desc": "We may need to offer attractive compensation and other benefits packages, including share-based compensation, to\r\nattract and retain our employees. If we are unable to attract employees, we may need to continue to incur additional\r\nexpenses which could impact our financial condition and results of operations."
+  },
+  {
+   "id": 110,
+   "desc": "Our cash flows from operating activities have fluctuated year-on-year. If such fluctuations continue, it could have an\r\nadverse impact on our cash flows and financial condition."
+  },
+  {
+   "id": 111,
+   "desc": "Changes in technology may render  the company's current technologies obsolete or require the company to make substantial capital\r\ninvestments. The company may have limited experience in operating new technology, such as new wind turbines of 5 MW."
+  },
+  {
+   "id": 112,
+   "desc": "Our operations are subject to environmental, health and safety laws and regulations. Additionally, we are also subject\r\nto foreign exchange laws. If we do not comply with such laws, regulations or permit requirements, we may be required\r\nto pay penalties or fines or curtail or cease the operation of our projects. Violations of environmental and other laws,\r\nregulations and permit requirements may also result in criminal sanctions or injunctions."
+  },
+  {
+   "id": 113,
+   "desc": "We track certain operational and financial metrics which have not been disclosed by our peers, and investors may not\r\nbe able to compare our performance with that of our peers."
+  },
+  {
+   "id": 114,
+   "desc": "Our international operations subject us to various risks, including unfavourable regulatory, political, currency, tax\r\nand labour conditions, which could harm our business, prospects, financial condition, results of operations and cash\r\nflows."
+  },
+  {
+   "id": 115,
+   "desc": "If we are unsuccessful in implementing our growth strategies, which include strategic co-investments, and future\r\ncollaborations, our business, cash flows, financial condition, and results of operations may be adversely affected."
+  },
+  {
+   "id": 116,
+   "desc": "We are subject to credit and performance risks from third party suppliers and contractors."
+  },
+  {
+   "id": 117,
+   "desc": "Our inability to protect or use our intellectual property rights may adversely affect our business."
+  },
+  {
+   "id": 118,
+   "desc": "We may be subject to labour unrest or stoppages or increased labour costs, and any disputes with our workforce could\r\nadversely affect our business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 119,
+   "desc": "We rely on our technology infrastructure and any disruptions to our technology infrastructure could have a material\r\nadverse effect on our business operations, reputation and prospects."
+  },
+  {
+   "id": 120,
+   "desc": "We had contingent liabilities as of September 30, 2025 and March 31, 2025. If our contingent liabilities materialize, it\r\nmay affect our results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 121,
+   "desc": "Our Promoters, will continue to exercise significant influence on account of its shareholding over our Company even\r\nafter completion of the Offer and its interests may differ from those of the other shareholders."
+  },
+  {
+   "id": 122,
+   "desc": "We track certain operational and non-GAAP metrics with internal systems and tools that are not independently verified\r\nby third parties. Certain of our operational metrics are subject to inherent challenges in measurement and any real or\r\nperceived inaccuracies in such metrics may adversely affect our business and reputation."
+  },
+  {
+   "id": 123,
+   "desc": "We cannot assure payment of dividends on the Equity Shares in the future."
+  },
+  {
+   "id": 124,
+   "desc": "Certain sections of this Red Herring Prospectus contain information from the CRISIL Report which has been\r\nexclusively commissioned and paid for by the company in relation to the Offer and any reliance on such information for making\r\nan investment decision in this offering is subject to inherent risks."
+  },
+  {
+   "id": 125,
+   "desc": "Our Company has issued Specified Securities during the preceding twelve months at a price that may be below the\r\nOffer Price."
+  },
+  {
+   "id": 126,
+   "desc": "Certain of our Promoters, Directors, Key Managerial Personnel members of Senior Management have interests in our\r\nCompany in addition to their remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 127,
+   "desc": "Fluctuations in foreign currency exchange rates may negatively affect our obligation to foreign current indebtedness\r\nand could result in exchange losses."
+  }
+ ],
+ "about": "We are a provider of renewable energy to commercial &amp; industrial customers. With 15 years of experience since our inception in 2010, we specialize in delivering decarbonization solutions, including supplying renewable power and offering energy services and carbon credit solutions to customers. We operate a fully business-to-business model, serving only commercial and industrial clients. Our expertise spans across providing EPC services and O&amp;M services of renewable energy plants including solar, wind and hybrid plants, within our customer's premises and within CleanMax-developed farms. We operate two business segments: (i) Renewable Energy Power Sales Segment (where we sell power under long-term PPAs); and (ii) Renewable Energy Services Segment (where we offer EPC, O&amp;M services and carbon services to customers). As of October 31, 2025, we had 2,799 MW operational capacity.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 14,
+   "amt": 14742
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 182,
+   "amt": 191646
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 196,
+   "amt": 206388
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 67,
+   "shares": 938,
+   "amt": 987714
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 68,
+   "shares": 952,
+   "amt": 1002456
+  }
+ ],
+ "slug": "clean-max-enviro-energy-solutions-ltd"
+}

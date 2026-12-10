@@ -1,0 +1,286 @@
+{
+ "compDetails": {
+  "ipoId": 84142,
+  "compName": "Happy Steels Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1GFG01011",
+  "slug": "happy-steels-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-07-09",
+  "endDt": "2026-07-13",
+  "listedDt": "2026-07-16",
+  "allotDt": "2026-07-14",
+  "creditOfShares": "2026-07-15",
+  "initiationOfRefunds": "2026-07-15",
+  "compCategory": "SME",
+  "lowLt": 62,
+  "uppLt": 66,
+  "lotSize": 2000,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 25.08
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 99.75,
+    "totalProfit": 7.1,
+    "totalRevenue": 94.64
+   },
+   {
+    "year": 2025,
+    "totalAssets": 78.62,
+    "totalProfit": 2.34,
+    "totalRevenue": 82.14
+   },
+   {
+    "year": 2024,
+    "totalAssets": 78.37,
+    "totalProfit": 4.69,
+    "totalRevenue": 80.91
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-07-09",
+   "qib": 59.01108033241,
+   "nii": 84.2904109589041,
+   "employee": 0,
+   "retail": 73.2507936507937,
+   "total": 72.4314159292035
+  }
+ ],
+ "strength": [
+  {
+   "id": 5,
+   "desc": "Customization Expertise"
+  },
+  {
+   "id": 6,
+   "desc": "Experienced Promoter and management team with strong industry expertise and successful track record."
+  },
+  {
+   "id": 7,
+   "desc": "Sustainable business model."
+  },
+  {
+   "id": 8,
+   "desc": "Marquee clientele."
+  }
+ ],
+ "risks": [
+  {
+   "id": 43,
+   "desc": "The compan'y top ten customers contribute majority of its revenues from operations and the company does not has long-term or\r\nfirm commitment arrangements with any of its customers. Any loss of business from one or more of them may\r\nadversely affect the company revenues and profitability."
+  },
+  {
+   "id": 44,
+   "desc": "The company's business is largely concentrated in three States i.e. Punjab, Haryana and Tamil Nadu, any adverse\r\ndevelopments in these states may negatively impact its business, financial condition and results of operations."
+  },
+  {
+   "id": 45,
+   "desc": "The company's inability to collect receivables and default in payment from its customers could result in the reduction of\r\nthe company's profits and affect its cash flows."
+  },
+  {
+   "id": 47,
+   "desc": "The company does not has documentary records evidencing the grant of the Consent to Establish for its manufacturing\r\nfacility, which may expose the company to regulatory action."
+  },
+  {
+   "id": 48,
+   "desc": "The company's financial performance including Revenue from Operations and Profit After Tax (PAT) has fluctuated in\r\nrecent periods, and any inability to grow revenue or maintain profitability may adversely affect its business\r\nand valuation."
+  },
+  {
+   "id": 49,
+   "desc": "The company's manufacturing capacity may not be fully utilized and its may be unable to effectively utilise the company's existing\r\nor expanded manufacturing capacities."
+  },
+  {
+   "id": 50,
+   "desc": "A significant portion of the company's purchases is sourced from a limited number of suppliers, with its top ten suppliers,\r\nparticularly the company's top one supplier, accounting for a substantial share of its total purchases. Also, the company does not\r\nhas long-term or firm commitment arrangements with any of its suppliers. Any disruption in supplies, deterioration in relationships, or inability of such suppliers to meet the company's requirements on commercially\r\nacceptable terms could adversely affect its production schedules, operating margins and business operations."
+  },
+  {
+   "id": 51,
+   "desc": "A portion of the company's revenue is derived from its growing export operations that are concentrated in select overseas\r\nmarkets, particularly Indonesia, and are subject to risks arising from changes in international trade policies,\r\ngovernment regulations and geopolitical developments."
+  },
+  {
+   "id": 53,
+   "desc": "The company has substantial capital expenditure and working capital requirements and may requires additional capital\r\nand financing in the future and its operations could be curtailed if the company is unable to obtain the required\r\nadditional capital and financing when needed."
+  },
+  {
+   "id": 54,
+   "desc": "The company is required to maintain high levels of inventory, and any inability to effectively manage its inventory may\r\nadversely affect the company's business, working capital and results of operations."
+  },
+  {
+   "id": 55,
+   "desc": "Fluctuation in the prices of the company's principal raw materials, power, fuel and consumables may adversely affect its \r\nbusiness, profitability and results of operations."
+  },
+  {
+   "id": 56,
+   "desc": "There may be discrepancies in corporate filings made by its from time to time. The company cannot assure you that\r\nregulatory proceedings or actions will not be initiated against its in the future and that the company will not be subject\r\nto any penalty imposed by the competent regulatory authority in this regard."
+  },
+  {
+   "id": 57,
+   "desc": "In the past the company has entered into related party transactions and may continue to does so in the future, which may\r\npotentially involve conflicts of interest with the equity shareholders. There can be no assurance that such\r\ntransactions, individually or in the aggregate, will not has an adverse effect on its financial condition and\r\nresults of operations."
+  },
+  {
+   "id": 58,
+   "desc": "The company's operations requires significant power and fuel, and any disruption in supply or increase in utility costs may\r\nadversely affect its results of operations."
+  },
+  {
+   "id": 59,
+   "desc": "The company's group Companies operates in business segments similar to or related to its, which may result in potential\r\ncompetitive overlap, conflicts of interest and loss of business opportunities."
+  },
+  {
+   "id": 60,
+   "desc": "The company's existing manufacturing unit is subject to operating risks. The unexpected shutdown or slowdown of\r\noperations at its manufacturing facility could have a material adverse effect on the company's business, results of\r\noperations, cash flows and financial condition."
+  },
+  {
+   "id": 61,
+   "desc": "Any disruption to the steady and regular supply of workforce for the company's operations, including dues to strikes, work\r\nstoppages or increased wages demands by its workforce or any other kind of disputes with the company's workforce or\r\nits inability to control the composition and cost of the company's workforce could adversely affect its business, cash\r\nflows and results of operations."
+  },
+  {
+   "id": 62,
+   "desc": "There are outstanding legal proceedings involving its, Directors, Promoters, KMPs, SMPs and\r\nGroup Companies. Any adverse decision in such proceedings may have a material adverse effect on the company's\r\nbusiness, results of operations and financial condition."
+  },
+  {
+   "id": 63,
+   "desc": "The company has experienced negative cash flows in the past. Any such negative cash flows in the future could affect\r\nits business, results of operations and prospects."
+  },
+  {
+   "id": 64,
+   "desc": "Certain corporate records and other documents filed by the company with the RoC, are not traceable. While its has\r\nconducted a search with the RoC, in respect of the unavailability of such forms and other records, the company cannot\r\nassure you that such forms or records will be available at all or any time in the future."
+  },
+  {
+   "id": 65,
+   "desc": "A portion of the Net Proceeds may be utilized for pre-payment of term loans availed by the Company."
+  },
+  {
+   "id": 66,
+   "desc": "The company cannot assure you that the Objects of the Issue will be achieved within the expected time frame, or at all,\r\nand any variation in the utilisation of the Net Proceeds would be subject to certain compliance requirements,\r\nincluding prior shareholders' approval."
+  },
+  {
+   "id": 67,
+   "desc": "The company's success is dependent on its Promoters, senior management and skilled workforce, and any inability to\r\nretain or replace such key personnel could adversely affect the company's business, operations and future prospects."
+  },
+  {
+   "id": 68,
+   "desc": "The company has outstanding indebtedness, which requires cash flows to service and may subject its to certain\r\nconditions and restrictions in terms of the company's financing arrangements, which restricts its ability to conduct\r\nbusiness and operations in the manner the company desires."
+  },
+  {
+   "id": 69,
+   "desc": "The company has not yet placed orders in relation to the capital expenditure for the purchase of some of the plant and\r\nmachineries at its manufacturing unit. In the event of any delay in placing the orders, or in the event the\r\nvendor is not able to provide the plant and machineries in a timely manner, or at all, it may result in time and\r\ncost overruns and the company's business, prospects and results of operations may be adversely affected. Further, such\r\nproposed capital expenditure may not result in an increase in revenue from operations for the Company."
+  },
+  {
+   "id": 70,
+   "desc": "The company operates from a single manufacturing unit, and any disruption at this location may adversely affect its \r\nbusiness, financial condition and results of operations."
+  },
+  {
+   "id": 71,
+   "desc": "The company's inability to obtain, maintain, or enforce intellectual property rights, including its trademark, may affect\r\nthe company's ability to protect its brand value and business."
+  },
+  {
+   "id": 72,
+   "desc": "The company's operations is subject to environmental, health and safety laws and regulations, and its may be subject to\r\nenvironmental notices, directions or penalties in the future."
+  },
+  {
+   "id": 73,
+   "desc": "The company, in the past has delayed in payment of statutory dues. Any Penalty or demand raised by statutory\r\nauthorities in future will affect its financial position of the Company."
+  },
+  {
+   "id": 74,
+   "desc": "The company's insurance coverage may be inadequate, which could have an adverse effect on its financial condition and\r\nresults of operations."
+  },
+  {
+   "id": 75,
+   "desc": "There has been instances of transfer of equity shares in the Company pursuant to gift deeds where stamp\r\nduty was paid on a later date, and any non-compliance may attract penalties or other proceedings."
+  },
+  {
+   "id": 76,
+   "desc": "The company may be subject to financial and reputational risks due to product quality and liability claims and legal\r\nproceedings if the quality of its products does not meet the company's customers' expectations."
+  },
+  {
+   "id": 77,
+   "desc": "The Company has allotted Equity Shares during the preceding one year from the date of the Red Herring\r\nProspectus which may be lower than the Issue Price."
+  },
+  {
+   "id": 78,
+   "desc": "The company has not paid any dividends in the past Financial Years. Its ability to pay dividends in the future will\r\ndepends upon future earnings, financial condition, cash flows, working capital requirements and capital\r\nexpenditures."
+  },
+  {
+   "id": 79,
+   "desc": "The company has not independently verified certain data in this Red Herring Prospectus."
+  },
+  {
+   "id": 80,
+   "desc": "The company's Promoters and Promoter Group, who will continue to hold a substantial shareholding in the Company\r\nafter the Issue, may exercise significant influence over the Company, and their interests may conflict with\r\nthose of its Company or minority shareholders."
+  },
+  {
+   "id": 81,
+   "desc": "Exchange rate fluctuations may adversely affect the company's results of operations as a significant portion of its revenues\r\nand some portion of the company's expenditure is denominated in foreign currencies."
+  },
+  {
+   "id": 82,
+   "desc": "Misconduct or errors by manpower engaged by the company could expose its to business risks or losses that could affect\r\nthe company's business prospects, results of operations and financial condition."
+  },
+  {
+   "id": 83,
+   "desc": "The company's majority of directors does not has any prior experience of directorship of any listed entity."
+  },
+  {
+   "id": 84,
+   "desc": "The activities carried out at the company's manufacturing facilities can cause injury to people or property in certain\r\ncircumstances."
+  },
+  {
+   "id": 85,
+   "desc": "The Company is dependent on third-party logistics service providers for transportation of raw materials and\r\nfinished goods, and any disruption in such logistics services may adversely affect its operations, supply chain\r\nefficiency and financial performance."
+  },
+  {
+   "id": 86,
+   "desc": "Listing of equity shares may subject the company to surveillance measures like ASM and GSM, affecting market\r\nperception."
+  },
+  {
+   "id": 87,
+   "desc": "There is no guarantee that the Equity Shares issued pursuant to the Issue will be listed on the NSE EMERGE\r\nPlatform in a timely manner or at all."
+  }
+ ],
+ "about": "Our Company was incorporated in 1996 and is an integrated manufacturer of Safety-Critical, Forged and Machined Transmission and Driveline components for On-highway vehicles, Off-highway vehicles, EV and Defence applications. Our Company's product portfolio consists of wide range of Axles, Long Spline Shafts, Spindle and other related components that are critical of vehicle performance and safety.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 4000,
+   "amt": 264000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 4000,
+   "amt": 264000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 6000,
+   "amt": 396000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 14000,
+   "amt": 924000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 16000,
+   "amt": 1056000
+  }
+ ],
+ "slug": "happy-steels-ltd"
+}

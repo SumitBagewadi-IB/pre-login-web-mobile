@@ -1,0 +1,409 @@
+{
+ "compDetails": {
+  "ipoId": 95962,
+  "compName": "Acme India Industries Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE162701010",
+  "slug": "acme-india-industries-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-09-30",
+  "endDt": "2026-10-06",
+  "listedDt": "2026-10-09",
+  "allotDt": "2026-10-07",
+  "creditOfShares": "2026-10-08",
+  "initiationOfRefunds": "2026-10-08",
+  "compCategory": "SME",
+  "lowLt": 186,
+  "uppLt": 196,
+  "lotSize": 600,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 121.69
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 381.67,
+    "totalProfit": 24.36,
+    "totalRevenue": 263.71
+   },
+   {
+    "year": 2025,
+    "totalAssets": 272.51,
+    "totalProfit": 16.46,
+    "totalRevenue": 210
+   },
+   {
+    "year": 2024,
+    "totalAssets": 217.59,
+    "totalProfit": 19.21,
+    "totalRevenue": 213.43
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 378.51,
+    "totalProfit": 22.72,
+    "totalRevenue": 231.09
+   },
+   {
+    "year": 2025,
+    "totalAssets": 270.27,
+    "totalProfit": 19.92,
+    "totalRevenue": 226.01
+   },
+   {
+    "year": 2024,
+    "totalAssets": 217.7,
+    "totalProfit": 18.97,
+    "totalRevenue": 213.42
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-09-30",
+   "qib": 137.933333333333,
+   "nii": 145.109,
+   "employee": 0,
+   "retail": 85.5011627906977,
+   "total": 115.51
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Established market presence in Indian railway sector with diversified range of products and services under one roof."
+  },
+  {
+   "id": 2,
+   "desc": "Healthy portfolio of order book."
+  },
+  {
+   "id": 3,
+   "desc": "Experienced Promoters with strong management team having domain knowledge."
+  },
+  {
+   "id": 4,
+   "desc": "Multiple Global Tie ups and representations."
+  },
+  {
+   "id": 5,
+   "desc": "Fully integrated manufacturing plant set up at a favourably location with equipment supplied by domestic and globally\r\nrenowned players"
+  }
+ ],
+ "risks": [
+  {
+   "id": 70,
+   "desc": "The company's business operations and revenues are entirely dependent on the Indian Railways. Any adverse change in policy\r\nof the Ministry of Railways, GOI \"MoR\" may lead to its contracts being foreclosed, terminated, restructured or\r\nrenegotiated, which may have a material effect on the company's business and results of operations."
+  },
+  {
+   "id": 71,
+   "desc": "The company depends on the Indian Railways for a significant portion of contracts in its order book which are awarded on\r\na tender basis. There is no assurance that the company's bids will be accepted and future contracts will be awarded to it by\r\nIndian Railways. This may result in an adverse effect on the company's business growth, financial condition and results of\r\noperations."
+  },
+  {
+   "id": 72,
+   "desc": "There are outstanding legal proceedings involving the Company, its Directors and the company's Promoters. Any adverse\r\ndecisions could impact its cash flows and profit or loss to the extent of demand amount, interest and penalty, divert\r\nmanagement time and attention and have an adverse effect on the company's business, prospects, results of operations and\r\nfinancial condition."
+  },
+  {
+   "id": 73,
+   "desc": "The company is subject to strict quality requirements and customer inspections, and any failures to comply with quality\r\nstandards may lead to rework/replacement of existing and future orders and could negatively impact the company's reputation\r\nand its business and results of operations and future prospects."
+  },
+  {
+   "id": 74,
+   "desc": "The company depends on a limited number of suppliers for raw materials. Any interruption in the availability of raw materials\r\ncould adversely impact its operations. Further, any failures by the company's suppliers to provide raw materials to it on time\r\nor at all, or as per the company specifications and quality standards could have an adverse impact on its ability to meet the company's\r\nmanufacturing and delivery schedules."
+  },
+  {
+   "id": 75,
+   "desc": "The company's business is substantially dependent on its ability to accurately carry out the pre-bidding studies for potential\r\ncontracts. Any deviation during the execution of the purchase orders as compared to the company's pre-bid estimates could\r\nhave a material adverse effect on its cash flows, results of operations and financial condition."
+  },
+  {
+   "id": 76,
+   "desc": "The company's business is subject to seasonal variations and cyclicality that could result in fluctuations in its results of\r\noperations."
+  },
+  {
+   "id": 77,
+   "desc": "The company operations are subject to high working capital requirements. If the company is unable to generates sufficient cash flows\r\nto allow it to make required payments, there may be an adverse effect on the company's results of operations."
+  },
+  {
+   "id": 78,
+   "desc": "The Company transferred personal assets and unidentified liabilities of M/s Acme India a proprietorship owned by\r\n Suraj Pandey, which does not originally belong to the Company. This may expose the company to unforeseen\r\nfinancial obligations, regulatory and reputational risks."
+  },
+  {
+   "id": 79,
+   "desc": "The company has had negative cash flows from operating and investing activities in the past. Any negative cash flow in the\r\nfuture may affect its liquidity and financial condition."
+  },
+  {
+   "id": 80,
+   "desc": "There are certain discrepancies/errors noticed in some of the company's corporate records relating to forms filed with the\r\nRegistrar of Companies and other provisions of Companies Act, 2013. Any penalty or action taken by any regulatory\r\nauthorities in future, for non-compliance with provisions of corporate and other law could impact the reputation\r\nand financial position of the Company to that extent."
+  },
+  {
+   "id": 81,
+   "desc": "The company does not own its registered office, corporate office, factory and warehouse premises from which the company carry out\r\nits business activities. In case of non-renewal or termination of rent/lease agreements, or in the event of any\r\ndispute in relation to the uses of such premises, the company's business operations and results of operations may be materially\r\nand adversely affected."
+  },
+  {
+   "id": 82,
+   "desc": "The company Order Book may not be representative of its future results and the company's actual income may be significantly less\r\nthan the estimates reflected in its Order Book, which could adversely affect the company's results of operations."
+  },
+  {
+   "id": 83,
+   "desc": "The company requires certain approvals, licenses, registrations and permits to operates its business, and failures to obtain or\r\nrenew them in a timely manner or maintain the statutory and regulatory permits and approvals required to operates\r\nthe company's business may adversely affect its operations and financial conditions."
+  },
+  {
+   "id": 84,
+   "desc": "The company's Contingent Liability and Commitments could affect its financial position."
+  },
+  {
+   "id": 85,
+   "desc": "The Company's logo and word trademark is not registered as on Red Herring Prospectus. Its may be unable to\r\nprotect the company's intellectual property against third party infringement or are found to infringe on the intellectual\r\nproperty rights of others, it could have a material adverse effect on the company's business, result of operations, and financial\r\nconditions."
+  },
+  {
+   "id": 86,
+   "desc": "The company's Subsidiary companies are in a similar line of business as it which may involve conflict of interest, which could\r\nadversely impact the company's business."
+  },
+  {
+   "id": 87,
+   "desc": "The company is dependent on its Promoters, the company's senior management and other key personnel, and the loss of, or its\r\ninability to attract or retain, such persons could affect the company's business, results of operations, financial condition and\r\ncash flows."
+  },
+  {
+   "id": 88,
+   "desc": "The Objects of the Offer for which funds are being raised, are based on the company's management estimates and any bank\r\nor financial institution or any independent agency has not appraised the same. The deployment of funds in the\r\nproject is entirely at its discretion, based on the parameters as mentioned in the chapter titles \"Objects of the Offer\""
+  },
+  {
+   "id": 89,
+   "desc": "A significant portion of the company's revenue is derived from turnkey furnishing work contracts. Any inability to anticipate\r\nor adapt to evolving product upgrades, ensure consistent product quality, or respond to a decline in demand for\r\nsuch products could adversely affect the company's revenue from operations and hinder its growth prospects."
+  },
+  {
+   "id": 90,
+   "desc": "Information relating to capacity utilization of the company's manufacturing facilities included in this Red Herring Prospectus\r\nis based on various assumptions and estimates. Under-utilization of capacity of its manufacturing facilities and\r\nan inability to effectively utilize the company's manufacturing facilities may have an adverse effect on its business and future\r\nfinancial performance."
+  },
+  {
+   "id": 91,
+   "desc": "The company is exposed to the risk of delays or non-payment by its clients and other counterparties, which may also result\r\nin cash flow mismatches."
+  },
+  {
+   "id": 92,
+   "desc": "An increase in raw material costs or other input costs or loss of any of the company's suppliers due to delayed payments or\r\notherwise, resulting in shortfall in the supply of its raw material may adversely impact the pricing and supply of\r\nthe company's products and have an adverse effect on its business."
+  },
+  {
+   "id": 93,
+   "desc": "The Company has not placed orders of plant & machinery for its proposed object as specified in the Objects of the\r\nOffer. Any delay in placing orders, procurement of plant & machinery may delay the company's implementation schedule and\r\nmay also lead to increase in price of these plant & machinery and equipment, further affecting its revenue and\r\nprofitability."
+  },
+  {
+   "id": 94,
+   "desc": "The company executed global tie-ups with multiple entities exposes it to risks of non-renewal, cancellation, or\r\nmodification of such arrangements, which may adversely impact the company's business and results of operations."
+  },
+  {
+   "id": 95,
+   "desc": "There are certain delays noticed in some statutory filings with EPFO, ESIC, GST and other statutory authorities.\r\nAny Penalty or demand raised by statutory authorities in future may adversely affect its financial position of the\r\nCompany."
+  },
+  {
+   "id": 96,
+   "desc": "The company may encounter delays in the implementation and execution of its orders."
+  },
+  {
+   "id": 97,
+   "desc": "The company's manufacturing activities requires deployment of labour and depends on availability of labour. In case of\r\nunavailability of such labour, its business operations could be affected."
+  },
+  {
+   "id": 98,
+   "desc": "The company's Promoter and Promoter Group members & Group Company has provided personal guarantees for loans\r\navailed by the Company. Its business, financial condition, results of operations and cash flows may be adversely\r\naffected by the invocation of all or any personal guarantees provided by the company's Promoter and Promoter Group\r\nmembers and Group Company."
+  },
+  {
+   "id": 99,
+   "desc": "The company's insurance coverage may or may not be adequate to protect it against certain operating hazards and this may\r\nhave a material adverse effect on the company's business."
+  },
+  {
+   "id": 100,
+   "desc": "The company's business is dependent on its manufacturing facilities and the company is subject to certain risks in its manufacturing\r\nprocess. Obsolescence, destruction, theft, breakdowns of the company's major plants or machineries or failures to repair or\r\nmaintain the same may affect its business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 101,
+   "desc": "Compliance with labour law, labour shortage, strikes, work stoppages or increased wage demands by the company's employees\r\nor any other kind of disputes with its employees could adversely affect the company's business and results of operations."
+  },
+  {
+   "id": 102,
+   "desc": "The company could be adversely affected by employee misconduct or errors that are difficult to detect and any such incidences\r\ncould adversely affect its financial condition, results of operations and reputation."
+  },
+  {
+   "id": 103,
+   "desc": "Fraud, theft, employee negligence or similar incidents may adversely affect the company's results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 104,
+   "desc": "Compliance with, and changes in, safety, health and environmental laws and labour regulations may adversely\r\naffect the company's business, prospects, financial condition and results of operations."
+  },
+  {
+   "id": 105,
+   "desc": "If the company is unable to manage its growth effectively or if the company's estimates or assumptions used in developing its\r\nstrategic plan are inaccurate or the company is unable to execute its strategic plan effectively, the company's business and prospects\r\nmay be materially and adversely affected."
+  },
+  {
+   "id": 106,
+   "desc": "The company's actual results could differ from the estimates and projections used to prepare its financial statements."
+  },
+  {
+   "id": 107,
+   "desc": "Unsecured loans taken by the company may be recalled at any time."
+  },
+  {
+   "id": 108,
+   "desc": "In addition to normal remuneration, other benefits and reimbursement of expenses some of its Directors\r\n(Promoters) are interested in the Company to the extent of their shareholding and dividend entitlement."
+  },
+  {
+   "id": 109,
+   "desc": "Dependence upon transportation services for supply and transportation of the company's products are subject to various\r\nuncertainties and risks, and delays in delivery may result in rejection of products by customer."
+  },
+  {
+   "id": 110,
+   "desc": "The company is subject to competition from both organized and unorganized players in the market, which may significantly\r\naffect the fixation and realization of the price for its product, which may adversely affect the company's business operation\r\nand financial condition."
+  },
+  {
+   "id": 111,
+   "desc": "Changes in technology may render the company's current technologies obsolete or requires it to undertake substantial capital\r\ninvestments, which could adversely affect the company's results of operations."
+  },
+  {
+   "id": 112,
+   "desc": "Some of the vehicles appearing in the company books of accounts are not registered in the name of the Company."
+  },
+  {
+   "id": 113,
+   "desc": "Liquidity Risk and Dependence on Market Maker Continuity on the BSE SME Platform."
+  },
+  {
+   "id": 114,
+   "desc": "Adverse publicity regarding its products could negatively impact the company."
+  },
+  {
+   "id": 115,
+   "desc": "The company may not be successful in implementing its business strategies."
+  },
+  {
+   "id": 116,
+   "desc": "The company has not identified any alternate source of funding and hence any failures or delay on its part to mobilize the\r\nrequired resources or any shortfall in the Offer proceeds may delay the implementation schedule."
+  },
+  {
+   "id": 117,
+   "desc": "The company is subject to restrictive convents under its credit facilities that limit the company operational flexibility."
+  },
+  {
+   "id": 118,
+   "desc": "The company's lenders have charge over assets in respect of finance availed by the company."
+  },
+  {
+   "id": 119,
+   "desc": "The company has in the past entered into related party transactions and may continue to do so in the future."
+  },
+  {
+   "id": 120,
+   "desc": "The Company will not receive any proceeds from the Offer for Sale portion, and the Promoter Selling Shareholder\r\nshall be entitled to the Offer Proceeds to the extent of the Equity Shares offered by the Selling Shareholder in the\r\nOffer for Sale."
+  },
+  {
+   "id": 121,
+   "desc": "The company has incurred indebtedness which exposes it to various risks which may have an effect on the company's business and\r\nresults of operations."
+  },
+  {
+   "id": 122,
+   "desc": "None of the company's Directors have prior experience serving on the board of a listed company, which may affect its ability\r\nto efficiently discharge certain responsibilities as a listed entity."
+  },
+  {
+   "id": 123,
+   "desc": "The requirements of being a public listed company may strain its resources and impose additional requirements."
+  },
+  {
+   "id": 124,
+   "desc": "The company is subject to the risk of failures of, or a material weakness in, its internal control systems. If the company is\r\nunable to establish and maintain an effective system of internal controls and compliances business and reputation\r\ncould be adversely affected."
+  },
+  {
+   "id": 125,
+   "desc": "The average cost of acquisition of Equity Shares by the company's Promoter, are lower than the face value of Equity Share."
+  },
+  {
+   "id": 126,
+   "desc": "The Objects of the Offer for which funds are being raised have not been appraised by any bank or financial\r\ninstitution. Any variation between the estimation and actual expenditure as estimated by the management could\r\nresult in execution delays or influence the company profitability adversely."
+  },
+  {
+   "id": 127,
+   "desc": "The company's ability to pay dividends in the future will depends upon its future earnings, financial condition, cash flows,\r\nworking capital requirements, capital expenditure and restrictive covenants in the company's financing arrangements."
+  },
+  {
+   "id": 128,
+   "desc": "Any future issuance of Equity Shares, or convertible securities or other equity linked securities by the company and any sale\r\nof Equity Shares by its significant shareholders may dilute your shareholding and adversely affect the trading\r\nprice of the Equity Shares."
+  },
+  {
+   "id": 129,
+   "desc": "The company's Promoter and Promoter Group will jointly continue to retain majority shareholding in the Company after this\r\nOffer which will allow them to determine the outcome of the matters requiring the approval of shareholders."
+  },
+  {
+   "id": 130,
+   "desc": "This Red Herring Prospectus contains information from an industry report which the company has paid for and\r\ncommissioned from D&B, appointed by the Company. There can be no assurance that such third-party statistical,\r\nfinancial and other industry information is either complete or accurate."
+  },
+  {
+   "id": 131,
+   "desc": "The Offer Price of the company's Equity Shares may not be indicative of the market price of its Equity Shares after the Offer\r\nand the market price of the company's Equity Shares may decline below the Offer Price and you may not be able to sell your\r\nEquity Shares at or above the Offer Price."
+  },
+  {
+   "id": 132,
+   "desc": "There is no guarantee that the Equity Shares issued pursuant to the Offer will be listed on the SME Platform of\r\nBSE in a timely manner or at all."
+  },
+  {
+   "id": 133,
+   "desc": "Certain data mentioned in this Red Herring Prospectus has not been independently verified."
+  },
+  {
+   "id": 134,
+   "desc": "The Company has during the preceding one year from the date of the Red Herring Prospectus have allotted Equity\r\nShares at a price which may be lower than the Offer Price."
+  },
+  {
+   "id": 135,
+   "desc": "Significant differences exist between Ind AS and other accounting principles, such as Indian GAAP, IFRS and\r\nU.S. GAAP, which may be material to investors assessments of the company's financial condition, result of operations and\r\ncash flows."
+  },
+  {
+   "id": 136,
+   "desc": "Any of the Bidders are not permitted to withdraw or lower their Bids (in terms of quantity of Equity Shares or the\r\nBid Amount) at any stage after submitting a Bid."
+  },
+  {
+   "id": 137,
+   "desc": "The company may be subject to surveillance measures, such as the Additional Surveillance Measures (ASM) and the Graded\r\nSurveillance Measures (GSM) by the Stock Exchanges which may adversely affect trading price of the company's Equity\r\nShares."
+  }
+ ],
+ "about": "We are engaged in the Indian railway rolling stock sector, focusing on the design, manufacture and maintenance of railway coach interior. We provide turnkey furnishing solutions for the interiors of new railway coaches, refurbishment, upgradation and conversion of old coaches and up gradation of toilet facilities within railway coaches. Additionally we manufacture and supply components to Indian Railways. Additionally, in 2016, we started doing business of fire-retardant epoxy flooring, which complied with EN-45545 standards for interior furnishings in Indian Railways. Our company is ISO 9001:2015 certified company for design, manufacture, supply, trading, installation &amp; commissioning and maintenance of exterior and interior components for passenger coaches and rolling stock.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 1200,
+   "amt": 235200
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 1200,
+   "amt": 235200
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 1800,
+   "amt": 352800
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 8,
+   "shares": 4800,
+   "amt": 940800
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 9,
+   "shares": 5400,
+   "amt": 1058400
+  }
+ ],
+ "slug": "acme-india-industries-ltd"
+}

@@ -1,0 +1,382 @@
+{
+ "compDetails": {
+  "ipoId": 42813,
+  "compName": "Sahajanand Medical Technologies Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE356Y01018",
+  "slug": "sahajanand-medical-technologies-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-10-15",
+  "endDt": "2026-10-19",
+  "listedDt": "2026-10-23",
+  "allotDt": "2026-10-21",
+  "creditOfShares": "2026-10-22",
+  "initiationOfRefunds": "2026-10-22",
+  "compCategory": "Mainboard",
+  "lowLt": 327,
+  "uppLt": 344,
+  "lotSize": 43,
+  "exchange": [
+   "NSE",
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 475.48
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 1276.67,
+    "totalProfit": 65.29,
+    "totalRevenue": 1210.5
+   },
+   {
+    "year": 2025,
+    "totalAssets": 1100.11,
+    "totalProfit": 20.36,
+    "totalRevenue": 1024.88
+   },
+   {
+    "year": 2024,
+    "totalAssets": 976.46,
+    "totalProfit": -12.77,
+    "totalRevenue": 954.25
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 1090.4,
+    "totalProfit": 43.5,
+    "totalRevenue": 551.2
+   },
+   {
+    "year": 2025,
+    "totalAssets": 1008.62,
+    "totalProfit": -7.92,
+    "totalRevenue": 530.29
+   },
+   {
+    "year": 2024,
+    "totalAssets": 899.24,
+    "totalProfit": -34.46,
+    "totalRevenue": 508.81
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-10-15",
+   "qib": 34.696067635737,
+   "nii": 14.6420063090119,
+   "employee": 0.371176,
+   "retail": 3.02968059936327,
+   "total": 14.2
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Technologically advanced products in segments with high entry barriers."
+  },
+  {
+   "id": 2,
+   "desc": "Proven research and development capabilities across products categories and platform technologies."
+  },
+  {
+   "id": 3,
+   "desc": "Leadership in India and key international markets across products."
+  },
+  {
+   "id": 4,
+   "desc": "Deep global sales and marketing presence leading to fast growth in diversified international markets."
+  },
+  {
+   "id": 5,
+   "desc": "Diversified, integrated, and efficient manufacturing facilities accredited by regulatory authorities."
+  },
+  {
+   "id": 6,
+   "desc": "Proven M&A and strategic collaborations playbook"
+  },
+  {
+   "id": 7,
+   "desc": "Experienced leadership team backed by reputed institutional investors"
+  }
+ ],
+ "risks": [
+  {
+   "id": 59,
+   "desc": "We are subject to extensive regulatory requirements in applicable jurisdictions. Any adverse action by any authority against us would negatively impact our ability to offer our products to our clients and adversely impact our business and prospects."
+  },
+  {
+   "id": 60,
+   "desc": "Our manufacturing facilities are subject to certain risks, including quality control issues, disruptions in infrastructure facilities, and obsolete plant and machinery, which could increase our manufacturing costs or interrupt our operations and adversely impact our reputation, sales and strategies."
+  },
+  {
+   "id": 61,
+   "desc": "We are required to obtain, renew or maintain statutory and regulatory permits, licenses and approvals in relation to our manufacturing facilities, and any delay or inability in obtaining, renewing or maintaining such permits, licenses and approvals could result in an adverse effect on our business, financial condition, cash flows and results of operations. Further, our manufacturing facilities are subject to periodic inspections and audits by various regulatory authorities and clients."
+  },
+  {
+   "id": 62,
+   "desc": "We are dependent on the continued supply of raw materials and components, the supply and cost of which can be subject to significant variation due to factors outside our control. Additionally, we are dependent on our suppliers (our top 10 suppliers contributed to 63.61%, 59.15%, 64.37% and 58.88% of total purchases in the three months ended June 30, 2026 and in Fiscal 2026, Fiscal 2025 and Fiscal 2024, respectively) for certain raw materials and components and a single supplier for certain components and an inability to procure the required quality and quantity, at competitive prices, our business, financial condition, cash flows and results of operations may be adversely affected."
+  },
+  {
+   "id": 63,
+   "desc": "A majority of our revenues are from the sale of Vascular Intervention devices (contributed to 60.40%, 61.14%, 65.86% and 68.57% of our revenue from operations in the three months ended June 30, 2026 and in Fiscals 2026, 2025 and 2024, respectively). Additionally, the sale of the Supraflex Cruz, which forms part of our VI devices portfolio contributed to 39.00%, 37.17%, 42.06% and 47.84% of our revenue from operations in the three months ended June 30, 2026, and in Fiscals 2026, 2025 and 2024, respectively. Any adverse impact on sales of products within this vertical, or of the Supraflex Cruz would adversely affect our business, results of operations and profitability."
+  },
+  {
+   "id": 64,
+   "desc": "We may not be able to implement our business strategies or sustain and manage our growth."
+  },
+  {
+   "id": 65,
+   "desc": "Regulatory uncertainty associated with pricing of medical devices could adversely affect the marketing, pricing and demand for our products, which may affect our financial condition and results of operations."
+  },
+  {
+   "id": 66,
+   "desc": "We are exposed to foreign currency exchange rate fluctuations."
+  },
+  {
+   "id": 67,
+   "desc": "Our inability to expand or effectively manage our growing distribution network may have an adverse effect on our business, results of operations and financial condition."
+  },
+  {
+   "id": 68,
+   "desc": "We face intense competition and may be unable to adapt to the rapid technological changes in the medical devices industry, which could adversely affect our business, results of operations and financial conditions."
+  },
+  {
+   "id": 69,
+   "desc": "We may not be able to enforce our intellectual property rights throughout the world. We may also be subject to intellectual property infringement claims, which may be expensive to defend and may disrupt our business and operations."
+  },
+  {
+   "id": 70,
+   "desc": "The company's future growth is dependent upon its R&D capabilities and development of new products and enhancement of existing products, and a failures to effectively develop and commercialize new products would materially and adversely affect the company's business, financial condition, results of operations and prospects. Further, its operating margins are subject to fluctuation on account of high allocation to R&D (which constituted 9.88%, 8.61%, 9.07% and 9.04% of the company's total revenue from operations in the three months ended June 30, 2026 and in Fiscals 2026, 2025 and 2024)"
+  },
+  {
+   "id": 71,
+   "desc": "The Company as well as certain of its subsidiaries have incurred losses in the past."
+  },
+  {
+   "id": 72,
+   "desc": "The company operations are subject to high working capital requirements. The company's inability to maintain an optimal level of working capital required for its business may impact the company operations."
+  },
+  {
+   "id": 73,
+   "desc": "The company has in the past entered into related party transactions and may continue to do so in the future, which may potentially involve conflicts of interest with the equity shareholders."
+  },
+  {
+   "id": 74,
+   "desc": "The company has undertaken and may evaluate opportunities for inorganic growth and third-party collaborations in the future. The company efforts at integrating acquired businesses may not yield timely or effective results, which may affect its financial condition and results of operations."
+  },
+  {
+   "id": 75,
+   "desc": "Any delay or default in receipt of customer payment could result in the reduction of the company's profits."
+  },
+  {
+   "id": 76,
+   "desc": "The company is required to comply with certain restrictive covenants under its financing agreements, non-compliance with which may lead to, among others, suspension of further drawdowns. The company has, in the past, breached certain financial covenants and there is no assurance that its will not breach these or any other covenants in future."
+  },
+  {
+   "id": 77,
+   "desc": "The company's insurance coverage may not adequately protect it, and this may have an adverse effect on the company's business, reputation, financial conditions, results of operations and cash flows."
+  },
+  {
+   "id": 78,
+   "desc": "There are outstanding litigation against the Company, Subsidiaries, Directors, its Key Managerial Personnel, and Promoters. An adverse outcome in any of these proceedings may affect the company's reputation and standing and impact its future business and could have a material adverse effect on the company's business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 79,
+   "desc": "The company is subject to a number of market, business, financial, legal and regulatory risks and uncertainties with respect to its international operations that could have a material impact on the company's business, financial condition or results of operations."
+  },
+  {
+   "id": 80,
+   "desc": "The company has been unable to locate certain of its historical corporate records."
+  },
+  {
+   "id": 81,
+   "desc": "There have been certain instances of delays in payment of statutory dues by the company in the past. Any delay in payment of statutory dues by the company in future, may result in the imposition of penalties and in turn may have an adverse effect on its business, financial condition, results of operation and cash flows."
+  },
+  {
+   "id": 82,
+   "desc": "The company's success depends in large part upon its KMPs, Senior Management and certain other employees and the company's inability to attract, train and retain such persons could adversely affect its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 83,
+   "desc": "The Company has an unsecured loan that may be recalled by the lender at any time which may adversely affect its liquidity position."
+  },
+  {
+   "id": 84,
+   "desc": "Any delays in repayment or other defaults of unsecured loans and guarantees that the Company and its Subsidiaries have provided to other entities forming part of its Group, may adversely affect the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 85,
+   "desc": "An inability to establish and maintain effective internal controls could lead to an adverse effect on the company's business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 86,
+   "desc": "The company is subject to product liability exposure, and any product liability claims or regulatory actions or the recall of any of its products due to defects may damage the company's reputation and materially and adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 87,
+   "desc": "Any failures of the company's information technology systems, including the risk of a data security breach, could adversely affect its business and the company operations."
+  },
+  {
+   "id": 88,
+   "desc": "The company operations are subject to evolving environment, health and safety laws and regulatory standards, and the company failures to comply with such laws or regulations may result in enforcements, recalls, and other adverse actions."
+  },
+  {
+   "id": 89,
+   "desc": "Failures to maintain strong working relationships with healthcare professionals could adversely impact the company's product development and sales and marketing efforts."
+  },
+  {
+   "id": 90,
+   "desc": "If the company is unable to maintain and enhance the value and reputation of its brand and/or encounter any negative publicity, the company's business, financial condition, cash flows and results of operations could be materially and adversely affected."
+  },
+  {
+   "id": 91,
+   "desc": "The company is dependent on third-party transportation providers for the supply of components and raw materials and delivery of its finished products. Any failures on part of such third parties to meet their obligations could adversely affect the company's business, financial condition and results of operation."
+  },
+  {
+   "id": 92,
+   "desc": "The company's products are continually subject to clinical trials conducted by it, the company's competitors or other third parties, the results of which may not meet expectations."
+  },
+  {
+   "id": 93,
+   "desc": "Countries to which the company's export may impose varying duties on its products. Any increase in such duties may adversely affect the company's business and results of operations."
+  },
+  {
+   "id": 94,
+   "desc": "There are several restrictions on SEZs and underlying SEZ land in India, which may adversely affect the company's manufacturing facility located in Surat SEZ."
+  },
+  {
+   "id": 95,
+   "desc": "The company's inability to accurately forecast demand for its products and manage the company's inventory may have an adverse effect on its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 96,
+   "desc": "The company may engages in certain transactions in or with countries or persons that are subject to U.S. and other sanctions."
+  },
+  {
+   "id": 97,
+   "desc": "Grants of stock options under the company's employee stock option plans may result in a charge to its consolidated profit and loss statement and, to that extent, increase the company's losses."
+  },
+  {
+   "id": 98,
+   "desc": "Any delay or inability in obtaining, renewing or maintaining the company's permits, licenses, registrations, certifications and approvals could result in an adverse effect on its results of operations."
+  },
+  {
+   "id": 99,
+   "desc": "The company has regularised and compounded certain non-compliances with exchange control regulations in the past. The company has also filed an application for adjudication in respect of an allotment of Equity Shares which is pending as on the date of this Red Herring Prospectus."
+  },
+  {
+   "id": 100,
+   "desc": "One of the company's Promoters may have limited work experience in the business of the Company as on the date of this Red Herring Prospectus."
+  },
+  {
+   "id": 101,
+   "desc": "The company may requires financing for its business operations and the failures to obtain financing on terms commercially acceptable to the company may adversely affect its ability to grow and the company's future profitability."
+  },
+  {
+   "id": 102,
+   "desc": "The company had a large workforce of 2,343 employees (including consultants and contract-based employees) as of June 30, 2026, and may be exposed to service-related claims and losses or employee disruptions and work stoppages that could have an adverse effect on the company's business and reputation."
+  },
+  {
+   "id": 103,
+   "desc": "Certain of the company's premises, including certain of its manufacturing facilities, branch offices and warehouses are leased. The company's inability to renew or a dispute with a lessor may lead to disruption of business and cost associated with shifting of manufacturing facilities, branch offices and warehouses."
+  },
+  {
+   "id": 104,
+   "desc": "Certain of the company's Directors, Key Managerial Personnel and Senior Management are interested in the Company in addition to the remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 105,
+   "desc": "The company's contingent liabilities, in the past, have exceeded its restated profit after tax (contingent liability aggregated to Rs.292.65 million as at March 31, 2025 which exceeded the company's restated profit after tax of Rs.251.52 million for the same period). Any such instance in the future may requires it to recognise charges that may eliminate profitability and may impair the company's ability to fund operations, service debt and pursue growth initiatives."
+  },
+  {
+   "id": 106,
+   "desc": "The company has certain contingent liabilities which, if materialized, may adversely affect its financial condition."
+  },
+  {
+   "id": 107,
+   "desc": "Failures to comply with anti-bribery and corruption laws and regulations could subject it to penalties and adversely affect the company's business and results of operation."
+  },
+  {
+   "id": 108,
+   "desc": "Any downgrade of the company's credit ratings may restrict its access to capital and thereby adversely affect the company's business, cash flows and results of operations."
+  },
+  {
+   "id": 109,
+   "desc": "The company has in this Red Herring Prospectus included certain non-GAAP financial measures and certain other industry measures related to its operations and financial performance that may vary from any standard methodology that is applicable across the industry the company operates."
+  },
+  {
+   "id": 110,
+   "desc": "The company utilize the services of certain third parties for its support functions. Any deficiency or interruption in their services could adversely affect the company's business and reputation."
+  },
+  {
+   "id": 111,
+   "desc": "Certain sections of this Red Herring Prospectus disclose information from the F&S Report which has been prepared exclusively for the Offer and commissioned and paid for by the company exclusively in connection with the Offer and any reliance on such information for making an investment decision in the Offer is subject to inherent risks."
+  },
+  {
+   "id": 112,
+   "desc": "Information relating to the historical capacity and capacity utilization of the company's manufacturing facilities included in this Red Herring Prospectus is based on various assumptions and estimates and its future production and capacity may vary."
+  },
+  {
+   "id": 113,
+   "desc": "The company's ability to pay dividends in the future will depends upon its earnings, financial condition, cash flows and capital requirements and the financial performance of the company's Subsidiaries."
+  },
+  {
+   "id": 114,
+   "desc": "The company's Promoters together with members of the Promoter Group may be able to exert significant influence over the Company after completion of the Offer, which may limit your ability to influence the outcome of matters submitted for approval of its Shareholders."
+  },
+  {
+   "id": 115,
+   "desc": "The company is exposed to risks in relation to the availability and fluctuations in the prices of power and fuel. Any shortage or non-availability of power and fuel at reasonable cost and in a timely manner could have an adverse impact on its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 116,
+   "desc": "The Company will not receive any portion of the proceeds from the Offer."
+  },
+  {
+   "id": 117,
+   "desc": "The Offer Price, market capitalization to revenue multiple, and price to earnings ratio based on the Offer Price of the Company may not be indicative of the market price of the Equity Shares upon listing or thereafter."
+  }
+ ],
+ "about": "The company is a engaged in the development of Class III1 and Class C/D2 medical devices, with an emphasis on Vascular Intervention (\"VI\") and Structural Heart (\"SH\"). Its portfolio of (i) VI products includes coronary intervention products such as coronary stents and coronary balloons, (ii) SH products includes Trans-Catheter Aortic Valves and Occluders, and (iii) other products including the company own brand of renal stents, peripheral drug coated balloons and other trading products.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 43,
+   "amt": 14792
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 559,
+   "amt": 192296
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 602,
+   "amt": 207088
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 67,
+   "shares": 2881,
+   "amt": 991064
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 68,
+   "shares": 2924,
+   "amt": 1005856
+  }
+ ],
+ "slug": "sahajanand-medical-technologies-ltd"
+}

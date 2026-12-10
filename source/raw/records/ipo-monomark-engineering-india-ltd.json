@@ -1,0 +1,371 @@
+{
+ "compDetails": {
+  "ipoId": 78081,
+  "compName": "Monomark Engineering India Ltd",
+  "ind": null,
+  "logoUrl": "http://complogosapi.cmots.com/complogodata/MonomarkEngineeringIndiaLtd_44622773_78081.png",
+  "isin": "INE1WHW01011",
+  "slug": "monomark-engineering-india-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-12-02",
+  "endDt": "2026-12-04",
+  "listedDt": "2026-12-09",
+  "allotDt": "2026-12-07",
+  "creditOfShares": "2026-12-08",
+  "initiationOfRefunds": "2026-12-08",
+  "compCategory": "Mainboard",
+  "lowLt": 60,
+  "uppLt": 65,
+  "lotSize": 225,
+  "exchange": [],
+  "discount": null,
+  "issueSize": 175.5
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 341.85,
+    "totalProfit": 24.92,
+    "totalRevenue": 561.89
+   },
+   {
+    "year": 2025,
+    "totalAssets": 292.92,
+    "totalProfit": 18.5,
+    "totalRevenue": 475.02
+   },
+   {
+    "year": 2024,
+    "totalAssets": 240.81,
+    "totalProfit": 14.83,
+    "totalRevenue": 389.86
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 338.32,
+    "totalProfit": 24.67,
+    "totalRevenue": 554.58
+   },
+   {
+    "year": 2025,
+    "totalAssets": 287.68,
+    "totalProfit": 18.1,
+    "totalRevenue": 465.5
+   },
+   {
+    "year": 2024,
+    "totalAssets": 234.42,
+    "totalProfit": 8.47,
+    "totalRevenue": 381.86
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-12-02",
+   "qib": 133.274232565899,
+   "nii": 270.706892730496,
+   "employee": 0,
+   "retail": 87.3457877201333,
+   "total": 139.82
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Qualified and Experienced Promoters and Technically Skilled Workforce."
+  },
+  {
+   "id": 2,
+   "desc": "Integrated Engineering Service Capabilities Across O&M, Project Execution and Metal Fabrication."
+  },
+  {
+   "id": 3,
+   "desc": "Diversified Presence Across Multiple Industrial Sectors."
+  },
+  {
+   "id": 4,
+   "desc": "In-House Fabrication Facility."
+  },
+  {
+   "id": 5,
+   "desc": "Established Domestic Network with Expanding Global Reach."
+  },
+  {
+   "id": 6,
+   "desc": "Established Operational Track Record and Compliance with Quality and Safety Standards."
+  },
+  {
+   "id": 8,
+   "desc": "Order Book with Repeat Orders and Long-Standing Relation with Clientele."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company is dependent on and derives 41.31%, 35.35%, 35.74% and 42.01% of its revenue for the period ended on June 30, 2026, and for the Fiscal Years ended on March 31, 2026, 2025 and 2024 from the company single largest customer namely Hindustan Zinc Limited (HZL) and further the company derives 91.37%, 79.30%, 75.08% and 75.44% of its revenue from operations from the company's top 5 customers for the period ended on June 30, 2026 and for the Fiscal Years ended on March 31, 2026, 2025 and 2024 respectively. The loss of one or more such customers, deterioration of their financial condition, any cancellation or delay in execution of contracts or purchase orders or the company's inability to meet their expectations could adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 2,
+   "desc": "The company depends on metal and cement industry for a significant portion of its revenues. The company derives 93.66%, 92.69%, 90.85% and 89.77% of its revenue from operations for the period ended on June 30, 2026 and for the fiscal years ended on March 31, 2026, 2025 and 2024 from the sale of services and products to metal and cement industry. Any downturn in these sectors or shift in industry dynamics may adversely affect the company's business, results of operations, financial condition and cash flow."
+  },
+  {
+   "id": 3,
+   "desc": "The company depends on its Industrial Operations and Maintenance (\"O&M\") services segment for a significant portion of the company's revenue. 89.76%, 80.14%, 65.86% and 64.06% of its revenue from operations for the period ended on June 30, 2026, and for the fiscal years ended on March 31, 2026, 2025 and 2024 is generated from the company's Industrial Operations and Maintenance (\"O&M\") services segment. Any inability to effectively execute or manage such services may adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 4,
+   "desc": "The company's inventory comprises raw materials, consumables, stores, spares and others, finished goods and Work-In-Progress which contributes 24.79%, 23.02%, 29.76% and 24.28% of its total current assets. The company elevated levels of inventory could adversely affect its cash flow and financial condition, and the company cannot assure that its current level of such inventory is aligned with industry or peer practice."
+  },
+  {
+   "id": 5,
+   "desc": "The company has significant working capital requirements which have historically been funded through borrowings primarily to the tune of 60.67%, 58.09%, 79.98% and 80.63% of the total working capital gap for the period ended on June 30, 2026 and for the Fiscal years ended on March 31, 2026, 2025 and 2024 respectively. Any inability to access adequate working capital loans on commercially reasonable terms may adversely affect the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 6,
+   "desc": "Any workplace accidents, including fatalities that have occurred in the past, may expose it to liabilities, regulatory action and reputational risks, which could adversely affect the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 7,
+   "desc": "There are certain instances of delays in payment of statutory dues. Any delay in payment of statutory dues or non-payment of statutory dues in dispute may attract financial penalties from the respective government authorities, which may have an adverse impact on the company's financial condition and cash flows."
+  },
+  {
+   "id": 8,
+   "desc": "There have been instances of delays and discrepancies in filings with the Registrar of Companies under the Companies Act in the past, which may result in penalties and adverse consequences."
+  },
+  {
+   "id": 9,
+   "desc": "The company has in the past entered into related party transactions and may continue to do so in the future, which may potentially involve conflicts of interest with the equity shareholders."
+  },
+  {
+   "id": 10,
+   "desc": "The company is significantly dependent on the skilled, semi-skilled and project-specific personnel for its business operations. The employee benefit expenses constitute 51.40%, 55.85%, 68.95% and 61.00% of the company's total expenses for the period ended on June 30, 2026 and for the Fiscal Years ended on March 31, 2026, 2025 and 2024 respectively. Any disruption in the availability of a steady and skilled workforce, or the company's inability to effectively manage employee benefit expenses, may adversely impact its operations, profitability and financial condition."
+  },
+  {
+   "id": 11,
+   "desc": "The company's business is exposed to significantly high employee attrition rates. The attrition rate for its Project Specific Employees is 16.71%, 91.45%, 90.93% and 88.82% for the period ended on June 30, 2026, and for the Fiscal Years ended on March 31, 2026, 2025 and 2024. This high attrition rate may adversely impact the company's business operations, continuity and financial performance."
+  },
+  {
+   "id": 12,
+   "desc": "The Company has an unfunded gratuity liability of Rs. 2,031.56 lakhs, Rs. 1,801.64 lakhs, Rs. 1,842.61 lakhs and Rs. 1,041.86 lakhs for the period ended on June 30, 2026 and for the fiscal years ended on March 31, 2026, 2025 and 2024 respectively, has not taken any insurance coverage for this liability. Any mass employee departures or requirement to discharge gratuity obligations to a large number of employees could result in significant cash outflows adversely affecting liquidity and financial condition."
+  },
+  {
+   "id": 13,
+   "desc": "A significant portion of our inventory involves Consumables, Stores, Spares and others which contributes 78.83%, 80.82%, 74.93% and 57.92% of our total inventory. These are deployed at client sites and project locations where we have limited physical control. Any loss, damage, theft or related disputes could adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 14,
+   "desc": "The Company has unbilled revenue from customers, which comprised 43.21%, 10.12%, 11.15% and 10.54% of its Revenue from operations for the period ended on June 30, 2026 and as at March 31, 2026, 2025 and 2024, respectively. The realisation of such unbilled revenue is subject to certification, approval and other conditions, and any delay or non-recovery may adversely affect the company's financial condition and cash flows."
+  },
+  {
+   "id": 15,
+   "desc": "The Company has retention money withheld by customers, which comprised 10.93%, 3.22%, 4.60% and 3.89% of its revenue from operations for the period ended on June 30, 2026 and as at March 31, 2026, 2025 and 2024, respectively. The release of such retention money is subject to completion of contractual milestones, expiry of the defect liability period, or fulfilment of other contractual conditions, and any delay or non-recovery may adversely affect the company's financial condition and cash flows."
+  },
+  {
+   "id": 16,
+   "desc": "The company's PAT margins has increased from 3.80% in FY 24 to 3.83% in FY 25 and further to 4.61% in FY 2026, primarily due to the increase in revenue from operations, improvement in gross profit margin and a favourable change in the revenue mix towards the Industrial Operations and Maintenance (\"O&M\") services business, which generally generates higher gross profit margins. Any adverse change in its revenue mix, reduction in the contribution or profitability of the company O&M services business, or inability to maintain its gross profit margins and operating efficiencies could adversely affect the company's PAT Margin and there can be no assurance that such margin will be sustained in the future."
+  },
+  {
+   "id": 17,
+   "desc": "The company's revenue, profitability and cash flows from operations are generally lower in the first quarter as compared to the subsequent quarters of the financial year due to the planned annual maintenance cycle undertaken by its key customers, which may adversely affect the company's financial performance and liquidity position."
+  },
+  {
+   "id": 18,
+   "desc": "A significant portion of the company's revenue from operations is generated from the state of Rajasthan which accounts for 77.61%, 75.00%, 71.16% and 82.23% of its revenue from operations for the period ended on June 30, 2026, and for the Fiscal Years ended on March 31, 2026, 2025 and 2024. Any adverse impact in this region may adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 19,
+   "desc": "The company operations across multiple geographies, such as Rajasthan, Maharashtra, Jharkhand, Goa, Madhya Pradesh and Gujarat. Further the company has also established operations in the United Arab Emirates through its wholly owned subsidiary Monomark Engineering FZE. This geographical diversity of the company operations exposes it to multiple jurisdiction-specific, geopolitical, logistical and cross-border risks which may adversely affect the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 20,
+   "desc": "As on September 30, 2026, the company has a running unexecuted order book of ? 1,76,192.16 lakhs. Its may not be able to realise the amounts, partly or at all, reflected in the company's Order Book which may materially and adversely affect its business, prospects, reputation, profitability, financial condition and results of operation."
+  },
+  {
+   "id": 21,
+   "desc": "The company's contingent liabilities are Rs. 5,646.55 lakhs as on June 30, 2026, which tantamount to 47.32% of its total net worth. If these contingent liabilities materialized, it could adversely affect the company's financial condition and results of operations.\r\n"
+  },
+  {
+   "id": 22,
+   "desc": "The company depends on limited number of suppliers for the supply of its raw materials. The company's procurement of raw materials from its top ten suppliers is 57.93%, 60.70%, 58.54% and 50.70% of the company's total Purchases for the period ended on June 30, 2026 and for the Fiscal years ended on March 31, 2026, 2025 and 2024 respectively. Any loss of suppliers or interruptions in the timely delivery of supplies could have an adverse impact on its business, financial condition, cash flow and results of operations."
+  },
+  {
+   "id": 23,
+   "desc": "A significant portion of the company's revenue being Rs. 12,694.56 lakhs, Rs. 47,022.35 lakhs, Rs. 36,565.58 lakhs, and Rs. 27,235.02 lakhs representing 89.20%, 83.68%, 76.98% and 69.86% of its total revenue from operations for the period ended on June 30, 2026 and Fiscal 2026, 2025 and 2024 respectively is derived from the Metal Industry, including mining-related activities, and increased costs associated with safety, heat stress and transportation requirements at such sites may adversely affect the company's profitability."
+  },
+  {
+   "id": 24,
+   "desc": "The company has entered into contracts or purchase orders with its customers which contain Termination clause. In the event of any breach of obligations or covenants in the contracts or purchase orders, it may lead to termination of the company's contracts or purchase orders with its customers, which in turn may result in loss of business, profitability and operations of the Company."
+  },
+  {
+   "id": 25,
+   "desc": "The company operations in the copper industry such as O&M business contracts of Vedanta Limited in Silvasa, Goa and Kutch Copper Limited in Mundra, Gujarat contracts aggregating to Rs. 55,419.53 Lakhs, may expose it to uncertainty in revenue and order conversion on account of global copper concertation shortage, which may adversely affect the company's business and financial performance."
+  },
+  {
+   "id": 26,
+   "desc": "Changes in carbon emission and greenhouse gas emission intensity requirements applicable to certain of the company's customers, especially in cement sector, may affect their capital expenditure priorities and project schedules, which may adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 27,
+   "desc": "The company services to copper industry projects may expose it to uncertainty in revenue and order conversion on account of global copper concertation shortage, which may adversely affect the company's business and financial performance."
+  },
+  {
+   "id": 28,
+   "desc": "The company cost of production is exposed to fluctuations in the prices of raw material particularly Steel. In case of fluctuations in the prices of raw material, its margins will be affected and will have adverse effects on the company's business, financial condition, and results of operations."
+  },
+  {
+   "id": 29,
+   "desc": "In the past, the company has experienced delays in obtaining certain environmental approvals for its fabrication facility and had not obtained certain environmental approvals in respect of an earlier fabrication facility. Any failures to comply with environmental laws or the conditions of approvals may subject it to regulatory action and adversely affect the company operations and results of operations."
+  },
+  {
+   "id": 30,
+   "desc": "The company requires a number of licenses, approvals, registrations, consents and permits to operates its business and the company may also be unable to obtain, maintain or adequately protect its intellectual property rights. Any failures or delay in obtaining, renewing or maintaining such licenses, approvals, registrations, consents and permits, or any suspension or revocation thereof, or any failures to obtain or protect the company's intellectual property rights, could materially and adversely affect its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 31,
+   "desc": "Certain licences, registrations and approvals applicable to the company's business were obtained, renewed or regularised with delay, and certain existing licences, registrations and approvals continue to reflect its erstwhile name which may expose the company to regulatory and operational risks."
+  },
+  {
+   "id": 32,
+   "desc": "Two land parcels owned by the Company is subject to ongoing litigation and regulatory restrictions, including a status quo order, which restricts the company's ability to deal with such land parcels."
+  },
+  {
+   "id": 33,
+   "desc": "There are outstanding litigations involving the Company, Promoters, and Directors. An adverse outcome in any of these proceedings may affect its reputation and standing and impact the company's future business and could have a material adverse effect on its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 34,
+   "desc": "The Company and its Promoter, Narendra Chordia, were parties to a criminal matter in relation to alleged contravention of provisions of the Minimum Wages Act, 1948 and applicable compliance provisions. Although the matter has been disposed of, similar proceedings or regulatory actions may arise against it in the future, which may adversely affect the company's business, reputation and operations."
+  },
+  {
+   "id": 35,
+   "desc": "Name of the company's Directors namely Narendra Chordia and Meena Chordia appeared as defaulter in the list issued by MCA dated October 20, 2011 for failures of the Company to file its Annual returns and Financial Statements of the financial year 2007-08."
+  },
+  {
+   "id": 36,
+   "desc": "The company's trademarks are not currently registered and its applications for registration are pending, and any failures to obtain or protect its intellectual property rights may adversely affect the company's business."
+  },
+  {
+   "id": 37,
+   "desc": "The company could be subject to unforeseen costs, liabilities or performance obligations in relation to its O&M services, which may adversely affect the company's business."
+  },
+  {
+   "id": 38,
+   "desc": "The company operates a fleet of 232 vehicles/ equipment as on September 30, 2026, of which 101 are financed, and any inability to effectively manage such fleet or service the related financing obligations may adversely affect the company's business."
+  },
+  {
+   "id": 39,
+   "desc": "The company incurred machine and equipment hire charges of Rs. 277.80 lakhs, Rs. 1,565.20 lakhs, Rs. 1,496.10 lakhs and Rs. 1,850.04 for the period ended on June 30, 2026 and Fiscal Year ended on March 31, 2026, 2025 and 2024 respectively. Further its remain dependent on third-party equipment despite owning a large fleet, which may adversely affect the company operations and profitability."
+  },
+  {
+   "id": 40,
+   "desc": "The company's insurance coverage may not be adequate to protect against all potential losses arising from its business operations."
+  },
+  {
+   "id": 41,
+   "desc": "The company operations requires significant capital investments in fabrication facilities, equipment, fleet and technology, and any inability to maintain, upgrade or expand such assets in a timely and cost-effective manner may adversely affect the company's business."
+  },
+  {
+   "id": 42,
+   "desc": "The Company is dependent on Third-Party Logistics Providers for the transportation and timely delivery of its products to customers."
+  },
+  {
+   "id": 43,
+   "desc": "Majority of the company's Directors does not have any prior experience of being a director in any other listed company in India."
+  },
+  {
+   "id": 44,
+   "desc": "The continued success of the company's business is currently significantly dependent on the efforts and contributions of its Promoters, and to a significant extent on the company's Key Managerial Personnel and Senior Managerial Personnel and if they were to leave the Company before its had implemented a succession plan, it could have a material adverse effect on the company's business, financial condition, results of operations and cash flow."
+  },
+  {
+   "id": 45,
+   "desc": "The company will continue to be controlled by its Promoters after the completion of the Issue."
+  },
+  {
+   "id": 46,
+   "desc": "Certain of the company's Promoters, Directors, Key Managerial Personnel and members of Senior Management may have interests in the company other than reimbursement of expenses incurred and normal remuneration or benefits."
+  },
+  {
+   "id": 47,
+   "desc": "The company has experienced negative cash flows from investing and financing activities in the past. Sustained negative cash flow could adversely impact its business, financial condition and growth."
+  },
+  {
+   "id": 48,
+   "desc": "The company's registered office is located on the premises which is taken on lease from one of its members of Promoter Group. Further the company's project offices and employee accommodation are also located on premises which are either taken on lease or on leave and license basis. Any failures to comply with the terms of these leases or leave and licenses, inability to renew existing agreements or enters into new agreements on commercially favourable terms, or adverse regulatory developments, may materially and adversely affect the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 49,
+   "desc": "The company is subject to restrictive covenants under its financing agreements that could limit the company's flexibility in managing its business or to use cash or other assets. Any defaults could lead to acceleration of the company's repayment obligations, cross defaults under other financing agreements, termination of one or more of the company's financing agreements or force it to sell the company's assets, which may adversely affect its cash flow, business, results of operations and financial condition."
+  },
+  {
+   "id": 50,
+   "desc": "The company plans to expand its operations into international markets may expose the company to additional risks and uncertainties, and its may not be able to successfully establish or scale the company presence in overseas markets, which could adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 51,
+   "desc": "Certain sections of this Red Herring Prospectus disclose information from the industry report which has been commissioned and paid for by the Company only for the purposes of the Issue is available and any reliance on such information for making an investment decision in the Issue is subject to inherent risks."
+  },
+  {
+   "id": 52,
+   "desc": "The company has made certain investments in immovable properties, which are relatively illiquid in nature and may not generates immediate returns."
+  },
+  {
+   "id": 53,
+   "desc": "The schedule of the company's estimated deployment of Net Proceeds is subject to inherent uncertainties."
+  },
+  {
+   "id": 54,
+   "desc": "The company funding requirements and the proposed deployment of Net Proceeds have not been appraised. Any variation in the utilisation of the Net Proceeds as disclosed in this Red Herring Prospectus would be subject to certain compliance requirements, including prior Shareholders approval."
+  },
+  {
+   "id": 55,
+   "desc": "The company's business is dependent on its ability to adapt to evolving industry requirements, technological advancements and client expectations, and any failures to do so may adversely affect the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 56,
+   "desc": "The company has included certain non-GAAP financial measures and certain other selected statistical information related to its business, financial condition, results of operations and cash flows in this Red Herring Prospectus. These non-GAAP financial measures and statistical information may vary from any standard methodology that is applicable across the industry the company operates in and therefore may not be comparable with financial, operational or statistical information of similar nomenclature computed and presented by other companies engaged in similar businesses."
+  },
+  {
+   "id": 57,
+   "desc": "The company has allotted shares in the last one year, which may be at a price below the Issue Price."
+  }
+ ],
+ "about": "Monomark Engineering (India) Limited (\"Monomark\" or \"MEIL\") is engaged in the business of providing Industrial Operations and Maintenance (\"O&amp;M\") services, Metal Fabrication solutions and Industrial Project Execution services to a diversified base of industrial clients across multiple sectors like metals, cement, ports, engineering/OEMs to a wide range of industrial and infrastructure clients. Through our integrated service offerings, we support our clients in maintaining operational efficiency, reducing downtime, ensuring reliability of industrial assets and executing engineering and infrastructure projects in accordance with their technical and operational requirements.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 225,
+   "amt": 14625
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 2925,
+   "amt": 190125
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 3150,
+   "amt": 204750
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 68,
+   "shares": 15300,
+   "amt": 994500
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 69,
+   "shares": 15525,
+   "amt": 1009125
+  }
+ ],
+ "slug": "monomark-engineering-india-ltd"
+}

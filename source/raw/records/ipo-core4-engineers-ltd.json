@@ -1,0 +1,377 @@
+{
+ "compDetails": {
+  "ipoId": 96746,
+  "compName": "Core4 Engineers Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1RY601016",
+  "slug": "core4-engineers-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-10-23",
+  "endDt": "2026-10-27",
+  "listedDt": "2026-10-30",
+  "allotDt": "2026-10-28",
+  "creditOfShares": "2026-10-29",
+  "initiationOfRefunds": "2026-10-29",
+  "compCategory": "SME",
+  "lowLt": 88,
+  "uppLt": 93,
+  "lotSize": 1200,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 54.82
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 116.33,
+    "totalProfit": 12.37,
+    "totalRevenue": 91.34
+   },
+   {
+    "year": 2025,
+    "totalAssets": 67.12,
+    "totalProfit": 3.81,
+    "totalRevenue": 34.16
+   },
+   {
+    "year": 2024,
+    "totalAssets": 31.99,
+    "totalProfit": 2.89,
+    "totalRevenue": 33.45
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 104.83,
+    "totalProfit": 11.15,
+    "totalRevenue": 86.64
+   },
+   {
+    "year": 2025,
+    "totalAssets": 63.36,
+    "totalProfit": 4.05,
+    "totalRevenue": 33.21
+   },
+   {
+    "year": 2024,
+    "totalAssets": 27.71,
+    "totalProfit": 2.91,
+    "totalRevenue": 35.73
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-10-23",
+   "qib": 5.06,
+   "nii": 6.84,
+   "employee": 0,
+   "retail": 2.72,
+   "total": 4.7
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Wide operational reach and multi-disciplinary execution capability."
+  },
+  {
+   "id": 2,
+   "desc": "Cost efficiency through in-house panel manufacturing."
+  },
+  {
+   "id": 3,
+   "desc": "In-house testing and quality assurance."
+  },
+  {
+   "id": 4,
+   "desc": "Innovation and adoption of advanced technologies"
+  },
+  {
+   "id": 5,
+   "desc": "Experienced and qualified in-house execution team backed by promoters and senior management expertise."
+  }
+ ],
+ "risks": [
+  {
+   "id": 59,
+   "desc": "A majority of our revenue from operations comes from private-sector customers, accounting for 88.59%, 67.66%,\r\n43.57% and 30.34% of our revenue from operations for the period ended June 30, 2026, Fiscal 2026, Fiscal 2025 and\r\nFiscal 2024, respectively. Any slowdown in private-sector capital spending, or any delay or default in payment by these\r\ncustomers, could adversely affect our business, cash flows and results of operations."
+  },
+  {
+   "id": 60,
+   "desc": "We derive a portion of our revenues from projects awarded by government and government-owned customers,\r\naccounting for 11.41%, 32.34%, 56.43% and 69.66% of our revenue from operations during the period June 30, 2026,\r\nFiscal 2026, Fiscal 2025 and Fiscal 2024, respectively, which subjects us to various risks."
+  },
+  {
+   "id": 61,
+   "desc": "Our projects are primarily concentrated in Karnataka, accounting for 95.01%, 85.65%, 43.17% and 40.06% of our\r\nrevenue from operations during the period ended June 30, 2026, Fiscal 2026, Fiscal 2025 and Fiscal 2024, respectively,\r\nwhich exposes us to concentration risks, regulatory uncertainties, and potential adverse regional developments."
+  },
+  {
+   "id": 62,
+   "desc": "Our order book may not be representative of our future results, as projects included in our order book particularly for\r\nthe projects where we are the lowest bidder, may be cancelled, modified, or delayed beyond our control, leading to\r\nsignificant deviations from estimated income and adversely affecting our business, reputation, financial condition, and\r\nfuture prospects."
+  },
+  {
+   "id": 63,
+   "desc": "A substantial portion of our service revenue, being 87.07%, 67.65%, 25.38% and 21.79% for the period ended June 30,\r\n2026 and the Financial Years ended March 31, 2026, March 31, 2025 and March 31, 2024, respectively, is derived from\r\nwater and wastewater treatment projects. Any slowdown, disruption or adverse development in this sector could have a\r\nmaterial adverse effect on our business, financial condition and results of operations."
+  },
+  {
+   "id": 64,
+   "desc": "We derive a significant portion of our revenue from a limited number of customers. Any loss of such customers or\r\nreduction in business from them could adversely affect our business, cash flows, financial condition and results of\r\noperations."
+  },
+  {
+   "id": 65,
+   "desc": "Our business is heavily dependent on procurement of construction materials from our suppliers. We do not have longterm\r\nagreements with our suppliers of construction material and any increase in the cost of, or a shortfall in the\r\navailability of, such construction materials could have an adverse effect on our business and results of operations."
+  },
+  {
+   "id": 66,
+   "desc": "We are required to furnish performance guarantees as part of our business. Our inability to arrange for such guarantees\r\nor the invocation of such guarantees may adversely affect our cash flows and financial condition."
+  },
+  {
+   "id": 67,
+   "desc": "Delays in completion of our current and future projects and time overrun could have adverse effect on our business\r\nprospects and results of operations."
+  },
+  {
+   "id": 68,
+   "desc": "Our Company has not maintained a separate bank account which is in non-compliance with Section 42(6) of the\r\nCompanies Act, 2013. While adjudication has been filed to regularise the matter, there can be no assurance that further\r\nactions or penalties may not be required, which could adversely affect our operations and reputation."
+  },
+  {
+   "id": 69,
+   "desc": "We have experienced negative operating cash flows in previous Fiscals and may continue to have negative cash flows\r\nin the future."
+  },
+  {
+   "id": 70,
+   "desc": "Premature termination of projects may adversely affect our business, financial condition, and results of operations."
+  },
+  {
+   "id": 71,
+   "desc": "Our business depends significantly on our ability to pre-qualify, bid for and secure infrastructure projects, and failure\r\nto do so, or termination of contracts awarded to us, may adversely affect our business, financial condition and results\r\nof operations."
+  },
+  {
+   "id": 72,
+   "desc": "We have not filed the consolidated financial statements in Form AOC-4-CFS for the financial year 2023-24 and have\r\nfiled Form GNL-1 with the Registrar of Companies, Bangalore, seeking rectification, which may expose us to regulatory\r\naction and penalties."
+  },
+  {
+   "id": 73,
+   "desc": "We have entered two joint venture arrangements for execution of railway electrification project, and any failure,\r\nunderperformance or non-compliance by our joint venture partners may adversely affect our business, financial\r\ncondition, reputation and results of operations."
+  },
+  {
+   "id": 74,
+   "desc": "We undertake a portion of our work through sub-contracting arrangements, and our reliance on sub-contracting\r\narrangements exposes us to additional contractual, operational, and financial risks, which could adversely affect our\r\nbusiness, financial condition, and results of operations."
+  },
+  {
+   "id": 75,
+   "desc": "Our business is significantly dependent on the performance of the sectors in which our customers operate, and any\r\ndownturn in such sectors may adversely affect our business, financial condition, results of operations, and cash flows."
+  },
+  {
+   "id": 76,
+   "desc": "Our actual costs in completing a project may vary significantly from the assumptions underlying our bid, and we may\r\nbe unable to recover additional expenses, which could adversely affect our business, financial condition, results of\r\noperations, and cash flows."
+  },
+  {
+   "id": 77,
+   "desc": "We operate in a competitive industry and face certain competitive pressures from the existing competitors and new\r\nentrants in both public and private sector and we may not be successful in bidding and winning for projects to grow our\r\nbusiness which could have material impact on our business operations."
+  },
+  {
+   "id": 78,
+   "desc": "The industry in which we operate possess various risks and challenges as provided in the Industry Report titled \"India's\r\nRailway EPC, Drinking Water & Waste Water Treatment, Transmission & Distribution, Power Distribution Panels &\r\nCompact Sub-Stations, and SCADA & Automation Systems Market\" published on February 19, 2026, which is\r\nexclusively prepared for the purposes of the Issue and issued by Ken Research and is commissioned and paid for by our\r\nCompany (\"Ken Report\")."
+  },
+  {
+   "id": 79,
+   "desc": "The company's previous statutory auditors have included basis for qualified opinion in their audit reports for Fiscal 2024, and\r\nsimilar opinions may continue in future periods, which could adversely affect its financial statements and results of\r\noperations."
+  },
+  {
+   "id": 80,
+   "desc": "The company's Statutory Auditors have included the following observations in June 30, 2026, Fiscal 2026, Fiscal 2025 and Fiscal\r\n2024 in their reporting under the Companies (Auditors' Report) Order, 2020 for the Company. There are no reservation,\r\nqualifications or adverse remarks in the respective audit reports which have not been given effect to in the Restated\r\nConsolidated Financial Information. However, the following observations under the Companies (Auditors' Report)\r\nOrder, 2020 have been included in the relevant reports, for the periods indicated."
+  },
+  {
+   "id": 81,
+   "desc": "The company has a high working capital requirement, and the Company proposes to utilize Rs.4,048.00lakhs of the Net Proceeds\r\ntowards its incremental net working capital requirements for Fiscal 2027. The actual amount and timing of the company's future\r\nworking capital requirements may differ from estimates as a result of, among other factors, unforeseen delays,\r\nunanticipated expenses, regulatory changes, economic conditions and market developments. If the company is unable to raise\r\nsufficient working capital, its operations may be adversely affected."
+  },
+  {
+   "id": 82,
+   "desc": "The Company's outstanding fund based loans as of June 30, 2026, was Rs. 4,056.71 lakhs and the company is subject to certain\r\nrestrictive covenants in its loan documents, which may restrict the company operations and ability to grow. Its inability to meet\r\nthe company's obligations, including financial and other covenants under its debt financing arrangements and also the company's inability\r\nin obtaining timely access to borrowings can have an adverse impact on the Company's business, results of operations,\r\nliquidity and financial condition."
+  },
+  {
+   "id": 83,
+   "desc": "The company's Consolidated Financial Information include financial statements/financial information of its Joint Ventures that\r\nhave not been audited by the company's Statutory Auditors and have been provided by the management for the purpose of\r\nconsolidation, which may expose it to risks relating to accuracy, reliability, and potential future adjustments."
+  },
+  {
+   "id": 84,
+   "desc": "The company has certain contingent liabilities, which, if they materialize, may adversely affect its results of operations, financial\r\ncondition and cash flows."
+  },
+  {
+   "id": 85,
+   "desc": "The company's outstanding trade receivables (net) in Restated Consolidated Financial Information as on June 30, 2026, March\r\n31, 2026, March 31, 2025, and March 31, 2024, were Rs. 10,154.46 lakhs, Rs. 7,544.74 lakhs, Rs. 3,619.02 lakhs and Rs.758.63\r\nlakhs representing 222.43%, 82.60%, 105.95% and 22.68% of total revenue from operations respectively. The company may not\r\nbe able to collect receivables due from its customers, in a timely manner, or at all. A significant delay in, or non-receipt\r\nof large payments, or non-performance by the company's customers, could adversely affect its business, financial condition,\r\nresults of operations and cash flows."
+  },
+  {
+   "id": 86,
+   "desc": "Any future penalties or demands raised by statutory authorities may adversely impact the financial position of the\r\ncompany."
+  },
+  {
+   "id": 87,
+   "desc": "The company has unsecured loans outstanding from its Directors and Promoters, which may be recalled at any time and could\r\nadversely affect the company's financial condition."
+  },
+  {
+   "id": 88,
+   "desc": "There are legal proceedings and outstanding tax amounts and involving the Company, Promoters, Directors other than\r\nPromoters and Senior Management of the Company."
+  },
+  {
+   "id": 89,
+   "desc": "A pending civil litigation against the Company as disclosed under the pending matters, which, if they result in an adverse\r\noutcome, would materially and adversely affect the operations or the financial position of the Company."
+  },
+  {
+   "id": 90,
+   "desc": "There has been delay in filing of forms with the Registrar of Companies as per the stipulated timelines prescribed under\r\nthe Companies Act, 2013. Any penalty or action taken by any regulatory authorities in future, for delay in such\r\ncompliances could impact the reputation and financial position of the Company to that extent."
+  },
+  {
+   "id": 91,
+   "desc": "The company may not be able to adequately protect or continue to use its intellectual property."
+  },
+  {
+   "id": 92,
+   "desc": "Non-compliance with and changes in any of the applicable laws, rules or regulations may adversely affect the company's business,\r\nresults of operations and financial condition and cash flows."
+  },
+  {
+   "id": 93,
+   "desc": "The company requires certain approvals, licenses, registrations and permits for conducting its business and the company's inability to obtain,\r\nretain or renew them in a timely manner, or at all, may affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 94,
+   "desc": "The Objects of the Issue for which the funds are being raised have not been appraised by any bank or financial\r\ninstitutions. Any variation in the utilization of the company's Net Proceeds as disclosed in this Red Herring Prospectus would be\r\nsubject to certain compliance requirements, including prior Shareholders approval."
+  },
+  {
+   "id": 95,
+   "desc": "The company intends to utilise a portion of the Net Proceeds for the acquisition of a property comprising land and an existing\r\nbuilding, proposed to be utilized for establishing and operating a new manufacturing facility and corporate office. Any\r\ndelay in land acquisition may adversely affect the company's implementation schedule and business operations."
+  },
+  {
+   "id": 96,
+   "desc": "The Objects of the Issue include funding incremental working capital requirements, which is based on certain\r\nassumptions and estimates. Any failures in arranging adequate working capital for the company operations may adversely affect\r\nits business, results of operations, cash flows and financial conditions."
+  },
+  {
+   "id": 97,
+   "desc": "The company's business operations are exposed to various risks at construction sites, and any adverse events could materially and\r\nadversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 98,
+   "desc": "The company dependence on third-party contractors for skilled manpower and project-wise personnel may adversely affect its\r\nproject execution, operations and financial performance."
+  },
+  {
+   "id": 99,
+   "desc": "The company majorly relies on third-party logistics providers for transportation of materials and equipment to project sites, and any\r\ndelay or disruption in such services may adversely affect its business, results of operations and cash flows."
+  },
+  {
+   "id": 100,
+   "desc": "The company's business is significantly dependent on its key managerial personnel, senior management and project heads, and\r\nthe loss of any such personnel during critical stages of project execution could adversely affect the company operations."
+  },
+  {
+   "id": 101,
+   "desc": "Interruption or failures of the company's information technology or data backup systems could impair its ability to\r\nprovide the company's services effectively and in a timely manner, and could result in loss of work product, customer files or other\r\nvaluable data."
+  },
+  {
+   "id": 102,
+   "desc": "The company continue to explore the diversification of its business and the implementation of new services. These diversifications\r\nand the company's other strategic initiatives may not be successful, which may adversely affect its business and results of\r\noperations."
+  },
+  {
+   "id": 103,
+   "desc": "The company's business is subject to incidents of vendor, contractor, employee fraud, theft or embezzlement. Any fraud, theft, or\r\nembezzlement by its employees, vendors or contractors could adversely affect the company's reputation, results of operations and\r\nfinancial condition."
+  },
+  {
+   "id": 104,
+   "desc": "The company's Registered Office and current manufacturing facility are situated on leased premises, and any disruption,\r\ntermination, or non-renewal of such lease agreements may adversely affect its operations and business."
+  },
+  {
+   "id": 105,
+   "desc": "The company estimates of future performance depends on, among other matters, whether and when its will receive certain new\r\ncontract awards, including the extent to which the company's utilize its workforce. The company maintain a workforce based upon current\r\nand anticipated workloads. If the company does not receive future contract awards or if these awards are delayed, its could incur\r\ncost resulting from excess staff, reductions in staff, or redundancy of facilities that could have a material adverse impact\r\non the company's business, financial conditions, and results of operations."
+  },
+  {
+   "id": 106,
+   "desc": "If the company fails to maintain an effective system of internal controls, its may not be able to successfully manage, or accurately\r\nreport, the company's financial risks. Despite its internal control systems, the company may be exposed to operational risks, including fraud,\r\npetty theft and embezzlement, which may adversely affect the company's reputation, business, financial condition, results of\r\noperations and cash flows."
+  },
+  {
+   "id": 107,
+   "desc": "Any inability to expand the company's business into new regions and markets in India or the sub-optimal performance of its new\r\nfacilities could adversely affect the company's business, prospects, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 108,
+   "desc": "The company's insurance coverage may not be adequate to protect it against all potential losses, which may have a material adverse\r\neffect on the company's business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 109,
+   "desc": "The company's business is significantly influenced by government policies, regulatory frameworks, and incentive structures\r\napplicable to its industry, and any adverse changes, withdrawal, or uncertainty in such policies or applicable laws could\r\nmaterially affect the company operations, financial condition, and results of operations."
+  },
+  {
+   "id": 110,
+   "desc": "The company has commissioned an industry report from Ken Research Private Limited, which has been used for industry related\r\ndata in this Red Herring Prospectus."
+  },
+  {
+   "id": 111,
+   "desc": "The company's success is highly dependent on the experience, skills, and continued services of its Promoters and Directors,\r\nAgrahara Chamaraje Gowda Abhinandan and Mahadevappa Tejus. Any inability to retain them may adversely affect\r\nthe company's business operations, financial performance, and growth prospects."
+  },
+  {
+   "id": 112,
+   "desc": "The company's Promoters and Promoter Group will continue to retain a majority shareholding in the Company after the Issue,\r\nwhich will allow them to exercise significant influence over the company."
+  },
+  {
+   "id": 113,
+   "desc": "The company's Promoters, Agrahara Chamaraje Gowda Abhinandan and Hosahalli Appagigowda Savitha have provided personal\r\nguarantees as security for certain facilities availed by the Company. If these guarantees are revoked, its may be unable\r\nto procure alternative guarantees satisfactory to the company's lenders, which may adversely affect its business, results of\r\noperations, cash flows and financial condition."
+  },
+  {
+   "id": 114,
+   "desc": "The company has entered, and will continue to enters, into related party transactions which may involve conflicts of interest.\r\nFurther, its Promoters, Directors and Key Managerial Personnel may have interests in the company other than reimbursement\r\nof expenses incurred and normal remuneration or benefits."
+  },
+  {
+   "id": 115,
+   "desc": "The determination of the Price Band is based on various factors and assumptions and the Issue Price of the Equity\r\nShares may not be indicative of the market price of the Equity Shares upon listing on the Stock Exchange."
+  },
+  {
+   "id": 116,
+   "desc": "The company has presented certain supplemental information of its performance and liquidity which is not prepared under or\r\nrequired under AS."
+  },
+  {
+   "id": 117,
+   "desc": "Significant differences exist between Indian GAAP and other accounting principles, such as U.S. GAAP and IFRS,\r\nwhich investors may be more familiar with and may consider material to their assessment of the company's financial condition."
+  },
+  {
+   "id": 118,
+   "desc": "Pursuant to listing of the Equity Shares, the company may be subject to pre-emptive surveillance measures like Additional\r\nSurveillance Measure (ASM) and Graded Surveillance Measures (GSM) by the Stock Exchange in order to enhance\r\nmarket integrity and safeguard the interest of investors."
+  }
+ ],
+ "about": "We are an Engineering, Procurement, Construction and Commissioning (\"EPCC\") company engaged in providing\r\nintegrated infrastructure solutions across multiple domains, with a primary focus on the railway infrastructure, power\r\ntransmission &amp; distribution, and water &amp; wastewater treatment sectors. Our expertise spans the entire project lifecycle\r\ndesign, engineering, procurement, erection, testing, commissioning, and operation &amp; maintenance (\"O&amp;M\"). We also operate an in-house manufacturing facility for High-Tension (\"HT\") and Low-Tension (\"LT\") electrical panels and\r\ncompact substations, enabling us to offer customized, reliable, and cost-efficient products that complement our EPCC activities. We also undertake sub-contracting assignments, providing on-ground execution support for a wide range of\r\nengineering projects.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 223200
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 223200
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3600,
+   "amt": 334800
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 8,
+   "shares": 9600,
+   "amt": 892800
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 9,
+   "shares": 10800,
+   "amt": 1004400
+  }
+ ],
+ "slug": "core4-engineers-ltd"
+}

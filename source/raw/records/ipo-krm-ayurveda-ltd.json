@@ -1,0 +1,374 @@
+{
+ "compDetails": {
+  "ipoId": 95900,
+  "compName": "KRM Ayurveda Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1MTV01019",
+  "slug": "krm-ayurveda-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-01-21",
+  "endDt": "2026-01-23",
+  "listedDt": "2026-01-29",
+  "allotDt": "2026-01-27",
+  "creditOfShares": "2026-01-28",
+  "initiationOfRefunds": "2026-01-28",
+  "compCategory": "SME",
+  "lowLt": 128,
+  "uppLt": 135,
+  "lotSize": 1000,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 77.49
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 122.27,
+    "totalProfit": 20.12,
+    "totalRevenue": 101.69
+   },
+   {
+    "year": 2025,
+    "totalAssets": 66.78,
+    "totalProfit": 11.21,
+    "totalRevenue": 76.55
+   },
+   {
+    "year": 2024,
+    "totalAssets": 43.9,
+    "totalProfit": 3.41,
+    "totalRevenue": 67.16
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-01-21",
+   "qib": 61.5235404896422,
+   "nii": 86.6604081632653,
+   "employee": 0,
+   "retail": 52.6377277599143,
+   "total": 64.249404478323
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Designing and execution capabilities."
+  },
+  {
+   "id": 2,
+   "desc": "Experienced management team and a motivated and efficient work force."
+  },
+  {
+   "id": 3,
+   "desc": "Cordial relations with its consumers."
+  },
+  {
+   "id": 4,
+   "desc": "Quality assurance and control."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company's Registered Office and other hospital premises from where the company operates are not owned by the company. If the company\r\nare required to vacate the same, due to any reason whatsoever, the company's may adversely affect its business\r\noperations."
+  },
+  {
+   "id": 2,
+   "desc": "The Company has experienced, and may continue to experience, a higher rate of employee attrition in\r\nrecent periods, including among frontline and technical staff."
+  },
+  {
+   "id": 3,
+   "desc": "Majority of its state wise revenues from operations for the last 3 years is majorly derived from the company's\r\nTop 2 States. Any adverse developments affecting its operations in this state could have an adverse\r\nimpact on  the company's revenue and results of operations."
+  },
+  {
+   "id": 4,
+   "desc": " The company's business is working capital intensive, and fluctuations or inadequate financing of its working capital\r\nrequirements may adversely affect  the company's business, financial condition, and results of operations."
+  },
+  {
+   "id": 5,
+   "desc": "The company is dependents on third-party transportation service providers for delivery of its raw materials and finished\r\nproducts. Any disruption in such transportation arrangements or increase in transportation costs may\r\nmaterially and adversely affect  the company's business, financial condition, results of operations, and cash flows"
+  },
+  {
+   "id": 55,
+   "desc": "Conflicts of interest may arise out of common business undertaken by the Company and its promoter."
+  },
+  {
+   "id": 56,
+   "desc": "The provision of healthcare services involves high costs such as employee benefit expenses, rent and\r\nfacility fees, retainers and consultants fee and purchase of equipment and consumables, which the company may\r\nfails to pass on to patients, which could adversely affect its business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 57,
+   "desc": "A significant portion of its revenue is derived from patients who avail  the company's hospital services through\r\ninsurance providers. Any adverse change in the relationship with such insurers, delay in settlement of\r\nclaims, or reduction in reimbursement rates may materially and adversely affect its business, financial\r\ncondition, results of operations, and cash flows."
+  },
+  {
+   "id": 58,
+   "desc": "The intend to use a portion of the Net Proceeds to prepay / repay in full or in part, of certain borrowings\r\navailed by the Company"
+  },
+  {
+   "id": 59,
+   "desc": "Declining Reimbursement Rates from insurance providers may affect its financial position."
+  },
+  {
+   "id": 60,
+   "desc": "The company has had negative cash flows from operation and investing activities in the past and may continue to\r\nhave negative cash flows in the future. The company have generated negative cashflow from operation\r\nand investing activities in current and previous years. The table given below set forth our cash flows for\r\nthe last three (3) Financial Years:"
+  },
+  {
+   "id": 61,
+   "desc": "The risks associated with delays in obtaining, or failures to obtain, approvals and permits for the capital\r\nexpenditure for construction and development of telemedicine operational facilities."
+  },
+  {
+   "id": 62,
+   "desc": "The manufacture, sale, and use of Ayurvedic medicine products are subject to various risks, including\r\ncontamination, adulteration, regulatory compliance, and potential adverse events. These risks may impact\r\nthe Company's reputation, financial performance, and ability to serve clients effectively."
+  },
+  {
+   "id": 63,
+   "desc": "The company has experienced a dip in the company's  revenue from operations in the past and may experience further growth\r\ndownfall or unable to manage an efficient growth rate."
+  },
+  {
+   "id": 64,
+   "desc": "There is outstanding litigation pending against its Promoters which, if determined adversely, could affect\r\n the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 65,
+   "desc": "The Company depends on brand recognition and reputation and its inability to maintain or enhance\r\nbrand image that the company operates could have a material adverse effect on its business, financial condition and\r\nresults of operations."
+  },
+  {
+   "id": 66,
+   "desc": "The Company relies on a limited number of suppliers. The loss of any of these suppliers may disrupt its\r\nbusiness operations and adversely affect  the company's financial stability."
+  },
+  {
+   "id": 67,
+   "desc": "Company's operations and decisions are subject to lender's strict covenants and conditions."
+  },
+  {
+   "id": 68,
+   "desc": " The company's business operations are subject to various risks including operational complexities, dependence on\r\nquality raw materials, limited brand awareness in certain regions, increasing competition, evolving\r\nregulatory requirements, economic fluctuations, and potential misinformation regarding Ayurveda, any\r\nof which may materially and adversely affect its business, financial condition, results of operations, and\r\ncash flows."
+  },
+  {
+   "id": 69,
+   "desc": "The Merchant Banker of the Company lacks prior experience in managing IPOs, which may pose risks\r\nrelated to disclosures, execution efficiency, and regulatory compliance. Any shortcomings in these areas\r\ncould affect the timing and success of the Issue"
+  },
+  {
+   "id": 70,
+   "desc": " The company's marketing and advertising activities may not be successful in increasing the popularity of the\r\nCompany among domestic and international clients. If  the company's marketing or advertising initiatives are not\r\neffective, this may affect the popularity of the Company."
+  },
+  {
+   "id": 71,
+   "desc": "The company is exposed to consumer complaints and potential litigation due to the nature of its products."
+  },
+  {
+   "id": 72,
+   "desc": " The company's limited operating history makes it difficult to evaluate its business and prospects and may increase\r\nthe risks associated with your investment."
+  },
+  {
+   "id": 73,
+   "desc": "Since the company is catering to end customers, there might be chances that customers may feel unsatisfactory on\r\nthe receipt or on usage of products. Further, in case of any delay in delivery of the product can result into\r\nlosing out existing or potential consumers in the market."
+  },
+  {
+   "id": 74,
+   "desc": "The illegal distribution and sale by third parties of counterfeit versions of its products could have a\r\nnegative impact on  the company's reputation and business."
+  },
+  {
+   "id": 75,
+   "desc": "Operating a network of clinics and hospitals across diverse regions poses challenges in maintaining\r\nconsistent service and care standards. Variations in expertise, infrastructure, and regulations may lead to\r\ninconsistencies affecting patient trust and reputation."
+  },
+  {
+   "id": 76,
+   "desc": " The company's Ayurveda product processing relies on the timely and consistent supply of quality herbs and natural\r\nraw materials from third-party suppliers. Factors like seasonal changes or supply disruptions could affect\r\nproduct quality and availability, impacting its operations and financial performance."
+  },
+  {
+   "id": 77,
+   "desc": "The Company is expanding its network into new regions with limited brand recognition which may\r\nrequire higher marketing efforts and could result in slower initial growth."
+  },
+  {
+   "id": 78,
+   "desc": "The healthcare and Ayurveda sectors are highly competitive, with many established players possessing\r\nstrong brands, broad networks, and greater resources. This competition may impact its ability to attract\r\nand retain patients, pressure pricing, and require continuous investment"
+  },
+  {
+   "id": 79,
+   "desc": " The company's operations are governed by diverse and evolving central and state regulations in India, making\r\nuniform compliance across locations challenging. Any failures to meet regulatory requirements could lead\r\nto penalties, legal liabilities, or reputational harm, potentially affecting its business and growth\r\nprospects."
+  },
+  {
+   "id": 80,
+   "desc": "Any misconduct, negligence, or errors by its employees or agents could expose us to operational, legal, and\r\nreputational risks, which may materially and adversely affect  the company's business, financial condition, results of\r\noperations, and goodwill."
+  },
+  {
+   "id": 81,
+   "desc": "The Company may be subject to acquisition or actions relating to infringement or misappropriating\r\nintellectual property rights or confidential know-how of third parties."
+  },
+  {
+   "id": 82,
+   "desc": "The company has in past entered into related party transactions and the company may continue to do so in the future."
+  },
+  {
+   "id": 83,
+   "desc": "Any manufacturing or quality control problems may damage its reputation for high quality products\r\nand expose the company to litigation or other liabilities, which could adversely affect its financial results."
+  },
+  {
+   "id": 84,
+   "desc": "The company's Board of Directors does have any experience of listed companies."
+  },
+  {
+   "id": 85,
+   "desc": "Majority of the employees of the company have not been registered in the EPFO Portal and ESI Portal."
+  },
+  {
+   "id": 86,
+   "desc": "Certain offices, clinics and hospitals of the  Company operates from premises taken on lease basis, and any\r\nnon-renewal, termination or adverse modification of such arrangements may materially and adversely\r\naffect its operations, financial condition and results of operations"
+  },
+  {
+   "id": 87,
+   "desc": "The Company may incur penalties or liabilities for non-compliances with certain provisions of the GST\r\nAct, Income Tax and other applicable laws in the previous years."
+  },
+  {
+   "id": 88,
+   "desc": "The company is highly dependent on doctors, nurses and other healthcare professionals and if the company is unable to\r\nattract, retain or train such professionals,  the company's business, results of operations and financial condition may\r\nbe adversely affected."
+  },
+  {
+   "id": 89,
+   "desc": "Inadequate insurance coverage, delay in settlement of insurance claims, or non-renewal of insurance policies\r\nmay materially and adversely affect its business, financial condition, results of operations, and cash flows"
+  },
+  {
+   "id": 90,
+   "desc": "The company is dependents on its Individual Promoters and  the company's management team and the loss of, or  the company's inability\r\nto hire, retain, train, and motivate qualified personnel could adversely affect its business, results of\r\noperations and financial condition."
+  },
+  {
+   "id": 91,
+   "desc": "The company operates in a significantly fragmented and competitive market and any failures on its part to effectively\r\ncompete may adversely affect  the company's profitability and market share."
+  },
+  {
+   "id": 92,
+   "desc": "If the company fails to maintain an effective system of internal controls, the company may not be able to successfully manage\r\nor accurately report its financial risk."
+  },
+  {
+   "id": 93,
+   "desc": "The company may not be able to prevent unauthorised use of trademarks obtained/ applied for by third parties,\r\nwhich may lead to the dilution of its goodwill and some of the trademarks filed are objected."
+  },
+  {
+   "id": 94,
+   "desc": " The company's funding requirements and proposed deployment of the Net Proceeds have not been appraised by a\r\nbank or a financial institution and if there are any delays or cost overruns, the company may have to incur additional\r\ncost to fund the objects of the Issue because of which its business, financial condition and results of\r\noperations may be adversely affected."
+  },
+  {
+   "id": 95,
+   "desc": " The company's profitability will suffer if the company is not able to maintain  the company's pricing, control costs or continue to expand\r\nits business through more client engagements."
+  },
+  {
+   "id": 96,
+   "desc": "Business operation and stability depends on many factors, the company may not be able to effectively implement\r\nits business and growth strategy."
+  },
+  {
+   "id": 97,
+   "desc": "The average cost of acquisition of Equity Shares by its Promoters is lower than the issue price."
+  },
+  {
+   "id": 98,
+   "desc": "The company is required to maintain certain approvals and licenses required in the ordinary course of business\r\nand the failures to obtain or renew them in a timely manner or at all may adversely affect its operations."
+  },
+  {
+   "id": 99,
+   "desc": "In addition to normal remuneration, other benefits and reimbursement of expenses, some of its directors\r\nand Key Management Personnel who are interested in the Company to the extent of their shareholding\r\nand dividend entitlement in the Company."
+  },
+  {
+   "id": 100,
+   "desc": "Any variation in the utilization of Net Proceeds would be subject to certain compliance requirements,\r\nincluding prior shareholders' approval."
+  },
+  {
+   "id": 101,
+   "desc": "The Company has issued Equity Shares during the last twelve months at a price which may be lower\r\nthan the Issue Price."
+  },
+  {
+   "id": 102,
+   "desc": "Significant differences exist between Indian GAAP and other accounting principles, such as Ind AS, IFRS\r\nand U.S. GAAP, which may be material to investors' assessments of its financial condition, result of\r\noperations and cash flows."
+  },
+  {
+   "id": 103,
+   "desc": "Certain Agreements, deeds or licenses may be in the previous name of the company."
+  },
+  {
+   "id": 104,
+   "desc": "The Company has not paid any dividend in past 3 financial years and its ability to pay dividends in the\r\nfuture may be affected by any material adverse effect on  the company's future earnings, financial condition or cash\r\nflows."
+  },
+  {
+   "id": 105,
+   "desc": "Industry information included in this Red Herring Prospectus has been derived from an industry report\r\nprovided by an independent agency. The reliability on the forecasts of the reports could be incorrect and\r\nwould significantly impact its operations."
+  },
+  {
+   "id": 106,
+   "desc": "The Company's future funding requirements, in the form of further issue of capital or other securities\r\nand/or loans that might be availed by the company, may turn out to be prejudicial to the interest of the shareholders\r\ndepending upon the terms and conditions on which they are raised."
+  },
+  {
+   "id": 107,
+   "desc": "There are certain restrictions on daily movements in the price of Equity Shares, which may adversely\r\naffect a shareholder's ability to sell, or the price at which it can sell, Equity Shares at a particular point\r\nin time."
+  },
+  {
+   "id": 108,
+   "desc": "After this Issue, the price of the Equity Shares may be highly volatile, or an active trading market for the\r\nEquity Shares may not develop."
+  },
+  {
+   "id": 109,
+   "desc": "Equity Shares of the Company have never been publicly traded, and after the Issue, the Equity Shares\r\nmay be subject to price and volume fluctuations, and an active trading market for the Equity Shares may\r\nor may not develop. Further, the Issue Price may not be indicative of the market price of the Equity Shares\r\nafter the Issue."
+  },
+  {
+   "id": 110,
+   "desc": "You may be subject to Indian taxes arising out of capital gains on the sale of its Equity Shares."
+  },
+  {
+   "id": 111,
+   "desc": "QIBs and Non-Institutional Investors are not permitted to withdraw or lower their Bids (in terms of\r\nquantity of Equity Shares or the Bid Amount) at any stage after the submission of their Bid, and\r\nIndividual Investors who applies for minimum application size are not permitted to withdraw their Bids\r\nafter closure of the Bid/ Issue Closing Date."
+  },
+  {
+   "id": 112,
+   "desc": "Sale of Equity Shares by its Promoters or other significant shareholder(s) or any future issue of Equity\r\nShares may dilute your shareholding and adversely affect the trading price of the Equity Shares."
+  },
+  {
+   "id": 113,
+   "desc": "Investors will not be able to sell immediately on an Indian stock exchange any of the Equity Shares they\r\npurchase in the Issue. Prices may be restricted in their ability to exercise pre-emptive rights under Indian\r\nlaw and thereby may suffer future dilution of their ownership position."
+  },
+  {
+   "id": 114,
+   "desc": "A third-party could be prevented from acquiring control of the company post this Issue, because of anti-takeover\r\nprovisions under Indian law."
+  }
+ ],
+ "about": "Our Company, established in 2019, is operating a network of hospitals and clinics across multiple cities in India as well\r\nas marked its presence in abroad through telemedicines consulting and sales. Presently, Company runs 6 (Six) Hospitals and 5 (Five) Clinics at different locations in the country. Though KRM Ayurveda started off as a kidney hospital and it continues to provide specialized treatment for kidney disorders, the Company has widened its horizons in the past few years and has now evolved for various health disorders such as kidney disorder, Liver Cirrhosis, Diabetes, Fatty Liver,\r\nArthritis etc. Company has marked its reach globally as well through Tele-Consultancy Services. Further, we focus on specialized segments within the medical and healthcare domain that address specific health issues and challenges, such as addiction, personal care, wellness, and related areas and for that we are engaged into trading of Ayurvedic medicine, oils and supplements.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 270000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 270000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3000,
+   "amt": 405000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 7000,
+   "amt": 945000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 8000,
+   "amt": 1080000
+  }
+ ],
+ "slug": "krm-ayurveda-ltd"
+}

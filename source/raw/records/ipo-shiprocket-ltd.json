@@ -1,0 +1,381 @@
+{
+ "compDetails": {
+  "ipoId": 77985,
+  "compName": "Shiprocket Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0FOO01011",
+  "slug": "shiprocket-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-08-12",
+  "endDt": "2026-08-14",
+  "listedDt": "2026-08-19",
+  "allotDt": "2026-08-17",
+  "creditOfShares": "2026-08-18",
+  "initiationOfRefunds": "2026-08-18",
+  "compCategory": "Mainboard",
+  "lowLt": 92,
+  "uppLt": 97,
+  "lotSize": 154,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 1617.49
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 2504.76,
+    "totalProfit": -79.25,
+    "totalRevenue": 2024.14
+   },
+   {
+    "year": 2025,
+    "totalAssets": 2308.62,
+    "totalProfit": -74.45,
+    "totalRevenue": 1632.01
+   },
+   {
+    "year": 2024,
+    "totalAssets": 2051.22,
+    "totalProfit": -592.41,
+    "totalRevenue": 1315.98
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 2568.5,
+    "totalProfit": -35.1,
+    "totalRevenue": 1997.49
+   },
+   {
+    "year": 2025,
+    "totalAssets": 2344.1,
+    "totalProfit": -49.98,
+    "totalRevenue": 1611.24
+   },
+   {
+    "year": 2024,
+    "totalAssets": 2065.02,
+    "totalProfit": -598.51,
+    "totalRevenue": 1282.79
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-08-12",
+   "qib": 122.804689374882,
+   "nii": 88.9901704556444,
+   "employee": 55.5088188179049,
+   "retail": 46.4205492426755,
+   "total": 99.38
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Profitable and scalable Core Business with Operating Leverage."
+  },
+  {
+   "id": 2,
+   "desc": "Expanding platform network effects driving merchant growth and service adoption."
+  },
+  {
+   "id": 3,
+   "desc": "Leveraging scale to optimize our business performance"
+  },
+  {
+   "id": 4,
+   "desc": "Self-serve platform offering enterprise-grade experience drawing organic traffic."
+  },
+  {
+   "id": 5,
+   "desc": "Diversified merchant base minimizing revenue concentration risk."
+  },
+  {
+   "id": 6,
+   "desc": "Full transaction accountability enhancing merchant trust and retention."
+  },
+  {
+   "id": 7,
+   "desc": "AI, data and automation-driven platform for operational efficiency."
+  },
+  {
+   "id": 8,
+   "desc": "Modular and open platform enabling rapid expansion."
+  },
+  {
+   "id": 9,
+   "desc": "Experienced leadership team and strong corporate governance"
+  }
+ ],
+ "risks": [
+  {
+   "id": 58,
+   "desc": "The company has Restated Loss for the year of Rs.792.45 million, Rs.744.49 million and Rs.5,951.81 million for Fiscals 2026, 2025 and 2024, respectively. If the company is unable to generate adequate revenue growth and manage its expenses, the company may continue to incur significant losses."
+  },
+  {
+   "id": 59,
+   "desc": "The company may be unsuccessful in making, integrating and maintaining acquisitions and strategic investments, which could hinder the growth of its business and prevent it from achieving expected returns on such acquisitions or investments. Failures to realize the economic benefit of such acquisitions could result in substantial impairment charges."
+  },
+  {
+   "id": 60,
+   "desc": "The company has relied on the judgment of its management when ascertaining the company's funding requirements and the proposed deployment of Net Proceeds. Its funding requirements and the proposed deployment of Net Proceeds have not been appraised by any bank or financial institution or any other independent agency, and the company's management and Board will have broad discretion over the use of the Net Proceeds. The company has not entered into any definitive arrangements to utilize the Net Proceeds of the Offer."
+  },
+  {
+   "id": 61,
+   "desc": "The company's results of operations and cash flows are significantly impacted by the operational results and business decisions of its Merchants, the web traffic they are able to generate, and the company's ability to attract Merchants through online channels, all of which are beyond the company's control."
+  },
+  {
+   "id": 62,
+   "desc": "The company may faces challenges in growing its Cross-border business due to the company's limited experience in such international markets, and will be reliant on its ecosystem partners to grow such business."
+  },
+  {
+   "id": 63,
+   "desc": "The company does not have exclusive arrangements with its logistics partners including couriers, suppliers and cargo partners, and they may prioritize the provision of services to the company's competitors, refuse to renew their contracts with it, or expand their offerings to provide the services its offer. Any of the foregoing could have an adverse effect on the company's business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 64,
+   "desc": "The company may faces challenges expanding into new business verticals or product categories, potentially leading to the incurrence of substantial expenditure and/or delayed returns on investment, which could adversely affect the company's business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 65,
+   "desc": "The company has incurred negative cash flows from operations, with net cash used in operating activities of Rs. 2,159.92 million in Fiscal 2024, while the company has positive cash flows from operations, with net cash flows from operating activities of Rs.526.37 million and Rs.18.97 million in Fiscals 2026 and 2025, respectively. Negative cash flows may adversely impact its liquidity and prospects."
+  },
+  {
+   "id": 66,
+   "desc": "The company's Statutory Auditors has reported an emphasis of matter in the auditors' report for Fiscal 2024. Further, there are modifications reported for certain matters specified in the Report on Other Legal and Regulatory Requirements relating to daily backup of books of account and audit trail for Fiscals 2026, 2025 and 2024."
+  },
+  {
+   "id": 67,
+   "desc": "In relation to its Fulfilment business, the company has entered into lease agreements and warehouse management agreements for the fulfilment centres owned by the company's customers. Failures to manage these fulfilment centres in a cost-effective manner and maintain or renew lease agreements or warehouse management agreements on favourable terms may have an adverse effect on the company's business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 68,
+   "desc": "The company may utilize a portion of the Net Proceeds to undertake inorganic growth for which the target may not be identified. In the event that its Net Proceeds to be utilized towards inorganic growth initiatives are insufficient for the cost of the company's proposed inorganic acquisition, its may have to seek alternative forms of funding."
+  },
+  {
+   "id": 69,
+   "desc": "There are outstanding legal proceedings against the Company, Subsidiaries, Directors and Key Managerial Personnel. Any adverse decision in such proceedings may render it/them liable to liabilities/ penalties and may adversely affect the company's business, cash flows and reputation."
+  },
+  {
+   "id": 70,
+   "desc": "The company may not be able to compete successfully against current and future competitors."
+  },
+  {
+   "id": 71,
+   "desc": "We have integrated and will continue to integrate artificial intelligence and machine learning technology in our platform, and such technologies present operational, compliance and reputational risks, which, if they were to materialize, could adversely affect our business, cash flows and results of operations."
+  },
+  {
+   "id": 72,
+   "desc": "The company's Revenue from Operations - Core Business as a % of Revenue from Operations amounted to 73.38%, 80.02% and 82.42% in Fiscals 2026, 2025 and 2024, respectively. Any disruption in the company's Core Business offerings could adversely affect its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 73,
+   "desc": "The Company will not receive any proceeds from the Offer for Sale, and the Selling Shareholders shall be entitled to the Offer Proceeds to the extent of the Equity Shares offered by them in the Offer for Sale."
+  },
+  {
+   "id": 74,
+   "desc": "There have been certain instances of delays in payment of employee related statutory dues by the Company and Subsidiaries. Any further delays in payment of statutory dues may attract financial penalties from the respective government authorities and in turn may have an adverse impact on the company's business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 75,
+   "desc": "The company may not be able to renew leases or control rent increases at its Corporate and Registered Offices or regional offices on commercially reasonable terms, or at all, which could have an adverse impact on the company's operations, cash flows and results of operations."
+  },
+  {
+   "id": 76,
+   "desc": "The company is exposed to credit risks associated with providing its lending partners with a capped first-loss default guarantee on loan disbursements provided to the company's Merchants."
+  },
+  {
+   "id": 77,
+   "desc": "In Fiscals 2024 and 2023, the company invested in certain of its Merchants. As the company was unable to recognise expected returns on such investments, its recorded cost towards Changes in fair value of equity & preference instruments carried at FVTOCI amounting to Rs.52.98 million in Fiscal 2024, which adversely affected the company's results of operations and financial condition. In addition, its made an investment of Rs.130.88 million in Fiscal 2026 and Rs.25.00 million in Fiscal 2025 in two companies that are not the company's Merchants, which was classified as fair value through profit or loss (\"FVTPL\"). Any future fair value changes on such investment will be recognized as profit or loss and could adversely affect its results of operations."
+  },
+  {
+   "id": 78,
+   "desc": "Certain sections of this Red Herring Prospectus contain information from the Redseer Report which has been exclusively commissioned and paid for by the company in relation to the Offer and any reliance on such information for making an investment decision in this offering is subject to inherent risks."
+  },
+  {
+   "id": 79,
+   "desc": "If the company is unable to retain existing Merchants or attract new Merchants to its platform, and increase sales to both new and existing Merchants, or if the company faces increased customer acquisition costs (\"CAC\") when attracting new Merchants, its business, financial condition, cash flows and results of operations could be adversely affected."
+  },
+  {
+   "id": 80,
+   "desc": "The company's Merchants' experience and satisfaction depend upon the interoperability of its platform across devices, operating systems and third-party applications that the company does not control. Any changes or upgrades to such operating systems or third-party applications could reduce the functionality of its platform."
+  },
+  {
+   "id": 81,
+   "desc": "There may be discrepancies in corporate filings made by it from time to time. The company cannot assure you that regulatory proceedings or actions will not be initiated against the company in the future and that its will not be subject to any penalty imposed by the competent regulatory authority in this regard."
+  },
+  {
+   "id": 82,
+   "desc": "The company relies on various third-party vendors, including logistics and fulfilment centre providers, communication platforms, cloud infrastructure providers, shopping carts, social media platforms and marketplaces, payment gateways, ERPs, developers, credit providers and fulfilment service providers in the operation of its business, and its Cost of Merchant Solutions contributed to 69.39%, 69.34% and 58.94% of total expenses in Fiscals 2026, 2025 and 2024, respectively. Any deterioration in the company's relationships with, or disruption of the services provided by, such vendors could adversely affect its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 83,
+   "desc": "If the company does not continue to innovate and further develop its platform and offerings in a manner that responds to it Merchants' evolving needs, or if the company is unable to keep pace with technological developments, its may not be able to compete and the company's business may be adversely affected."
+  },
+  {
+   "id": 84,
+   "desc": "A significant portion of the company's Merchants are Micro, Small and Medium Enterprises. An increase in Merchant turnover could increase its customer acquisition costs and adversely impact the company's results of operations, cash flows and prospects."
+  },
+  {
+   "id": 85,
+   "desc": "Software errors, interruptions, failures, bugs, defects, or outages of the company's technology platform could impair its ability to effectively provide the company's offerings, which could adversely affect its business and reputation."
+  },
+  {
+   "id": 86,
+   "desc": "Any actual or perceived cyberattacks, including denial of service attacks and data breaches, could interrupt the company's operations and expose it to significant liability, thereby adversely affecting the company's reputation, brand, business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 87,
+   "desc": "The company's success depends on the continuing efforts of its Key Managerial Personnel, Senior Management Personnel and qualified personnel. If the company fails to hire, retain or motivate such individuals, its business could suffer."
+  },
+  {
+   "id": 88,
+   "desc": "The \"Shiprocket\" brand, the trademark of which is owned by the company, critical to its ability to acquire new Merchants and grow the company's business. Its brand and reputation could be harmed by complaints and negative publicity regarding the Company or products."
+  },
+  {
+   "id": 89,
+   "desc": "The company's inability to collect receivables and defaults in payment from its Merchants could adversely affect the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 90,
+   "desc": "The company may incur additional liabilities from lost or damaged packages or delayed shipments to the extent such losses are not covered by the company's insurance policies, which would adversely affect its results of operations, cash flows and profitability."
+  },
+  {
+   "id": 91,
+   "desc": "The scale of the company's business has increased significantly in recent years as a result of strategic acquisitions and organic growth, with Revenue from Operations increasing by 24.03% to Rs.20,241.41 million in Fiscal 2026 from Rs.16,320.12 million in Fiscal 2025, and by 24.02% to Rs.16,320.12 million in Fiscal 2025 from Rs.13,159.76 million in Fiscal 2024. Its may not be able to sustain such growth rates, and the company's historical growth rates should not be taken as indicative of its future growth prospects."
+  },
+  {
+   "id": 92,
+   "desc": "If the company fails to maintain quality support services to its Merchants, the company's business, financial condition, cash flows and results of operations would be adversely affected."
+  },
+  {
+   "id": 93,
+   "desc": "If the company fails to deliver services in accordance with the contractual requirements of its contracts with Merchants, the company could be subject to significant costs or liability and its business, reputation, cash flows and results of operations could be adversely affected."
+  },
+  {
+   "id": 94,
+   "desc": "Failures to prevent or manage fraudulent transactions and illegal activities on the company's platform, including any violation of its policies or misuse of the company's platform by its Merchants, ecosystem partners, third-party vendors or employees, could harm the company's business and reputation and expose it to liability."
+  },
+  {
+   "id": 95,
+   "desc": "The market for technology solutions in the e-commerce industry is new and evolving, and if this market develops more slowly than its expects or declines, or develops in a way that the company does not expect, its business, financial condition, cash flows and results of operations could be adversely affected."
+  },
+  {
+   "id": 96,
+   "desc": "Some aspects of the company's platforms include open source software, and its use of open source software could negatively affect the company's business, results of operations, cash flows, financial condition, and prospects."
+  },
+  {
+   "id": 97,
+   "desc": "The company may not be able to price its offerings optimally, which can detract from the company's ability to attract new Merchants and retain existing Merchants."
+  },
+  {
+   "id": 98,
+   "desc": "The company may not be able to prevent others from unauthorized use of its intellectual property or may be subject to claims by third parties for alleged infringement, misappropriation, or other violation of their intellectual property or other proprietary rights, any of which could harm the company's business and competitive position."
+  },
+  {
+   "id": 99,
+   "desc": "The company incurred Rs.181.66 million, Rs.65.78 million and Rs.245.16 million for purchase of property, plant and equipment (including other intangible assets and capital advances) in Fiscals 2026, 2025 and 2024, respectively. Its may requires additional capital to support the growth of the company's business and its future capital needs may requires it to obtain additional loans and borrowings or issue equity or debt securities, which may impose restrictions on the company's business activities and dilute its shareholders' equity."
+  },
+  {
+   "id": 100,
+   "desc": "Any failures or significant weakness of the company's internal control systems could result in operational errors or incidents of fraud, which would adversely affect its profitability and reputation."
+  },
+  {
+   "id": 101,
+   "desc": "The company collects and process significant information about its Merchants and end consumers and is subject to various laws, regulations, rules, policies and other obligations regarding cybersecurity, privacy, data protection and information security, and failures to comply with them could subject it to significant reputational, financial, legal and operational consequences."
+  },
+  {
+   "id": 102,
+   "desc": "The company has Total Borrowings of Rs.2,420.12 million as of March 31, 2026. If the company is unable to comply with repayment and other covenants in future financing agreements that its enters into, the company's business, financial condition and cash flows could be adversely affected."
+  },
+  {
+   "id": 103,
+   "desc": "If the company is unable to obtain, renew or maintain the statutory permits, approvals and licenses necessary for the operation of its business, financial condition, cash flows, results of operations and prospects could be materially and adversely affected."
+  },
+  {
+   "id": 104,
+   "desc": "The company has engaged in, and may continue to engage in, related party transactions, which could give rise to conflicts of interest."
+  },
+  {
+   "id": 105,
+   "desc": "The company's business may be adversely affected by labour unrest and union activities and any disputes with its workforce \r\nmay disrupt the company's business operations. "
+  },
+  {
+   "id": 106,
+   "desc": "The company tracks certain operational and non-GAAP measures with internal systems and tools and does not independently verify such measures. Certain of the company's operational measures are subject to inherent challenges in measurement and any real or perceived inaccuracies in such measures may adversely affect its business and reputation."
+  },
+  {
+   "id": 107,
+   "desc": "The company's insurance policies may not be sufficient to protect it from all business risks, and if the company's insurance coverage is inadequate, it may have an adverse effect on its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 108,
+   "desc": "The company has no Contingent Liabilities as of March 31, 2026. If the company incurs contingent liabilities in the future and these materialize, they may affect its results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 109,
+   "desc": "The company's operating results are subject to seasonal fluctuations, which can adversely impact its business, cash flows, results of operations and profitability."
+  },
+  {
+   "id": 110,
+   "desc": "Certain of the company's Directors, Key Managerial Personnel and Senior Management Personnel have interests in the Company in addition to their remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 111,
+   "desc": "If its cannot maintain the company culture and its values as the company's grow, its business and competitive position may be harmed."
+  },
+  {
+   "id": 112,
+   "desc": "Grant of ESOPs under its ESOP Schemes may result in a charge to the company's profit and loss account and, to that extent, affect its financial condition and cash flows."
+  },
+  {
+   "id": 113,
+   "desc": "The Company has issued securities during the preceding twelve months at a price that may be below the Offer \r\nPrice. "
+  },
+  {
+   "id": 114,
+   "desc": "The company's online marketing services/listings or reviews may constitute internet advertisement, which subjects its to laws, rules, and regulations applicable to advertising."
+  }
+ ],
+ "about": "Shiprocket is an end to end, new-age, merchant-first, and application programming interfaces-led technology platform designed to enable e-commerce transactions for India's MSMEs and digital retailers. Our Shiprocket platform simplifies e-commerce for Merchants who sell directly to end consumers through their own websites, apps or social media channels, through our various lines of business aimed at simplifying logistics, checkout, payments, fulfilment, and cross-border trade, enabling Merchants to sell online and offline efficiently and at scale. We operate on an asset-light business model with a scalable technology platform at the core of our business, supplemented by our extensive network of ecosystem partners.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 154,
+   "amt": 14938
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 2002,
+   "amt": 194194
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 2156,
+   "amt": 209132
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 66,
+   "shares": 10164,
+   "amt": 985908
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 67,
+   "shares": 10318,
+   "amt": 1000846
+  }
+ ],
+ "slug": "shiprocket-ltd"
+}

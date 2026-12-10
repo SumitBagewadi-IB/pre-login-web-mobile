@@ -1,0 +1,454 @@
+{
+ "compDetails": {
+  "ipoId": 64850,
+  "compName": "Crystal Crop Protection Ltd",
+  "ind": null,
+  "logoUrl": "http://complogosapi.cmots.com/complogodata/CrystalCropProtectionLtd_37963573_64850.png",
+  "isin": "INE101P01016",
+  "slug": "crystal-crop-protection-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-11-18",
+  "endDt": "2026-11-20",
+  "listedDt": "2026-11-26",
+  "allotDt": "2026-11-23",
+  "creditOfShares": "2026-11-25",
+  "initiationOfRefunds": "2026-11-25",
+  "compCategory": "Mainboard",
+  "lowLt": 259,
+  "uppLt": 272,
+  "lotSize": 55,
+  "exchange": [
+   "NSE",
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 455.72
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 4000.76,
+    "totalProfit": 145.68,
+    "totalRevenue": 3151.97
+   },
+   {
+    "year": 2025,
+    "totalAssets": 3601.67,
+    "totalProfit": 119.42,
+    "totalRevenue": 2690.51
+   },
+   {
+    "year": 2024,
+    "totalAssets": 2590.91,
+    "totalProfit": 89.2,
+    "totalRevenue": 2229.93
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 3817.4,
+    "totalProfit": 115.49,
+    "totalRevenue": 3088.63
+   },
+   {
+    "year": 2025,
+    "totalAssets": 3527.99,
+    "totalProfit": 104.93,
+    "totalRevenue": 2707.05
+   },
+   {
+    "year": 2024,
+    "totalAssets": 2505.76,
+    "totalProfit": 84.43,
+    "totalRevenue": 2229.23
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-11-18",
+   "qib": 15.4657885637431,
+   "nii": 37.6972445905316,
+   "employee": 8.21779907709876,
+   "retail": 9.28065893918258,
+   "total": 17.07
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Strong R&D capabilities backed by advanced technology infrastructure and collaborations."
+  },
+  {
+   "id": 2,
+   "desc": "A deep connect with Indian farmers resulting in strong brand equity."
+  },
+  {
+   "id": 3,
+   "desc": "Operational excellence with focus on our multi-pronged go-to-market strategy."
+  },
+  {
+   "id": 4,
+   "desc": "Vertically integrated manufacturing operations backed by robust R&D capabilities and strong supply chain."
+  },
+  {
+   "id": 5,
+   "desc": "Strategic acquisitions and successful integration of growth opportunities."
+  },
+  {
+   "id": 6,
+   "desc": "Diversification across business verticals, geographies, product categories and crops."
+  },
+  {
+   "id": 7,
+   "desc": "Multi-generational leadership supported by qualified and experienced management and marquee investor."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "A significant portion of its Revenue from Operations is attributable to the company's domestic business in India\r\nand any reduction in the demand for its products or economic cyclicality or negative trends in the Indian\r\ncrop protection products and natural crop solutions industry, could adversely affect the company's business, results\r\nof operations and financial condition."
+  },
+  {
+   "id": 2,
+   "desc": "The company's business is subject to climatic conditions and is cyclical in nature. Seasonal variations and\r\nunfavourable local and global weather patterns may have an adverse effect on its business, results of\r\noperations and financial condition"
+  },
+  {
+   "id": 3,
+   "desc": "The company's operations are significantly dependent on its Units and any unscheduled, unplanned or prolonged\r\ndisruption, slowdown or shutdown at such Units could materially and adversely affect the company's business,\r\nprofitability, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 4,
+   "desc": "Agrochemical and Seeds industry is highly regulated and any new innovation takes 5-7 years to bring to\r\nthe market and is subject to stringent process evaluation. In the process product developed may not meet\r\nthe criteria to produce desired results or cost efficiency or a delay in registrations may result in\r\ncompetitors bringing new technology, resulting in the company's planned business and cash flow being adversely\r\naffected. In addition, the company's inability to identify and understand evolving industry trends, technological\r\nadvancements, customer preferences and develop and timely launch new products to meet its customers'\r\ndemands may adversely affect the company's business."
+  },
+  {
+   "id": 5,
+   "desc": "The Company, Promoters and one of its Directors, are subject to ongoing criminal and regulatory\r\nproceedings arising from alleged violations of the Foreign Trade Policy (2009-2014) and Handbook of\r\nProcedures of the Directorate General of Foreign Trade. Any adverse outcome could materially and\r\nadversely affect the company's business, results of operations, cash flows, financial condition and reputation."
+  },
+  {
+   "id": 6,
+   "desc": "The company's requires certain approvals, licenses and permits, including material statutory clearances in the\r\nordinary course of business, and any failures to obtain or retain them in a timely manner may adversely\r\naffect its operations."
+  },
+  {
+   "id": 7,
+   "desc": "The company is subject to stringent technical specifications and quality requirements in relation to our products\r\nand any failures to comply with such standards may adversely affect its business and reputation"
+  },
+  {
+   "id": 8,
+   "desc": "The company is reliant on its distribution network and any delays or disruption in such distribution network may\r\nadversely affect the company's business, results of operations and financial condition. An inability to effectively\r\nmanage or expand its dealer network may affect the company's business and operations."
+  },
+  {
+   "id": 9,
+   "desc": "The company typically do not enter into long-term agreements with majority of the company's customers and distributors. The company's\r\ninability to procure new orders on a regular basis or at all may adversely affect its business, financial\r\ncondition, cash flows and results of operations."
+  },
+  {
+   "id": 10,
+   "desc": "The company is dependents on a few key suppliers of certain raw materials and do not have continuing, long term\r\ncontracts or exclusive arrangements with such suppliers. Any loss of suppliers or interruptions in the\r\ntimely delivery of raw materials or volatility in their prices could have an adverse impact on its business,\r\nfinancial condition, cash flows and results of operations."
+  },
+  {
+   "id": 11,
+   "desc": "The company's operations are subject to extensive environmental, health and safety (EHS) norms and other\r\nregulatory requirements. Any actual or alleged non-compliance, adverse regulatory action, quality fails,\r\nindustrial accidents, community or employee health claims, delays in registrations, or failures of its\r\nenvironmental management systems could materially and adversely affect the company's business, results of\r\noperations, cash flows and financial condition."
+  },
+  {
+   "id": 12,
+   "desc": "The company's crop care product manufacturing relies on chemicals as raw materials, and its operations involve\r\nthe production, handling, storage, and transportation of various chemical and active ingredients. Any\r\naccident, non-compliance with, or adverse changes in, applicable health, safety, labor, and environmental\r\nregulations could negatively impact the company's business, cash flows, results of operations, and financial\r\ncondition."
+  },
+  {
+   "id": 13,
+   "desc": "Under-utilization of the company's manufacturing capacities and an inability to effectively utilize its expanded\r\nmanufacturing capacities could have an adverse effect on the company's business, future prospects and future\r\nfinancial performance."
+  },
+  {
+   "id": 14,
+   "desc": "The company's Statutory Auditor's report for the consolidated financial statements as at and for the three months\r\nended June 30, 2026 and as at and for the Financial Years ended March 31, 2026, March 31, 2025 and\r\nMarch 31, 2024 includes emphasis of matter and qualified opinion against the Company."
+  },
+  {
+   "id": 15,
+   "desc": "The company has had negative cash flows from financing and investing activities in the past and may continue to\r\nhave negative cash flows in the future."
+  },
+  {
+   "id": 16,
+   "desc": "The company faces the risk of counterfeit products being circulated in the market under its brand name or\r\ndeceptively similar packaging, which may adversely affect the company's brand reputation and financial\r\nperformance."
+  },
+  {
+   "id": 17,
+   "desc": "The company has indebtedness which requires significant cash flows to service. Any breach of terms under its\r\nfinancing arrangements or the company's inability to meet its obligations, including financial and other covenants\r\nunder the company's debt financing arrangements could adversely affect its business and financial condition."
+  },
+  {
+   "id": 18,
+   "desc": "The company requires sizeable amounts of working capital for its continued operations and growth. The company's inability\r\nto meet its working capital requirements could have a material adverse effect on the company's business, results\r\nof operations and financial condition."
+  },
+  {
+   "id": 19,
+   "desc": "The company's boom sprayers business which is a part of the agri-equipment business is a relatively new business\r\nvertical, and the Company and its Promoters have limited experience in this industry segment."
+  },
+  {
+   "id": 20,
+   "desc": "The company operations are subject to extensive environmental, health and safety (EHS) norms and other\r\nregulatory requirements. Any actual or alleged non-compliance, adverse regulatory action, quality fails,\r\nindustrial accidents, community or employee health claims, delays in registrations, or failures of its\r\nenvironmental management systems could materially and adversely affect the company's business, results of\r\noperations, cash flows and financial condition."
+  },
+  {
+   "id": 21,
+   "desc": "The company's crop care product manufacturing relies on chemicals as raw materials, and its operations involve\r\nthe production, handling, storage, and transportation of various chemical and active ingredients. Any\r\naccident, non-compliance with, or adverse changes in, applicable health, safety, labor, and environmental\r\nregulations could negatively impact the company's business, cash flows, results of operations, and financial\r\ncondition."
+  },
+  {
+   "id": 22,
+   "desc": "The company's manufacturing and research operations are mainly concentrated in the northern and western\r\nregions of India. Any significant social, political, economic or seasonal disruption, natural calamities or\r\ncivil disruptions in these regions could have a material adverse effect on its business, results of\r\noperations, future cash flows and financial condition."
+  },
+  {
+   "id": 23,
+   "desc": "Its Group Companies and members of the company's Promoter Group are authorised to engage in and certain\r\nGroup Companies and members of Promoter Group currently engage in the same line of business as the\r\nCompany."
+  },
+  {
+   "id": 24,
+   "desc": "Any downgrade of the company's credit ratings could restrict its ability to raise capital on favourable terms in the\r\nfuture, potentially increasing the company's borrowing costs and affecting its growth strategy."
+  },
+  {
+   "id": 25,
+   "desc": "The company may pursue strategic acquisitions, investments, alliances, or joint ventures to capitalize on growth\r\nopportunities, but there is no assurance that such initiatives will be successful or that the company will be able to\r\nsuccessfully integrate such business into the Company. Any failures to achieve anticipated benefits /\r\nintegration failures from such initiatives may have an adverse impact on its business."
+  },
+  {
+   "id": 26,
+   "desc": "There are outstanding legal proceedings involving the Company, Subsidiaries, Promoters, Directors,\r\nKMPs and SMPs. Any adverse outcome in such proceedings may have an adverse impact on its\r\nreputation, business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 27,
+   "desc": "The company relies on its network of grower farmers for its seed production, and an inability to effectively manage\r\nthis network may adversely affect the company's business, operations and cash flows."
+  },
+  {
+   "id": 28,
+   "desc": "The company faces the risk of counterfeit products being circulated in the market under its brand name or\r\ndeceptively similar packaging, which may adversely affect its brand reputation and financial\r\nperformance."
+  },
+  {
+   "id": 29,
+   "desc": "The company faces competition in relation to its offerings, from both domestic as well as international players.\r\nFailures to launch new products with better yield compared to competitor to compete effectively could\r\nresult in the loss of customers/farmers, which could have an adverse effect on the company's business, results of\r\noperations, financial condition and future prospects."
+  },
+  {
+   "id": 30,
+   "desc": "The company has entered into related party transactions in the past and may continue to do so in the future. The\r\nterms of these related party transactions, while at arm's length, may be unfavourable to it."
+  },
+  {
+   "id": 31,
+   "desc": "The company's business is substantially dependent on the experience and skill of its Promoters and Directors. The\r\ninability or unwillingness of the company's Promoters, or one or more of its Directors, to continue in their present\r\npositions, and any inability to retain skilled professionals including Key Managerial Personnel and\r\nSenior Managerial Personnel, could adversely affect the company's business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 32,
+   "desc": "The company's operations are labor intensive. Any non-availability of contract workers at reasonable cost or any\r\nstrikes, work stoppages or increased wage demands could lead to disruption in its Units, which could\r\nadversely impact the company's business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 33,
+   "desc": "Adverse changes in regulations applicable to agrochemicals and seeds industry, including new licensing,\r\ntechnical standards, pricing controls and usage restrictions, could materially and adversely affect the company's\r\nbusiness, results of operations and financial condition."
+  },
+  {
+   "id": 34,
+   "desc": "The company has indebtedness which requires significant cash flows to service. Any breach of terms under its\r\nfinancing arrangements or our inability to meet its obligations, including financial and other covenants\r\nunder the company's debt financing arrangements could adversely affect its business and financial condition."
+  },
+  {
+   "id": 35,
+   "desc": "The company extend credit to its customers and dealers in respect of the company's products and any write-off of bad debts\r\ncould result in the reduction of the company's profits, which could adversely affect its business, results of\r\noperations, financial conditions and cash flows."
+  },
+  {
+   "id": 36,
+   "desc": "The company's Registered Office, Corporate Office and Units are partially located on leased premises. In the event\r\nthat the company is unable to renew lease agreements,the company's business, results of operations, cash flows and\r\nfinancial condition may be adversely affected."
+  },
+  {
+   "id": 37,
+   "desc": "The company's Units and research and development facilities have significant electricity, power and fuel\r\nrequirements. Any interruption in electricity, power and fuel supplies to its Units or research and\r\ndevelopment facilities or any irregular or significant hike in rates may have a material adverse effect on\r\nthe company's business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 38,
+   "desc": "The company is dependent on a third-party contract manufacturer for the production of its agri-equipment\r\nproducts. Any failures on the part of such contract manufacturer to meet its obligations or the company's inability to\r\nrenew its agreement with such contract manufacturer, could adversely affect the company's business, financial\r\nconditions, cash flows and results of operations."
+  },
+  {
+   "id": 39,
+   "desc": "The company's insurance coverage may be inadequate, which could have an adverse effect on its financial\r\ncondition and results of operations."
+  },
+  {
+   "id": 40,
+   "desc": "The company's agri-equipment business is a relatively new business vertical, and the Company and its Promoters\r\nhave limited experience in this industry segment."
+  },
+  {
+   "id": 41,
+   "desc": "The company's Statutory Auditor's report for the special purpose consolidated interim financial statements as at and\r\nfor the six months period ended September 30, 2025 and consolidated financial statements as at and for\r\nthe Financial Years ended March 31, 2025, March 31, 2024 and March 31, 2023 includes emphasis of\r\nmatter and qualified opinion against the Company."
+  },
+  {
+   "id": 42,
+   "desc": "The company is unable to trace some of its historical records.The company cannot assure you that regulatory proceedings\r\nor actions will not be initiated against us in the future and that the company will not be subject to any penalty\r\nimposed by the competent regulatory authority in this regard."
+  },
+  {
+   "id": 43,
+   "desc": "Under-utilization of its manufacturing capacities and an inability to effectively utilize the company's expanded\r\nmanufacturing capacities could have an adverse effect on its business, future prospects and future\r\nfinancial performance."
+  },
+  {
+   "id": 44,
+   "desc": "The company has had negative cash flows from operating, financing and investing activities in the past and may\r\ncontinue to have negative cash flows in the future."
+  },
+  {
+   "id": 45,
+   "desc": "The company has certain contingent liabilities which, if materialized, may adversely affect its financial condition\r\nshould any of these contingent liabilities materialize."
+  },
+  {
+   "id": 46,
+   "desc": "The company derives a significant portion of its Revenue from Operations from the sale of generic products."
+  },
+  {
+   "id": 47,
+   "desc": "The company's Promoters will continue to have a significant shareholding in the Company after the Offer and its\r\ninterests may differ from those of the other shareholders."
+  },
+  {
+   "id": 48,
+   "desc": "Any variation in the utilization of Net Proceeds would be subject to certain compliance requirements,\r\nincluding prior shareholders' approval."
+  },
+  {
+   "id": 49,
+   "desc": "The company's international operations expose the company to complex management, legal and economic risks, and exchange\r\nrate fluctuations, which could adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 50,
+   "desc": "The company's historical installed capacities and capacity utilization of its facilities included in this Draft Red\r\nHerring Prospectus may be based on certain assumptions and estimated by the Independent Chartered\r\nEngineer and may not be an indication of future production capacity and capacity utilization."
+  },
+  {
+   "id": 51,
+   "desc": "The company tracks certain operational metrics and non-GAAP measures for its operations. Certain operational\r\nmetrics are subject to inherent challenges in measurement in such metrics may adversely affect the company's\r\nbusiness and reputation."
+  },
+  {
+   "id": 52,
+   "desc": "The company's Group Companies and members of its Promoter Group are authorised to engage in and certain\r\nGroup Companies and members of Promoter Group currently engage in the same line of business as the\r\nCompany."
+  },
+  {
+   "id": 53,
+   "desc": "The company's Promoters and certain of its Directors and key management personnel have interests in us in\r\naddition to their remuneration and reimbursement of expenses, as applicable"
+  },
+  {
+   "id": 54,
+   "desc": "This Draft Red Herring Prospectus contains information from the F&S Report, which has been\r\nexclusively commissioned and paid for by the Company solely for the purposes of the Offer."
+  },
+  {
+   "id": 55,
+   "desc": "The Company has unsecured loans which are repayable on demand. Any demand from lenders for\r\nrepayment of such unsecured loans may adversely affect its cash flows."
+  },
+  {
+   "id": 56,
+   "desc": "The information included in this Draft Red Herring Prospectus in relation to its peers may not be\r\ncomparable and it may be difficult to benchmark and evaluate the company's financial performance against other\r\noperators who operate in the same industry as the company."
+  },
+  {
+   "id": 57,
+   "desc": "Any downgrade of its credit ratings could restrict the company's ability to raise capital on favourable terms in the\r\nfuture, potentially increasing the company's borrowing costs and affecting its growth strategy."
+  },
+  {
+   "id": 58,
+   "desc": "Resistance from farmers to crop protection chemicals and the inappropriate application of its products\r\nfrom farmers may adversely affect the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 59,
+   "desc": "The company's inability to effectively manage its growth or implement the company's growth strategies may have an adverse\r\neffect on its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 60,
+   "desc": "Our inability to effectively manage our growth or implement our growth strategies may have an adverse\r\neffect on our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 61,
+   "desc": "Our ability to pay dividends in the future will depend on our earnings, financial condition, working\r\ncapital requirements, capital expenditures and restrictive covenants of our financing arrangements."
+  },
+  {
+   "id": 62,
+   "desc": "Grants of stock options under our employee stock option schemes may result in a charge to our profit\r\nand loss account and, to that extent, affect our financial condition."
+  },
+  {
+   "id": 63,
+   "desc": "If we inadvertently infringe on the intellectual property rights of others, our business and results of\r\noperations may be adversely affected."
+  },
+  {
+   "id": 64,
+   "desc": "Failures in internal control systems could cause operational errors which may have an adverse effect on\r\nour reputation, business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 65,
+   "desc": "We may be unable to enforce our rights under agreements with third parties due to inadequate stamping\r\nor non-registration of such agreements."
+  },
+  {
+   "id": 66,
+   "desc": "We are required to comply with certain data protection norms, and any non-compliance or violation of\r\nthese norms may adversely affect our financial condition and cash flows."
+  },
+  {
+   "id": 67,
+   "desc": "We are susceptible to risks relating to unionization of the employees employed by us."
+  },
+  {
+   "id": 68,
+   "desc": "Our inability to collect trade receivables from our customers could result in the reduction of our profits and\r\naffect our cash flows."
+  },
+  {
+   "id": 69,
+   "desc": "Our current Promoters are not the original promoters of our Company."
+  },
+  {
+   "id": 70,
+   "desc": "A significant portion of the Net Proceeds is proposed to be utilised for repayment/prepayment of short-term\r\nworking capital borrowings, which may not result in enhancement of our operational capacity or revenue."
+  },
+  {
+   "id": 71,
+   "desc": "Our trading business, which is not our core business, exposes us to risks associated with price volatility,\r\nsupplier dependence and demand fluctuations."
+  },
+  {
+   "id": 72,
+   "desc": "Technology failures could disrupt our operations and adversely affect our business, results of operations,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 73,
+   "desc": "Our diversified product portfolio across multiple business categories may expose us to operational\r\ncomplexities, and any inability to effectively manage such diversified operations could adversely affect our\r\nbusiness, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 74,
+   "desc": "Our Company is subject to risks inherent to the agrochemical and seeds industry which may adversely\r\naffect our business, results from operation and financial condition."
+  },
+  {
+   "id": 75,
+   "desc": "The company is exposed to losses due to fraud, negligence, theft, misbehaviour, data theft or similar incidents by\r\nemployees or executives, which may have an adverse impact on its business, financial condition, cash\r\nflows and results of operations."
+  },
+  {
+   "id": 76,
+   "desc": "The company's business requires procurement, storage and handling of hazardous and toxic substances and the company is\r\nsubject to certain business and operational risks consequent to its operations, such as, the usage and\r\nstorage of various hazardous substances."
+  },
+  {
+   "id": 77,
+   "desc": "Consumer resistance to genetically modified seeds could reduce demand, leading to adverse effects on the company's\r\nresults of operations and constrain its future growth."
+  }
+ ],
+ "about": "Established in 1994, we are a crop solutions company with agrochemicals and seeds at the core of our offerings. Our diversified portfolio includes (i) products for crop protection such as herbicides, fungicides, insecticides and natural crop solutions such as bio-stimulants, bio-protectants, plant growth regulators, liquid fertilizers and micro nutrients; and (ii) seeds such as for field crops, vegetable crops and flowers. Our offerings are customized for Indian farmers through research and development (\"R&amp;D\") including by collaborations with various multinational companies, delivering relevant solutions that aim to enhance farm economics, yield, productivity and\r\nprofitability. We operate on a fully integrated model, that integrates robust synthesis R&amp;D in crop protection products and natural crop solutions as well as robust seeds breeding program, with backward-integrated technology enabled manufacturing and pan-India distribution, with a farmer-centric approach.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 55,
+   "amt": 14960
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 715,
+   "amt": 194480
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 770,
+   "amt": 209440
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 66,
+   "shares": 3630,
+   "amt": 987360
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 67,
+   "shares": 3685,
+   "amt": 1002320
+  }
+ ],
+ "slug": "crystal-crop-protection-ltd"
+}

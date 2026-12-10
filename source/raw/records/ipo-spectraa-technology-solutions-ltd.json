@@ -1,0 +1,694 @@
+{
+ "compDetails": {
+  "ipoId": 96530,
+  "compName": "SpectraA Technology Solutions Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0GAN01010",
+  "slug": "spectraa-technology-solutions-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-09-17",
+  "endDt": "2026-09-21",
+  "listedDt": "2026-09-24",
+  "allotDt": "2026-09-22",
+  "creditOfShares": "2026-09-23",
+  "initiationOfRefunds": "2026-09-23",
+  "compCategory": "SME",
+  "lowLt": 112,
+  "uppLt": 118,
+  "lotSize": 1200,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 42.52
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 106.68,
+    "totalProfit": 11.54,
+    "totalRevenue": 101.16
+   },
+   {
+    "year": 2025,
+    "totalAssets": 100.27,
+    "totalProfit": 4.9,
+    "totalRevenue": 75.17
+   },
+   {
+    "year": 2024,
+    "totalAssets": 66.65,
+    "totalProfit": 2,
+    "totalRevenue": 88.96
+   }
+  ],
+  "standalone": []
+ },
+ "subscription": [
+  {
+   "date": "2026-09-17",
+   "qib": 184.547368421053,
+   "nii": 326.373493975904,
+   "employee": 0,
+   "retail": 313.168336673347,
+   "total": 282.623080502559
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Geographical Advantage of two manufacturing facilities."
+  },
+  {
+   "id": 2,
+   "desc": "In-house Product Fabrication."
+  },
+  {
+   "id": 3,
+   "desc": "Diversified and Sustainable Order Book."
+  },
+  {
+   "id": 4,
+   "desc": "Quality Control and Compliance."
+  },
+  {
+   "id": 5,
+   "desc": "Experienced Leadership and Skilled Team."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company derives a significant portion of its revenue from limited number of customers. The loss of any customer, the deterioration of their financial condition or prospects, or a reduction in their demand for the company's products could adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 2,
+   "desc": "The company depends on a limited number of suppliers for its raw materials, and any disruption in supply or adverse change in supply terms it may materially affect the company's business."
+  },
+  {
+   "id": 3,
+   "desc": "A part of the Net Proceeds will be utilized for the repayment of a Term Loan availed of by the Company. Accordingly, the utilization of the Net Proceeds to the extent being used for the repayment of loan will not result in creation of any tangible assets."
+  },
+  {
+   "id": 4,
+   "desc": "The company's revenues are significantly dependent on certain geographical regions, and any adverse developments in these regions could adversely impact its business, financial condition and results of operations."
+  },
+  {
+   "id": 5,
+   "desc": "The company's revenues have been on a decreasing trend for the last three Financial Years. This is due to a strategic shift towards higher-margin products by the Company. If the company is unable to secure sufficient high-margin orders or if demand for such products decreases, the company's revenues may continue to be adversely impacted which may adversely affect its financial performance."
+  },
+  {
+   "id": 6,
+   "desc": "Operating primarily in Beer and Malt Spirit Industry and dependence on a limited number of end-user industries and on customers' capital expenditure decisions may reduce demand for the company's products and may adversely affect its revenues, cash flows and financial condition."
+  },
+  {
+   "id": 7,
+   "desc": "There have been instances of delays in filings of certain forms which were required to be filed as per the reporting requirements as well as discrepancies in the forms submitted to the Registrar of Companies (ROC) in accordance with the Companies Act, 2013. Further, certain transfer forms of the Company are not traceable and we have relied on alternative documentation to reconstruct the details of such transfers."
+  },
+  {
+   "id": 8,
+   "desc": "The company's order book may not be a reliable indicator of its future revenues or profitability. Any shortfall in future orders or order cancellation/modification could have a material adverse impact on the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 9,
+   "desc": "Delays in project execution and schedule of implementation may expose the company to liquidated damages and margin erosion, affecting its business and results of operation."
+  },
+  {
+   "id": 10,
+   "desc": "The company requires certain approvals, licenses and permits for its operations, and failures to obtain or renew them in a timely manner may adversely affect its business."
+  },
+  {
+   "id": 11,
+   "desc": "The company is unable to locate the Consent to Establish for two of its manufacturing units and any inability to comply with applicable environmental laws may expose us to regulatory action and could adversely affect the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 12,
+   "desc": "The company operates the company's manufacturing facility at Jaipur from leased premises and any disruption or non-renewal of such leases may adversely affect its business."
+  },
+  {
+   "id": 13,
+   "desc": "The company's ongoing projects are exposed to various implementation risks and uncertainties and may be delayed, modified or cancelled for reasons beyond the company's control, which may adversely affect its business, financial condition and results of operation."
+  },
+  {
+   "id": 14,
+   "desc": "Thecompany has certain outstanding litigation against the Company, Directors and Promoters an adverse outcome of which may adversely affect its business, reputation and results of operations."
+  },
+  {
+   "id": 15,
+   "desc": "There have been certain instances of delays in payment of certain statutory dues and repayment of installments of loans availed by the company. Any further delays in payment of statutory dues may attract financial penalties from the respective government authorities and in turn may have a material adverse impact on the company's financial condition and cash flows."
+  },
+  {
+   "id": 16,
+   "desc": "The Company has not obtained occupancy / completion certificates for its factory premises at Jaipur from which the company conducts the company's manufacturing operations and Registered Office. Any regulatory action in this regard may adversely affect its business operations."
+  },
+  {
+   "id": 17,
+   "desc": "Inaccurate project cost estimation or pricing may result in loss-making contracts and may adversely affect its margins, cash flows and financial condition."
+  },
+  {
+   "id": 18,
+   "desc": "The company operates in a highly competitive market, and increased competition may adversely affect its business, financial condition, and results of operations."
+  },
+  {
+   "id": 19,
+   "desc": "The company relies on its manufacturing facilities and any unscheduled or prolonged disruption or quality control issues at such facilities could adversely affect the company's business, financial condition, results of operations, and cash flows."
+  },
+  {
+   "id": 20,
+   "desc": "Insufficient control over order modifications and project scope of work may lead to cost overruns and revenue loss, ultimately affecting its profitability and cash flows."
+  },
+  {
+   "id": 21,
+   "desc": "Risks relating to the company's process know-how and engineering content may lead to disputes and may adversely affect its revenues, cash flows and financial condition."
+  },
+  {
+   "id": 22,
+   "desc": "Changes in alcohol regulations and restrictions on liquor production or consumption may affect demand for the company's products and may adversely affect its revenues, cash flows and financial condition."
+  },
+  {
+   "id": 23,
+   "desc": "The company is dependent on its Promoters and Directors, the company's other key managerial personnel, senior management personnel and employees (including qualified and skilled personnel with technical expertise) for the continued success of its business through their continuing services and strategic guidance and support and if the company is unable to recruit and retain such personnel, the company's business, results of operations, financial condition and cash flows may be adversely affected."
+  },
+  {
+   "id": 24,
+   "desc": "Certain sections of this Draft Red Herring Prospectus contain information from the Credence Report which has been commissioned by the company and any reliance on such information for making an investment decision in this Offer is subject to inherent risks."
+  },
+  {
+   "id": 25,
+   "desc": "The company's business and results of operations may be adversely affected if the company is unable to secure more orders for utilizing its additional capacity following the installation of additional plant and machinery from the proceeds of the Offer."
+  },
+  {
+   "id": 26,
+   "desc": "The company is significantly dependent on its in-house design and engineering team and any inability to retain, train or attract suitably skilled personnel for these functions may adversely affect the company's business, operations and growth prospects."
+  },
+  {
+   "id": 27,
+   "desc": "The company's business is dependent on adequate working capital, and any inability to obtain or manage sufficient working capital may adversely affect its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 28,
+   "desc": "The company's business operations may be disrupted by an interruption in power supply which may impact its business operations."
+  },
+  {
+   "id": 29,
+   "desc": "The company has significant capital expenditure requirements and may requires additional financing in the future. The company's inability to obtain such financing on time or on acceptable terms may adversely affect its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 30,
+   "desc": "The Company will not receive any proceeds from the Offer for Sale portion."
+  },
+  {
+   "id": 31,
+   "desc": "The company's business is subject to seasonal variations and adverse weather conditions, particularly during the monsoon season, which may adversely affect its operations and financial performance."
+  },
+  {
+   "id": 32,
+   "desc": "The company's inability to meet its obligations, including compliance with financial and other covenants under its debt financing arrangements, could adversely affect the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 33,
+   "desc": "The company's products are subject to stringent quality standards, and any failures to meet such standards may result in order cancellations, product recalls, warranty or liability claims, and could adversely affect its business, financial condition, results of operations, cash flows and reputation."
+  },
+  {
+   "id": 34,
+   "desc": "The company's manufacturing operations are concentrated in two states Karnataka and Rajasthan, exposing the company to regional and local risks. Any significant disruption in these regions could materially and adversely affect its manufacturing operations, business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 35,
+   "desc": "Delays or gaps in required project documentation may postpone handover and payments and may adversely affect its revenues, cash flows and financial condition."
+  },
+  {
+   "id": 36,
+   "desc": "Dependence on imported critical components may increase costs and delays and may adversely affect its margins, cash flows and financial condition."
+  },
+  {
+   "id": 37,
+   "desc": "There may be an adverse impact on the company's siness, results of operations and financial condition due to implementation of the Labour Codes and other changes in labour laws."
+  },
+  {
+   "id": 38,
+   "desc": "The company's insurance coverage may be inadequate or may not respond as expected and may adversely affect its and may adversely affect the company's ability to recover losses, causing increased costs, liquidity pressures, and a negative impact on its results of operations."
+  },
+  {
+   "id": 39,
+   "desc": "Health, safety and environment incidents at work sites may cause stoppages and penalties and may adversely affect its reputation and financial conditions."
+  },
+  {
+   "id": 40,
+   "desc": "Limitations in the company's spares and service network may impact warranty and AMC performance, and may adversely affect its revenue and results of operation."
+  },
+  {
+   "id": 41,
+   "desc": "Obsolescence in controls and automation may increase costs as well as warranty exposure which can lead to adverse effect of our margins, cash flows and financial condition."
+  },
+  {
+   "id": 42,
+   "desc": "Dependence on unsecured loans from our Promoters/Promoter Group, which are repayable on demand and without security, may adversely affect our liquidity, business, results of operations and financial condition"
+  },
+  {
+   "id": 43,
+   "desc": "The company is subject to restrictive covenants under our financing agreements, which may limit its operational and financial flexibility, and any failures to comply with such covenants could adversely affect the company's , financial condition, and results of operations."
+  },
+  {
+   "id": 44,
+   "desc": "Exchange rate fluctuations may adversely affect its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 45,
+   "desc": "The company has entered into and may enter into related party transactions in the future also, which may involve conflicts of interest and may adversely affect its results of operations."
+  },
+  {
+   "id": 46,
+   "desc": "The company intend to utilize a portion of the Net Proceeds for funding its capital expenditure requirements. While the company has shortlisted vendors and obtained quotations from them, the company is yet to place orders or enter into definitive agreements with the vendors in relation to such capital expenditure requirements."
+  },
+  {
+   "id": 47,
+   "desc": "The deployment of the Net Proceeds will not be subject to monitoring by any independent monitoring agency."
+  },
+  {
+   "id": 48,
+   "desc": "Objects of the Fresh Issue for which the funds are being raised have not been appraised by any bank or financial institution and any variation in the utilization of the company's Net Proceeds as disclosed in this Draft Red Herring Prospectus would be subject to certain compliance requirements, including prior shareholders' approval."
+  },
+  {
+   "id": 49,
+   "desc": "Some portions of the company's Offer Proceeds are proposed to be utilized for general corporate purposes which constitute [?] % of the Offer Proceed. As on date the company has not identified the use of such funds."
+  },
+  {
+   "id": 50,
+   "desc": "The company may faces construction-related risks, including delays, cost overruns, regulatory challenges, and execution issues, which could adversely affect its growth strategy, operations, and financial performance."
+  },
+  {
+   "id": 51,
+   "desc": "The company has not made any alternate arrangements for meeting its capital requirements for the Objects of the Offer. Further the company has not identified any alternate source of financing the Objects of the Offer. Any shortfall in raising / meeting the same could adversely affect its growth plans, business operations and financial condition."
+  },
+  {
+   "id": 52,
+   "desc": "Thecompany may not successfully implement its business strategy, which may adversely affect the company's growth, results of operations, liquidity and financial position."
+  },
+  {
+   "id": 53,
+   "desc": "Any cybersecurity breach or IT system failures may disrupt operations and may adversely affect its reputation, cash flows and financial condition"
+  },
+  {
+   "id": 54,
+   "desc": "The company's Promoters hold Equity Shares in the Company and are therefore interested in the Company's performance in addition to their remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 55,
+   "desc": "The objects of the Fresh Issue have not been appraised by any bank or financial institution, and any variation in the proposed utilization of Net Proceeds would require shareholders' approval."
+  },
+  {
+   "id": 56,
+   "desc": "The company has certain contingent liabilities and the company's financial condition and profitability may be adversely affected if any of these contingent liabilities materialize."
+  },
+  {
+   "id": 57,
+   "desc": "The company depends on third-party transportation service providers, and any disruption or failures in such services may adversely affect its business, financial condition, results of operations, cash flows and reputation."
+  },
+  {
+   "id": 58,
+   "desc": "Effectiveness of its marketing and customer acquisition initiatives may be limited and may adversely affect the company's order inflows, revenues, cash flows and financial position"
+  },
+  {
+   "id": 59,
+   "desc": "The company's Promoters and Directors have interests in the Company other than receipt of remuneration and reimbursement of expenses, which may create potential conflicts of interest."
+  },
+  {
+   "id": 60,
+   "desc": "One of its Promoters is a non-resident Indian (NRI) and due to limited physical availability in India and additional regulatory requirements, this may adversely affect governance, decision-making timelines and compliance and may adversely affect the company's results of operations, liquidity and financial position."
+  },
+  {
+   "id": 61,
+   "desc": "One of its Directors holds directorships in other companies, which may result in a potential conflict in allocation of time and may affect his ability to devote sufficient attention to the Company."
+  },
+  {
+   "id": 62,
+   "desc": "The company's Promoter and the Promoter Group will jointly continue to retain majority shareholding in the Company after the Offer, which will allow them to determine the outcome of the matters requiring the approval of shareholders."
+  },
+  {
+   "id": 63,
+   "desc": "The average cost of acquisition of Equity Shares by the company's Promoters could be lower than the Offer Price."
+  },
+  {
+   "id": 64,
+   "desc": "The company has not paid any dividends in the last five Financial Years. The company's ability to pay dividends in the future will depends upon future earnings, financial condition, cash flows, working capital requirements and capital expenditures."
+  },
+  {
+   "id": 65,
+   "desc": "The company's Equity Shares have never been publicly traded and may experience price and volume fluctuations following the completion of the Offer, an active trading market for the Equity Shares may not develop, the price of its Equity Shares may be volatile and the Investors may be unable to resell their Equity Shares at or above the Offer Price or at all."
+  },
+  {
+   "id": 66,
+   "desc": "A third party could be prevented from acquiring control of the Company because of anti-takeover provisions under Indian law."
+  },
+  {
+   "id": 67,
+   "desc": "The requirements of being a listed company may strain its resources and distract management."
+  },
+  {
+   "id": 68,
+   "desc": "There is no guarantee that the Equity Shares issued pursuant to the Offer will be listed on the EMERGE Platform of NSE Platform in a timely manner or at all."
+  },
+  {
+   "id": 69,
+   "desc": "The company may requires further equity issuance, which will lead to dilution of equity and may affect the market price of its Equity Shares."
+  },
+  {
+   "id": 70,
+   "desc": "The company may raise additional funds through incurring debt to satisfy our capital needs, which the company may not be able to procure."
+  },
+  {
+   "id": 71,
+   "desc": "The company derives a significant portion of its revenue from limited number of customers. The loss of any customer, the deterioration of their financial condition or prospects, or a reduction in their demand for the company's products could adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 72,
+   "desc": "The company depends on a limited number of suppliers for its raw materials, and any disruption in supply or adverse change in supply terms it may materially affect the company's business."
+  },
+  {
+   "id": 73,
+   "desc": "Trade Receivables form a substantial part of the company's current assets. Failures to manage its trade receivables could have an adverse effect on the company's net sales, profitability, cash flow and liquidity. Further, the company is also exposed to the risk of delays or non-payment by its clients and other counterparties, which may also result in cash flow mismatches."
+  },
+  {
+   "id": 74,
+   "desc": "The company is unable to locate the Consent to Establish for its manufacturing unit at Jaipur and any inability to comply with applicable environmental laws may expose the company to regulatory action and could adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 75,
+   "desc": "The company's revenue is significantly dependent on certain geographical regions, and any adverse developments in these regions could adversely impact its business, financial condition and results of operations."
+  },
+  {
+   "id": 76,
+   "desc": "The company's revenue has been on a decreasing trends for the financial year ended March 31, 2025 and March 31, 2024. This is due to a strategic shift towards higher-margin products by its. If the company is unable to secure sufficient high-margin orders or if demand for such products decreases, its revenues may continue to be adversely impacted which may adversely affect the company's financial performance."
+  },
+  {
+   "id": 77,
+   "desc": "Operating primarily in Beer and Malt Spirit Industry and dependence on a limited number of end-user industries and on customers capital expenditure decisions may reduce demand for the company's products and may adversely affect its revenues, cash flows and financial condition."
+  },
+  {
+   "id": 78,
+   "desc": "There have been instances of delays in filings of certain forms which were required to be filed as per the reporting requirements as well as discrepancies in the forms submitted to the Registrar of Companies (ROC) in accordance with the Companies Act, 2013. Further, certain transfer forms of the Company is not traceable and it has relied on alternative documentation to reconstruct the details of such transfers."
+  },
+  {
+   "id": 79,
+   "desc": "The company order book may not be a reliable indicator of its future revenues or profitability. Any shortfall in future orders or order cancellation/modification could have a material adverse impact on the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 80,
+   "desc": "There have been certain instances of delays in payment of certain statutory dues and repayment of installments of loans availed by the company. Any further delays in payment of statutory dues may attract financial penalties from the respective government authorities and in turn may have a material adverse impact on its financial condition and cash flows."
+  },
+  {
+   "id": 81,
+   "desc": "Delays in project execution and schedule of implementation may expose it to liquidated damages and margin erosion, affecting the company's business and results of operation."
+  },
+  {
+   "id": 82,
+   "desc": "There have been instances of late payments of loan instalments. Any further delays in such payment may attract financial penalties and in turn may have a material adverse impact on the company's financial condition and cash flows."
+  },
+  {
+   "id": 83,
+   "desc": "The company requires certain approvals, licenses and permits for its operations, and failures to obtain or renew them in a timely manner may adversely affect the company's business."
+  },
+  {
+   "id": 84,
+   "desc": "The company operates its manufacturing facility at Jaipur from leased premises and any disruption or non-renewal of such leases may adversely affect the company's business."
+  },
+  {
+   "id": 85,
+   "desc": "The Company relies on contract labour for certain operations and support functions, which exposes it to several risks."
+  },
+  {
+   "id": 86,
+   "desc": "The company's ongoing projects are exposed to various implementation risks and uncertainties and may be delayed, modified or cancelled for reasons beyond its control, which may adversely affect the company's business, financial condition and results of operation."
+  },
+  {
+   "id": 87,
+   "desc": "The company has certain outstanding litigation against its, Directors and Promoters an adverse outcome of which may adversely affect the company's business, reputation and results of operations."
+  },
+  {
+   "id": 88,
+   "desc": "The Company has not obtained occupancy / completion certificates for its factory premises at Jaipur from which the company conduct its manufacturing operations and Registered Office. Any regulatory action in this regard may adversely affect the company's business operations."
+  },
+  {
+   "id": 89,
+   "desc": "Inaccurate project cost estimation or pricing may result in loss-making contracts and may adversely affect the company's margins, cash flows and financial condition."
+  },
+  {
+   "id": 90,
+   "desc": "The company operates in a highly competitive market, and increased competition may adversely affect its business, financial condition, and results of operations."
+  },
+  {
+   "id": 91,
+   "desc": "The company relies on its manufacturing facilities and any unscheduled or prolonged disruption or quality control issues at such facilities could adversely affect the company's business, financial condition, results of operations, and cash flows."
+  },
+  {
+   "id": 92,
+   "desc": "Dependence on imported critical components may increase costs and delays and may adversely affect the company's margins, cash flows and financial condition."
+  },
+  {
+   "id": 93,
+   "desc": "Health, safety and environment incidents at work sites may cause stoppages and penalties and may adversely affect the company's reputation and financial conditions."
+  },
+  {
+   "id": 94,
+   "desc": "Insufficient control over order modifications and project scope of work may lead to cost overruns and revenue loss, ultimately affecting the company profitability and cash flows."
+  },
+  {
+   "id": 95,
+   "desc": "Risks relating to the company process know-how and engineering content may lead to disputes and may adversely affect its revenues, cash flows and financial condition."
+  },
+  {
+   "id": 96,
+   "desc": "Changes in alcohol regulations and restrictions on liquor production or consumption may affect demand for the company's products and may adversely affect its revenues, cash flows and financial condition."
+  },
+  {
+   "id": 97,
+   "desc": "The company is dependent on its Promoters and Directors, the company's other key managerial personnel, senior management personnel and employees (including qualified and skilled personnel with technical expertise) for the continued success of its business through their continuing services and strategic guidance and support and if the company is unable to recruit and retain such personnel, its business, results of operations, financial condition and cash flows may be adversely affected."
+  },
+  {
+   "id": 98,
+   "desc": "Certain sections of this Red Herring Prospectus contain information from the Credence Report which has been commissioned by the company and any reliance on such information for making an investment decision in this Offer is subject to inherent risks."
+  },
+  {
+   "id": 99,
+   "desc": "The company's business and results of operations may be adversely affected if the company is unable to secure more orders for utilizing its additional capacity following the installation of additional plant and machinery from the proceeds of the Offer."
+  },
+  {
+   "id": 100,
+   "desc": "The company is significantly dependent on its in-house design and engineering team and any inability to retain, train or attract suitably skilled personnel for these functions may adversely affect its business, operations and growth prospects."
+  },
+  {
+   "id": 101,
+   "desc": "The company's business is dependent on adequate working capital, and any inability to obtain or manage sufficient working capital may adversely affect its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 102,
+   "desc": "The company's business operations may be disrupted by an interruption in power supply which may impact its business operations."
+  },
+  {
+   "id": 103,
+   "desc": "The company has significant capital expenditure requirements and may requires additional financing in the future. Its inability to obtain such financing on time or on acceptable terms may adversely affect the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 104,
+   "desc": "The Company will not receive any proceeds from the Offer for Sale portion."
+  },
+  {
+   "id": 105,
+   "desc": "The company's business is subject to seasonal variations and adverse weather conditions, particularly during the monsoon season, which may adversely affect its operations and financial performance."
+  },
+  {
+   "id": 106,
+   "desc": "The company's inability to meet its obligations, including compliance with financial and other covenants under the company's debt financing arrangements, could adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 107,
+   "desc": "The company's products are subject to stringent quality standards, and any failures to meet such standards may result in order cancellations, product recalls, warranty or liability claims, and could adversely affect its business, financial condition, results of operations, cash flows and reputation."
+  },
+  {
+   "id": 108,
+   "desc": "The company's manufacturing operations are concentrated in two states Karnataka and Rajasthan, exposing it to regional and local risks. Any significant disruption in these regions could materially and adversely affect the company's manufacturing operations, business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 109,
+   "desc": "Delays or gaps in required project documentation may postpone handover and payments and may adversely affect the company's revenue, cash flows and financial condition."
+  },
+  {
+   "id": 110,
+   "desc": "There may be an adverse impact on the company's business, results of operations and financial condition due to implementation of the Labour Codes and other changes in labour laws."
+  },
+  {
+   "id": 111,
+   "desc": "The company's insurance coverage may be inadequate or may not respond as expected and may adversely affect its and may adversely affect the company's ability to recover losses, causing increased costs, liquidity pressures, and a negative impact on its results of operations."
+  },
+  {
+   "id": 112,
+   "desc": "Limitations in the company's spares and service network may impact warranty and AMC performance, and may adversely affect its revenue and results of operation."
+  },
+  {
+   "id": 113,
+   "desc": "Obsolescence in controls and automation may increase costs as well as warranty exposure which can lead to adverse effect of the company's margins, cash flows and financial condition."
+  },
+  {
+   "id": 114,
+   "desc": "Dependence on unsecured loans from the company's Promoters/Promoter Group, which are repayable on demand and without security, may adversely affect its liquidity, business, results of operations and financial condition."
+  },
+  {
+   "id": 115,
+   "desc": "The company is subject to restrictive covenants under its financing agreements, which may limit the company operational and financial flexibility, and any failures to comply with such covenants could adversely affect its business, financial condition, and results of operations."
+  },
+  {
+   "id": 116,
+   "desc": "Exchange rate fluctuations may adversely affect the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 117,
+   "desc": "The company has entered into and may enters into related party transactions in the future also, which may involve conflicts of interest and may adversely affect its results of operations."
+  },
+  {
+   "id": 118,
+   "desc": "The company intends to utilize a portion of the Net Proceeds for funding its capital expenditure requirements. While the company has shortlisted vendors and obtained quotations from them, the company is yet to place orders or enters into definitive agreements with the vendors in relation to such capital expenditure requirements."
+  },
+  {
+   "id": 119,
+   "desc": "Objects of the Fresh Issue for which the funds are being raised have not been appraised by any bank or financial institution and any variation in the utilization of the company's Net Proceeds as disclosed in this Red Herring Prospectus would be subject to certain compliance requirements, including prior shareholders approval."
+  },
+  {
+   "id": 120,
+   "desc": "Some portions of the company's Offer Proceeds are proposed to be utilized for general corporate purposes which constitute [?] % of the Offer Proceed. As on date the company has not identified the use of such funds."
+  },
+  {
+   "id": 121,
+   "desc": "The company's directors does not have any prior experience of being a director in any other listed company in India and this may present certain potential challenges for the Company and in the event of any material non-compliance where its directors are held liable and responsible, the company may have to appoint new directors."
+  },
+  {
+   "id": 122,
+   "desc": "A part of the Net Proceeds will be utilized for the repayment of a Term Loan availed of by the Company. Accordingly, the utilization of the Net Proceeds to the extent being used for the repayment of loan will not result in creation of any tangible assets."
+  },
+  {
+   "id": 123,
+   "desc": "The company is exposed to risks of theft, damage, or loss of goods during transit, which could materially impact its business and financial condition."
+  },
+  {
+   "id": 124,
+   "desc": "The company may faces construction-related risks, including delays, cost overruns, regulatory challenges, and execution issues, which could adversely affect its growth strategy, operations, and financial performance."
+  },
+  {
+   "id": 125,
+   "desc": "The company has not made any alternate arrangements for meeting its capital requirements for the Objects of the Offer. Further the company has not identified any alternate source of financing the Objects of the Offer. Any shortfall in raising / meeting the same could adversely affect its growth plans, business operations and financial condition."
+  },
+  {
+   "id": 126,
+   "desc": "The company may not successfully implement its business strategy, which may adversely affect the company's growth, results of operations, liquidity and financial position."
+  },
+  {
+   "id": 127,
+   "desc": "Any cybersecurity breach or IT system failures may disrupt operations and may adversely affect its reputation, cash flows and financial condition."
+  },
+  {
+   "id": 128,
+   "desc": "Its Promoters hold Equity Shares in the company and are therefore interested in its performance in addition to their remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 129,
+   "desc": "The objects of the Fresh Issue have not been appraised by any bank or financial institution, and any variation in the proposed utilization of Net Proceeds would requires shareholders approval."
+  },
+  {
+   "id": 130,
+   "desc": "The company has certain contingent liabilities and its financial condition and profitability may be adversely affected if any of these contingent liabilities materialize."
+  },
+  {
+   "id": 131,
+   "desc": "The company depends on third-party transportation service providers, and any disruption or failures in such services may adversely affect its business, financial condition, results of operations, cash flows and reputation."
+  },
+  {
+   "id": 132,
+   "desc": "Effectiveness of the company's marketing and customer acquisition initiatives may be limited and may adversely affect its order inflows, revenues, cash flows and financial position."
+  },
+  {
+   "id": 133,
+   "desc": "Its Promoters and Directors have interests in the Company other than receipt of remuneration and reimbursement of expenses, which may create potential conflicts of interest."
+  },
+  {
+   "id": 134,
+   "desc": "One of the company's Promoters is a non-resident Indian (NRI) and due to limited physical availability in India and additional regulatory requirements, this may adversely affect governance, decision-making timelines and compliance and may adversely affect the company's results of operations, liquidity and financial position."
+  },
+  {
+   "id": 135,
+   "desc": "One of the company's Directors holds directorships in other companies, which may result in a potential conflict in allocation of time and may affect his ability to devote sufficient attention to the Company."
+  },
+  {
+   "id": 136,
+   "desc": "The company's Promoter and the Promoter Group will jointly continue to retain majority shareholding in the Company after the Offer, which will allow them to determine the outcome of the matters requiring the approval of shareholders."
+  },
+  {
+   "id": 137,
+   "desc": "The average cost of acquisition of Equity Shares by the company's Promoters could be lower than the Offer Price."
+  },
+  {
+   "id": 138,
+   "desc": "The company has not paid any dividends in the last five Financial Years. Its ability to pay dividends in the future will depends upon future earnings, financial condition, cash flows, working capital requirements and capital expenditures."
+  },
+  {
+   "id": 139,
+   "desc": "The company's Equity Shares have never been publicly traded and may experience price and volume fluctuations following the completion of the Offer, an active trading market for the Equity Shares may not develop, the price of its Equity Shares may be volatile and the Investors may be unable to resell their Equity Shares at or above the Offer Price or at all."
+  },
+  {
+   "id": 140,
+   "desc": "A third party could be prevented from acquiring control of the Company because of anti-takeover provisions under Indian law."
+  },
+  {
+   "id": 141,
+   "desc": "The requirements of being a listed company may strain its resources and distract management."
+  },
+  {
+   "id": 142,
+   "desc": "There is no guarantee that the Equity Shares issued pursuant to the Offer will be listed on the EMERGE Platform of NSE Platform in a timely manner or at all."
+  },
+  {
+   "id": 143,
+   "desc": "The company may requires further equity issuance, which will lead to dilution of equity and may affect the market price of its Equity Shares."
+  },
+  {
+   "id": 144,
+   "desc": "The company may raise additional funds through incurring debt to satisfy its capital needs, which the company may not be able to procure."
+  }
+ ],
+ "about": "We are an engineering led original equipment manufacturer executing turnkey greenfield and brownfield projects across various industries, which include, Breweries (Craft and Microbreweries), Distilleries, Food and Beverages, Malt Spirit and Blending, Extraction Plants, FMCG (Fast Moving Consumer Goods) and Pharmaceuticals.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 283200
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 283200
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3600,
+   "amt": 424800
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 8400,
+   "amt": 991200
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 9600,
+   "amt": 1132800
+  }
+ ],
+ "slug": "spectraa-technology-solutions-ltd"
+}

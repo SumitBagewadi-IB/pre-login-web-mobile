@@ -1,0 +1,431 @@
+{
+ "compDetails": {
+  "ipoId": 97148,
+  "compName": "Tmc Transformers India Ltd",
+  "ind": null,
+  "logoUrl": "http://complogosapi.cmots.com/complogodata/TmcTransformersIndiaLtd_68819945_97148.png",
+  "isin": "INE1EKW01013",
+  "slug": "tmc-transformers-india-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-12-04",
+  "endDt": "2026-12-08",
+  "listedDt": "2026-12-11",
+  "allotDt": "2026-12-09",
+  "creditOfShares": "2026-12-10",
+  "initiationOfRefunds": "2026-12-10",
+  "compCategory": "Mainboard",
+  "lowLt": 611,
+  "uppLt": 642,
+  "lotSize": 23,
+  "exchange": [],
+  "discount": null,
+  "issueSize": 550
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 395.21,
+    "totalProfit": 95.71,
+    "totalRevenue": 417.24
+   },
+   {
+    "year": 2025,
+    "totalAssets": 172.13,
+    "totalProfit": 46.65,
+    "totalRevenue": 271.69
+   },
+   {
+    "year": 2024,
+    "totalAssets": 94.52,
+    "totalProfit": 15.1,
+    "totalRevenue": 247.53
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 393.82,
+    "totalProfit": 79.58,
+    "totalRevenue": 416.9
+   },
+   {
+    "year": 2025,
+    "totalAssets": 153.23,
+    "totalProfit": 32.89,
+    "totalRevenue": 271.19
+   },
+   {
+    "year": 2024,
+    "totalAssets": 92.25,
+    "totalProfit": 9.8,
+    "totalRevenue": 260.2
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-12-04",
+   "qib": 0,
+   "nii": 0.548340747843474,
+   "employee": 1.51106894370651,
+   "retail": 1.71872358929189,
+   "total": 0.47
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Established transformer manufacturer with a demonstrated transition towards higher MVA / kV classes, supporting improved margins and customer profile."
+  },
+  {
+   "id": 2,
+   "desc": "Proven track record in supplying to the high-entry-barrier railway sector, supported by RDSO approvals across multiple transformer classes."
+  },
+  {
+   "id": 3,
+   "desc": "In-house design and engineering capabilities supported by comprehensive certification and testing infrastructure."
+  },
+  {
+   "id": 4,
+   "desc": "Integrated manufacturing capabilities with backward-integrated CRGO processing supporting efficiency, performance and lead time advantages."
+  },
+  {
+   "id": 5,
+   "desc": "Strong track record of revenue growth and profitability with continued visibility supported by our order book."
+  },
+  {
+   "id": 6,
+   "desc": "Experienced leadership team with deep domain expertise and execution track record in transformer manufacturing."
+  }
+ ],
+ "risks": [
+  {
+   "id": 72,
+   "desc": "Our Company derives a substantial portion of its revenue from sale of transformers in the railways sector. During the three months period ended June 30, 2026 and Fiscal 2026, Fiscal 2025 and Fiscal 2024, we derived Rs. 547.20 million, Rs. 1,760.49 million, Rs. 771.98 million and Rs. 758.84 million which constituted 36.35%, 42.19%, 28.41% and 30.66% of our revenue from operations, from sale of transformers to the railways sector. Any delay in tendering, award and execution of railways projects or any reduction in demand, budgetary allocation, or capital expenditure by the railways sector could adversely affect our business, results of operations, financial condition, and cash flows."
+  },
+  {
+   "id": 73,
+   "desc": "We derive a substantial portion of our revenue from operations from our top 10 customers. During the three months period ended June 30, 2026 and Fiscal 2026, Fiscal 2025 and Fiscal 2024, our top 10 customers contributed Rs. 1,455.63 million, Rs. 3,114.46 million, Rs. 1,689.23 million and Rs. 1,502.97 million which constituted 96.71%, 74.65%, 62.17 % and 60.72%, respectively, of our revenue from operations. Any loss of any such customers, reduction in orders, adverse changes in their business or financial condition, payment delays could adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 74,
+   "desc": "Our business is largely dependent on top 10 suppliers being able to procure and provide us with our raw materials. During the three months period ended June 30, 2026 and Fiscal 2026, Fiscal 2025 and Fiscal 2024, purchases from our top 10 suppliers amounted to Rs. 632.44 million, Rs. 1,900.08 million, Rs. 1,056.73 million and Rs. 1,073.48 million, respectively, constituting 75.62%, 79.92%, 63.32% and 53.38%, respectively of the cost of goods sold. We do not have long-term supply arrangements with our suppliers. If one or more of our existing suppliers discontinue their supplies to us, or any inability on our part to procure raw materials from alternate suppliers in a timely manner, or on commercially acceptable terms, the same may adversely affect our business, financial condition and results of operations."
+  },
+  {
+   "id": 75,
+   "desc": "Our ability to generate revenue and maintain profitability depends on sustaining adequate capacity utilisation levels at our manufacturing facilities, and any under-utilisation of our installed capacities, including any reduction in historical utilisation levels of 50.08%, 57.88%, 35.38% and 28.53% at our Transformer Manufacturing Facility and 34.15%, 68.38%, 46.62% and 41.41% at our CRGO Processing Facility during the six-month period ended September 30, 2026 and Fiscals 2026, 2025 and 2024, respectively, may adversely affect our business, future prospects, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 76,
+   "desc": "Our Statutory Auditors have included certain emphasis of matter in their special purpose consolidated interim financial statements for the three-months period ended June 30, 2026 and special purpose consolidated financial statements for the last three years and CARO observations in audit reports of the standalone statutory audited financial statements of our Company and the subsidiary, and there is no assurance that such emphasis of matters or CARO observations will not form part of our financial statements for future periods, which, if included, may have an adverse impact on our results of operations."
+  },
+  {
+   "id": 77,
+   "desc": "Our Promoter, members of our Promoter Group and certain Shareholders who have held certain special rights in the three years preceding the date of this Red Herring Prospectus may have acquired Specified Securities at prices that may differ from the Issue Price."
+  },
+  {
+   "id": 78,
+   "desc": "Our business is working capital intensive and requires a significant amount of working capital in the ordinary course of business including for the purposes of procurement of raw materials, funding inventory and trade receivable and our Company proposes to utilize Rs. 1,659.52 million of the Net Proceeds towards our working capital requirements for Fiscal 2027 and Fiscal 2028. There can be no assurance that we will be able to effectively manage our working capital. If we fail to effectively implement sufficient internal control procedures and management systems to manage our working capital and other sources of financing, we may have insufficient capital to maintain and grow our business which could have a material adverse effect on our business, results of operations and financial condition."
+  },
+  {
+   "id": 79,
+   "desc": "We intend to expand our transformer manufacturing capabilities, by entering into manufacturing of Extra High Voltage (\"EHV\") transformers with higher MVA class, a segment in which we have limited operating experience, and our ability to successfully implement such expansion and utilise the enhanced capacity will depend on our ability to develop, manufacture and commercialize such products and secure adequate customer orders. Any failure to do so or any under-utilisation of the expanded capacity may adversely affect our business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 80,
+   "desc": "We operate our Registered Office and Transformer Manufacturing Facility from premises leased from our Promoter Group entity, United Insulation Industries (a proprietorship firm of our Promoter). There can be no assurance that these lease arrangements shall be renewed upon termination or that we shall be able to obtain other premises on lease on same or similar commercial terms, which could adversely affect our business, results of operations, financial conditions and cash flows."
+  },
+  {
+   "id": 81,
+   "desc": "Our Subsidiary, Anshuman Transpower System Private Limited derives majority of its revenues from sale of processed CRGO electrical steel to our Company, and changes in internal business arrangements or disruption in such inter-company relationship could adversely affect its business, results of operations and cash flows, and consequently our consolidated business and financial condition."
+  },
+  {
+   "id": 82,
+   "desc": "$2c"
+  },
+  {
+   "id": 83,
+   "desc": "Our Company was historically associated with TMC Italia S.p.A. and originated as its Indian subsidiary. Although we currently operate as an independent transformer manufacturer with no affiliation to TMC Italia S.p.A. or other similar named entities, any perceived similarity may lead to confusion among certain investors. Any commencement or expansion of commercial activities by such entities in the Indian or global transformer market may give rise to significant risks of consumer confusion, reputational harm, and adverse impact on the competitive position of our Company."
+  },
+  {
+   "id": 84,
+   "desc": "We have in the past entered into related party transactions and may continue to do in the future. We cannot assure you that we could not have achieved more favourable terms had such transactions not been entered into with related parties, which may adversely affect our business and results of operations."
+  },
+  {
+   "id": 85,
+   "desc": "The Issue Price, market capitalisation to revenue multiple and price to earnings ratio based on the Issue Price of our Company, may not be indicative of the market price of the Equity Shares on listing. Further, average P/E of the listed peer set is 40.21 while our Company's P/E will be at premium of [*] times at the higher price band and [*] times at the lower price band."
+  },
+  {
+   "id": 86,
+   "desc": "Our Company has outstanding loans aggregating to Rs. 470.22 million as on September 30, 2026, and has experienced delays in payment of two instalments each in Fiscal 2026 and Fiscal 2025 in relation to its vehicle loan. Any breach of terms under our financing arrangements or our inability to comply with repayment and other covenants in the financing agreements could adversely affect our business, financial condition, cash flows and credit rating."
+  },
+  {
+   "id": 87,
+   "desc": "Our inability to maintain, protect and enforce our intellectual property rights, could adversely affect our business, results of operations and financial condition. Further, we may be subject to risks of infringement claims."
+  },
+  {
+   "id": 88,
+   "desc": "Certain of our borrowings are supported by personal guarantees provided by our Promoter, some of our promoter group members and our Subsidiary, and we have also provided a corporate guarantee in connection with borrowings availed by our Subsidiary. Any revocation, withdrawal or non-renewal of such guarantees, or any requirement by lenders for alternative credit support, may adversely affect our financing arrangements, liquidity and financial condition."
+  },
+  {
+   "id": 89,
+   "desc": "We are required to obtain various statutory and regulatory permits and approvals to operate our business which requires us to comply with certain terms and conditions to continue our operations. Failure to obtain, maintain or comply with the requisite approvals, licenses and permits, including those for our Proposed Facility, may adversely affect our business, reputation, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 90,
+   "desc": "Our Company is exposed to risks relating to damage to plant and machinery, finished goods, inventory and other assets. In Fiscal 2026, there has been an instance of fire at our Transformer Manufacturing Facility, an instance of loss of transformer due to fire during transit and in Fiscal 2027, there has been an instance of damage to a vehicle in an accident which has resulted into a cumulative loss of ? 20.77 million. Any such incidents in future may result in operational disruption, loss of revenue, increased costs, customer claims, reputational harm and uninsured or underinsured losses, which could materially and adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 91,
+   "desc": "Our Promoter Group entity, United Insulation Industries (partnership firm) is authorized by its constitutional documents to engage in similar business activities as our Company. Although our Company has entered into a non-compete agreement dated June 12, 2026 with such entity, any actual or potential conflicts of interest, and their decisions may not always align with those of other shareholders and could result in actions that adversely affect our business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 92,
+   "desc": "We are unable to trace certain of our corporate filings with respect to certain corporate records and secretarial forms filled by us with the Registrar of Companies. There were certain instance of delayed fillings and factual inaccuracy in our corporate filings. Any action taken against our Company in relation to such discrepancies may adversely affect our business, financial condition, results of operations and reputation. We cannot assure you that no legal proceedings or regulatory actions will be initiated against our Company in the future in relation to such matters, which may adversely impact our financial condition and reputation."
+  },
+  {
+   "id": 93,
+   "desc": "Our Company has sanctioned unsecured loans aggregating to ?200.00 million as on September 30, 2026. These unsecured loans are repayable on demand and there is no fixed repayment schedule for the same. Any such repayment obligation could adversely and materially affect the business, results of operations and financial condition of our Company."
+  },
+  {
+   "id": 94,
+   "desc": "Our Company has sanctioned unsecured loans aggregating to ?200.00 million as on September 30, 2026. These unsecured loans are repayable on demand and there is no fixed repayment schedule for the same. Any such repayment obligation could adversely and materially affect the business, results of operations and financial condition of our Company."
+  },
+  {
+   "id": 95,
+   "desc": "Some of our listed peers have performed better in relation to certain key performance indicators such as Gross Profit, Operating EBITDA and PAT during the three months period ended June 30, 2026 and Fiscal 2026, Fiscal 2025 and Fiscal 2024. We cannot assure you that we will in the future perform better than our peers in relation to these key performance indicators or the other key performance indicators disclosed in the RHP. Accordingly, the investors must rely on their own examinations of key performance indicators of our Company for the purposes of investment in this Issue."
+  },
+  {
+   "id": 96,
+   "desc": "Our current manufacturing operations for our Transformer Manufacturing Facility and CRGO Processing Facility and our Proposed Facility are geographically concentrated in Gujarat. Any adverse development in this region, could materially affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 97,
+   "desc": "Our Promoter, Hriday Narayan R Shukla is unable to trace his educational qualification certificates. In the absence of the documentary evidence, we are unable to independently confirm the correctness and veracity of the information in respect of the education of our Promoter, Hriday Narayan R Shukla."
+  },
+  {
+   "id": 98,
+   "desc": "Our business is subject to seasonal fluctuations, and 65.14%, 59.65% and 69.74% of our total MVA is sold in second half of Fiscal 2026, Fiscal 2025 and Fiscal 2024, respectively. Any slowdown or delay in construction and project execution activities, including demand for transformers from the EPC contractor and industrial customers during the monsoon or rainy season or due to adverse weather conditions, may lead to delay in dispatches and may also adversely affect demand for our products, inventory levels, thereby impacting our business cash flows and results of operations."
+  },
+  {
+   "id": 99,
+   "desc": "The industry in which we operate is cyclical in nature and our business is materially dependent on central and state government policies, procurement frameworks, tendering activity and infrastructure investment patterns. Any adverse changes or delays due to cyclicality in infrastructure investment or public spending patterns may cause significant fluctuations in our order inflows because of which our business, financial condition, results of operations and cash flows could be materially and adversely affected."
+  },
+  {
+   "id": 100,
+   "desc": "The industry in which we operate is cyclical in nature and our business is materially dependent on central and state government policies, procurement frameworks, tendering activity and infrastructure investment patterns. Any adverse changes or delays due to cyclicality in infrastructure investment or public spending patterns may cause significant fluctuations in our order inflows because of which our business, financial condition, results of operations and cash flows could be materially and adversely affected."
+  },
+  {
+   "id": 101,
+   "desc": "Our Company has been assigned credit rating of CARE BBB+; Stable/CARE A2 by Care Edge. Any adverse revision, downgrade, suspension or withdrawal of such rating, or any deterioration in our perceived credit profile, may adversely affect the availability, renewal, size and pricing of our borrowing facilities, which could materially and adversely affect our business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 102,
+   "desc": "We have had instance of delays in payments of statutory dues by our Company in the Fiscal 2026, 2025 and 2024. Any delays in payment of statutory dues in near future may result in prosecution, imposition of penalties and other actions under applicable law, which may have an adverse impact on our reputation, financial condition and cash flows."
+  },
+  {
+   "id": 103,
+   "desc": "A majority of Directors on our Board do not have prior experience of directorship in any of companies listed on recognized stock exchanges, therefore, they will be able to provide only a limited guidance in relation to the affairs of our Company from a listing perspective."
+  },
+  {
+   "id": 104,
+   "desc": "Our operations require us to maintain various insurance policies including but not limited to insurance policies such as fire, burglary, commercial vehicle, motor vehicle and marine cargo, covering our plant and machinery, finished stocks, stock-in-trade, stock in transit and other fixed assets, etc. As on June 30, 2026, the total insurance coverage maintained by our Company and our Material Subsidiary was ? 3,106.16 million which was 155.41% of the insurable assets as per the Restated Consolidated Financial Information. Our insurance coverage may not be sufficient or adequate to protect us against all material hazards or our insurance claims under the insurance policies maintained by us will be honoured fully, which may adversely affect our business, financial condition and results of operations."
+  },
+  {
+   "id": 105,
+   "desc": "We incurred a loss after tax of Rs.63.59 million, excluding other comprehensive income for the three months ended June 30, 2026, primarily due to a non-cash exceptional loss arising from the fair value remeasurement of our Series A CCPS. Our reported loss and any future losses could adversely affect our business, financial condition, results of operations and the trading price of our Equity Shares."
+  },
+  {
+   "id": 106,
+   "desc": "We incurred a loss after tax of Rs.63.59 million, excluding other comprehensive income for the three months ended June 30, 2026, primarily due to a non-cash exceptional loss arising from the fair value remeasurement of our Series A CCPS. Our reported loss and any future losses could adversely affect our business, financial condition, results of operations and the trading price of our Equity Shares."
+  },
+  {
+   "id": 107,
+   "desc": "A portion of our revenues and expenses are denominated in foreign currency. Our revenue from exports contributed 0.03%, 16.49%, 6.08% and 13.74% of our revenue from operations in the three months period ended June 30, 2026 and Fiscal 2026, Fiscal 2025 and Fiscal 2024, respectively, while foreign currency-denominated expenses represented 24.08%, 22.12%, 7.43% and 11.10% of our total expenses, respectively. We do not have a hedging policy in relation to the import of key raw materials such as CRGO electrical and CTC copper, as well as for raw materials procured domestically. Any adverse events, any fluctuations in commodity prices in both domestic and international markets and any volatility in foreign exchange rates or import-related costs or changes in laws and duties in relation to imports and exports could have an adverse impact on our business, revenue operations, financial condition and cash flows."
+  },
+  {
+   "id": 108,
+   "desc": "The company relies on third-party logistics service providers for the transportation of its products to the company's customers. During the three months period ended June 30, 2026 and Fiscal 2026, Fiscal 2025 and Fiscal 2024, its incurred Rs.50.20 million, Rs.89.35 million, Rs.42.65 million Rs.48.62 million, towards freight, clearing and forwarding which constituted 4.75%, 3.06%, 2.03%, 2.13%, respectively of total expenses. The company's reliance on third-party logistics providers for product transportation and distribution exposes it to risks of delay, disruption, or refusal of timely delivery could adversely affect the company's business, results of operations and cash flow. Further, the company does not have any long-term arrangements/agreements with its logistics providers, which may exacerbate the above risks."
+  },
+  {
+   "id": 109,
+   "desc": "The success of the company's business depends on its management, including the company's Promoter, Directors, Key Managerial Personnel and Senior Management, and on its operational workforce. The company's inability to retain them or to recruit highly skilled technical personnel that are necessary for its business could adversely affect the company's business."
+  },
+  {
+   "id": 110,
+   "desc": "The company is subject to stringent testing requirements, including short-circuit testing, as well as strict quality standards, audits and inspections and any product defect issues or failures by the company and its ability to maintain quality of products, or the company failures to adhere to customer specifications or its raw material suppliers failures to comply with quality standards, may lead to the cancellation of existing and future orders, recalls or exposure to potential product liability claims by its customers which could have a material adverse effect on the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 111,
+   "desc": "The Company has filed suo-moto adjudication applications for non-compliance with certain provisions under Companies Act, 2013. Consequently, its may be subject to adverse regulatory actions and penalties for any past or future non-compliance, and the company's business, financial condition and reputation may be adversely affected."
+  },
+  {
+   "id": 112,
+   "desc": "During the three months period ended June 30, 2026 and Fiscal 2026, Fiscal 2025 and Fiscal 2024, the company derived Rs. 547.20 million, Rs. 1,760.49 million, Rs. 771.98 million and Rs. 758.84 million which constituted 36.35%, 42.19%, 28.41% and 30.66% of its revenue from operations, and Rs. 28.48 million, Rs. 96.82 million, Rs. 20.56 million and Rs. 50.87 million which constituted 1.89%, 2.32%, 0.76% and 2.05% of the company's revenue from operations, from sale of transformers to the railway sector and metro rail respectively. The company's ability to secure orders from railway sector and metro rail depends on maintaining approved vendor status, technical qualifications, certifications and empanelment, and any suspension, cancellation or failures to obtain or renew such approvals could materially and adversely affect the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 113,
+   "desc": "During the three months period ended June 30, 2026 and Fiscal 2026, Fiscal 2025 and Fiscal 2024, the company derived Rs. 547.20 million, Rs. 1,760.49 million, Rs. 771.98 million and Rs. 758.84 million which constituted 36.35%, 42.19%, 28.41% and 30.66% of its revenue from operations, and Rs. 28.48 million, Rs. 96.82 million, Rs. 20.56 million and Rs. 50.87 million which constituted 1.89%, 2.32%, 0.76% and 2.05% of the company's revenue from operations, from sale of transformers to the railway sector and metro rail respectively. The company's ability to secure orders from railway sector and metro rail depends on maintaining approved vendor status, technical qualifications, certifications and empanelment, and any suspension, cancellation or failures to obtain or renew such approvals could materially and adversely affect the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 114,
+   "desc": "The company's business is largely dependent on project-based orders from customers operating in the railways, metro rail, renewable energy and BESS, private DISCOM and industrial sectors, and the company does not have long-term purchase commitments from them. Any inability to maintain customer relationships, secure repeat orders, qualify for or compete effectively in tender processes where applicable, or otherwise generates new business may adversely affect the company's business, financial condition, results of operations and cash flows. As a result, its order inflows and revenue visibility are subject to variability based on customers project pipelines, tendering activity and capital expenditure cycles. Any slowdown in project execution or the company's inability to secure orders on competitive terms may adversely impact its business, results of operations and cash flows."
+  },
+  {
+   "id": 115,
+   "desc": "The company exports expose it to various risks inherent in international business operations. The company's export revenues constituted Rs.0.42 million, Rs.688.11 million, Rs.165.31 million and Rs.340.06 million, representing 0.03%, 16.49%, 6.08% and 13.74%, respectively, of its revenue from operations in the three months period June 30, 2026 and Fiscal 2026, Fiscal 2025 and Fiscal 2024. The company has exported its products to Nigeria, the USA, the Middle East, Australia, Mexico, Nepal, Spain, Zimbabwe and United Kingdom, on account of which the company may be subject to significant import duties or restrictions and any adverse developments in such jurisdictions or in the company's export operations could materially and adversely affect its business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 116,
+   "desc": "While the company's revenue from operations over the last three Fiscals has grown from Rs.2,475.25 million in Fiscal 2024 to Rs.2,716.85 million in Fiscal 2025 and further to Rs.4,172.35 million in Fiscal 2026, and its revenue from operations for the three months period ended June 30, 2026 was Rs.1,505.18 million the company might not be able to sustain similar growth in future years, and such growth may not translate into sustained profitability or positive cash flows in the future. Any inability to maintain or improve the company's profitability, or to generates positive cash flows from operations, could adversely affect its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 117,
+   "desc": "The company trade payables were Rs.391.70 million, Rs.508.87 million, Rs.316.13 million and Rs.206.36 million as at the three months period ended June 30, 2026 and Fiscal 2026, 2025 and 2024, respectively, and have increased over the last three Fiscals. Further, the company has outstanding dues to creditors, including MSME creditors. Any inability to manage its trade payables, delays in settlement of supplier dues, or adverse changes in supplier credit terms could adversely affect the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 118,
+   "desc": "The company has not yet placed orders in relation to the capital expenditure for the purchase of equipment and machinery for its Proposed Facility amounting to Rs.1,296.00 million proposed to be utilised from Net Proceeds. In the event of any delay in placing the orders, or in the event the vendors are not able to provide the equipment in a timely manner, or at all, it may result in time and cost overruns and the company's business, prospects and results of operations may be adversely affected."
+  },
+  {
+   "id": 119,
+   "desc": "The company has experienced negative net cash flow from operating activities of Rs. (417.08) million and Rs. (98.19) million in the three months period ended June 30, 2026 and Fiscal 2026 respectively, and may continue to have negative cash flows from operating activities in future as well. Such negative cash flows in future could adversely affect the company's results of operations and financial condition and could also impact its ability to service the company's debt obligations in a timely manner and might also requires it to assume additional debt obligations which would in turn increase the company's interest expense."
+  },
+  {
+   "id": 120,
+   "desc": "There are pending tax proceedings and outstanding demands against certain of its Directors. The Company in the past has also received a show cause notice from the Cost Audit Branch, Ministry of Corporate Affairs, Government of India for not filing the cost audit report for the Fiscal 2024. Any adverse decision in such proceedings may render it / them liable to liabilities / penalties and may adversely affect the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 121,
+   "desc": "The company is significantly dependent on import of its primary raw material, i.e., CRGO electrical steel and CTC copper which are critical raw materials for the company's transformer manufacturing operations. During the three months period ended June 30, 2026 and Fiscal 2026, Fiscal 2025 and Fiscal 2024, the company spent Rs. 247.17 million, Rs. 610.89 million, Rs. 121.91 million and Rs. 149.15 million which constituted 32.88%, 23.45%, 6.79% and 7.62%, respectively of cost of material consumed, towards import of CRGO electrical steel and CTC copper. Any disruption in the import supply chain, unavailability of supply, or increase in import costs the company's ability to procure the raw material on commercially acceptable terms due to geopolitical developments, trade policy changes, or global logistics constraints could adversely affect the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 122,
+   "desc": "$2d"
+  },
+  {
+   "id": 123,
+   "desc": "The company's business is dependent on timely access to cost-effective funding; any disruption in credit markets or sudden liquidity stress, may adversely affect its operations, financial condition, and growth plans."
+  },
+  {
+   "id": 124,
+   "desc": "The transformer manufacturing industry in which the company operates are subject to constant improvements and upgradations to higher classes of transformers and technologies. The company presently manufacture dry-type transformers, oil-filled transformers and compact sub-stations with customized technical specifications. If the company is unable to anticipate, identify, understand and respond timely to rapidly evolving technological and market trends to meet its customers demands and to adapt to major changes and shifts in the transformer industry, the company's business may be materially adversely affected."
+  },
+  {
+   "id": 125,
+   "desc": "The company's continued operations at its Manufacturing Facilities are critical to the company's business and any disruption, breakdown or shutdown thereof, could result in the disruption of a significant portion of the company's manufacturing capabilities, significant delays in the transportion of its products and raw materials which may have an adverse effect on the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 126,
+   "desc": "The Company is dependent on third-party contract labourers for several aspects of its manufacturing activities. As on September30, 2026, the company had hired 49contract labourers. Any disruption in the availability of such labour or  the company's  inability  to  attract,  retain  or  efficiently  manage  skilled  and  semi-skilled  contract  labour or  increase  in labour costs may adversely affect the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 127,
+   "desc": "The objects of the Issue for which funds have been raised and proposed deployment of the Net Proceeds of [?] million of the Issue have not been appraised by a bank or a financial institution. The deployment of funds is entirely at the discretion of the company's management and as per the details mentioned in the section titled \"Objects of the Issue\". Any revision in the estimates may requires it to reschedule the company's expenditure and may have a bearing on its expected revenues and earnings. Further, if there are any delays or cost overruns, the company's business, financial condition and results of operations may be adversely affected."
+  },
+  {
+   "id": 128,
+   "desc": "The company operations involve the storage and handling of hazardous materials, and any accident, fire, explosion, leakage, contamination, non-compliance with safety or environmental regulations, or failures to manage such materials appropriately could adversely affect the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 129,
+   "desc": "The company's operations  are  dependent  on  an  uninterrupted  supply  of  power  and  fuel.  Any  disruption,  shortage  or unavailability of power and fuel could affect its manufacturing operations and may have an adverse effect on the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 130,
+   "desc": "The company's products are manufactured as per customer's technical specifications, and in certain cases design requires prior approval from such customer, which may be time-consuming and could result in delays in order execution, delivery and revenue recognition."
+  },
+  {
+   "id": 131,
+   "desc": "The company's Promoter, certain members of Promoter Group, Directors, Key Managerial Personnel and Senior Management have interests in the Company in addition to their normal remuneration or benefits and reimbursement of expenses incurred."
+  },
+  {
+   "id": 132,
+   "desc": "Effective internal controls are necessary for the company to prepare reliable financial reports and effectively avoid fraud. If the company fails to maintain an effective system of internal controls, its may not be able to prepare reliable financial reports and effectively avoid frauds."
+  },
+  {
+   "id": 133,
+   "desc": "The company's business is subject to incidents of vendor, contractor, fraud, theft or embezzlement. Any fraud, theft, or embezzlement by the company's vendors or contractors could adversely affect its reputation, results of operations and financial condition."
+  },
+  {
+   "id": 134,
+   "desc": "Employee misconduct or failures of the company's internal processes or procedures could harm it by impairing the company's ability to attract and retain customers and subject it to significant legal liability and reputational harm, which could adversely affect the company's reputation, business, results from operations, financial conditions and cash flows."
+  },
+  {
+   "id": 135,
+   "desc": "The company relies on its information technology systems for certain of the company operations and their reliability and functionality is critical to its business success. The company uses IT systems primarily for its design and engineering functions through the company's accounting enterprise resource planning (\"ERP\") solution. Cyber security risks, breaches and/or malfunction of any of the company's systems could disrupt its operations and could materially and adversely affect the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 136,
+   "desc": "The company's ability to pay dividends in the future will depends upon its earnings, financial condition, cash flows and capital requirements. While the company has not paid dividend in past; and its cannot assure payment of dividends on the Equity Shares in the future."
+  },
+  {
+   "id": 137,
+   "desc": "The company has included certain non-GAAP financial measures and certain statistical information related to its business, financial condition, results of operations and cash flows in this Red Herring Prospectus. These non-GAAP financial measures and statistical information could vary from any standard methodology that is applicable across the transformer industry and therefore may not be comparable with non-GAAP financial measures or statistical information of similar nomenclature computed and presented by other companies."
+  },
+  {
+   "id": 138,
+   "desc": "Certain sections in this Red Herring Prospectus contain information from the CRISIL Report, which has been commissioned and paid for by the company for the purpose of the Issue. Reliance on information from the CRISIL Report for making an investment decision in the Issue is subject to inherent risks."
+  },
+  {
+   "id": 139,
+   "desc": "The company funding requirements and the proposed deployment of Net Proceeds including capital expenditure for setting up the Proposed Facility are based on management estimates and the Project Report and may vary depending on changes in the company's business plan and external factors."
+  },
+  {
+   "id": 140,
+   "desc": "The company proposes to utilise the Net Proceeds towards funding capital expenditure, part funding of its incremental working capital requirements and general corporate purposes. Any variation in the utilisation of the company's Net Proceeds would be subject to certain compliance requirements, including prior Shareholders approval which may adversely impact its result of operations."
+  },
+  {
+   "id": 141,
+   "desc": "The Company has undertaken bonus issuances in the past by utilizing its reserves; however, such past corporate actions are not indicative of any future bonus issuances or dividend payments."
+  },
+  {
+   "id": 142,
+   "desc": "Upon listing, the company may be subject to additional costs/unanticipated expenses arising from the obligations that a listed public company has to comply with, under the applicable regulatory framework in India."
+  },
+  {
+   "id": 143,
+   "desc": "The company has issued Equity Shares in the last 12 months prior to the date of this Red Herring Prospectus at prices that could be lower than the Issue Price."
+  },
+  {
+   "id": 144,
+   "desc": "There are several threats and challenges posed to the transformer industry. If any of these threats or challenges materialise it can impact the overall financial health of the business the Company and its ability to remain competitive in the market."
+  }
+ ],
+ "about": "$2e",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 23,
+   "amt": 14766
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 299,
+   "amt": 191958
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 322,
+   "amt": 206724
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 67,
+   "shares": 1541,
+   "amt": 989322
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 68,
+   "shares": 1564,
+   "amt": 1004088
+  }
+ ],
+ "slug": "tmc-transformers-india-ltd"
+}

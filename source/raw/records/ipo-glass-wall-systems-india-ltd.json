@@ -1,0 +1,430 @@
+{
+ "compDetails": {
+  "ipoId": 95849,
+  "compName": "Glass Wall Systems (India) Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE644Q01039",
+  "slug": "glass-wall-systems-india-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-09-08",
+  "endDt": "2026-09-10",
+  "listedDt": "2026-09-16",
+  "allotDt": "2026-09-11",
+  "creditOfShares": "2026-09-15",
+  "initiationOfRefunds": "2026-09-15",
+  "compCategory": "Mainboard",
+  "lowLt": 172,
+  "uppLt": 182,
+  "lotSize": 82,
+  "exchange": [
+   "NSE",
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 427.89
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 472.55,
+    "totalProfit": 83.79,
+    "totalRevenue": 456.97
+   },
+   {
+    "year": 2025,
+    "totalAssets": 320.38,
+    "totalProfit": 57.51,
+    "totalRevenue": 278.33
+   },
+   {
+    "year": 2024,
+    "totalAssets": 284.98,
+    "totalProfit": 20.25,
+    "totalRevenue": 304.34
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 591.99,
+    "totalProfit": 75.9,
+    "totalRevenue": 430.02
+   },
+   {
+    "year": 2025,
+    "totalAssets": 292.95,
+    "totalProfit": 43.81,
+    "totalRevenue": 244.76
+   },
+   {
+    "year": 2024,
+    "totalAssets": 263.3,
+    "totalProfit": 11.95,
+    "totalRevenue": 282.17
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-09-08",
+   "qib": 167.927226751537,
+   "nii": 79.7137842954218,
+   "employee": 0,
+   "retail": 33.1773456371757,
+   "total": 81.65
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Market leadership supported by a diversified business model and strong foothold in domestic and international\r\nmarkets."
+  },
+  {
+   "id": 2,
+   "desc": "Marquee client base with proven track record of successful project execution."
+  },
+  {
+   "id": 3,
+   "desc": "Expertise in design and engineering and strategically located manufacturing facility with large capacity and\r\nadvanced infrastructure."
+  },
+  {
+   "id": 4,
+   "desc": "Focused on creating environmentally sustainable high-performance solutions."
+  },
+  {
+   "id": 5,
+   "desc": "Experienced Promoters and management team."
+  }
+ ],
+ "risks": [
+  {
+   "id": 69,
+   "desc": "The company's business is dependent on certain key clients, and its top 10 clients contributed 86.40%, 78.13% and\r\n88.56% of the company's revenue from operations in Fiscals 2026, 2025 and 2024, respectively. The loss of one or\r\nmore of these clients could have an adverse effect on its business prospects, results of operations,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 70,
+   "desc": "The company depends on a limited number of suppliers and the company does not have long term agreements with its suppliers\r\nfor the company's raw materials and volatility in raw material prices and shortages or disruption in their supply\r\ncould adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 71,
+   "desc": "The company derived 45.20%, 41.21%, and 43.38% of its revenue from operations from overseas operations, based on the criteria set out in Ind AS 108 - Operating Segments, in Fiscals 2026, 2025 and 2024, respectively.\r\nAny adverse events in these jurisdictions could have an adverse impact on the company's business, results of\r\noperations, financial condition and cash flows."
+  },
+  {
+   "id": 72,
+   "desc": "If the company fails to integrate or manage acquired companies or businesses efficiently, its overall profitability\r\nand growth plans could be adversely affected."
+  },
+  {
+   "id": 73,
+   "desc": "The company derives a portion of its revenue from the company's domestic faÃ§ade business, which accounted for 48.88%,\r\n46.64%, and 49.34% of its revenue from operations in Fiscals 2026, 2025 and 2024, respectively. Any\r\ndecline in demand for the company's domestic faÃ§ade services could have an adverse impact on its business, results\r\nof operations, financial condition and cash flows."
+  },
+  {
+   "id": 74,
+   "desc": "The company is entirely dependent on its manufacturing facility located in Vile Bhagad, Maharashtra. Any\r\nadverse developments affecting this region or any slowdown, shutdown or unscheduled or prolonged\r\ndisruption in the company  manufacturing could have an adverse effect on its business, results of operations,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 75,
+   "desc": "The company has in the past entered into related party transactions and may continue to do so in the future, which\r\nmay potentially involve conflicts of interest with the equity shareholders."
+  },
+  {
+   "id": 76,
+   "desc": "The company derives a significant portion of its revenues from the states of Maharashtra, that accounted for\r\n13.08%, 20.88%, and 28.43% of the company's revenue from operations in Fiscals 2026, 2025 and 2024, respectively\r\nand Karnataka that accounted for 31.55%, 12.94%, and 21.05% of its revenue from operations in Fiscals\r\n2026, 2025 and 2024, respectively from the company's revenue from operations - Indian operations. Further,\r\nrevenue from operations - Indian operations and overseas operations are based on the criteria set out in\r\nInd AS 108 - Operating Segments. Any adverse developments in such regions, could have an adverse\r\nimpact on its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 77,
+   "desc": "The premises of manufacturing facility is on a leasehold basis and the premises of certain of branch\r\noffices and guest houses are on leave and license basis. If the company fails to renew these leases and leave and\r\nlicense agreements on competitive terms or if the company is unable to manage its rental costs, the company's business,\r\nresults of operations, financial condition and cash flows would be adversely affected."
+  },
+  {
+   "id": 78,
+   "desc": "If the company fails to protect or incur significant costs in defending its intellectual property or if the company infringe the\r\nintellectual property rights of others, its business, results of operation, financial condition and cash flows\r\ncould be adversely affected."
+  },
+  {
+   "id": 79,
+   "desc": "The company's inability to effectively manage its growth or implement the company's growth strategies may have an adverse\r\neffect on its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 80,
+   "desc": "The company's contracts are project specific and are typically awarded to it on satisfaction of prescribed prequalification\r\ncriteria and following a competitive bidding process and are not long-term in nature. Its\r\ngenerated 52.75%, 79.75%, and 90.70% of the company's revenue in Fiscals 2026, 2025 and 2024, respectively,\r\nfrom projects awarded to its following a competitive bidding process. The company's business, cash flows and its\r\nfinancial condition may be adversely affected if the company is unable to successfully bid for new projects."
+  },
+  {
+   "id": 81,
+   "desc": "The company's business requires working capital. Any failures in arranging adequate working capital for its\r\noperations may adversely affect the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 82,
+   "desc": "The company's inability to collect receivables in time or at all and default in payment from its clients could result\r\nin the reduction of the company's profits and affect its cash flows."
+  },
+  {
+   "id": 83,
+   "desc": "The company's business and results of operations are significantly dependent on its brand, and as on the date of\r\nthis Red Herring Prospectus, its application for the registration of the logo under the Company's name\r\nis pending. Any dilution or damage to its brand in any manner or any authorized use of the company's logo pending\r\nthe registration may adversely affect its business reputation, results of operations, financial condition\r\nand cash flows."
+  },
+  {
+   "id": 84,
+   "desc": "The company operations involve activities and handling of machinery which are hazardous in nature and could\r\nresult in a suspension of operations and/or the imposition of civil or criminal liabilities which could\r\nadversely affect the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 85,
+   "desc": "The company's inability to adopt new technologies for its manufacturing processes could adversely affect the company's\r\nbusiness, results of operations, financial condition and cash flows. Changes in technologies may render\r\nits current technologies obsolete or requires the company to undertake substantial capital investments, which could\r\nadversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 86,
+   "desc": "The company's business is dependent on the performance of the real estate sector, both in the Indian and overseas\r\nmarkets. Any adverse changes in the conditions affecting the real estate sector can adversely impact its\r\nbusiness, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 87,
+   "desc": "The company's Statutory Auditor has included certain qualifications and certain modifications in their auditor report\r\nand in the annexure to their audit report on the Companies (Auditor's Report) Order, 2020 on the\r\nstatutory financial statements for the year ended March 31, 2024 and any such modification or\r\nqualification in the auditors' report on its statutory financial statements in the future may adversely\r\naffect the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 88,
+   "desc": "The company intends to utilize a portion of the Net Proceeds for funding its capital expenditure requirements. The company\r\nfailures to obtain the requisite approvals in a timely manner and its inability to successfully undertake\r\nsuch capital expenditure within the estimated cost could have a material adverse effect on the company's business,\r\noperations, prospects or financial results."
+  },
+  {
+   "id": 89,
+   "desc": "The company intends to utilize a portion of the Net Proceeds for funding capital expenditure requirement for setting\r\nup of a glass processing unit (\"GPU Project\") as part of planned backward integration of the Company\r\nat its Vile Bhagad Facility. The company's inability to successfully undertake such capital expenditure within the\r\nestimated cost could have a material adverse effect on its business, operations, prospects or financial\r\nresults."
+  },
+  {
+   "id": 90,
+   "desc": "The company's Statutory Auditors examination report on its Restated Consolidated Financial Information disclose\r\ncertain emphasis of matters and modifications which were included in the auditors reports on\r\nconsolidated financial statements of the Company and its Subsidiary, Yes Systems (the \"Group\") as at\r\nand for year ended March 31, 2026, Ind AS financial statements of the Company as at and for year ended\r\nMarch 31, 2025, special purpose Ind AS financial statements of the Company as at and for the year ended\r\nMarch 31, 2024, Ind AS financial statements of Yes Systems as at and for the year ended March 31, 2025\r\nand special purpose Ind AS financial statements of the Yes Systems as at and for the year ended March\r\n31, 2024."
+  },
+  {
+   "id": 91,
+   "desc": "The company is dependent on third parties for certain operational processes and any failures by these third parties\r\nto meet required quality standards could have an adverse impact on its business, results of operations,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 92,
+   "desc": "The company's business is manpower intensive. Its business may be adversely affected by work stoppages, increased\r\nwage demands by its employees, or an increase in minimum wages, and if the company is unable to engage new\r\nemployees at commercially attractive terms."
+  },
+  {
+   "id": 93,
+   "desc": "The company's domestic faÃ§ade EPC solutions business is undertaken as EPC contracts. Any changes in the scope\r\nor price or an early termination of such contracts may have an adverse impact on its business, results of\r\noperations, financial condition and cash flows."
+  },
+  {
+   "id": 94,
+   "desc": "Failures to anticipate and develop new product offerings and services and enhance existing execution\r\ncapabilities in order to keep pace with rapid changes in technology and industry may have an adverse\r\neffect on the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 95,
+   "desc": "The company is subject to risks associated with expansion into new geographic regions."
+  },
+  {
+   "id": 96,
+   "desc": "Costs incurred by the company towards completing a project could vary substantially from the assumptions used by\r\nit. If the company is unable to recover certain or all of the additional expenses incurred during the project, its\r\nfinancial condition, results of operation and cash flows may be adversely affected."
+  },
+  {
+   "id": 97,
+   "desc": "There have been certain instances of delays in payment of statutory dues by the company in the past. Any delay in\r\npayment of statutory dues by the company in future, may result in the imposition of penalties and in turn may have\r\nan adverse effect on its business, financial condition, results of operation and cash flows."
+  },
+  {
+   "id": 98,
+   "desc": "The company's projects are exposed to various implementation and other risks and uncertainties in relation to its\r\ndomestic faÃ§ade EPC solutions vertical, which may adversely affect the company's business, results of operations\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 99,
+   "desc": "Its may be subject to additional or increased tariffs or other trade-restrictive measures which could raise\r\nthe company cost of sales and erode the price competitiveness of its products in the USA, which may have an\r\nadverse impact on the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 100,
+   "desc": "The company has capital expenditure requirements and may requires additional capital and financing in the future\r\nand its operations could be curtailed if the company is unable to obtain the required additional capital and\r\nfinancing when needed."
+  },
+  {
+   "id": 101,
+   "desc": "The Company and one of its Subsidiaries, Yes Systems Private Limited are involved in certain tax\r\nproceedings. Any adverse decision in such proceedings may have an adverse effect on the company's business, results\r\nof operations, financial condition and cash flows."
+  },
+  {
+   "id": 102,
+   "desc": "The company has certain contingent liabilities as per Ind AS 37 - Provisions, Contingent Liabilities and\r\nContingent Assets that have been derived from the Restated Consolidated Financial Information, as of\r\nMarch 31, 2026, which if they materialize, may adversely affect its business, results of operations,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 103,
+   "desc": "The company's faÃ§ade solutions are susceptible to engineering risks by virtue of faÃ§ade solutions being complex\r\nengineered systems and any engineering defects or mechanical failures of these systems may have an\r\nadverse impact on its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 104,
+   "desc": "The faÃ§ade solutions industry is intensely competitive and the company's inability to compete effectively may\r\nadversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 105,
+   "desc": "If the company fails to ensure the confidentiality of its technical knowledge and process know-how, the company may suffer\r\na loss of its competitive advantage."
+  },
+  {
+   "id": 106,
+   "desc": "The company's contracts include a defect liability retention clause, which may cause strained cash flows and have\r\nan adverse impact on its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 107,
+   "desc": "Failures to obtain or renew approvals, licenses, registrations and permits to operates the company's business in a\r\ntimely manner, or at all, may adversely affect its business, financial condition, results of operations and\r\ncash flows."
+  },
+  {
+   "id": 108,
+   "desc": "The objects of the Fresh Issue for which the funds are being raised have not been appraised by any bank\r\nor financial institutions. Any variation in the utilization of the company Net Proceeds as disclosed in this Red\r\nHerring Prospectus would be subject to certain compliance requirements, including prior Shareholders\r\napproval."
+  },
+  {
+   "id": 109,
+   "desc": "If there is any under-utilisation or non-utilisation of the glass processing unit (\"GPU\"), it will affect the company's\r\nability to absorb fixed costs and thus may adversely impact its financial performance."
+  },
+  {
+   "id": 110,
+   "desc": "The deployment of funds raised through the Fresh Issue shall not be subject to any monitoring by external\r\nindependent agency and shall be purely dependent on the discretion of the management of the Company."
+  },
+  {
+   "id": 111,
+   "desc": "The company's ability to access capital at attractive costs depends on its credit ratings. The company's credit ratings have been\r\ndowngraded in the past. any future downgrade in its credit ratings may restrict the company access to capital and\r\nthereby adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 112,
+   "desc": "The company has recently completed its capacity expansion, and the company's backward integration plans are currently\r\nongoing and based on internal management estimates. There can be no assurance that the expanded\r\ncapacity or the proposed backward integration will generates the anticipated revenues, which may have an\r\nadverse impact on its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 113,
+   "desc": "The company's Promoters Jawahar Hariram Hemrajani and Eshan Hariram Hemrajani have provided personal\r\nguarantees for the loans availed by M. J. Infrastructure Enterprises Private Limited (formerly known as\r\nYes FaÃ§ade Systems Private Limited) and M.J. Infotech Co. The Promoters may provide additional\r\nguarantees in the future and any failures or default in repaying such loans could trigger repayment\r\nobligations on its Promoters, which may also impact the company's Promoters' ability to effectively service their\r\nobligations as its Promoters and thereby, adversely impact the company's business and operations."
+  },
+  {
+   "id": 114,
+   "desc": "The Company has issued Equity Shares during the preceding one year at a price that may be below the\r\nOffer Price."
+  },
+  {
+   "id": 115,
+   "desc": "Grants of stock options under the company's employee stock option plans may result in a charge to its profit and\r\nloss account and will, to that extent, reduce the company's profit."
+  },
+  {
+   "id": 116,
+   "desc": "The company has relied on examination certificates as documents evidencing educational qualifications for its\r\none of the company's Promoters, Director, and Key Managerial Personnel. Additionally, one of its Directors and a\r\nmember of the company's senior management are unable to trace copies of any documents pertaining to their\r\neducational qualifications."
+  },
+  {
+   "id": 117,
+   "desc": "The company is dependent on third parties for the transportation, timely delivery and installation of its product\r\nofferings and have not entered into any long-term arrangements with such third party logistics providers.\r\nAny failures by or loss of a third party transport service provider could result in delays and increased costs,\r\nwhich may adversely affect the company's business."
+  },
+  {
+   "id": 118,
+   "desc": "The company's insurance coverage may not be adequate, or its may incur uninsured losses or losses in excess of the company's\r\ninsurance coverage which could have an adverse impact on its business, results of operations, financial\r\ncondition and cash flows."
+  },
+  {
+   "id": 119,
+   "desc": "The company is required to furnish financial and performance bank guarantees as part of its EPC business and\r\nfor the company overseas operations. Its inability to arrange such guarantees or the invocation of such\r\nguarantees may adversely affect the company's cash flows and financial condition."
+  },
+  {
+   "id": 120,
+   "desc": "The company has incurred indebtedness and an inability to obtain further financing or to comply with repayment and other covenants in its financing agreements could adversely affect the company's business, results of\r\noperations, financial condition and cash flows."
+  },
+  {
+   "id": 121,
+   "desc": "Any failures to comply with quality standards may lead to warranty claims, cancellation of existing and\r\nfuture orders and could negatively impact the company's business, financial performance, results of operations,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 122,
+   "desc": "Improper storage and handling of raw materials and finished products may cause damage to the company's\r\ninventory leading to an adverse effect on its business, results of operations, financial condition and cash\r\nflows."
+  },
+  {
+   "id": 123,
+   "desc": "The company operations are dependent on its ability to attract and retain qualified personnel, including the company's Key\r\nManagerial Personnel and Senior Management and any inability on its part to do so, could adversely\r\naffect the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 124,
+   "desc": "The company's operations are affected by weather conditions, seasonal factors and adverse weather conditions could\r\naffect its business, financial performance, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 125,
+   "desc": "The company operations are subject to environmental, health, safety and employment laws and regulations. Its\r\nfailures to comply with such regulations could adversely affect the company's business, results of operations,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 126,
+   "desc": "The company has enrolled for benefits under certain government initiative schemes. Cancellation or its inability\r\nto meet the conditions under such schemes may adversely affect the company's business, results of operations,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 127,
+   "desc": "One of the company's Subsidiaries, Yes Systems Private Limited, pays a lower corporate tax rate under the Income\r\nTax Act, 1961. If Yes Systems does not satisfy the conditions prescribed under the relevant sections of the\r\nIncome Tax Act, 1961, the benefits availed may be revoked, which may have an adverse impact on the company's\r\nbusiness, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 129,
+   "desc": "After the completion of the Offer, the company's Promoters along with the members of its Promoter Group will\r\ncontinue to collectively hold majority of the shareholding in the Company, which will allow them to\r\ninfluence the outcome of matters requiring shareholder approval."
+  },
+  {
+   "id": 130,
+   "desc": "The company's Directors on its Board does not have prior experience of directorship in any of companies listed on\r\nrecognized stock exchanges, therefore, they will be able to provide only a limited guidance in relation to\r\nthe affairs of the Company from a listing perspective."
+  },
+  {
+   "id": 131,
+   "desc": "Exchange rate fluctuations may adversely affect the company's business, results of operations, financial condition\r\nand cash flows."
+  },
+  {
+   "id": 132,
+   "desc": "Its Promoters and Directors hold Equity Shares in the Company and are therefore interested in its performance in addition to their remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 133,
+   "desc": "Motilal Oswal Investment Advisors Limited, one of the company Book Running Lead Managers, is an associate of\r\nits Investor Selling Shareholder."
+  },
+  {
+   "id": 134,
+   "desc": "Technology failures could disrupt the company operations and adversely affect its business, results of operations,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 135,
+   "desc": "Information relating to the company's installed capacity and the annualised capacity utilization and historical\r\ncapacity utilization of its Vile Bhagad Facility included in this Red Herring Prospectus is based on\r\nvarious assumptions and estimates and future production and capacity utilization may vary."
+  },
+  {
+   "id": 136,
+   "desc": "Under-utilisation of the company's manufacturing facility in the future may have an adverse impact on its business,\r\nresults of operations, financial condition and cash flows."
+  },
+  {
+   "id": 137,
+   "desc": "Absence of comprehensive peer attrition data may impact its assessment of the Company's position\r\nrelative to industry."
+  },
+  {
+   "id": 138,
+   "desc": "Certain sections of this Red Herring Prospectus disclose information from the Ken Report which is a paid\r\nreport and commissioned and paid for by the company exclusively in connection with the Offer and any reliance on\r\nsuch information for making an investment decision in the Offer is subject to inherent risks."
+  },
+  {
+   "id": 139,
+   "desc": "Internal or external fraud or misconduct by the company's employees could adversely affect its reputation and the company's\r\nbusiness, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 140,
+   "desc": "Failures in internal control systems could cause operational errors which may have an adverse effect on\r\nthe company's reputation, business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 141,
+   "desc": "The company will not receive any proceeds from the Offer for Sale."
+  },
+  {
+   "id": 142,
+   "desc": "The company has included in this Red Herring Prospectus certain non-GAAP financial measures and certain other\r\nindustry measures related to its operations and financial performance. These non-GAAP measures and\r\nindustry measures may vary from any standard methodology that is applicable across the industry, and\r\ntherefore may not be comparable with financial or industry related statistical information of similar\r\nnomenclature computed and presented by other companies."
+  }
+ ],
+ "about": "We are a premium faÃ§ade solutions and fenestration provider in India and across markets in the USA and Australia. We are the second largest provider of faÃ§ade solutions in India in terms of revenue in Fiscal 2025 and Fiscal 2024. We are also India's largest faÃ§ade exporter in 2024 in terms of revenue. \r\nWith over two decades of experience in the faÃ§ade solutions industry, we have successfully completed 158 projects, as of March 31, 2026, showcasing our expertise in delivering innovative  solutions.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 82,
+   "amt": 14924
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 1066,
+   "amt": 194012
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 1148,
+   "amt": 208936
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 67,
+   "shares": 5494,
+   "amt": 999908
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 68,
+   "shares": 5576,
+   "amt": 1014832
+  }
+ ],
+ "slug": "glass-wall-systems-india-ltd"
+}

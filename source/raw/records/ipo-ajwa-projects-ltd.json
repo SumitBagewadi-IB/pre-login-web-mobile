@@ -1,0 +1,310 @@
+{
+ "compDetails": {
+  "ipoId": 96155,
+  "compName": "Ajwa Projects Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1NMO01017",
+  "slug": "ajwa-projects-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-10-28",
+  "endDt": "2026-10-30",
+  "listedDt": "2026-11-04",
+  "allotDt": "2026-11-02",
+  "creditOfShares": "2026-11-03",
+  "initiationOfRefunds": "2026-11-03",
+  "compCategory": "SME",
+  "lowLt": 203,
+  "uppLt": 203,
+  "lotSize": 600,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 38.06
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 36.44,
+    "totalProfit": 5.42,
+    "totalRevenue": 48.42
+   },
+   {
+    "year": 2025,
+    "totalAssets": 25.61,
+    "totalProfit": 3.28,
+    "totalRevenue": 36.73
+   },
+   {
+    "year": 2024,
+    "totalAssets": 25.67,
+    "totalProfit": 2.95,
+    "totalRevenue": 34.27
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-10-28",
+   "qib": 0,
+   "nii": 0,
+   "employee": 0,
+   "retail": 0,
+   "total": 0
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Experienced Management team with proven execution capabilities."
+  },
+  {
+   "id": 2,
+   "desc": "Quality control."
+  },
+  {
+   "id": 3,
+   "desc": "Customization as per Contractor Needs."
+  },
+  {
+   "id": 4,
+   "desc": "Leveraging the Experience of our Promoter."
+  },
+  {
+   "id": 5,
+   "desc": "Long-term relationships with the Clients."
+  }
+ ],
+ "risks": [
+  {
+   "id": 49,
+   "desc": "There are outstanding legal proceedings involving the Company, Promoters and Directors. Any adverse decision in such\r\nproceeding may have a material adverse effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 50,
+   "desc": "A substantial portion of the company's revenues has been dependent upon a limited number of customers. Loss of any of the top\r\ncustomers or any reduction of business from any one of them may affect the financial performance of the Company."
+  },
+  {
+   "id": 51,
+   "desc": "The company depends on its suppliers for raw materials, parts and other materials. Any interruption in the availability of raw\r\nmaterials, parts and other materials, or any disruption, breakdown or shutdown of the company's suppliers or any instability of its\r\nsupplier base could adversely impact the company operations."
+  },
+  {
+   "id": 52,
+   "desc": "The company's revenue is geographically concentrated, with a significant portion derived from Gujarat, and any adverse\r\ndevelopment in this region may impact its business."
+  },
+  {
+   "id": 53,
+   "desc": "Certain delays, discrepancies and Omissions have been detected in the company's statutory records, as well as in records related to\r\nthe submission of returns to the concerned Registrar of Companies."
+  },
+  {
+   "id": 54,
+   "desc": "There are certain discrepancies and non-compliances noticed in filing of returns and deposit of statutory dues with the\r\ntaxation and other statutory authorities in the past. Any delay in payment of statutory dues by the Company in future,\r\nmay result in the imposition of penalties, which could adversely impact its financials."
+  },
+  {
+   "id": 55,
+   "desc": "The Company had negative cash flows in the past years, details of which are given below. Sustained negative cash flow\r\ncould impact the company's growth and business."
+  },
+  {
+   "id": 56,
+   "desc": "The company's Registered Office and Workshop premises from where its operates are on lease basis and not owned by the company which may\r\nhave adverse effect on its business growth."
+  },
+  {
+   "id": 57,
+   "desc": "The company may not be able to protect its trademark \"AJWA PROJECTS\" and from infringement."
+  },
+  {
+   "id": 58,
+   "desc": "The company's ability to attract, retain and manage skilled and unskilled labour is critical to its operations, and any shortage, high\r\nattrition or labour unrest could adversely affect the company's business and results of operations."
+  },
+  {
+   "id": 59,
+   "desc": "The company's Promoter Group Entities have objects similar to the Company. There are no non- compete agreements between the\r\nCompany and such Promoter Group Entities. Its cannot assure that the company's Promoter will not favor the interests of such\r\nentity over its interest or that the said entities will not expand which may increase the company's competition and may adversely\r\naffect business operations and financial condition of the Company."
+  },
+  {
+   "id": 60,
+   "desc": "The company has not commissioned an industry report for the disclosures made in the section titled `its Industry'. These\r\ndisclosures are based on publicly available data from the internet, which has not been independently verified by the company."
+  },
+  {
+   "id": 61,
+   "desc": "If the company fails to acquire, renew, or sustain the statutory and regulatory licenses, registrations, and approvals necessary for the\r\noperation of the company's business, it could significantly negatively impact the company's business, operational results, and financial status."
+  },
+  {
+   "id": 62,
+   "desc": "The Average Cost of Acquisition of Equity Shares by the company's Promoters and Selling Shareholders May Be Lower Than the\r\nOffer Price."
+  },
+  {
+   "id": 63,
+   "desc": "The company has taken guarantees from Promoters/Directors in relation to debt facilities provided to the company. Its reliance on\r\nguarantees provided by Promoters/Directors for secured debt facilities exposes the company to financing and liquidity risks in case\r\nof their withdrawal."
+  },
+  {
+   "id": 64,
+   "desc": "In certain past equity issuances such as rights issues, the issue price was determined internally without obtaining an\r\nindependent valuation report, which may give rise to perceived concerns regarding pricing transparency."
+  },
+  {
+   "id": 65,
+   "desc": "The company's success largely depends upon the knowledge and experience of its Promoters, Directors, the company's Key Managerial\r\nPersonnel and its Senior Management. Loss of any of the company's Promoters, Directors, key managerial personnel and Senior\r\nManagement or its inability to attract and retain them could adversely affect the company's business, operations and financial\r\ncondition."
+  },
+  {
+   "id": 66,
+   "desc": "The company has in the past entered into related party transactions and may continue to do so in the future, which may potentially\r\ninvolve conflicts of interest."
+  },
+  {
+   "id": 67,
+   "desc": "The company is exposed to counterparty credit risk and any delay in receiving payments or non-receipt of payments may adversely\r\nimpact its results of operations."
+  },
+  {
+   "id": 68,
+   "desc": "The company may not be awarded new projects or existing orders may be delayed, modified, or cancelled, which could adversely\r\naffect its business and financial performance."
+  },
+  {
+   "id": 69,
+   "desc": "The company's inability to manage growth could disrupt its business and reduce the company's profitability."
+  },
+  {
+   "id": 70,
+   "desc": "The company could be harmed by employee or contractor/operator misconduct, negligence, fraud or errors which may be difficult\r\nto prevent or detect-and any such incidents could materially and adversely affect its reputation, business operations,\r\nresults of operations, cash flows and financial condition."
+  },
+  {
+   "id": 71,
+   "desc": "The company may be subject to unionization, strikes, work stoppage or increased labour costs, which could adversely affect its\r\nbusiness and results of operations."
+  },
+  {
+   "id": 72,
+   "desc": "The company has not declared any dividends till Financial Year 2025-26 and its cannot assure you that the company will be able to pay\r\ndividends on its Equity Shares in the future."
+  },
+  {
+   "id": 73,
+   "desc": "The company's indebtedness, including various conditions and restrictive covenants imposed on it under the company's financing agreements\r\nand could adversely affect its ability to grow the company's business or react to changes in its business environment."
+  },
+  {
+   "id": 74,
+   "desc": "The Company requires adequate working capital for execution of projects, and any shortfall in meeting these\r\nrequirements may adversely affect its operations and financial performance."
+  },
+  {
+   "id": 75,
+   "desc": "The objects of the Offer have not been appraised by any bank or financial institution and its cannot assure you that the\r\nobjects of the Offer will be achieved within the expected time frame, or at all, and any variation in the utilisation of the\r\nNet Proceeds would be subject to certain compliance requirements, including prior shareholders approval."
+  },
+  {
+   "id": 76,
+   "desc": "The Company will not receive any proceeds from the Offer for Sale."
+  },
+  {
+   "id": 77,
+   "desc": "Some of the company's Directors (including its Promoters) and Key Management Personnel & Senior Management are interested\r\nin the Company to the extent of their shareholding and dividend entitlement in the Company, in addition to normal\r\nremuneration, other benefits and reimbursement of expenses."
+  },
+  {
+   "id": 78,
+   "desc": "The company intends to utilize a portion of the Net Proceeds for funding its capital expenditure requirements. The company is yet to place\r\norders 100% of the capital expenditure, as specified in the Objects of the Offer chapter. Any delay in procurement of such\r\ncapital expenditure may delay the schedule of implementation and may also lead to increase in cost of these capital\r\nexpenditure, further affecting its revenue and profitability."
+  },
+  {
+   "id": 79,
+   "desc": "The rate of interest for the loans obtained by the company from the banks and Financial Institutions is variable and any increase in\r\ninterest rates may adversely affect its results of operations and financial condition."
+  },
+  {
+   "id": 80,
+   "desc": "None of the company's directors have prior experience serving as directors in any other listed company in India."
+  },
+  {
+   "id": 81,
+   "desc": "Any variation in the utilisation of the Net Proceeds would be subject to certain compliance requirements, including prior\r\nshareholders approval."
+  },
+  {
+   "id": 82,
+   "desc": "A Portion of the Net Proceeds is Proposed to be Utilised for General Corporate Purposes, the Exact Deployment of Which\r\nis at the Discretion of the company's Management."
+  },
+  {
+   "id": 83,
+   "desc": "The company's Promoters and the Promoter Group will jointly continue to retain majority shareholding in the Company after the\r\nOffer, which will allow them to determine the outcome of the matters requiring the approval of shareholders."
+  },
+  {
+   "id": 84,
+   "desc": "The schedule of the company's estimated deployment of Net Proceeds is subject to inherent uncertainties."
+  },
+  {
+   "id": 85,
+   "desc": "There are restrictions on daily, weekly and monthly price movement of the equity shares, which may adversely affect the\r\nshareholder's ability to sell their shares at desired price at a particular point in time."
+  },
+  {
+   "id": 86,
+   "desc": "The company cannot assure you that its equity shares will be listed on the SME platform of BSE in a timely manner or at all, which\r\nmay restrict your ability to dispose of the equity shares."
+  },
+  {
+   "id": 87,
+   "desc": "The requirements of being a public listed company may strain its resources and impose additional obligations."
+  },
+  {
+   "id": 88,
+   "desc": "Pursuant to listing of the Equity Shares, the company may be subject to pre-emptive surveillance measures like Additional\r\nSurveillance Measure (ASM) and Graded Surveillance Measures (GSM) by the Stock Exchanges in order to enhance\r\nmarket integrity and safeguard the interest of investors."
+  },
+  {
+   "id": 89,
+   "desc": "After this Offer, the price of the Equity Shares may be subject to change, or an active trading market for the Equity Shares\r\nmay not develop."
+  },
+  {
+   "id": 90,
+   "desc": "There are restrictions on daily movements in the trading price of the Equity Shares, which may adversely affect a\r\nshareholder's ability to sell Equity Shares or the price at which Equity Shares can be sold at a particular point in time."
+  },
+  {
+   "id": 91,
+   "desc": "The Offer price of the company's Equity Shares may not be indicative of the market price of its Equity Shares after the Offer and\r\nthe market price of the company's Equity Shares may decline below the Offer price and you may not be able to sell your Equity\r\nShares at or above the Offer Price."
+  },
+  {
+   "id": 92,
+   "desc": "There is no guarantee that the Equity Shares issued pursuant to the Offer will be listed on the SME Platform of BSE in\r\na timely manner, or at all."
+  },
+  {
+   "id": 93,
+   "desc": "The ability of Indian companies to raise foreign capital may be constrained by Indian law."
+  },
+  {
+   "id": 94,
+   "desc": "There is no existing market for its Equity Shares, and the company does not know if one will develop. Its stock price may be highly\r\nvolatile after the Offer and, as a result, you could lose a significant portion or all of your investment."
+  },
+  {
+   "id": 95,
+   "desc": "Any future issuance of Equity Shares may dilute your shareholdings, and sale of the Equity Shares by the company's major\r\nshareholders may adversely affect the trading price of its Equity Shares."
+  },
+  {
+   "id": 96,
+   "desc": "There is no monitoring agency appointed by the Company to monitor the utilization of the Offer proceeds."
+  }
+ ],
+ "about": "Our Company is engaged in a diversified portfolio of industrial services that span fabrication, piping, erection, pressure equipment, prefabricated structures, Blasting &amp; Painting, maintenance &amp; mechanical services, and civil construction works. Our role begins where we undertake the core execution and manufacturing activities that convert approved plans into functional industrial assets. Through these activities, our Company plays a critical role in creating and sustaining industrial and infrastructure facilities across sectors.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 1200,
+   "amt": 243600
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 1200,
+   "amt": 243600
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 1800,
+   "amt": 365400
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 8,
+   "shares": 4800,
+   "amt": 974400
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 9,
+   "shares": 5400,
+   "amt": 1096200
+  }
+ ],
+ "slug": "ajwa-projects-ltd"
+}

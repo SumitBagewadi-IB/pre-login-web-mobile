@@ -30,7 +30,7 @@ def home():
                 'Stocks, F&amp;O, IPOs and mutual funds in one account. Trade smarter with a ₹11 flat fee per executed order across all segments*.',
                 ['₹11 per executed order on all segments*', 'Seamless trading on mobile, web and desktop', 'Real-time market insights at your fingertips', 'Quick, paperless account opening'])
     body += trust()
-    body += section('Markets today', idx_strip() + f'<p class="ds-note">Snapshot, {SNAP}. Prices are delayed. <a class="ds-a" href="indices.html">See all indices</a></p>')
+    body += section('Markets today', idx_strip() + f'<p class="ds-note">Snapshot, {SNAP}. <a class="ds-a" href="indices.html">See all indices</a></p>')
     body += section('Explore our key offerings', feat_grid([
         ('chart', 'Stocks', 'Invest in your favourite stocks with real-time insights and powerful tools.', '/stock', None),
         ('pie', 'Mutual funds', 'Invest in mutual funds online and monitor your portfolio effortlessly.', '/mutual-fund', None),

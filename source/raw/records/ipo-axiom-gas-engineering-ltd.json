@@ -1,0 +1,322 @@
+{
+ "compDetails": {
+  "ipoId": 94297,
+  "compName": "Axiom Gas Engineering Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE16J201028",
+  "slug": "axiom-gas-engineering-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-09-18",
+  "endDt": "2026-09-22",
+  "listedDt": "2026-09-25",
+  "allotDt": null,
+  "creditOfShares": null,
+  "initiationOfRefunds": null,
+  "compCategory": "SME",
+  "lowLt": null,
+  "uppLt": null,
+  "lotSize": 2000,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": null
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 69.38,
+    "totalProfit": 9.45,
+    "totalRevenue": 100.76
+   },
+   {
+    "year": 2025,
+    "totalAssets": 60.83,
+    "totalProfit": 7.75,
+    "totalRevenue": 89.84
+   },
+   {
+    "year": 2024,
+    "totalAssets": 52.37,
+    "totalProfit": 5.74,
+    "totalRevenue": 74.54
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-09-18",
+   "qib": 1.09585201793722,
+   "nii": 0.985170538803757,
+   "employee": 0,
+   "retail": 1.85650224215247,
+   "total": 1.36791546589817
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "The business model allows expansion through new stations and increased storage capacity based on market demand."
+  },
+  {
+   "id": 2,
+   "desc": "The Company has operational experience in managing ALDS facilities, logistics coordination, and adherence to safety\r\nprotocols."
+  },
+  {
+   "id": 3,
+   "desc": "The business caters to a steady consumer segment comprising auto-rickshaws, taxis, and small commercial vehicles with\r\npredictable daily fuel requirements."
+  }
+ ],
+ "risks": [
+  {
+   "id": 39,
+   "desc": "The company is dependent on few suppliers for sourcing its liquified petroleum gas. As of March 31, 2026,the company procured liquified\r\npetroleum gas from three suppliers which constituted more than 95% of its total quantity purchased. Any disruption in the\r\nreceipt of liquified petroleum gas from these third parties, or delay or default in timely sourcing of the liquified petroleum gas could lead to a disruption or failures in the supply of liquified petroleum, gas by the company, which could adversely affect its\r\nbusiness, reputation, results of operations and cash flows."
+  },
+  {
+   "id": 40,
+   "desc": "The company's transportation of LPG is majorly done by its related party i.e. \"Prime Fuel Logistics Private Limited\" the company's group\r\ncompany. As of March 31, 2026, its transported LPG from the company's group company which constituted more than majority of its\r\ntotal transport cost. Any disruption in the transport of such LPG from the company's group company, or delay or default in timely\r\ntransportation of the LPG or any mishap happened during transportation could lead to a disruption or failures in the\r\ntransportation of LPG by the company, which could adversely affect its business, reputation, results of operations and cash flows."
+  },
+  {
+   "id": 41,
+   "desc": "Transporting LPG is hazardous and could result in accidents, which could adversely affect the company's reputation, business,\r\nfinancial condition, results of operations and cash flows."
+  },
+  {
+   "id": 42,
+   "desc": "LPG is highly flammable and poses significant safety risks if mishandled. Compliance with strict safety regulations and\r\nstandards is crucial to mitigate the risk of accidents, fires, and explosions which could adversely affect the company's reputation,\r\nbusiness, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 43,
+   "desc": "The sale of the company's products & services is concentrated in its core market of Karnataka, Telangana and Maharashtra. Any\r\nadverse developments affecting the company operations in such region, could have an adverse impact on its business, financial\r\ncondition, results of operations and cash flows."
+  },
+  {
+   "id": 44,
+   "desc": "There have been instances in the past where the company has not made certain regulatory filings with the ROC and there were\r\ncertain instances of discrepancies in relation to certain statutory filings and corporate records of the company."
+  },
+  {
+   "id": 45,
+   "desc": "High fixed-cost structure of storage and dispensing infrastructure associated with your business may adversely impact\r\nfinancial performance during demand downturns."
+  },
+  {
+   "id": 46,
+   "desc": "Unsecured loans taken by the company can be recalled by the lenders thereof at any time."
+  },
+  {
+   "id": 47,
+   "desc": "The company is highly dependent on location footfall at its ALDS and site performance may affect sales volumes and profitability."
+  },
+  {
+   "id": 48,
+   "desc": "The company is dependent on Public Sector Undertakings (PSUs) for cost of Auto LPG supplied. Any updation reflecting shifts in\r\nglobal LPG prices, exchange rates, and local market conditions could adversely affect its business, reputation, operations\r\nand cash flows."
+  },
+  {
+   "id": 49,
+   "desc": "The company may faces increasing competition from existing fuel retailers and new ALDS operators in target markets may adversely\r\naffect sales volumes and margins."
+  },
+  {
+   "id": 50,
+   "desc": "The company typically requires 7-8 months to generates revenue in its ALDS Business Operations. Any further delay in realizing\r\nrevenue may affect the company's projections, results of operations and cash flows."
+  },
+  {
+   "id": 51,
+   "desc": "The company has in the past entered into related party transactions and may continue to do so in the future, which may potentially\r\ninvolve conflicts of interest with the equity shareholders."
+  },
+  {
+   "id": 52,
+   "desc": "An inability to comply with repayment and other covenants in the financing agreements could adversely affect the company's\r\nbusiness, financial condition, cash flows and credit rating."
+  },
+  {
+   "id": 53,
+   "desc": "The company is dependent on third parties, including service providers, independent contractors, and suppliers, for the completion\r\nof its network infrastructure expansion. Any failures by these third parties to perform their obligations could adversely affect\r\nthe company's business, results of operations, and cash flows."
+  },
+  {
+   "id": 54,
+   "desc": "Setting up new ALDS requires significant capital investment, which may have an adverse impact on the company's financial condition,\r\nresults of operations, and cash flows."
+  },
+  {
+   "id": 55,
+   "desc": "The company requires various licenses and approvals for undertaking its businesses and the failures to obtain or retain such licenses\r\nor approvals in a timely manner, or at all, may adversely affect the company operations."
+  },
+  {
+   "id": 56,
+   "desc": "While there are various fuel options available for different vehicles, the company currently supply only LPG from its ALDS. Hence,\r\nthe company's customer base is limited to only customers who drives LPG fuelled vehicles."
+  },
+  {
+   "id": 57,
+   "desc": "The company's LPG transmission operations are subject to engineering and design risks which could expose it to liabilities, loss in\r\nrevenues and increased expenses."
+  },
+  {
+   "id": 58,
+   "desc": "The company's registered office is not located on land owned by it and the company has only leasehold rights. In the event its lose or are unable\r\nto renew such leasehold rights, the company's business operations may be adversely affected."
+  },
+  {
+   "id": 59,
+   "desc": "The company presently does not own the trademark or logo under which its currently operates and if third parties infringe the trademark,\r\nlogo and intellectual property that the company uses, its business and reputation would be adversely affected."
+  },
+  {
+   "id": 60,
+   "desc": "The company's Promoters, Directors, KMPs and SMPs may have interests other than reimbursement of expenses incurred and normal\r\nremuneration or benefits in the Company."
+  },
+  {
+   "id": 61,
+   "desc": "Inadequate training and orientation of outlet operators may increase safety, operational, legal and financial risks."
+  },
+  {
+   "id": 62,
+   "desc": "The company does not have succession policy it may be exposing the company to significant risks, especially in the event of unexpected\r\nleadership transitions, such as the departure, illness, or retirement of key executives or employees. A lack of succession\r\nplanning can create uncertainty, disrupt operations, and impact the company's long-term stability and growth."
+  },
+  {
+   "id": 63,
+   "desc": "The company is substantially dependent upon its group company CZAR Metric System Private Limited for machinery and\r\ntechnology to be used in the company's business to keep its operations competitive. Any disruption in the business operations of the company's\r\ngroup companies may expose it to business risks or losses that could adversely affect the company's business prospects, results of\r\noperations and financial condition."
+  },
+  {
+   "id": 64,
+   "desc": "The company track certain operational metrics with internal systems and tools. Certain of its operational metrics are subject to\r\ninherent challenges in measurement which may adversely affect the company's business and reputation."
+  },
+  {
+   "id": 65,
+   "desc": "The company operations are subject to ongoing compliance with approvals, licenses, and land-use regulations. While all current sites\r\nhave been developed as per applicable norms and duly endorsed by PESO, future regulatory changes, delays in renewals, or\r\nadditional requirements could impact timelines or increase compliance costs."
+  },
+  {
+   "id": 66,
+   "desc": "The company has contingent liabilities as on March 31, 2026 and in the future if they materialize, it may affect the company's results of\r\noperations, financial condition and cash flows."
+  },
+  {
+   "id": 67,
+   "desc": "Any Errors or Non-Compliance in Income Tax Filings of the company's Promoters or Management Personnel May Result in\r\nRegulatory Scrutiny and Adversely Affect the Company."
+  },
+  {
+   "id": 68,
+   "desc": "The company's Promoters have provided personal guarantees for loan facilities obtained by the Company and any failures or default to\r\nrepay such loans in accordance with the terms and conditions of the financing documents could trigger repayment\r\nobligations on them, which may impact their ability to effectively service their role as a promoter and directors and thereby,\r\nimpact the company's business and operations."
+  },
+  {
+   "id": 69,
+   "desc": "The company's funding requirements and the proposed deployment of Net Proceeds are based on management estimates and the company has\r\nnot entered into any definitive arrangements to utilize certain portions of the Net Proceeds of the Issue."
+  },
+  {
+   "id": 70,
+   "desc": "The company may be subject to fraud, theft, employee negligence or similar incidents."
+  },
+  {
+   "id": 71,
+   "desc": "Certain insurance policies whose premiums are borne by the Company has been issued in the names of certain of its\r\nemployees rather than in the name of the Company, which may affect its ability to enforce the company's rights and recover proceeds\r\nunder such policies."
+  },
+  {
+   "id": 72,
+   "desc": "The company's insurance coverage may not be adequate to cover all losses or liabilities that its may incur in the company's business and\r\noperations."
+  },
+  {
+   "id": 73,
+   "desc": "The company may requires to raise additional equity or debt in the future in order to continue to grow its business, which may not be\r\navailable on favourable terms or at all."
+  },
+  {
+   "id": 74,
+   "desc": "The company may not be able to sustain or manage its growth and the company's past results may not be indicative of its future performance."
+  },
+  {
+   "id": 75,
+   "desc": "The issue may be undersubscribed, and its may not receive sufficient funds pursuant to the Issue for utilization of Net\r\nProceeds towards deployment of the Objects of the Issue."
+  },
+  {
+   "id": 76,
+   "desc": "The deployment of funds raised through this Issue shall not be subject to any Monitoring Agency and shall be purely\r\ndependent on the discretion of the management of the Company."
+  },
+  {
+   "id": 77,
+   "desc": "Employee misconduct, errors or fraud could expose it to business risks or losses that could adversely affect the company's business\r\nprospects, results of operations and financial condition."
+  },
+  {
+   "id": 78,
+   "desc": "The company has not commissioned an industry report for the disclosures made in the section titled `Industry Overview' and made\r\ndisclosures on the basis of the data available on the internet and such data has not been independently verified by the company."
+  },
+  {
+   "id": 79,
+   "desc": "Some of the company's Immovable Properties are not stamped and registered, its business operations may be adversely affected."
+  },
+  {
+   "id": 80,
+   "desc": "The company's success significantly depends upon the services of its promoters, directors and other key managerial personnel and\r\nthe company's ability to retain them. Its inability to attract, hire, train and retain key managerial personnel may adversely affect the\r\noperations of the Company."
+  },
+  {
+   "id": 81,
+   "desc": "Its Promoters will continue jointly to retain majority control over the Company after the Issue, which will allow them to\r\ndetermine the outcome of matters submitted to shareholders for approval."
+  },
+  {
+   "id": 82,
+   "desc": "Its may not be successful in the company's technological adoptions, which may lead to an adverse effect on its reputation, business,\r\nresults of operations and cash flows."
+  },
+  {
+   "id": 83,
+   "desc": "The requirements of being a public listed company may strain its resources and impose additional requirements."
+  },
+  {
+   "id": 84,
+   "desc": "The company has certain outstanding litigation against its promoter, an adverse outcome of which may adversely affect the company's\r\nbusiness, reputation and results of operations."
+  },
+  {
+   "id": 85,
+   "desc": "The company operations could be adversely affected by strikes, work stoppages or increased wage demands by its employees or any\r\nother kind of disputes with the company's employees or contract workers or both."
+  },
+  {
+   "id": 86,
+   "desc": "LPG in India may faces increased competition from importers and alternative sources of energy."
+  },
+  {
+   "id": 87,
+   "desc": "The company's inability to successfully implement its business plan, expansion and growth strategies could have an adverse effect on\r\nthe company's business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 88,
+   "desc": "The company cannot assure payment of dividends on the Equity Shares in the future."
+  },
+  {
+   "id": 89,
+   "desc": "The company may incur material costs to comply with, or suffer material liabilities as a result of health, safety and environmental\r\nlaws and regulations."
+  },
+  {
+   "id": 90,
+   "desc": "Managing employee benefit pressures in India may prevent it from sustaining the company's competitive advantage which could\r\nadversely affect its business prospects and future financial performance."
+  },
+  {
+   "id": 91,
+   "desc": "The Equity Shares have never been publicly traded, and, after the Issue, the Equity Shares may experience price and volume\r\nfluctuations, and an active trading market for the Equity Shares may not develop. Further, the price of the Equity Shares\r\nmay be volatile, and you may be unable to resell the Equity Shares at or above the Issue Price, or at all."
+  }
+ ],
+ "about": "",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 4000,
+   "amt": 216000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 4000,
+   "amt": 216000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 6000,
+   "amt": 324000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 9,
+   "shares": 18000,
+   "amt": 972000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 10,
+   "shares": 20000,
+   "amt": 1080000
+  }
+ ],
+ "slug": "axiom-gas-engineering-ltd"
+}

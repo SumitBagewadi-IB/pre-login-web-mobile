@@ -1,0 +1,518 @@
+{
+ "compDetails": {
+  "ipoId": 96359,
+  "compName": "Citius Transnet Investment Trust",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE2Q7823014",
+  "slug": "citius-transnet-investment-trust"
+ },
+ "ipoDetails": {
+  "startDt": "2026-04-17",
+  "endDt": "2026-04-21",
+  "listedDt": "2026-04-29",
+  "allotDt": "2026-04-24",
+  "creditOfShares": "2026-04-27",
+  "initiationOfRefunds": "2026-04-27",
+  "compCategory": "Mainboard",
+  "lowLt": 99,
+  "uppLt": 100,
+  "lotSize": 150,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 1105
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 25.74,
+    "totalProfit": -3.15,
+    "totalRevenue": 0
+   },
+   {
+    "year": 2025,
+    "totalAssets": 8373.66,
+    "totalProfit": -417.75,
+    "totalRevenue": 1987.05
+   },
+   {
+    "year": 2024,
+    "totalAssets": 10311.48,
+    "totalProfit": -774.12,
+    "totalRevenue": 1873.17
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-04-17",
+   "qib": 8.54,
+   "nii": 11.77,
+   "employee": 0,
+   "retail": 0,
+   "total": 10.01
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "A large and well-dispersed portfolio of Project SPVs, with a long operating history and residual\r\nconcession life, broad dispersion in terms of asset value, and proven track record of traffic growth."
+  },
+  {
+   "id": 2,
+   "desc": "Strong pipeline of Identified ROFO Assets."
+  },
+  {
+   "id": 3,
+   "desc": "Strategically located assets across geographically diverse clusters, situated near major economic\r\ncorridors, and handling a diverse industry and commodity mix."
+  },
+  {
+   "id": 4,
+   "desc": "De-risked portfolio providing stable cash flows from toll and annuity assets, with a balanced traffic\r\nmix backed by industrial activity (commercial vehicle volume) and personal consumption activity\r\n(passenger vehicle volume)."
+  },
+  {
+   "id": 5,
+   "desc": "Experienced in-house team with full spectrum asset management and maintenance capabilities, spanning\r\nthe entire asset life cycle, backed by tech-enabled operations and maintenance."
+  },
+  {
+   "id": 6,
+   "desc": "Strong and differentiated asset acquisition and investment capabilities."
+  },
+  {
+   "id": 7,
+   "desc": "Strong support from its Investment Manager, Project Manager and the EAAA Platform which has a proven track record in AUM growth, capital raising, and investment and asset management capabilities."
+  },
+  {
+   "id": 8,
+   "desc": "Skilled and experienced management team with a focus on corporate governance and capital\r\nmanagement."
+  },
+  {
+   "id": 9,
+   "desc": "Attractive transport sector outlook with the established regulatory environment and economic and social\r\ntailwinds."
+  }
+ ],
+ "risks": [
+  {
+   "id": 75,
+   "desc": "The Trust and the Investment Manager have no operating track record and may not be able to operate\r\nthe company's business successfully, achieve business objectives or generate sufficient cash flows to make or\r\nsustain distributions."
+  },
+  {
+   "id": 76,
+   "desc": "The Special Purpose Combined Financial Statements included in this Offer Document may not\r\naccurately reflect the company's future financial position, results of operation and cash flows."
+  },
+  {
+   "id": 77,
+   "desc": "The company has incurred loss before tax amounting to Rs.2,144.17 million, Rs.4,155.32 million, Rs.7,381.41 million\r\nand Rs.6,338.31 million in the nine months ended December 31, 2025 and the Financial Years 2025,\r\n2024 and 2023, respectively. Any similar losses in the future may adversely affect its business,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 78,
+   "desc": "A significant portion of the company's revenue is concentrated in a few Project SPVs, and any adverse\r\ndevelopments affecting these SPVs could materially impact its financial condition, revenue from\r\noperations, cash flows and ability to make distributions to Unitholders."
+  },
+  {
+   "id": 79,
+   "desc": "The Formation Transactions or usage of Issue Proceeds will only be given effect to after the Bid/Issue\r\nClosing Date, and the company's ability to consummate these transactions will impact the size of the Issue and the\r\nability of the Investment Manager to complete this Offer."
+  },
+  {
+   "id": 80,
+   "desc": "The company's revenues from certain of its Project SPVs are dependent on receiving consistent annuity income\r\nand interest on annuity income from NHAI and MoRTH and other compensation payments."
+  },
+  {
+   "id": 81,
+   "desc": "Disruptions to the roadways connecting to the toll roads, including as a result of construction or\r\nmaintenance activities are outside of the company's control and such disruptions may have an impact on revenue\r\nfrom operations, financial position and cash flows."
+  },
+  {
+   "id": 82,
+   "desc": "The company's toll revenues and traffic volumes depends on regulatory limitations and the number of people using\r\nits roads, which in turn are dependent on factors beyond the company's control."
+  },
+  {
+   "id": 83,
+   "desc": "The development or improvement of competing roads, bridges, or alternative modes of transport may\r\nreduce traffic volumes and toll collections on the company's toll assets, which in turn could affect its business,\r\nfinancial position, results of operations and cash flows."
+  },
+  {
+   "id": 84,
+   "desc": "Consummation of the Formation Transactions pursuant to which the company will acquire the Project SPVs is\r\nsubject to certain conditions."
+  },
+  {
+   "id": 85,
+   "desc": "Potential challenges in acquiring and integrating the ROFO Assets under the ROFO Agreement could\r\nadversely affect the company's business, financial position, operating results, and cash flows. In addition, the\r\nROFO Agreement is subject to various terms and conditions, and the company cannot assure you that the company will\r\nbe able to complete these transactions in a timely manner, or at all."
+  },
+  {
+   "id": 86,
+   "desc": "Potential defects in acquired assets may present significant risks which could affect the company's business,\r\nfinancial position, results of operations and cash flows."
+  },
+  {
+   "id": 87,
+   "desc": "Failures to maintain certain investment ratio requirements may present significant risks which could\r\naffect its business, financial position, results of operations and cash flows."
+  },
+  {
+   "id": 88,
+   "desc": "The company may be liable for outstanding penalties relating to the company's ROFO Assets, and the company may not be able to\r\nfully recover these amounts."
+  },
+  {
+   "id": 89,
+   "desc": "Any loss or misappropriation of toll fees from any of the toll-based Project SPVs could have a material\r\nand adverse effect on the company's revenues and financial condition."
+  },
+  {
+   "id": 90,
+   "desc": "The company's financial projections, valuations, and distributions depends on assumptions about the concession\r\nperiods for the Project SPVs, which are subject to extension approvals and various operational factors.\r\nIf the company fails to secure the expected extensions, or if the actual concession periods are shorter than\r\nassumed, the company's revenues, valuations, and distributions to Unitholders could be adversely affected."
+  },
+  {
+   "id": 91,
+   "desc": "The concessions held by the Project SPVs may be terminated early under certain circumstances, which\r\ncould materially affect its business, operating results, financial condition and cash flows, and the company may\r\nnot adequately be compensated for the actual costs and investments associated with its assets in a\r\ntimely manner or at all."
+  },
+  {
+   "id": 92,
+   "desc": "The accuracy of statistical and other information with respect to the road infrastructure sector, the\r\nTraffic Reports and the Technical Reports commissioned by the company, which are based on certain estimates\r\nand assumptions that are subjective in nature, cannot be guaranteed."
+  },
+  {
+   "id": 93,
+   "desc": "The company has commissioned an industry report titled `Connecting India: Unlocking Investment Potential\r\nin Transport Infrastructure' (\"CRISIL Report\") from CRISIL Intelligence, a division of CRISIL\r\nLimited, which has been used for industry related data in this Offer Document and such data has not\r\nbeen independently verified by the company."
+  },
+  {
+   "id": 94,
+   "desc": "The use of additional leverage by the Trust is subject to risks."
+  },
+  {
+   "id": 95,
+   "desc": "The Projections of Revenue from Operations and Cash Flow from Operating Activities presented in\r\nthis Offer Document may not be indicative of the future financial condition, cash flows and results of\r\noperations of the InvIT."
+  },
+  {
+   "id": 96,
+   "desc": "The company may incur increased costs, including those related to operations and maintenance, which the company may\r\nnot be able to recover through higher toll fees or additional annuity income under the relevant\r\nConcession Agreements."
+  },
+  {
+   "id": 97,
+   "desc": "Mandatory escrow arrangements may restrict the company's ability to use available funds, potentially limiting\r\nits financial flexibility."
+  },
+  {
+   "id": 98,
+   "desc": "Decreases in demand for, or production of, certain commodities and regulatory changes affecting\r\nthose commodities or their transportation may negatively impact traffic volumes and the company's toll\r\ncollections."
+  },
+  {
+   "id": 99,
+   "desc": "Any significant costs incurred in implementing new technologies or refurbishing existing equipment\r\nfor the operation, maintenance and monitoring of the toll roads could materially and adversely affect\r\nits ability to distribute returns to Unitholders."
+  },
+  {
+   "id": 100,
+   "desc": "Interruptions in the company's toll-linked projects arising from systems failures, cyber security breaches or\r\nattacks could adversely affect its business, financial condition, cash flows and operating results."
+  },
+  {
+   "id": 101,
+   "desc": "The Valuation Report and any underlying reports, are not opinions on the commercial merits of the\r\nTrust or the Initial Portfolio Assets, nor are they opinions, expressed or implied, as to the future trading\r\nprice of the Units or the financial condition of the Trust upon listing, and the valuation contained\r\ntherein may not be indicative of the true value of the Initial Portfolio Assets."
+  },
+  {
+   "id": 102,
+   "desc": "Certain Initial Portfolio Assets have incurred indebtedness and are subject to restrictive covenants\r\nunder their financing agreements. An inability to comply with repayment and other covenants in such\r\nfinancing agreements could adversely affect its business and financial condition."
+  },
+  {
+   "id": 103,
+   "desc": "Certain Project SPVs' financing agreements entail interest at floating rates, and any increase in\r\ninterest rates may adversely affect its results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 104,
+   "desc": "The terms of the Project Implementation and Management Agreements may change subject to\r\ncomments that may be provided by the relevant concessioning authority."
+  },
+  {
+   "id": 105,
+   "desc": "The Project SPVs may be subject to penalties and claims from concessioning authorities and third\r\nparties and may not be able to recover all operational losses from the Project Manager, and/or other\r\ncontractors providing operations and maintenance services to the projects for material default, breach\r\nor non-compliance that may have a material adverse effect on the company's results of operations, cash flows\r\nand its ability to make distributions to the Unitholders."
+  },
+  {
+   "id": 106,
+   "desc": "Changes in policies adopted by governmental entities, or the company's relationships with various stakeholders,\r\nincluding government entities, could materially and adversely affect its business, prospects, financial\r\nperformance, cash flows, and results of operations."
+  },
+  {
+   "id": 107,
+   "desc": "The company ability to negotiate the standard form of concession agreement may be limited. In addition, the\r\nConcession Agreements contain certain restrictive terms and conditions that could be subject to\r\nvarying interpretations."
+  },
+  {
+   "id": 108,
+   "desc": "The Trust does not own the trademark \"Citius TransNet\" and the associated logos and proposed to be\r\nused by them for their business and their ability to use their respective trademarks may be impaired."
+  },
+  {
+   "id": 109,
+   "desc": "There can be no assurance that the company will be able to successfully undertake future acquisitions of\r\ntransport assets, including roads or efficiently manage the transport sector assets, including roads we\r\nhave acquired or may acquire in the future."
+  },
+  {
+   "id": 110,
+   "desc": "The Project SPVs are subject to force majeure risks, which may adversely affect its ability to make\r\ndistributions to the Unitholders."
+  },
+  {
+   "id": 111,
+   "desc": "Any government proposals to reform toll collection, including annual toll passes, may adversely affect\r\nthe revenues and financial condition of the toll-based Project SPVs."
+  },
+  {
+   "id": 112,
+   "desc": "The company may faces delays and cost overruns if the company is unable to complete under construction projects or\r\ncertain works on schedule, which may materially affect its business, results of operations, financial\r\ncondition and cash flows."
+  },
+  {
+   "id": 113,
+   "desc": "Inflation or deflation may materially affect the company's business, results of operations, financial condition\r\nand cash flows."
+  },
+  {
+   "id": 114,
+   "desc": "The Project SPVs may be directed by the relevant concessioning authorities to undertake additional\r\nconstruction works, such as capacity augmentation requiring further capital expenditure, which could\r\nin turn materially affect its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 115,
+   "desc": "The company's insurance policies may not provide adequate protection against various risks associated with its\r\noperations."
+  },
+  {
+   "id": 116,
+   "desc": "Certain Initial Portfolio Assets, the Parties to the Trust and certain Associates of the Parties to the\r\nTrust are, or in the future may be, involved in certain legal and other proceedings, which may not be\r\ndecided in their favour."
+  },
+  {
+   "id": 117,
+   "desc": "The company's business is subject to seasonal fluctuations and business and economic cycles that may affect its\r\ncash flows."
+  },
+  {
+   "id": 118,
+   "desc": "The company has certain contingent liabilities as of December 31, 2025, which, if they materialize, may affect\r\nits results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 119,
+   "desc": "As a shareholder of the Project SPVs, the company's Trust's rights are subordinated to the rights of creditors,\r\ndebt holders and other parties specified under Indian law in the event of insolvency or liquidation of\r\nthe Project SPVs."
+  },
+  {
+   "id": 120,
+   "desc": "The company may be unable to renew or maintain the statutory and regulatory permits and approvals required\r\nto operate the transport sector assets, including roads which may have an adverse effect on its\r\nbusiness, results of operation, financial condition and cash flows."
+  },
+  {
+   "id": 121,
+   "desc": "The company has entered and may continue to enter into related-party transactions and there can be no\r\nassurance that such transactions will not have an adverse effect on its results of operations, cash\r\nflows and financial condition."
+  },
+  {
+   "id": 122,
+   "desc": "Reliance on professionals and consultants may affect the Trust's business operations and\r\nperformance."
+  },
+  {
+   "id": 123,
+   "desc": "Any incorrect assumptions made by the Investment Manager regarding the acquisition of a transport\r\nsector asset, including roads may lead to delays in completion of the acquisition or increased costs."
+  },
+  {
+   "id": 124,
+   "desc": "The ability to make or maintain consistency in distributions to Unitholders depends on the financial\r\nperformance of the Project SPVs and their profitability."
+  },
+  {
+   "id": 125,
+   "desc": "The company has in this Offer Document included certain Non-GAAP Measures that may not be comparable\r\nwith financial or industry related statistical information of similar nomenclature computed and\r\npresented by other infrastructure trusts."
+  },
+  {
+   "id": 126,
+   "desc": "Significant differences could exist between Ind AS and other accounting principles, such as IFRS,\r\nwhich may affect investors' assessments of the Trust's financial condition."
+  },
+  {
+   "id": 127,
+   "desc": "The company may be unable to successfully diversify its asset portfolio."
+  },
+  {
+   "id": 128,
+   "desc": "Dependence on the Investment Manager's directors and key employees to carry out its duties."
+  },
+  {
+   "id": 129,
+   "desc": "The Investment Manager has limited experience in investment management activities and may not be\r\nable to implement its capital and risk management strategies. Additionally, the EAAA Platform's\r\nexperience in the transport sector is currently limited to the roads as the sub sector, and it may not\r\nhave the requisite expertise in other transport sectors."
+  },
+  {
+   "id": 130,
+   "desc": "Parties to the Trust are required to maintain the eligibility conditions specified under Regulation 4 of\r\nthe InvIT Regulations on an ongoing basis. The Trust may not be able to ensure such ongoing\r\ncompliance by the Sponsor, Project Manager, the Investment Manager and the Trustee, which could\r\nresult in the cancellation of the registration of the Trust."
+  },
+  {
+   "id": 131,
+   "desc": "Upon completion of the Issue, the Sponsor and Sponsor Group may be able to exercise significant\r\ninfluence over activities of the Trust on which Unitholders are entitled to vote. The Sponsor and\r\nSponsor Group's interests may be different from Unitholders."
+  },
+  {
+   "id": 132,
+   "desc": "The Investment Manager is required to comply with certain ongoing reporting and management\r\nobligations in relation to the Trust. The Investment Manager might not be able to comply with such\r\nrequirements. Furthermore, certain Associates of the Investment Manager are also regulated entities\r\nwhich are subject to ongoing compliance requirements."
+  },
+  {
+   "id": 133,
+   "desc": "The company depends on the Investment Manager, the Project Manager and the Trustee to manage its business\r\nand InvIT Assets, and the company's financial condition, results of operations and cash flows and its ability to\r\nmake distributions may be harmed if the Investment Manager, Project Manager or the Trustee fails to\r\nperform satisfactorily. The rights of the Trust and the rights of the Unitholders to recover claims\r\nagainst the Project Manager, the Investment Manager or the Trustee may be limited."
+  },
+  {
+   "id": 134,
+   "desc": "Conflicts of interest may arise out of common business objectives shared by the Investment Manager,\r\nthe Sponsor, the Project Manager, EAAA Platform and us."
+  },
+  {
+   "id": 135,
+   "desc": "The Trust may be unable to dispose its non-performing assets in a timely manner."
+  },
+  {
+   "id": 136,
+   "desc": "The company is exposed to risks associated with the transport sector, including the road sector in India."
+  },
+  {
+   "id": 137,
+   "desc": "Changing laws, rules and regulations, including changes in legislation, legal uncertainties and the\r\npolitical situation in India may adversely affect its business, financial condition, cash flows and\r\nresults of operations."
+  },
+  {
+   "id": 138,
+   "desc": "Any delays or disputes relating to such acquisition could lead to delays and disruptions in the\r\nexecution of its projects"
+  },
+  {
+   "id": 139,
+   "desc": "The company's business depends on economic growth in India and financial stability in Indian markets, and any\r\nslowdown in the Indian economy or in Indian financial markets could have a material, adverse effect\r\non its business, results of operations, financial condition and the price of the company's Units."
+  },
+  {
+   "id": 140,
+   "desc": "Compliance with, and changes in, safety, health and environmental laws and regulations in India may\r\nmaterially and adversely affect its business, results of operation, financial condition and cash flows."
+  },
+  {
+   "id": 141,
+   "desc": "The company's performance is linked to the stability of policies and the political situation in India."
+  },
+  {
+   "id": 142,
+   "desc": "Financial instability in other countries may cause increased volatility in Indian financial markets."
+  },
+  {
+   "id": 143,
+   "desc": "Significant increases in the price or shortages in the supply of crude oil and products derived\r\ntherefrom, including petrol and diesel fuel, could materially and adversely affect the volume of traffic\r\nat the projects operated by the Project SPVs and the Indian economy in general, including the\r\ninfrastructure sector."
+  },
+  {
+   "id": 144,
+   "desc": "The company's ability to raise additional debt capital may be constrained by Indian law."
+  },
+  {
+   "id": 145,
+   "desc": "Growing competition among infrastructure investment trusts and other infrastructure investors in the\r\nroad sector may constrain its ability to acquire quality transport sector assets, including roads,\r\nincrease acquisition costs, and negatively impact Unitholder returns."
+  },
+  {
+   "id": 146,
+   "desc": "Any downgrading of India's sovereign debt rating by a domestic or international rating agency could\r\nmaterially and adversely affect its ability to obtain financing and, in turn, the company's business and financial\r\nperformance."
+  },
+  {
+   "id": 147,
+   "desc": "Terrorist attacks, civil unrest and other acts of violence or war involving India and other countries\r\ncould adversely affect the financial markets and could have an adverse effect on the business, financial\r\ncondition, results of operations and cash flows of the Project SPVs and the price of the Units."
+  },
+  {
+   "id": 148,
+   "desc": "India is vulnerable to natural disasters that could severely disrupt the normal operation of the Project\r\nSPVs."
+  },
+  {
+   "id": 149,
+   "desc": "It may not be possible for the Unitholders to enforce foreign judgments."
+  },
+  {
+   "id": 150,
+   "desc": "The company may be affected by competition law in India and any adverse application, or interpretation of the\r\nCompetition Act could materially and adversely affect its business."
+  },
+  {
+   "id": 151,
+   "desc": "The price of the Units may decline after the Issue."
+  },
+  {
+   "id": 152,
+   "desc": "No investors are permitted to withdraw or lower their bids (in terms of quantity of Units or the bid\r\namount) at any stage after submitting a bid."
+  },
+  {
+   "id": 153,
+   "desc": "The Trust may be dissolved, and the proceeds from the dissolution thereof may be less than the amount\r\ninvested by the Unitholders."
+  },
+  {
+   "id": 154,
+   "desc": "The reporting requirements and other obligations of infrastructure investment trusts post-listing are\r\nstill evolving. Accordingly, the level of ongoing disclosures made to, and the protection granted to the company's\r\nUnitholders may be more limited than those made to or available to shareholders of a company that\r\nhas listed its equity shares upon a recognised stock exchange in India."
+  },
+  {
+   "id": 155,
+   "desc": "It may be difficult for the Unitholders to remove the Trustee or the Investment Manager."
+  },
+  {
+   "id": 156,
+   "desc": "Unitholders will have no vote in the election or removal of Directors in the Investment Manager."
+  },
+  {
+   "id": 157,
+   "desc": "The sale or possible sale of a substantial number of Units by the Sponsor in the public market\r\nfollowing the lapse of its lock-in requirements as prescribed under the InvIT Regulations or any\r\nfurther issuances by the company could adversely affect the price of the Units and the status of the Sponsor of\r\nthe Trust."
+  },
+  {
+   "id": 158,
+   "desc": "Under Indian law, foreign investors are subject to restrictions that limit their ability to transfer or\r\nredeem Units, which may adversely impact the trading price of the Units."
+  },
+  {
+   "id": 159,
+   "desc": "Any additional debt financing or issuance of additional Units may have a material, adverse effect on\r\nthe Trust's distributions, and your ability to participate in future rights offerings may be limited."
+  },
+  {
+   "id": 160,
+   "desc": "The Units have never been traded and the listing of the Units on the Stock Exchanges may not result\r\nin an active or liquid market for the Units."
+  },
+  {
+   "id": 161,
+   "desc": "Any future issuance of Units by the company or sales of Units by the Sponsor or any other significant Unitholders\r\nmay materially and adversely affect the trading price of the Units."
+  },
+  {
+   "id": 162,
+   "desc": "Investors will not be able to sell immediately on an Indian stock exchange any of the Units purchased\r\nin the Issue until the Issue receives the appropriate trading approvals."
+  },
+  {
+   "id": 163,
+   "desc": "There is no assurance that the company's Units will remain listed on the Stock Exchanges."
+  },
+  {
+   "id": 164,
+   "desc": "Market and economic conditions may affect the market price and demand for the Units."
+  },
+  {
+   "id": 165,
+   "desc": "Fluctuations in the exchange rate of the Indian Rupee with respect to other currencies will affect the\r\nforeign currency equivalent of the value of the Units and any distributions."
+  },
+  {
+   "id": 166,
+   "desc": "The company may be required to pay additional stamp duty if any Concession Agreement is subject to payment\r\nof stamp duty as a deed creating leasehold rights, or as a development agreement."
+  },
+  {
+   "id": 167,
+   "desc": "Change in ownership of Project SPVs may result in the inability to carry forward and set off\r\naccumulated losses and unabsorbed depreciation, which could adversely affect cash flows and\r\ndistributions to Unitholders."
+  },
+  {
+   "id": 168,
+   "desc": "Entities operating in India are subject to a variety of Government and state government tax regimes\r\nand surcharges and changes in legislation or the rules relating to such tax regimes and surcharges\r\ncould materially and adversely affect its business, prospects, cash flows and results of operations."
+  },
+  {
+   "id": 169,
+   "desc": "Investors may be subject to Indian taxes arising out of capital gains on the sale of Units and on any\r\ndividend or interest component of any returns from the Units."
+  },
+  {
+   "id": 170,
+   "desc": "Tax laws are subject to changes and differing interpretations, which may materially and adversely\r\naffect its operations."
+  }
+ ],
+ "about": "$2c",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 150,
+   "amt": 15000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 1950,
+   "amt": 195000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 2100,
+   "amt": 210000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 66,
+   "shares": 9900,
+   "amt": 990000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 67,
+   "shares": 10050,
+   "amt": 1005000
+  }
+ ],
+ "slug": "citius-transnet-investment-trust"
+}

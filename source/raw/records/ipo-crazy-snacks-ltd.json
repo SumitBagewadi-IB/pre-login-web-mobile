@@ -1,0 +1,325 @@
+{
+ "compDetails": {
+  "ipoId": 94342,
+  "compName": "Crazy Snacks Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0RBX01014",
+  "slug": "crazy-snacks-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-06-25",
+  "endDt": "2026-06-30",
+  "listedDt": "2026-07-03",
+  "allotDt": "2026-07-01",
+  "creditOfShares": "2026-07-02",
+  "initiationOfRefunds": "2026-07-02",
+  "compCategory": "SME",
+  "lowLt": 39,
+  "uppLt": 42,
+  "lotSize": 3000,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 31.47
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2025,
+    "totalAssets": 109.83,
+    "totalProfit": 6.11,
+    "totalRevenue": 111.38
+   },
+   {
+    "year": 2024,
+    "totalAssets": 85.32,
+    "totalProfit": 5.44,
+    "totalRevenue": 127.59
+   },
+   {
+    "year": 2023,
+    "totalAssets": 88.62,
+    "totalProfit": 3.54,
+    "totalRevenue": 89.13
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2025,
+    "totalAssets": 78.38,
+    "totalProfit": 5.83,
+    "totalRevenue": 90.89
+   },
+   {
+    "year": 2024,
+    "totalAssets": 54.81,
+    "totalProfit": 5.48,
+    "totalRevenue": 88.22
+   },
+   {
+    "year": 2023,
+    "totalAssets": 52.61,
+    "totalProfit": 2.89,
+    "totalRevenue": 69.19
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-06-25",
+   "qib": 4.75,
+   "nii": 1.07407407407407,
+   "employee": 0,
+   "retail": 1.26146010186757,
+   "total": 1.2
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Diverse Product Portfolio."
+  },
+  {
+   "id": 2,
+   "desc": "Inclusive Offerings across all price segments."
+  },
+  {
+   "id": 3,
+   "desc": "Innovative Recipes and Flavours."
+  },
+  {
+   "id": 4,
+   "desc": "Inhouse Packaging and Distribution."
+  }
+ ],
+ "risks": [
+  {
+   "id": 48,
+   "desc": "Our business is dependent on and will continue to depend on our Manufacturing Facilities, and we are subject\r\nto certain risks in our manufacturing process due to the usage of machinery in our manufacturing operations.\r\nAny slowdown or shutdown in our manufacturing facilities or strikes or work stoppages could have an adverse\r\neffect on our business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 49,
+   "desc": "We are significantly dependent on the sale of our products namely Rusk, Breads and Buns. Our aggregate\r\nrevenue from sale of our major selling products accounted for Rs. 7,675.62 lakhs, Rs. 9,567.73 lakhs, Rs. 10,833.12\r\nlakhs, Rs. 6,829.29 lakhs of our revenue from operations for the period ended December 31, 2025 and for the\r\nperiod ended for Fiscal 2025, 2024, 2023 respectively. An inability to anticipate and adapt to evolving consumer\r\ntastes, preferences and demand for particular products, or ensure product quality may adversely impact demand\r\nfor our products, brand loyalty and consequently our business, results of operations, financial condition and cash\r\nflows."
+  },
+  {
+   "id": 50,
+   "desc": "The majority of our product sales is concentrated in the regions namely, Uttar Pradesh and Bihar. For the period\r\nended for December 31, 2025 and for the Fiscal 2025, 2024 and 2023 our revenue from sale of products in Uttar\r\nPradesh and Bihar accounted for 99.90%, 99.16%, 97.47% and 96.32%of our revenue from operations,\r\nrespectively any adverse developments affecting our operations in these regions could have an adverse impact on\r\nour business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 51,
+   "desc": "Our cost of materials consumed accounted for 52.35% , 55.76%, 60.84% and 61.62% of our revenue from\r\noperations for the period ended for December 31, 2025 and for the Fiscal 2025, 2024 and 2023 respectively.\r\nInadequate or interrupted supply and price fluctuation of our raw materials and packaging materials could\r\nadversely affect our business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 52,
+   "desc": "We operate in a competitive market with both organized and unorganized players, which may increase\r\ncompetition and have a material adverse effect on our business, financial condition and results of operations."
+  },
+  {
+   "id": 53,
+   "desc": "A significant portion of our revenue is derived from a limited number of customers and repeat orders. The loss\r\nof, or a substantial reduction in, these repeat orders could have a negative impact on our business, operational\r\nperformance, financial condition, and cash flows."
+  },
+  {
+   "id": 54,
+   "desc": "If we fail to manage our growth effectively, we may be unable to execute our business plan our business,\r\nresults of operations, cash flows and financial condition could be adversely affected."
+  },
+  {
+   "id": 55,
+   "desc": "We are measured against high quality standards and stringent performance requirements by our customers. Any\r\nfailure to meet these standards or requirements could result in the cancellation of current and future orders, product recalls, or liquidated damages. Such events could significantly harm our reputation, business\r\noperations, financial condition, and cash flows."
+  },
+  {
+   "id": 56,
+   "desc": "We have not yet placed orders in relation to any of the capital expenditure to be incurred for the purchase of\r\nequipment / machinery and infrastructure enhancement. In the event of any delay in placing the orders, or in\r\nthe event the vendors are not able to provide the equipment / machinery or other materials in a timely manner, or\r\nat all, may result in time and cost overruns and our business, prospects and results of operations may be adversely\r\naffected."
+  },
+  {
+   "id": 57,
+   "desc": "Our Promoters and Directors have interests in entities which are in businesses similar to ours and this may\r\nresult in potential conflict of interest with us."
+  },
+  {
+   "id": 58,
+   "desc": "Our Promoters have provided personal guarantees for loans availed by us."
+  },
+  {
+   "id": 59,
+   "desc": "Our products are semi-perishable in nature and the average shelf life of our products ranges from three to six\r\nmonths. Inaccurate demand forecasting for our semi-perishable product can result in excess inventory and waste\r\nwhich, in turn, could have an adverse effect on our business, financial condition, results of operations and cash\r\nflows."
+  },
+  {
+   "id": 60,
+   "desc": "Some of our manufacturing facilities and Registered Office are not located on land owned by us and we have\r\nonly leasehold rights. In the event we lose or are unable to renew such leasehold rights, our business, results of\r\noperations, financial condition and cash flows may be adversely affected."
+  },
+  {
+   "id": 61,
+   "desc": "There have been instances of incorrect filings with and there have been instances in the past where we were\r\nunable to trace some corporate records, and there were certain instances of discrepancies in relation to certain\r\nstatutory filings and corporate records of our Company."
+  },
+  {
+   "id": 62,
+   "desc": "We have outstanding litigation against us, an adverse outcome of which may adversely affect our business,\r\nreputation and results of operations."
+  },
+  {
+   "id": 63,
+   "desc": "After the completion of the Offer, our Promoters will continue to collectively hold a majority of the shareholding\r\nin our Company, allowing them to exercise significant influence and control over our operations, which may\r\nresult in their interests differing from those of our other shareholders."
+  },
+  {
+   "id": 64,
+   "desc": "Our business is dependent on our distribution network and a majority of our revenue from operations is generated\r\nfrom the distributors from Uttar Pradesh and Bihar. An inability to expand or effectively manage our distributor\r\nnetwork, or any disruptions in our distribution network may have an adverse effect on our business, results of\r\noperations, financial condition and cash flows."
+  },
+  {
+   "id": 65,
+   "desc": "There have been some instances of delays filing of statutory forms and regulatory dues in the past with the various government authorities."
+  },
+  {
+   "id": 66,
+   "desc": "We are dependent on the sale of small pack SKUs for our revenues. Revenue from sale of SKUs available at Rs.2\r\n- Rs.5 accounted for 26.01%, 25.85%, 24.22% and 21.76% of our revenue from operations for the period ending\r\non Dec 31, 2025 and for Fiscal 2025, 2024 and 2023 respectively. Any significant increase in the cost of raw\r\nmaterials, packaging, or other commodities used in the production of these SKUs may lead to inflationary\r\npressures and our inability to either increase the prices of our SKUs or reduce the weight may have an adverse\r\neffect on our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 67,
+   "desc": "We have in the past entered into related party transactions and may continue to do so in the future, which may\r\npotentially involve conflicts of interest with the equity shareholders."
+  },
+  {
+   "id": 68,
+   "desc": "Our success depends heavily upon our individual Promoters, Directors, KMPs and SMPs for their continuing\r\nservices, strategic guidance, and financial support????"
+  },
+  {
+   "id": 69,
+   "desc": "Information relating to the installed production capacity and capacity utilization of our manufacturing unit included in this Red Herring Prospectus are based on various assumptions and estimates and future production\r\nand capacity may vary."
+  },
+  {
+   "id": 70,
+   "desc": "An inability to comply with food safety laws, environmental laws and other applicable regulations in relation to\r\nour manufacturing facilities may adversely affect our business, results of operations, financial condition and\r\ncash flows????"
+  },
+  {
+   "id": 71,
+   "desc": "The trademarks being used by us for our business are not registered and our inability to obtain this registration\r\nmay adversely affect our competitive business position. Our inability to protect or use our intellectual property\r\nrights may adversely affect our business."
+  },
+  {
+   "id": 72,
+   "desc": "Our dependence on Rusk as a key product, which is manufactured by both our Company and our Subsidiary,\r\nmay lead to potential operational overlaps, inefficiencies, or internal competition."
+  },
+  {
+   "id": 73,
+   "desc": "Our Company has unsecured loans with a total outstanding amount of ? 3,386.51 Lakhs as of May 31, 2026, that\r\nmay be recalled by the lenders at any time."
+  },
+  {
+   "id": 74,
+   "desc": "We have issued Equity Shares during the last one year at a price that may be below the Issue Price."
+  },
+  {
+   "id": 75,
+   "desc": "Our operations are labor-intensive, and may be adversely affected by work stoppages, increased labor costs, such\r\nas wage demands or minimum wage increases, or challenges in engaging new employees on commercially\r\nattractive terms, which could negatively impact our business and results of operations."
+  },
+  {
+   "id": 76,
+   "desc": "The average cost of acquisition of Equity Shares for our Promoters may be lower than the Issue Price."
+  },
+  {
+   "id": 77,
+   "desc": "Our inability to collect receivables and defaults in payment from our customers could result in the reduction of\r\nour profits and affect our cash flows."
+  },
+  {
+   "id": 78,
+   "desc": "The company require several approvals, licenses, registrations, and permits to operate its business and must comply with\r\nvarious rules, regulations, and conditions. Failure to obtain, retain, or renew such approvals, licenses, and permits in a timely manner, or to comply with the requisite rules and regulations, may adversely affect its business, results of operations, financial condition, and cash flows."
+  },
+  {
+   "id": 79,
+   "desc": "The Company's management will has flexibility in utilizing the net proceeds from the Issue and the deployment\r\nof the net proceeds from the Issue is subject to monitoring by any independent agency."
+  },
+  {
+   "id": 80,
+   "desc": "Any downtime for maintenance and repair of the company machinery/equipment could lead to business interruptions that\r\ncould be expensive and harmful to its reputation and to the company business."
+  },
+  {
+   "id": 81,
+   "desc": "A shortage or unavailability of electricity, fuel, or labor could disrupt the company manufacturing operations and\r\nadversely impact its business, operational performance, and financial condition."
+  },
+  {
+   "id": 82,
+   "desc": "The company insurance coverage may not adequately protect it against potential risks, leading to uninsured losses or\r\nlosses exceeding the company coverage, which could has a material adverse effect on its business."
+  },
+  {
+   "id": 83,
+   "desc": "Objects of the Fresh Issue for which the funds are being raised has not been appraised by any bank or financial\r\ninstitution and any variation in the utilization of the company Net Proceeds as disclosed in this Red Herring Prospectus\r\nwould be subject to certain compliance requirements, including prior shareholders' approval. The company has not\r\nidentified any alternate source of funding and hence any failure or delay on its part to raise money from this\r\nIssue may delay in the implementation schedule and could adversely affect the company growth plans."
+  },
+  {
+   "id": 84,
+   "desc": "The company employees may engage in misconduct or other improper activities, including non-compliance with\r\nregulatory standards and requirements."
+  },
+  {
+   "id": 85,
+   "desc": "The COVID-19 pandemic impacted its business and operations. Future similar events may has an adverse effect\r\non the company business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 86,
+   "desc": "The requirements of being a listed company may strain its resources."
+  },
+  {
+   "id": 87,
+   "desc": "Its may require additional equity or debt in the future in order to continue to grow the company business, which may not\r\nbe available on favorable terms or at all."
+  },
+  {
+   "id": 88,
+   "desc": "Its ability to pay dividends in the future will depend upon future earnings, financial condition, cash flows, working\r\ncapital requirements, and capital expenditures."
+  },
+  {
+   "id": 89,
+   "desc": "The company Equity Shares has never been publicly traded, and after the Issue, the Equity Shares may experience price\r\nand volume fluctuations, and an active trading market for the Equity Shares may not develop. Further, the Issue\r\nPrice may not be indicative of the market price of the Equity Shares after the Issue"
+  },
+  {
+   "id": 90,
+   "desc": "There are restrictions on daily weekly monthly movement in the price of the equity shares, which may adversely\r\naffect the shareholder's ability to sell for the price at which it can sell, equity shares at a particular point in time."
+  },
+  {
+   "id": 91,
+   "desc": "The company has not independently verified certain data in this Red Herring Prospect it."
+  },
+  {
+   "id": 92,
+   "desc": "QIB and Non-Institutional Investors are not permitted to withdraw or lower their Bids (in terms of quantity of\r\nEquity Shares or the Bid Amount) at any stage after submitting a Bid."
+  },
+  {
+   "id": 93,
+   "desc": "Investors will not be able to sell immediately on an Indian stock exchange any of the Equity Shares they purchase\r\nin the Issue."
+  },
+  {
+   "id": 94,
+   "desc": "Any future issuance of Equity Shares may dilute the shareholding of the Investors, or any sale of Equity Shares\r\nby its Promoter or other significant shareholder(s) may adversely affect the trading price of the Equity Shares."
+  },
+  {
+   "id": 95,
+   "desc": "An inability to maintain or enhance the popularity of its brands \"Crazy\", \"BAKEDGOLD\" and \"bity\" may\r\nadversely impact the company business, results of operations, financial condition and cash flows."
+  }
+ ],
+ "about": "$2c",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 6000,
+   "amt": 252000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 6000,
+   "amt": 252000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 9000,
+   "amt": 378000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 21000,
+   "amt": 882000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 24000,
+   "amt": 1008000
+  }
+ ],
+ "slug": "crazy-snacks-ltd"
+}

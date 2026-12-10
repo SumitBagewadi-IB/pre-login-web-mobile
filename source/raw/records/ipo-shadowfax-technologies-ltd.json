@@ -1,0 +1,318 @@
+{
+ "compDetails": {
+  "ipoId": 78712,
+  "compName": "Shadowfax Technologies Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE12UN01015",
+  "slug": "shadowfax-technologies-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-01-20",
+  "endDt": "2026-01-22",
+  "listedDt": "2026-01-28",
+  "allotDt": "2026-01-23",
+  "creditOfShares": "2026-01-27",
+  "initiationOfRefunds": "2026-01-23",
+  "compCategory": "Mainboard",
+  "lowLt": 118,
+  "uppLt": 124,
+  "lotSize": 120,
+  "exchange": [
+   "NSE",
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 1907.27
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 2833.9,
+    "totalProfit": 111.71,
+    "totalRevenue": 4202.44
+   },
+   {
+    "year": 2025,
+    "totalAssets": 1259.25,
+    "totalProfit": 6.43,
+    "totalRevenue": 2485.13
+   },
+   {
+    "year": 2024,
+    "totalAssets": 786.14,
+    "totalProfit": -11.88,
+    "totalRevenue": 1884.82
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 2788.41,
+    "totalProfit": 115.18,
+    "totalRevenue": 4080.35
+   },
+   {
+    "year": 2025,
+    "totalAssets": 1209.03,
+    "totalProfit": 6.21,
+    "totalRevenue": 2467.2
+   },
+   {
+    "year": 2024,
+    "totalAssets": 786.14,
+    "totalProfit": -11.88,
+    "totalRevenue": 1884.82
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-01-20",
+   "qib": 3.80527823767584,
+   "nii": 0.840061063499878,
+   "employee": 2.06736396933882,
+   "retail": 2.30536427721911,
+   "total": 2.72
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Agile and customisable logistics services that enable faster go-to-market for clients."
+  },
+  {
+   "id": 2,
+   "desc": "Largest last-mile gig-based delivery partner infrastructure."
+  },
+  {
+   "id": 3,
+   "desc": "Our extensive nationwide network."
+  },
+  {
+   "id": 4,
+   "desc": "Proprietary and agile technology capabilities."
+  },
+  {
+   "id": 5,
+   "desc": "Proven business model, with focus on profitability, while delivering healthy growth."
+  },
+  {
+   "id": 6,
+   "desc": "Experienced management team supported by entrepreneurial founders."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company incurred losses aggregating to Rs.(118.82) million and Rs.(1,426.38) million in the Financial Years 2024 and 2023, respectively and negative cash flows from operating, investing and financing activities in certain periods. The company may continue to experience losses and negative cash flows in the future as the comapany anticipate increased expenses in the future."
+  },
+  {
+   "id": 2,
+   "desc": "The company significantly relies on a scaled and unified network infrastructure for its business operations, largely comprising 4,299 touch points, distributed across first and last mile centers and sort centers, and supported by more than 3.50 million square feet of operational space, and reaching 14,758 pin codes as of September 30, 2025. Any disruptions to the company's  network may adversely affect  the company's  business operations, financial condition and cash flows."
+  },
+  {
+   "id": 3,
+   "desc": "The company relies on key commercial relationships with its clients.  The company's  largest client contributed 48.91%, 51.23%, 48.00%, 59.23%, and 59.52% of its revenue from operations for the six months period ended September 30, 2025, and September 30, 2024, and the Financial Years 2025, 2024, and 2023, respectively. The loss of any such key commercial relationships could adversely affect  the company's business."
+  },
+  {
+   "id": 4,
+   "desc": "While its total revenue from operations grew from Rs.14,151.24 million in the Financial Year 2023 to Rs.24,851.31 million in the Financial Year 2025,  the company's  historical growth rates may not reliably forecast future performance and failures to manage growth or execute strategies effectively could impede  the company's  expansion and materially affect its business and future prospects."
+  },
+  {
+   "id": 5,
+   "desc": "Any inability to expand and grow  the company's  network infrastructure in a balanced manner could adversely affect its future growth, business operations, financial condition and cash flows."
+  },
+  {
+   "id": 6,
+   "desc": "The company rely on its crowdsourced network of delivery partners, comprising of 205,864 Average Quarterly Unique Transacting Delivery Partners as of September 30, 2025, with whom the company does not have any exclusive arrangements, for certain aspects of  the company's  business, and any change to the supply of delivery partners may disrupt its business operations, lead to additional losses and expose the company to additional risks."
+  },
+  {
+   "id": 7,
+   "desc": "Any mishandling of goods by its delivery partners may lead to operational inefficiencies and client dissatisfaction, which may affect  the company's business, financial condition and results of operation."
+  },
+  {
+   "id": 8,
+   "desc": "The company depends on third-party franchisees for a portion of its last-mile deliveries, and any failures in their performance or disruptions in the company's business relationships with them could adversely impact  the company's  service quality, financial performance, and reputation."
+  },
+  {
+   "id": 9,
+   "desc": "Some of its clients choose cash on delivery as their preferred payment method. This practice involves the company acting as limited agents for  the company's  brands, merchants, and quick-commerce platforms, which presents operational challenges and potential risks regarding cash loss."
+  },
+  {
+   "id": 10,
+   "desc": "The company leased all its logistics facilities as of September 30, 2025 and some of  the company's  lease agreements may have certain irregularities. Failures to renew its leases or to locate desirable alternatives for  the company's facilities could materially and adversely affect its business."
+  },
+  {
+   "id": 11,
+   "desc": "The company is highly reliant on its technology infrastructure and third-party technology applications in  the company's  business operations, and failures to continue to improve and effectively utilize its technology infrastructure or successfully develop new technologies could harm  the company's  business operations, reputation and prospects."
+  },
+  {
+   "id": 12,
+   "desc": "The company faces challenges associated with diversifying its service offerings, including expanding to new geographies. Additionally, the company may have limited experience in operating the new service lines or offerings into which the company diversify. As a result, the company  might faces challenges in planning for its future operations, predicting outcomes, and modelling growth in revenue and expenses."
+  },
+  {
+   "id": 13,
+   "desc": "The company faces risks associated with the items the company delivers, and the contents of shipments and inventories handled through its service network."
+  },
+  {
+   "id": 14,
+   "desc": "The company relies on telecommunications and information technology systems, networks and infrastructure to operate its business and any interruption or breakdown in such systems, networks or infrastructure or  the company's technical systems could impair its ability to effectively operate  the company's platform or provide its services."
+  },
+  {
+   "id": 15,
+   "desc": " The company's insurance may be insufficient to cover all losses associated with its business operations."
+  },
+  {
+   "id": 16,
+   "desc": "The company employ a large workforce comprising of 4,472 permanent employees and manpower on contractual basis aggregating to 17,182, as of September 30, 2025, and any failures to attract and retain suitably qualified and skilled employees, labour unrest, labour union activities, increases in the cost of labour or failures to comply with applicable labour laws could negatively affect its business."
+  },
+  {
+   "id": 17,
+   "desc": "The Company,  the company's  Subsidiary, certain of its Promoters, Directors, Key Managerial Personnel and Senior Managerial Personnel are involved in certain legal proceedings. Any adverse decision in such proceedings may render the company/them liable to liabilities/penalties and may adversely affect its business and results of operations."
+  },
+  {
+   "id": 18,
+   "desc": "The company may be unable to sufficiently obtain, maintain, protect, or enforce its intellectual property and other proprietary rights."
+  },
+  {
+   "id": 19,
+   "desc": "There have been certain instances of delays in payment of statutory dues by the Company in the past. Any delay in payment of statutory dues by the Company in future may result in the imposition of penalties and in turn may have a material adverse effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 20,
+   "desc": "The company has in the past paid late submission fees for delays in filing of forms with RBI in respect of certain allotments made by the Company."
+  },
+  {
+   "id": 21,
+   "desc": "Sustaining growth and staying competitive in the future depends on its ability to manage  the company's costs."
+  },
+  {
+   "id": 22,
+   "desc": "If the company is unable to continue to innovate, meet evolving market trends, adapt to changing customer demands and maintain its culture of innovation,  the company's  ability to sustain and grow its business may suffer."
+  },
+  {
+   "id": 23,
+   "desc": "Decreased availability or increased costs of key logistics and supply chain inputs, including third-party transportation, equipment and materials could impact  the company's cost of operations and its profitability across business lines."
+  },
+  {
+   "id": 24,
+   "desc": "Although the company continues to diversify  the company's  client base, e-commerce clients and hyperlocal commerce platforms substantially contribute to its shipping volume. Accordingly,  the company's business and growth are highly correlated with the growth, profitability and regulatory regime of the e-commerce industry and more generally, commerce, in India, and any downturn may have an adverse impact on its business, operations, and financial position."
+  },
+  {
+   "id": 25,
+   "desc": "The company has in the past entered into, and will continue to enter into, related party transactions which may potentially involve conflicts of interest."
+  },
+  {
+   "id": 26,
+   "desc": "The company operates in a competitive industry, which could adversely affect its results of operations and market share."
+  },
+  {
+   "id": 27,
+   "desc": "Any variation in the utilization of its Net Proceeds as disclosed in this Updated Draft Red Herring Prospectus - I would be subject to certain compliance requirements, including prior shareholders' approval."
+  },
+  {
+   "id": 28,
+   "desc": " The company's  business is subject to various laws and regulations which are constantly evolving. If the company or its delivery partners are deemed to be not in compliance with any of these laws and regulations, may lead to significant fines and penalties, and  the company's  business, reputation, financial condition, cash flows and results of operations may be materially and adversely impacted."
+  },
+  {
+   "id": 29,
+   "desc": "If the company is unable to establish and maintain an effective internal controls and compliance system,  the company's  business and reputation could be adversely affected."
+  },
+  {
+   "id": 30,
+   "desc": "The company depends on its key management, including  the company's  Promoters, Key Managerial Personnel and Senior Managerial Personnel. Any failures to attract, motivate, and retain its management team could harm  the company's  ability to maintain and grow its business."
+  },
+  {
+   "id": 31,
+   "desc": "Delays or defaults in payment by its clients or the tightening of payment periods to  the company's suppliers could affect its cash flows and may adversely affect  the company's  financial condition and operations."
+  },
+  {
+   "id": 32,
+   "desc": "The company may requires additional capital to support the growth of its business, which may not be available on terms favourable to the company or at all and may impose certain restrictive covenants that limit its operations or  the company's  ability to pay dividends, or in the case of an issuance of securities, dilute its shareholders."
+  },
+  {
+   "id": 33,
+   "desc": " The company's  business generates and processes a large quantity of confidential data. Failures to protect such confidential data through improper handling or unauthorised access could damage its reputation and substantially harm  the company's business and results of operations."
+  },
+  {
+   "id": 34,
+   "desc": "The company is affected by seasonality experienced in the customer retail and logistics and supply chain industries."
+  },
+  {
+   "id": 35,
+   "desc": "The company may fails to successfully enter into necessary or desirable strategic alliances or make acquisitions or investments, and the company may not be able to successfully integrate acquisitions or achieve the anticipated benefits from these alliances, acquisitions or investments that the company undertakes."
+  },
+  {
+   "id": 36,
+   "desc": "Expanding  the company's operations internationally could subject the company to new challenges and risks."
+  },
+  {
+   "id": 45,
+   "desc": "The company has in the past issued non-convertible debentures and have a total outstanding borrowing of Rs.5.03 million as of September 30, 2025. Any failures to comply with the financial or other covenants prescribed under the documentation may have an adverse effect on its business operations, financial position and future growth."
+  },
+  {
+   "id": 46,
+   "desc": " The company's  Subsidiary, Criticalog India Private Limited, as of September 30, 2025, has outstanding unsecured loans from the company and certain financial institutions of Rs 28.68 million and Rs. 5.03 million, respectively. Any failures to comply with the financial or other covenants prescribed under the related documentation may affect its business operations."
+  },
+  {
+   "id": 47,
+   "desc": "The company relies on certain key operating metrics and non-GAAP measures to evaluate the performance of its business, and real or perceived inaccuracies in such metrics may harm  the company's  reputation and negatively affect its business."
+  },
+  {
+   "id": 48,
+   "desc": "Economic sanctions, anti-corruption laws and anti-money laundering laws imposed by the United States and other jurisdictions may expose the company to potential compliance risks."
+  },
+  {
+   "id": 49,
+   "desc": " The company's  Directors and key managerial personnel have interests in the Company in addition to their remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 50,
+   "desc": "If there is any damage to its brand image or reputation,  the company's  business, revenue, profitability and growth may be harmed."
+  },
+  {
+   "id": 51,
+   "desc": "Certain sections of this Updated Draft Red Herring Prospectus - I contain information from RedSeer which has been commissioned and paid for by the company and any reliance on such information for making an investment decision in the Offer is subject to inherent risks."
+  },
+  {
+   "id": 52,
+   "desc": "The Equity Shares of faces value of Rs.10 each have never been publicly traded, and, after the Offer, the Equity Shares of faces value of Rs.10 each may experience price and volume fluctuations, and an active trading market for the Equity Shares of faces value of Rs.10 each may not develop. Furthermore, the Offer Price, market capitalization to revenue from operations multiple, price to revenue from operations ratio and price to earnings ratio based on the Offer Price of the Company, may not be indicative of the market price of the Equity Shares of faces value of Rs.10 each on listing."
+  }
+ ],
+ "about": "We are a new-age, technology-led third-party logistics (\"3PL\") company, and leverage technology to facilitate digital commerce, with our service network encompassing 14,758 Indian pin codes as of September 30, 2025. We serve a wide category of enterprise clients including horizontal and non-horizontal e-commerce, quick commerce, food marketplace, and on-demand mobility companies. Our range of services includes, express forward parcel deliveries, reverse pickups and hand-in-hand exchange deliveries, prime deliveries, quick commerce and on-demand hyperlocal deliveries, and mobility services.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 120,
+   "amt": 14880
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 1560,
+   "amt": 193440
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 1680,
+   "amt": 208320
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 67,
+   "shares": 8040,
+   "amt": 996960
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 68,
+   "shares": 8160,
+   "amt": 1011840
+  }
+ ],
+ "slug": "shadowfax-technologies-ltd"
+}

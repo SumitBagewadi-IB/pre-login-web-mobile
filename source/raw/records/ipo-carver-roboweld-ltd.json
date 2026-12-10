@@ -1,0 +1,345 @@
+{
+ "compDetails": {
+  "ipoId": 97556,
+  "compName": "Carver Roboweld Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1FY301017",
+  "slug": "carver-roboweld-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-10-28",
+  "endDt": "2026-10-30",
+  "listedDt": "2026-11-04",
+  "allotDt": "2026-11-02",
+  "creditOfShares": "2026-11-03",
+  "initiationOfRefunds": "2026-11-02",
+  "compCategory": "SME",
+  "lowLt": 76,
+  "uppLt": 80,
+  "lotSize": 1600,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 28.29
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 57.59,
+    "totalProfit": 5.34,
+    "totalRevenue": 32.7
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 38.27,
+    "totalProfit": 3.48,
+    "totalRevenue": 27.02
+   },
+   {
+    "year": 2025,
+    "totalAssets": 32.69,
+    "totalProfit": 1.45,
+    "totalRevenue": 24.86
+   },
+   {
+    "year": 2024,
+    "totalAssets": 21.64,
+    "totalProfit": 1.01,
+    "totalRevenue": 21.67
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-10-28",
+   "qib": 26.3301435406699,
+   "nii": 30.2482598607889,
+   "employee": 0,
+   "retail": 19.1707317073171,
+   "total": 24.06
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Experienced Promoter and management team."
+  },
+  {
+   "id": 2,
+   "desc": "Strategically located Manufacturing Facility and Service Units."
+  },
+  {
+   "id": 3,
+   "desc": "Strategic Market Coverage across the domestic markets."
+  },
+  {
+   "id": 4,
+   "desc": "Focus on consistently meeting customer specifications and quality standards."
+  },
+  {
+   "id": 5,
+   "desc": "Robot Rental Model enables long-term customer engagement and generating stable, recurring revenue through\r\nservice agreements."
+  }
+ ],
+ "risks": [
+  {
+   "id": 56,
+   "desc": "We derived 86.73%, 80.78%, 84.77% and 73.34% of our revenue from our top ten customers for the period ended\r\nJune 30, 2026 and for the Fiscals 2026, 2025 and 2024, respectively. The loss of any of these customers or reduction\r\nin business from such will have a material adverse effect on our business, financial condition, results of operations\r\nand cash flows."
+  },
+  {
+   "id": 57,
+   "desc": "Our business involves the manufacturing of Welding Rods, Gouging Electrodes and Metal Cored Wire which is\r\nsubject to raw material, process and quality controls, and any adverse occurrence could adversely affect our\r\nbusiness, financial condition and results of operations."
+  },
+  {
+   "id": 58,
+   "desc": "Our purchases are substantially concentrated among a limited number of manufacturers and suppliers, with our\r\ntop ten suppliers accounting for 90.82%, 92.43%, 94.26% and 87.15% of our total purchases for the period ended\r\nJune 30, 2026 and for the Fiscal 2026, Fiscal 2025 and Fiscal 2024, respectively. Any disruption in our relationships\r\nwith such manufacturers and suppliers could materially and adversely affect our business, financial condition,\r\nresults of operations and cash flows."
+  },
+  {
+   "id": 59,
+   "desc": "Our entire revenue from operations is derived from customers operating in the forging industry. Any adverse\r\ndevelopments in the forging industry or a reduction in demand from such customers may adversely affect our\r\nbusiness, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 60,
+   "desc": "Our manufacturing facility and Service units are geographically dispersed across specific regions in India, and any\r\ndisruption to the operations of these facilities or adverse developments affecting such regions could materially and\r\nadversely affect our business, financial condition and results of operations."
+  },
+  {
+   "id": 61,
+   "desc": "A substantial portion of our revenue from operations is geographically concentrated in Karnataka, Maharashtra\r\nand Tamil Nadu, which collectively contributed 85.08%, 82.33%, 86.20% and 80.33% of our revenue from\r\noperations for the Period ended June 30, 2026 and for the Fiscal 2026, Fiscal 2025 and Fiscal 2024, respectively.\r\nAny adverse developments affecting these geographies could materially and adversely affect our business, financial\r\ncondition, results of operations and cash flows."
+  },
+  {
+   "id": 62,
+   "desc": "Our operations are dependent on our manufacturing facility and service units, and any shutdown, slowdown or\r\ndisruption at these facilities could adversely affect our business, results of operations, financial condition and cash\r\nflows."
+  },
+  {
+   "id": 63,
+   "desc": "In case of our inability to obtain, renew or maintain the statutory and regulatory licenses, permits and approvals\r\nrequired to operate our business it may have a material adverse effect on our business."
+  },
+  {
+   "id": 64,
+   "desc": "There are certain discrepancies/errors/delay filings noticed in some of our corporate records relating to forms filed\r\nwith the Registrar of Companies and other provisions of Companies Act, 2013. Any penalty or action taken by any\r\nregulatory authorities in future, for non-compliance with provisions of corporate or any other law could impact the\r\nfinancial position of the Company to that extent."
+  },
+  {
+   "id": 65,
+   "desc": "The restated financial statements have been provided by peer reviewed chartered accountants who is not statutory\r\nauditor of our Company."
+  },
+  {
+   "id": 66,
+   "desc": "We have experienced negative cash flows from operating, investing and financing activities in certain periods in\r\nthe past and may continue to experience negative cash flows in the future, which may adversely affect our liquidity,\r\nfinancial condition, results of operations and ability to implement our business and growth strategies."
+  },
+  {
+   "id": 67,
+   "desc": "Our robot renting services are dependent on the continuous and reliable performance of robot operating software,\r\nand any software-related issues could adversely affect our business, financial condition and results of operations."
+  },
+  {
+   "id": 68,
+   "desc": "Our existing manufacturing facility are concentrated in a single region i.e., Rajkot, Gujarat and the inability to\r\noperate and grow our business in this particular region may have an adverse effect on our business, financial\r\ncondition, results of operations, cash flows and future business prospects."
+  },
+  {
+   "id": 69,
+   "desc": "Under-utilization of our manufacturing capacities and an inability to effectively utilize our expanded\r\nmanufacturing capacities could have an adverse effect on our business, future prospects and future financial\r\nperformance."
+  },
+  {
+   "id": 70,
+   "desc": "There have been instances of delays in payment of certain statutory dues and filing of statutory returns in the past.\r\nAny further delays or non-compliance with applicable laws may expose us to regulatory actions, penalties and\r\nreputational risks, which could materially and adversely affect our business, financial condition, results of\r\noperations and cash flows."
+  },
+  {
+   "id": 71,
+   "desc": "We have certain outstanding litigation against us, an adverse outcome of which may adversely affect our business,\r\nreputation and results of operations."
+  },
+  {
+   "id": 72,
+   "desc": "Any failure on our part to effectively manage our inventory may result in an adverse effect on our business, revenue\r\nfrom manufacturing operations and financial condition."
+  },
+  {
+   "id": 73,
+   "desc": "We have a limited product portfolio, and our dependence on a narrow range of products may restrict our growth\r\nand expose us to product-specific risks."
+  },
+  {
+   "id": 74,
+   "desc": "We engage contract workers for carrying out certain functions of our business operations. In the event of\r\nnonavailability of such contract workers at reasonable cost, any adverse regulatory orders or any default on\r\npayments to them could lead to disruption of the manufacturing facilities and our business operations."
+  },
+  {
+   "id": 75,
+   "desc": "Our success depends upon knowledge and experience of our Directors, Key Managerial Personnel, Senior\r\nManagement and other key employees as well as our ability to attract and retain personnel with technical expertise.\r\nFor the period ended June 30, 2026 our Company's attrition rate for permanent employees was Nil. The loss of or\r\nour inability to attract or retain such persons could adversely affect our business, results of operations, financial\r\ncondition and cash flows."
+  },
+  {
+   "id": 76,
+   "desc": "We are subject to counterparty credit risk, and delays or defaults in client payments could materially and adversely\r\naffect our business, cash flows and financial condition."
+  },
+  {
+   "id": 77,
+   "desc": "Our wholly owned subsidiary is authorised to undertake businesses that are similar to certain aspects of our business\r\nand, as a result of overlapping business activities and common shareholding and management, potential conflicts\r\nof interest may arise, which could adversely affect our business, financial condition, results of operations and cash\r\nflows"
+  },
+  {
+   "id": 78,
+   "desc": "The shortage or non-availability of power may adversely affect our business, result of operations, financial\r\nconditions and cash flows."
+  },
+  {
+   "id": 79,
+   "desc": "We are dependent on third party transportation for the delivery of products and any disruption in their operations\r\nor a decrease in the quality of their services could affect our reputation and results of operations."
+  },
+  {
+   "id": 80,
+   "desc": "We have not yet placed orders in relation to the funding of Capital Expenditure towards purchase of Welding Robots\r\nwhich is proposed to be financed from the Issue proceeds of the IPO. In the event of any delay in placing the orders,\r\nor in the event the vendors are not able to provide the Robots in a timely manner, or at all, may result in time and\r\ncost over-runs and our business, prospects and results of operations may be adversely affected."
+  },
+  {
+   "id": 81,
+   "desc": "The Objects of the Issue for which funds are being raised have not been appraised by any bank, financial institution\r\nor independent third party, and any variation in the utilisation of the Net Proceeds from the Issue would be subject\r\nto applicable legal and regulatory requirements, including obtaining the approval of our Shareholders in certain\r\ncircumstances."
+  },
+  {
+   "id": 82,
+   "desc": "Our registered office, Manufacturing unit and Service units are not owned by us and are occupied on a lease, leave\r\nand licence or rental basis. Any inability to renew such arrangements, or to relocate our operations on commercially\r\nacceptable terms, could materially and adversely affect our business, financial condition, results of operations and\r\ncash flows."
+  },
+  {
+   "id": 83,
+   "desc": "Our business requires substantial working capital, and any inability to arrange or maintain adequate working\r\ncapital may adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 84,
+   "desc": "We have entered into related party transactions in the past and may continue to do so in the future, which may give\r\nrise to actual or potential conflicts of interest and may not be on terms favourable to us or our public shareholders."
+  },
+  {
+   "id": 85,
+   "desc": "Some of our trade names and our Company's logo are not registered as of the date of this Red Herring Prospectus. Consequently, we may be unable to adequately protect our intellectual property rights and may also be exposed to\r\nclaims alleging infringement of third-party intellectual property rights."
+  },
+  {
+   "id": 86,
+   "desc": "Our insurance coverage may be inadequate to protect us against all potential losses, and any uninsured or\r\nunderinsured loss, or any inability to obtain or maintain adequate insurance coverage on commercially acceptable\r\nterms, could materially and adversely affect our business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 87,
+   "desc": "We are exposed to operational risks, including cyber-attacks, fraud and theft, which could adversely affect our\r\nbusiness, reputation, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 88,
+   "desc": "An inability to establish and maintain effective internal controls could lead to an adverse effect on our business,\r\nresults of operations, cash flows and financial condition."
+  },
+  {
+   "id": 89,
+   "desc": "An inability to comply with repayment and other covenants in the financing agreements or otherwise meet our debt\r\nservicing obligations could adversely affect our business, financial condition, cash flows and credit rating."
+  },
+  {
+   "id": 90,
+   "desc": "The company has not obtained credit ratings for its borrowing facilities, and any adverse rating or inability to obtain or\r\nmaintain a rating in the future could materially and adversely affect the company access to financing and the terms thereof."
+  },
+  {
+   "id": 91,
+   "desc": "The company has significant contingent liabilities, primarily relating to tax matters, which, if they materialize, could\r\nmaterially and adversely affect its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 92,
+   "desc": "As on June 30, 2026, the Company had outstanding dues aggregating to Rs. 746.84 lakhs the company has outstanding dues\r\npayable to its creditors, and any failures or delay in payment of such dues may adversely affect the company's reputation,\r\nbusiness and financial condition."
+  },
+  {
+   "id": 93,
+   "desc": "The average cost of acquisition of equity shares by the company's promoters may be lower than the price band and could result\r\nin a differential in returns between its promoters and public shareholders."
+  },
+  {
+   "id": 94,
+   "desc": "The company's business is significantly dependent on the efficient functioning and security of its information technology\r\nsystems, and any disruption, failures, or cyber incident may materially adversely affect the company operations and financial performance."
+  },
+  {
+   "id": 95,
+   "desc": "A portion of the Net Proceeds will be utilized for general corporate purposes, the specific deployment of which has\r\nnot been identified and will be determined by the company's management in its discretion, subject to applicable laws. Any\r\ninability to deploy such funds effectively or in a timely manner could adversely affect the company's business, financial\r\ncondition and results of operations."
+  },
+  {
+   "id": 96,
+   "desc": "The company cannot assure you that its will be able to secure adequate financing in the future on acceptable terms. The company\r\nfailures to obtain sufficient financing could result in delay or abandonment of its business plans and this may have\r\nan adverse effect on the company's growth and operations."
+  },
+  {
+   "id": 97,
+   "desc": "Information relating to the current and historical installed capacity of the plants in the company's Manufacturing Facility\r\nincluded in this Red Herring Prospectus are based on various assumptions and estimates."
+  },
+  {
+   "id": 98,
+   "desc": "The company's growth and expansion strategy may place significant demands on its management and operational resources,\r\nand the company's inability to effectively manage such growth could materially adversely affect its business and financial\r\nperformance."
+  },
+  {
+   "id": 99,
+   "desc": "The company's Promoters may have interests other than reimbursement of expenses incurred and remuneration or benefits,\r\nwhich may result in a conflict of interest."
+  },
+  {
+   "id": 100,
+   "desc": "The company's Promoters along with the members of Promoter Group will continue to retain significant control in the\r\nCompany after the Issue which will allow them to influence the outcome of matters submitted to shareholders for\r\napproval. Such a concentration of ownership may also have the effect of delaying, preventing or deterring a change\r\nin control."
+  },
+  {
+   "id": 101,
+   "desc": "Most of the company's Directors does not have prior experience of serving as directors of listed companies, which may affect its\r\nability to comply with the regulatory, governance and disclosure requirements applicable to listed companies and\r\ncould adversely affect the company's business and operations."
+  },
+  {
+   "id": 102,
+   "desc": "There is no monitoring agency appointed by the Company and deployment of funds are at the discretion of its\r\nManagement and the company's Board of Directors, though it shall be monitored by the Audit Committee."
+  },
+  {
+   "id": 103,
+   "desc": "Certain non-GAAP financial measures relating to the company operations and financial performance have been included in\r\nthis Red Herring Prospectus. These non-GAAP financial measures are not measures of operating performance or\r\nliquidity defined by AS and may vary from any standard methodology that is applicable across the industry the company\r\noperates."
+  },
+  {
+   "id": 104,
+   "desc": "The company's Restated Financial Statements are prepared in accordance with Indian GAAP, which differs in certain material\r\nrespects from other accounting principles, including IFRS and U.S. GAAP. Further, any future transition to Indian\r\nAccounting Standards (Ind AS) may result in its financial condition and results of operations appearing materially\r\ndifferent and could adversely affect investors assessment of the Company and the trading price of its Equity\r\nShares."
+  },
+  {
+   "id": 105,
+   "desc": "Any failures, disruption or inadequacy of the company's information technology systems could adversely affect its business,\r\nresults of operations, financial condition and cash flows."
+  },
+  {
+   "id": 106,
+   "desc": "The requirements associated with being a publicly listed company may place significant demands on its\r\nmanagement and financial resources."
+  },
+  {
+   "id": 107,
+   "desc": "The Company may not be able to pay dividends in the future. The company's ability to pay dividends in the future will depends\r\nupon its future earnings, financial condition, profit after tax available for distribution, cash flows, working capital\r\nrequirements and capital expenditure and the terms of the company's financing arrangements."
+  },
+  {
+   "id": 108,
+   "desc": "Industry information included in this Red Herring Prospectus has been derived from industry sources. There can\r\nbe no assurance that such third-party statistical, financial and other industry information is complete, reliable or\r\naccurate."
+  },
+  {
+   "id": 109,
+   "desc": "The company has undertaken a bonus issue of Equity Shares in the past in the ratio of eight Equity Shares for every one\r\nEquity Share held, however there can be no assurance that its will undertake the bonus issue of equity shares going forward."
+  },
+  {
+   "id": 110,
+   "desc": "The company has, in the last 12 months, issued Equity Shares at a price that could be lower than the Issue Price."
+  }
+ ],
+ "about": "Our Company, Carver Roboweld Limited (\"CRL\"), is engaged in the manufacturing of welding consumables, including Metal Cored Wires, Welding Rods and Gauging electrodes, catering to diverse industrial applications. Over the years, we have expanded our capabilities beyond manufacturing to offer a broad portfolio of value-added engineering services, as a solution provider to the forging industry. In addition to consumable manufacturing, the Company also supplies welding spare parts and accessories used for welding operations and maintenance of welding equipment. Further the Company provides services such as forging die regeneration and welding robot rental services.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 3200,
+   "amt": 256000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 3200,
+   "amt": 256000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 4800,
+   "amt": 384000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 11200,
+   "amt": 896000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 12800,
+   "amt": 1024000
+  }
+ ],
+ "slug": "carver-roboweld-ltd"
+}

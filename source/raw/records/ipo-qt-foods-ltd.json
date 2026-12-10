@@ -1,0 +1,390 @@
+{
+ "compDetails": {
+  "ipoId": 96984,
+  "compName": "Q&T Foods Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE13G401012",
+  "slug": "qt-foods-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-08-12",
+  "endDt": "2026-08-14",
+  "listedDt": "2026-08-19",
+  "allotDt": "2026-08-17",
+  "creditOfShares": "2026-08-18",
+  "initiationOfRefunds": "2026-08-18",
+  "compCategory": "SME",
+  "lowLt": 115,
+  "uppLt": 115,
+  "lotSize": 1200,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 26.23
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 26.58,
+    "totalProfit": 5.2,
+    "totalRevenue": 54.78
+   },
+   {
+    "year": 2025,
+    "totalAssets": 19.69,
+    "totalProfit": 2.74,
+    "totalRevenue": 46.83
+   },
+   {
+    "year": 2024,
+    "totalAssets": 14.35,
+    "totalProfit": 1.96,
+    "totalRevenue": 40.22
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-08-12",
+   "qib": 0,
+   "nii": 0,
+   "employee": 0,
+   "retail": 0,
+   "total": 0
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Leveraging the experience of our Promoter and employees."
+  },
+  {
+   "id": 2,
+   "desc": "In-house manufacturing facility supported by technology driven process."
+  },
+  {
+   "id": 3,
+   "desc": "Extensive and well-developed sales and distribution network."
+  },
+  {
+   "id": 4,
+   "desc": "Long-standing relationship with our dealers."
+  },
+  {
+   "id": 5,
+   "desc": "Focus on Quality and Timely Delivery."
+  }
+ ],
+ "risks": [
+  {
+   "id": 63,
+   "desc": "There are outstanding litigation proceedings involving the Company, its Promoters, an adverse outcome in which, may have an adverse impact on the company's reputation, business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 64,
+   "desc": "There are certain instances of delays in payment of statutory dues. Any delay in payment of statutory dues or non-payment of statutory dues in dispute may attract financial penalties from the respective government authorities, which may have an adverse impact on the company's financial condition and cash flows."
+  },
+  {
+   "id": 65,
+   "desc": "Manufacturing facility of the Company is located on leased premises. If the company is unable to renew such lease agreements or relocate on commercially suitable terms, it may have a material adverse effect on the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 66,
+   "desc": "The company's revenue has been significantly dependent on few customers and its inability to maintain such business may have an adverse effect on the company's results of operations."
+  },
+  {
+   "id": 67,
+   "desc": "There has been increase in the company's inventory in past years and its inability to accurately forecast demand for the company's products, and accordingly manage its inventory, may have an adverse effect on the company's business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 68,
+   "desc": "The company has experienced negative cash flows and any negative cash flows in the future could adversely affect its financial conditions and results of operations."
+  },
+  {
+   "id": 69,
+   "desc": "The Company's application for registration of the trademark \"AMERICAN BAKERS\", under which its products are marketed, has been opposed by a third party. Any adverse outcome of the pending trademark opposition proceedings may adversely affect the company's business, brand recognition, reputation and results of operations."
+  },
+  {
+   "id": 70,
+   "desc": "The company's business operations are majorly concentrated in the state of Uttar Pradesh and Haryana any adverse developments affecting its operations in these regions could have a significant impact on the company's revenue and results of operations."
+  },
+  {
+   "id": 71,
+   "desc": "Majority of the company's revenue from operations is attributable to Breads. Any adverse developments affecting its operations of bread could have an adverse impact on the company's revenue and results of operations."
+  },
+  {
+   "id": 72,
+   "desc": "Its brand name using by the Company is not yet registered. Any non registration may impact its brand image and overall business of the Company."
+  },
+  {
+   "id": 73,
+   "desc": "The Company's business involves the processing and sale of breads, buns and other bakery items. Any contamination or adulteration of these products could lead to product liability claims, regulatory actions, or reputational damage."
+  },
+  {
+   "id": 74,
+   "desc": "The company's business operations requires maintaining substantial inventory levels, which exposes it to significant financial losses due to the perishable nature of the company's products and raw materials, and accordingly any mismanagement of its inventory, may have an adverse effect on the company's business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 75,
+   "desc": "There have been certain insufficient/failed payments by the Company resulting in pending litigation proceedings against it which, if decided adversely, could severely impact its financial position and business operations."
+  },
+  {
+   "id": 76,
+   "desc": "Changes in Statutory Auditors:"
+  },
+  {
+   "id": 77,
+   "desc": "The company requires certain approvals, licenses, registrations and permits to operates its business, and failures to obtain or renew them in a timely manner or maintain the statutory and regulatory permits and approvals required to operates the company's business may adversely affect its operations and financial conditions."
+  },
+  {
+   "id": 78,
+   "desc": "Volatility in the supply and pricing of the company's raw materials, or failures by suppliers to meet their obligations, may have an adverse effect on its business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 79,
+   "desc": "Certain audit reports and financial statements issued by the company's erstwhile statutory auditor in the past does not contain the Unique Document Identification Number (UDIN) as prescribed under the guidelines of Institute of Chartered Accountants of India (\"ICAI\")."
+  },
+  {
+   "id": 80,
+   "desc": "The company's inability to anticipate, respond to and meet the tastes, preferences or consistent quality requirements of its consumers or the company's inability to accurately predict and successfully adapt to changes in market demand or consumer preference could reduce demand for its products, affect the company's brand loyalty and impact its sales."
+  },
+  {
+   "id": 81,
+   "desc": "Any Failures to maintain consistent product quality standards in the company's raw materials and finished products may lead to negative publicity which may adversely affect its reputation, customer relationships, and business and results of operations."
+  },
+  {
+   "id": 82,
+   "desc": "The company's business is dependent on its Manufacturing Facility. Any shutdown of operations of the company's Manufacturing Facility may have an adverse effect on its business and results of operations."
+  },
+  {
+   "id": 83,
+   "desc": "Delays in Filing with Registrar of Companies, non-filing, or partial compliance with the requirements of certain statutory authorities and applicable regulatory provisions. Any penalty or action taken by any regulatory authorizes in future for non-compliance with provisions of corporate and other law could impact the financial position of the Company to that extent."
+  },
+  {
+   "id": 84,
+   "desc": "The Company does not have complete information regarding the MSME registration status of all its suppliers. Consequently, any liability towards interest, if applicable, under the Micro, Small and Medium Enterprises Development Act, 2006, cannot presently be ascertained, which may adversely affect the company's financial condition and results of operations."
+  },
+  {
+   "id": 85,
+   "desc": "The company's inability to accurately forecast demand for its products, and accordingly manage the company's inventory, may have an adverse effect on its business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 86,
+   "desc": "The company is exposed to consumer complaints and potential litigation due to the nature of its products. Any consumer complaints and potential litigation due to the nature of the company's products may adversely affect its brand, reputation in the market and any penalty or action taken by any regulatory authorizes in this respect could impact the financial position of the Company to that extent."
+  },
+  {
+   "id": 87,
+   "desc": "In the event of any accident at its Manufacturing Facility, the Company may be held liable for damages and penalties which may impact the financials of the Company."
+  },
+  {
+   "id": 88,
+   "desc": "The Company does not have any formal contracts with suppliers and disruption in the supply of raw materials may adversely affect its results of operations."
+  },
+  {
+   "id": 89,
+   "desc": "The company sells its Bread and other bakery products through various dealers and any inability to expand or effectively manage the company's growing distribution and sales network may have an adverse effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 90,
+   "desc": "The bakery product industry is competitive and the company's inability to compete effectively may adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 91,
+   "desc": "Under-utilization of the company's manufacturing capacities and an inability to effectively utilize its expanded manufacturing capacities could have an adverse effect on the company's business, future prospects and future financial performance."
+  },
+  {
+   "id": 92,
+   "desc": "Inventories and trade receivables form a major part of the company's current assets. Failures to manage the company's inventory and trade receivables could have an adverse effect on its sales, profitability, cash flow and liquidity."
+  },
+  {
+   "id": 93,
+   "desc": "The company's business is dependent upon accurate demand forecasting and efficient distribution of its bakery products, which are perishable in nature and have limited shelf life. Any mismatch between production and market demand may result in inventory losses, product returns and adversely affect the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 94,
+   "desc": "The company could be harmed by employee misconduct or errors that are difficult to detect and any such incidences could adversely affect its financial condition, results of operations and reputation."
+  },
+  {
+   "id": 95,
+   "desc": "Fraud, theft, employee negligence or similar incidents may adversely affect the company's results of operations and financial condition."
+  },
+  {
+   "id": 96,
+   "desc": "The Company is dependent on third party transportation providers for the delivery of its input materials and products and any disruption in their operations or a decrease in the quality of their services could affect the Company's reputation and results of operations."
+  },
+  {
+   "id": 97,
+   "desc": "The company is heavily dependent on its Promoters, Key Managerial Personnel and Senior Management for the continued success of the company's business through their continuing services and strategic guidance and support, the loss of any of the Promoter, KMP, SMP may adversely affect its business operations and financial results."
+  },
+  {
+   "id": 98,
+   "desc": "The company's proposed capacity expansion plans relating to its manufacturing facility is subject to the risk of unanticipated delays in implementation and cost overruns. Non utilisation of Capacity may impact its business revenue and financial position of the Company."
+  },
+  {
+   "id": 99,
+   "desc": "The Company may not be successful in penetrating new geographical markets and expanding in any new geographical regions may lead to additional risks associated with establishing and conducting operations which may adversely affect its business operations and financial results."
+  },
+  {
+   "id": 100,
+   "desc": "The company's results of operations and cash flows could be adversely affected, if the company is unable to collect its dues and receivables from, or invoice the company's unbilled services to, its clients."
+  },
+  {
+   "id": 101,
+   "desc": "The company has entered into and may continue to enter into related party transactions and there can be no assurance that such transactions have been on favourable terms."
+  },
+  {
+   "id": 102,
+   "desc": "Failures to effectively manage labour or failures to ensure availability of sufficient labour could affect the business operations of the Company."
+  },
+  {
+   "id": 103,
+   "desc": "The average cost of acquisition of Equity Shares by the company's Promoter may be less than the Issue Price."
+  },
+  {
+   "id": 104,
+   "desc": "The company's lenders has charge over its movable properties in respect of finance availed by it. Any delay or default in repayment may lead to forfeiture of property by the lender and it may adversely affect on business, financial condition or results of operations."
+  },
+  {
+   "id": 105,
+   "desc": "The Company has unsecured loans which is repayable on demand. Any demand loan from lenders for repayment of such unsecured loans, may adversely affect the company's cash flows."
+  },
+  {
+   "id": 106,
+   "desc": "The company is subject to the restrictive covenants of banks in respect of the Loans/Credit Limits and other banking facilities availed from them."
+  },
+  {
+   "id": 107,
+   "desc": "The company's Promoters has extended mortgage over their properties along with personal guarantees with respect to various loan facilities availed by the Company. Revocation of any or all of these personal guarantees may adversely affect its business operations and financial condition."
+  },
+  {
+   "id": 108,
+   "desc": "The company's Promoters will continue to retain significant control in the Company after the Issue which will allow them to influence the outcome of matters submitted to shareholders for approval. Such a concentration of ownership may also have the effect of delaying, preventing or deterring a change in control."
+  },
+  {
+   "id": 109,
+   "desc": "Information relating to the company's production capacities and the historical capacity utilization of its production facilities included in this Prospectus is based on certain assumptions and has been subjected to rounding off, and future production and capacity utilization may vary."
+  },
+  {
+   "id": 110,
+   "desc": "If the company fails to maintain and enhance its brand and reputation, the company's clients recognition of, and trust in the company, and its business may be materially and adversely affected."
+  },
+  {
+   "id": 111,
+   "desc": "Changes in technology may render the company's current technologies obsolete or requires it to make substantial investments. Inability to adopt emerging technologies could adversely affect its market position."
+  },
+  {
+   "id": 112,
+   "desc": "Negative publicity could adversely affect the company's revenue model and profitability of the Company."
+  },
+  {
+   "id": 113,
+   "desc": "If the company is unable to source business opportunities effectively, its may not achieve its financial objectives."
+  },
+  {
+   "id": 114,
+   "desc": "The Company requires significant amounts of working capital for a continued growth. Its inability to meet the company's working capital requirements may have an adverse effect on its results of operations."
+  },
+  {
+   "id": 115,
+   "desc": "Any delay or default/bad debts in payment from the company's dealers could result in the reduction of its profits and affect the company's cash flows."
+  },
+  {
+   "id": 116,
+   "desc": "The company's Promoters, Directors and Key Management Personnel or Senior Management have interest in the Company, other than reimbursement of expenses incurred or remuneration."
+  },
+  {
+   "id": 117,
+   "desc": "The company intends to utilise a portion of the Net Proceeds for funding its capital expenditure requirements. The company is yet to place orders for such capital expenditure machinery."
+  },
+  {
+   "id": 118,
+   "desc": "The company's insurance coverage may not adequately protect it against certain operating risks and this may have an adverse effect on the results of its business."
+  },
+  {
+   "id": 119,
+   "desc": "The company has not made any dividend payments in the past and its ability to pay dividends in the future will depends upon future earnings, financial condition, cash flows, working capital requirements, capital expenditures and restrictive covenants in the company's financing arrangements."
+  },
+  {
+   "id": 120,
+   "desc": "If the company is unable to manage its growth effectively or if the company's estimates or assumptions used in developing its strategic plan are inaccurate or the company is unable to execute its strategic plan effectively, the company's business and prospects may be materially and adversely affected."
+  },
+  {
+   "id": 121,
+   "desc": "Certain key performance indicators of listed industry peers included in this Prospectus have been sourced from public sources and there is no assurance that such financial and other industry information is complete."
+  },
+  {
+   "id": 122,
+   "desc": "There is no monitoring agency appointed by the Company and the deployment of funds are at the discretion of its Management and the company's Board of Directors, though it shall be monitored by the Audit Committee."
+  },
+  {
+   "id": 123,
+   "desc": "The company has not identified any alternate source of funding and hence any failures or delay on its part to mobilize the required resources or any shortfall in the Issue proceeds may delay the implementation schedule."
+  },
+  {
+   "id": 124,
+   "desc": "The Objects of the Issue for which funds are being raised, are based on the company's management estimates and any bank or financial institution or any independent agency has not appraised the same. The deployment of funds in the project is entirely at its discretion, based on the parameters as mentioned in the chapter titled \"Objects of the Issue\"."
+  },
+  {
+   "id": 125,
+   "desc": "The company has not independently verified certain data in this Prospectus."
+  },
+  {
+   "id": 126,
+   "desc": "Any of the Bidders are not permitted to withdraw or lower their Bids (in terms of quantity of Equity Shares or the Bid Amount) at any stage after submitting a Bid."
+  },
+  {
+   "id": 127,
+   "desc": "There is no guarantee that the Equity Shares issued pursuant to the Issue will be listed on the SME Platform of BSE Limited in a timely manner or at all."
+  },
+  {
+   "id": 128,
+   "desc": "Any future issue of Equity Shares may dilute your shareholding and sales of the company's Equity Shares by its Promoters or other major shareholders may adversely affect the trading price of the Equity Shares."
+  },
+  {
+   "id": 129,
+   "desc": "You may be subject to Indian taxes arising out of capital gains on the sale of the company's Equity Shares."
+  },
+  {
+   "id": 130,
+   "desc": "The company's inability to manage growth could disrupt its business and reduce profitability. The company's Business strategy is to continuously grow by expanding the size and geographical scope of its businesses."
+  }
+ ],
+ "about": "We are primarily engaged in the business of manufacturing, distribution, marketing and selling of bakery products in savoury category which include breads, buns, pizza bases, Kulcha etc. under our brand `American Bakers' targeted primarily at local consumers.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 276000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 276000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3600,
+   "amt": 414000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 8400,
+   "amt": 966000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 9600,
+   "amt": 1104000
+  }
+ ],
+ "slug": "qt-foods-ltd"
+}

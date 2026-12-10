@@ -1,0 +1,350 @@
+{
+ "compDetails": {
+  "ipoId": 77963,
+  "compName": "Meesho Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0VDM01015",
+  "slug": "meesho-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2025-12-03",
+  "endDt": "2025-12-05",
+  "listedDt": "2025-12-10",
+  "allotDt": "2025-12-08",
+  "creditOfShares": "2025-12-09",
+  "initiationOfRefunds": "2025-12-09",
+  "compCategory": "Mainboard",
+  "lowLt": 105,
+  "uppLt": 111,
+  "lotSize": 135,
+  "exchange": [
+   "NSE",
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 5421.2
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 7906.75,
+    "totalProfit": -1357.74,
+    "totalRevenue": 12626.35
+   },
+   {
+    "year": 2025,
+    "totalAssets": 7226.09,
+    "totalProfit": -3941.71,
+    "totalRevenue": 9389.9
+   },
+   {
+    "year": 2024,
+    "totalAssets": 4161,
+    "totalProfit": -327.64,
+    "totalRevenue": 7615.15
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 34418.15,
+    "totalProfit": 27331.12,
+    "totalRevenue": 6380.92
+   },
+   {
+    "year": 2025,
+    "totalAssets": 7258.24,
+    "totalProfit": -3883.39,
+    "totalRevenue": 9387.55
+   },
+   {
+    "year": 2024,
+    "totalAssets": 4167.81,
+    "totalProfit": -318.45,
+    "totalRevenue": 7614.95
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2025-12-03",
+   "qib": 120.182226302512,
+   "nii": 38.1460515837966,
+   "employee": 0,
+   "retail": 19.0384712390991,
+   "total": 79.02
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Our platform is built on multiple scaled self-reinforcing flywheels."
+  },
+  {
+   "id": 2,
+   "desc": "Our technology-first mindset with focus on AI driven solutions."
+  },
+  {
+   "id": 3,
+   "desc": "Delivering `everyday low prices' to consumers structurally."
+  },
+  {
+   "id": 4,
+   "desc": "Trusted layer among our stakeholders."
+  },
+  {
+   "id": 5,
+   "desc": "Ability to scale in a capital efficient manner."
+  },
+  {
+   "id": 6,
+   "desc": "Organisation built on culture of agility and innovation, with experienced management team."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company has incurred losses since its inception in 2015. While the company were cash flow positive in the six months period ended September 30, 2024, and Fiscals 2025 and 2024, the company has Restated loss before exceptional items and tax of Rs.4,332.14 million and Rs.240.38 million in the six months period ended September 30, 2025 and September 30, 2024, and Rs.1,084.29 million, Rs.3,145.33 million and Rs.16,719.02 million in Fiscals 2025, 2024 and 2023, respectively. the company has negative cash flows from operating activities for the six months period ended September 30, 2025 and Fiscal 2023. If its unable to generate adequate revenue and manage the company's cash\r\nflows and expenses, the company's may continue to incur losses."
+  },
+  {
+   "id": 2,
+   "desc": "If its fails to attract and retain consumers on the company platform its business, financial condition, cash flows and results of operations may be adversely impacted."
+  },
+  {
+   "id": 3,
+   "desc": "If Its fails to attract and retain sellers on the company platform, its business, financial condition, cash flows and results of operations may be adversely affected."
+  },
+  {
+   "id": 4,
+   "desc": "Products sold on Meesho are delivered to consumers through third party logistics partners\r\neither through (i) Valmo, our technology platform or (ii) end-to-end logistics partners.\r\nFurther, we engaged with five end-to-end logistics partners during the six months period\r\nended September 30, 2025. Service interruptions, failures, constraints or inadequate\r\nservice quality of these logistics' partners could harm our business, financial condition and\r\nprospects."
+  },
+  {
+   "id": 5,
+   "desc": "Any disruption to our technology infrastructure or system availability could impair our\r\nability to ensure consistent platform performance and deliver uninterrupted services.\r\nFurther, if we do not continue to develop our technology stack or introduce new tech enabled tools, or we are not able to keep pace with technological developments, we may\r\nnot remain competitive and our business, financial condition, cash flows and results of\r\noperations could be adversely affected."
+  },
+  {
+   "id": 6,
+   "desc": "A large portion of orders on Meesho are paid using cash on delivery (\"CoD\"). In the six\r\nmonths period ended September 30, 2025 and September 30, 2024, and Fiscals 2025, 2024\r\nand 2023, 72.00%, 78.51%, 76.95%, 85.39% and 88.71%, respectively, of Shipped Orders\r\nwere on CoD basis. CoD reduces the rate of successful deliveries and increases operational\r\ninefficiencies and risks related to cash handling."
+  },
+  {
+   "id": 7,
+   "desc": "The company faces intense competition and if its fails to compete effectively, the company may lose its market share and the company business, financial condition, cash flows and results of operations may be adversely impacted."
+  },
+  {
+   "id": 8,
+   "desc": "The \"Meesho\" and \"Valmo\" brands are critical for our growth and success. Any negative\r\npublicity or harm to our brand or reputation could materially and adversely affect our\r\nbusiness, results of operations, prospects and cash flows."
+  },
+  {
+   "id": 9,
+   "desc": "The company failures to provide adequate support services to its stakeholders could adversely impact the company operations."
+  },
+  {
+   "id": 10,
+   "desc": "We have contingent liabilities as per Ind AS 37 - Provisions, Contingent Liabilities and\r\nContingent Assets, and our financial condition and cash flows could be adversely affected\r\nif any of these contingent liabilities materialise."
+  },
+  {
+   "id": 11,
+   "desc": "If we are unable to use software licensed from third parties, including open source software,\r\nour business, cash flows, results of operations and financial condition may be adversely\r\naffected."
+  },
+  {
+   "id": 12,
+   "desc": "Failures to deal effectively with any misuse of the company platform or illegal activity by its stakeholders, third party service providers or the company employees could harm its business and reputation and expose it to liability."
+  },
+  {
+   "id": 13,
+   "desc": "If the sellers on the company platform fails to identify and effectively respond to changing consumer preferences and spending patterns in a timely manner, the demand for their products could decrease, and its revenue, cash flows and results of operations may be adversely impacted."
+  },
+  {
+   "id": 14,
+   "desc": "Any actual or perceived cybersecurity, data or privacy breach could interrupt our\r\noperations and adversely affect our reputation, brand, business, financial condition, cash\r\nflows and results of operations. Regulatory, legislative or self-regulatory/standard\r\ndevelopments regarding privacy and data security matters could adversely affect our ability\r\nto conduct our business."
+  },
+  {
+   "id": 15,
+   "desc": "The company's depends on mobile operating systems for the company operations and any changes to their terms and conditions could impact its operations."
+  },
+  {
+   "id": 16,
+   "desc": "Failures to protect the company intellectual property rights may affect its business, cash flows and results of operations. Further, failures to identify and bring down unauthorised content posted by stakeholders on Meesho could adversely impact the company reputation and business."
+  },
+  {
+   "id": 17,
+   "desc": "In Fiscal 2025 its undertook a strategic reorganization of the Company. Such reorganizations resulted in, and may result in, significant costs in the future."
+  },
+  {
+   "id": 18,
+   "desc": "If sellers fails to ensure the quality or quantity of products provided on Meesho, its business, financial condition, cash flows and results of operations could be adversely affected."
+  },
+  {
+   "id": 19,
+   "desc": "The company relies on many third party service providers and contractors in connection with its business operations. Any failures by the company third party service providers and contractors could have a material impact on the company's reputation, business, cash flows and results of operations."
+  },
+  {
+   "id": 20,
+   "desc": "Our Company, Directors, KMPs, SMPs and our Promoters are involved in outstanding legal\r\nproceedings and any adverse outcome in any of these proceedings may adversely impact\r\nour business, reputation, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 21,
+   "desc": "Its may not be able to deploy the company Net Proceeds of the Offer on time. Any such delays could impact the company's ability to realise the benefits of the Net Proceeds."
+  },
+  {
+   "id": 22,
+   "desc": "Any variation in the utilisation of the Net Proceeds would be subject to certain compliance requirements, including prior shareholders' approval."
+  },
+  {
+   "id": 23,
+   "desc": "The company started its content commerce business in Fiscal 2024 and have limited operating history in operating this business. Further, The company failure to attract and retain content partners could have an adverse impact on its business."
+  },
+  {
+   "id": 24,
+   "desc": "Sellers across Gujarat, Uttar Pradesh and Delhi constituted 15.70%, 15.87% and 13.78% of the company total Annual Transacting Seller base for the last twelve months period ended September 30, 2025. This geographic concentration exposes it to region specific risks, including potential business disruptions arising from natural disasters, regional unrest or regulatory changes, any of which could adversely impact the company's network, fulfilment operations and overall platform performance."
+  },
+  {
+   "id": 25,
+   "desc": "Examination report issued by the company Statutory auditors discloses certain modifications included in their auditor's report issued on the consolidated financial statements in the fiscal years ended March 31, 2025 and 2024, and report of its Previous Auditor on the company financial statements for the year ended March 31, 2023."
+  },
+  {
+   "id": 26,
+   "desc": "The company depends on the performance of Promoters, Key Managerial Personnel, and senior management team and other qualified and skilled personnel, and if the company unable to attract, retain, and motivate these and other well qualified employees, its business could be\r\nharmed."
+  },
+  {
+   "id": 27,
+   "desc": "Seasonality, occasions and holidays may cause fluctuations in the company sales and results of operations."
+  },
+  {
+   "id": 28,
+   "desc": "The Company has historically relied on equity funding from Meesho Inc., its predecessor holding company, to finance marketing expenses, and proposes to utilise a portion of the Net Proceeds towards investment in Meesho Technologies Private Limited, Its Subsidiary (\"MTPL\"), for expenditure towards marketing and brand initiatives in Fiscal 2027 and Fiscal 2028. Any increased fund requirements for marketing expenses in the future may be required to be financed by the company internal accruals and/ or by availing debt."
+  },
+  {
+   "id": 29,
+   "desc": "Its may enter into related party transactions that may involve conflicts of interest, which could adversely impact the company business."
+  },
+  {
+   "id": 30,
+   "desc": "The company operates in a complex regulatory and tax environment and exercise judgment on various legal matters; inadvertent non-compliances or differing regulatory interpretations may result in penalties or affect its operations."
+  },
+  {
+   "id": 31,
+   "desc": "Any significant increase in product returns on the company platform, could cause sellers to reduce their engagement on its platform. This could cause a negative impact on the company business, financial condition and results of operations."
+  },
+  {
+   "id": 32,
+   "desc": "The company uses a variety of prepaid payment mechanisms. Any failures of these payment mechanisms could impact consumers' ability to pay for their orders, which in turn could impact its business."
+  },
+  {
+   "id": 33,
+   "desc": "Certain of its Subsidiaries are focused on making investments in new businesses and have incurred losses in the six months period ended September 30, 2025 and September 30, 2024, and Fiscals 2025, 2024 and 2023. If they continue to incur losses, its may be required to continue providing financial support to them which may adversely affect the company consolidated cash flows, results of operations and financial condition."
+  },
+  {
+   "id": 34,
+   "desc": "The company has been certain instances of delays in payment of statutory dues by the Company in the past. Any delay in payment of statutory dues by the Company in future, may result in the imposition of penalties and in turn may have an adverse effect on the Company's business, financial condition, results of operation and cash flows."
+  },
+  {
+   "id": 35,
+   "desc": "The Company will not receive any proceeds from the Offer for Sale portion amounting to Rs.[*] million, and the Selling Shareholders shall be entitled to the Offer Proceeds to the extent of the Equity Shares offered by them in the Offer for Sale."
+  },
+  {
+   "id": 36,
+   "desc": "Its relies primarily on third party insurance policies to insure the company operations related risks. If its insurance coverage is inadequate, it may has an adverse effect on the company business, financial condition, and results of operations."
+  },
+  {
+   "id": 37,
+   "desc": "If the company unable to make strategic acquisitions, investments or alliances, or successfully integrate them with its business, the company business, results of operations, cash flows and financial condition could be adversely affected."
+  },
+  {
+   "id": 38,
+   "desc": "Its may utilise a portion of the Net Proceeds to undertake inorganic growth for which the target may not be identified. In the event that its Net Proceeds to be utilised towards inorganic growth initiatives are insufficient for the cost of the company proposed inorganic\r\nacquisition, its may have to seek alternative forms of funding."
+  },
+  {
+   "id": 39,
+   "desc": "A significant portion of the Net Proceeds will be invested by the Company in Meesho Technologies Private Limited for certain Objects. its cannot assure you that such investment will yield intended results."
+  },
+  {
+   "id": 40,
+   "desc": "Failures to renew its current leases or licenses or locate desirable alternatives for  the company facilities could materially and adversely affect its business."
+  },
+  {
+   "id": 41,
+   "desc": "The company Promoters, Directors, Key Managerial Personnel and Senior Management have interests in the Company in addition to their remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 42,
+   "desc": "Grant of ESOPs under the Employee Stock Option Plans may result in a charge to its profit and loss account and, to that extent, affect the company results of operations."
+  },
+  {
+   "id": 43,
+   "desc": "The price at which the Company has issued Equity Shares during the last one year from the date of this RHP may not be indicative of the future price."
+  },
+  {
+   "id": 44,
+   "desc": "Its may requires additional capital to support the growth of the company business and this capital might not be available on acceptable terms, if at all."
+  },
+  {
+   "id": 45,
+   "desc": "Its may not be able to pay dividends in the future."
+  },
+  {
+   "id": 46,
+   "desc": "If the company unable to obtain, renew or maintain the statutory permits, approvals and licenses necessary for the operation of the company business, its business, financial condition, cash flows, results of operations and prospects could be materially and adversely affected."
+  },
+  {
+   "id": 47,
+   "desc": "Certain sections of this RHP contain information from the Redseer Report which has been exclusively commissioned and paid for by it in relation to the Offer and any reliance on such information for making an investment decision in this offering is subject to inherent risks."
+  },
+  {
+   "id": 48,
+   "desc": "The company funding requirements and proposed deployment of Net Proceeds of the Offer are based on management estimates and have not been independently appraised by a bank or a financial institution and if there are any delays or cost overruns, the company business, financial condition and results of operations may be adversely affected."
+  },
+  {
+   "id": 49,
+   "desc": "The company has not entered into any definitive arrangements to utilise certain portions of the Net Proceeds of the Offer and the costs to be incurred in relation to such Objects are based on certain proposals/ quotations and/or financial commitments."
+  },
+  {
+   "id": 50,
+   "desc": "The company track certain operational and non-GAAP measures with internal systems and tools. Certain of the company operational measures are subject to inherent challenges in measurement and any real or perceived inaccuracies in such measures may adversely affect its business and reputation."
+  },
+  {
+   "id": 51,
+   "desc": "If the company classified as a passive foreign investment company for U.S. federal income tax purposes, U.S. investors in Equity Shares may be subject to adverse U.S. federal income tax consequences."
+  },
+  {
+   "id": 52,
+   "desc": "The company not, and does not intend to become, regulated as an investment company under the U.S. Investment Company Act and related rules."
+  }
+ ],
+ "about": "$2c",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 135,
+   "amt": 14985
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 1755,
+   "amt": 194805
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 1890,
+   "amt": 209790
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 66,
+   "shares": 8910,
+   "amt": 989010
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 67,
+   "shares": 9045,
+   "amt": 1003995
+  }
+ ],
+ "slug": "meesho-ltd"
+}

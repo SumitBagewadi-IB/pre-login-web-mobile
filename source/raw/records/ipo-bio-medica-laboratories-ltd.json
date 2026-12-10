@@ -1,0 +1,371 @@
+{
+ "compDetails": {
+  "ipoId": 95758,
+  "compName": "Bio Medica Laboratories Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1BKA01015",
+  "slug": "bio-medica-laboratories-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-05-21",
+  "endDt": "2026-05-25",
+  "listedDt": "2026-05-29",
+  "allotDt": "2026-05-26",
+  "creditOfShares": "2026-05-27",
+  "initiationOfRefunds": "2026-05-27",
+  "compCategory": "SME",
+  "lowLt": 132,
+  "uppLt": 139,
+  "lotSize": 1000,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 52.43
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 73.31,
+    "totalProfit": 11.89,
+    "totalRevenue": 43.09
+   },
+   {
+    "year": 2025,
+    "totalAssets": 38.7,
+    "totalProfit": 9.79,
+    "totalRevenue": 38.32
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 57.46,
+    "totalProfit": 11.67,
+    "totalRevenue": 38.3
+   },
+   {
+    "year": 2025,
+    "totalAssets": 38.7,
+    "totalProfit": 9.79,
+    "totalRevenue": 38.32
+   },
+   {
+    "year": 2024,
+    "totalAssets": 19.53,
+    "totalProfit": 2.5,
+    "totalRevenue": 15.25
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-05-21",
+   "qib": 15.9444444444444,
+   "nii": 1.27314814814815,
+   "employee": 0,
+   "retail": 2.91741071428571,
+   "total": 2.19432661717922
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Designing and execution capabilities."
+  },
+  {
+   "id": 2,
+   "desc": "Experienced management team and a motivated and efficient work force."
+  },
+  {
+   "id": 3,
+   "desc": "Cordial relations with our consumers."
+  },
+  {
+   "id": 4,
+   "desc": "Quality assurance and control."
+  }
+ ],
+ "risks": [
+  {
+   "id": 48,
+   "desc": "The operations in the company Manufacturing Unit-1 had been suspended vide order No. V/T/MISC/20/2023/4790 dated August 23, 2023 by the Deputy Director and State Licensing Authority, Food and Drug Administration, Madhya Pradesh citing certain non-compliances."
+  },
+  {
+   "id": 49,
+   "desc": "The company is dependent on a limited number of clients for a significant portion of its revenues, and the loss of any key client could adversely affect the company business, financial condition and results of operations."
+  },
+  {
+   "id": 50,
+   "desc": "Any manufacturing or quality control problems may damage the company reputation for high quality products and expose its to litigation or other liabilities, which could adversely affect the company financial results."
+  },
+  {
+   "id": 51,
+   "desc": "The Company's manufacturing facilities are subject to inspections by the Central Drugs Standard Control Organisation (CDSCO), the State Licensing Authorities, and other competent regulatory bodies. Any adverse findings or non-compliance may result in regulatory actions that could adversely affect the Company's business, operations, and financial performance"
+  },
+  {
+   "id": 52,
+   "desc": "The company is dependent on third-party transportation providers for the supply of raw materials and finished products"
+  },
+  {
+   "id": 53,
+   "desc": "The company inability to adopt new technologies could adversely affect its business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 54,
+   "desc": "The Contracts in the company order book may be adjusted, cancelled, or suspended by its clients at their discretion, and therefore the company order book is not necessarily indicative of future revenues or earnings."
+  },
+  {
+   "id": 55,
+   "desc": "The company existing manufacturing facilities are concentrated in a single region i.e., Industrial Area, Indore, Madhya Pradesh and the inability to operates and grow its business in this particular region may have an adverse effect on the company business, financial condition, results of operations, cash flows and future business prospects."
+  },
+  {
+   "id": 56,
+   "desc": "The Company has negative cash flows from its investment and financing activities in the current and past years. Sustained negative cash flow could have an impact on the company growth and business."
+  },
+  {
+   "id": 57,
+   "desc": "The Company has had a high debt-to-equity ratio in previous financial years, and although this has improved in FY 2025, there can be no assurance that its will be able to maintain such levels going forward, which may affect the company ability to meet obligations and pursue growth opportunities."
+  },
+  {
+   "id": 58,
+   "desc": "The Company does not own the premises through which its conduct the company business operations."
+  },
+  {
+   "id": 59,
+   "desc": "The risks associated with delays in obtaining, or failure to obtain, approvals and permits for the building plan of the company proposed manufacturing facility."
+  },
+  {
+   "id": 60,
+   "desc": "The Company is yet to place orders for all the plant & machineries for its proposed object, as specified in the Objects of the Issue. Any delay in placing orders, procurement of plant & machineries may delay the company implementation schedule and may also lead to increase in price of these plant & machineries, further affecting its revenue and profitability."
+  },
+  {
+   "id": 61,
+   "desc": "There is outstanding legal proceedings involving the company Promoters and Directors. Any adverse decision in such proceedings may have a material adverse effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 62,
+   "desc": "The company contingent liabilities as stated in its Restated Financial Statements could adversely affect the company financial conditions."
+  },
+  {
+   "id": 63,
+   "desc": "The company Group Company have incurred losses during the last three financial years."
+  },
+  {
+   "id": 64,
+   "desc": "The Company may not has complied with certain statutory provisions of the Companies Act, 2013. Such non- compliances / lapses may attract penalties and prosecution against the Company and its directors which could impact on the financial position of the Company to that extent."
+  },
+  {
+   "id": 65,
+   "desc": "If any of the company products cause or is perceived to cause, side effects, the company business, results of operations and financial condition could be adversely affected."
+  },
+  {
+   "id": 66,
+   "desc": "The company insurance coverage in connection with its business may not be adequate and may adversely affect the company operations and profitability."
+  },
+  {
+   "id": 67,
+   "desc": "The Company operates under several statutory and regulatory permits, licenses and approvals. Its failures to obtain and/or renew any approvals or licenses in future may have an adverse impact on the company business operations."
+  },
+  {
+   "id": 68,
+   "desc": "The Company has made certain delayed filings with respect to provisions of the GST Act, Income Tax Act, and other applicable laws in the last 5 Years."
+  },
+  {
+   "id": 69,
+   "desc": "The Company's operations and descisions is subject to lender's strict covenants and conditions"
+  },
+  {
+   "id": 70,
+   "desc": "The Company operates under several statutory and regulatory permits, licenses and approvals. Its failures to obtain and/or renew any approvals or licenses in future may have an adverse impact on the company business operations."
+  },
+  {
+   "id": 71,
+   "desc": "If the company fail to maintain an effective system of internal controls, its may not be able to successfully manage or accurately report the company financial risk."
+  },
+  {
+   "id": 72,
+   "desc": "The average cost of acquisition of Equity Shares by the company Promoter could be lower than the Issue Price."
+  },
+  {
+   "id": 73,
+   "desc": "The interests of the company Promoters and Directors may cause conflicts of interest in the ordinary course of its business."
+  },
+  {
+   "id": 74,
+   "desc": "The company could be harmed by employee misconduct or errors that are difficult to detect and any such incidences could adversely affect its financial condition, results of operations and reputation."
+  },
+  {
+   "id": 75,
+   "desc": "The Offer for Sale proceeds not to be available to the Company"
+  },
+  {
+   "id": 76,
+   "desc": "The Company has obtained unsecured loans amounting to Rs. 1,147.17 Lakhs on the basis of restated consolidated financial statements that may be recalled by the lenders at any time."
+  },
+  {
+   "id": 77,
+   "desc": "The company is dependent on suppliers of raw materials required for its manufacturing operations. Absence of long-term contracts or agreements with suppliers could adversely affect the company business, financial condition and results of operations."
+  },
+  {
+   "id": 78,
+   "desc": "Changes in laws applicable regulations governing the import of raw materials may adversely affect the company business, financial condition, and results of operations"
+  },
+  {
+   "id": 79,
+   "desc": "Risk from of data leaks in the last three years and its impact."
+  },
+  {
+   "id": 80,
+   "desc": "Foreign currency exposure and exchange rate fluctuations between the Indian Rupee and foreign currencies"
+  },
+  {
+   "id": 81,
+   "desc": "The company business and operation is subject to extensive regulation in India, and any adverse changes in regulatory framework may affect its Business and operations."
+  },
+  {
+   "id": 82,
+   "desc": "The risk of theft, accidents at the plant and goods in transit"
+  },
+  {
+   "id": 83,
+   "desc": "The Company has entered into certain related party transactions in the past and may continue to does so in the future."
+  },
+  {
+   "id": 84,
+   "desc": "The company business relies on skilled personnel, and its inability to recruit and retain such personnel could adversely impact the company operations and growth prospects"
+  },
+  {
+   "id": 85,
+   "desc": "The company is dependent on its Promoters, the company senior management and other key personnel, and the loss of, or its inability to attract or retain, such persons could affect the company business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 86,
+   "desc": "If its fail to maintain an effective system of internal controls, the company may not be able to successfully manage or accurately report its financial risk."
+  },
+  {
+   "id": 87,
+   "desc": "Some of the company's Board of Directors does not has experience of listed companies."
+  },
+  {
+   "id": 88,
+   "desc": "The interests of the company Promoters and Directors may cause conflicts of interest in the ordinary course of its business."
+  },
+  {
+   "id": 89,
+   "desc": "The company could be harmed by employee misconduct or errors that is difficult to detect and any such incidences could adversely affect its financial condition, results of operations and reputation."
+  },
+  {
+   "id": 90,
+   "desc": "The company faces competition in its business from organized and unorganized players, which may adversely affect the company business operation and financial condition."
+  },
+  {
+   "id": 91,
+   "desc": "Information relating to the installed manufacturing capacity, actual production and capacity utilization of the company manufacturing units included in this Red Herring Prospectus is based on various assumptions and estimates, and future production and capacity may vary."
+  },
+  {
+   "id": 92,
+   "desc": "The company inability to manage growth could disrupt its business and reduces profitability."
+  },
+  {
+   "id": 93,
+   "desc": "The Company's future funding requirements, in the form of further issue of capital or other securities and/or loans that might be availed by its, may turn out to be prejudicial to the interest of the shareholders depending upon the terms and conditions on which they are raised."
+  },
+  {
+   "id": 94,
+   "desc": "In addition to normal remuneration or benefits and reimbursement of expenses, some of the company Promoters and Directors are interested in its Company to the extent of their shareholding and dividend entitlement in the Company."
+  },
+  {
+   "id": 95,
+   "desc": "The company ability to pay dividends in the future will depends on its earnings, financial condition, working capital requirements, capital expenditures and restrictive covenants of the company financing arrangements."
+  },
+  {
+   "id": 96,
+   "desc": "Certain key performance indicators for certain listed industry peers included in this Red Herring Prospectus has been sourced from public sources and there is no assurance that such financial and other industry information is complete."
+  },
+  {
+   "id": 97,
+   "desc": "This Red Herring Prospectus contains information from third parties, including an industry report prepared by an independent third-party research agency, Infomerics Analytics and Research Private Limited, which the company has commissioned and paid for purposes of confirming its understanding of the industry exclusively in connection with the Offer."
+  },
+  {
+   "id": 98,
+   "desc": "The company will continue to be controlled by its Promoter and Promoter Group after the completion of the Issue, which will allow them to influence the outcome of matters submitted for approval of the company shareholders."
+  },
+  {
+   "id": 99,
+   "desc": "There is certain restrictions on daily movements in the price of Equity Shares, which may adversely affect a shareholder's ability to sell, or the price at which it can sell, Equity Shares at a particular point in time."
+  },
+  {
+   "id": 100,
+   "desc": "After this Issue, the price of the Equity Shares may be highly volatile, or an active trading market for the Equity Shares may not develop."
+  },
+  {
+   "id": 101,
+   "desc": "Market price of the company share will be decided by market forces and issue price of equity share may not be indicative of the market price its share price after the issue."
+  },
+  {
+   "id": 102,
+   "desc": "Rights of shareholders under Indian law may be more limited than under the laws of other jurisdictions."
+  },
+  {
+   "id": 103,
+   "desc": "Any variation in the utilization of the Net Proceeds as disclosed in this Draft Red Herring Prospectus shall be subject to certain compliance requirements, including prior approval of the shareholders of the Company."
+  },
+  {
+   "id": 104,
+   "desc": "Equity Shares of the Company has never been publicly traded, and after the Issue, the Equity Shares may be subject to price and volume fluctuations, and an active trading market for the Equity Shares may or may not develop. Further, the Issue Price may not be indicative of the market price of the Equity Shares after the Issue."
+  },
+  {
+   "id": 105,
+   "desc": "Investors will not be able to sell immediately on an Indian stock exchange any of the Equity Shares they purchase in the Issue."
+  },
+  {
+   "id": 106,
+   "desc": "Holders of Equity Shares may be restricted in their ability to exercise pre-emptive rights under Indian law and thereby may suffer future dilution of their ownership position."
+  },
+  {
+   "id": 107,
+   "desc": "A third-party could be prevented from acquiring control of the company post this Issue, because of anti-takeover provisions under Indian law."
+  },
+  {
+   "id": 108,
+   "desc": "QIB and Non-Institutional Investors is not permitted to withdraw or lower their Bids (in terms of quantity of Equity Shares or the Bid Amount) at any stage after submitting a Bid."
+  }
+ ],
+ "about": "Our Company is engaged in the manufacturing of Pharmaceutical Parenteral Formulations. We manufacture generic drugs in the form of injectables namely Liquid Injections and Dry Powder Injections. These injectables are available in both single dose and multi dose forms, catering both human and veterinary needs. Our products address a wide range of medical needs and preferences.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 278000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 278000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3000,
+   "amt": 417000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 7000,
+   "amt": 973000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 8000,
+   "amt": 1112000
+  }
+ ],
+ "slug": "bio-medica-laboratories-ltd"
+}

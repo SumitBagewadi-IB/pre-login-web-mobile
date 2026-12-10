@@ -1,0 +1,414 @@
+{
+ "compDetails": {
+  "ipoId": 68840,
+  "compName": "Lenskart Solutions Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE956O01016",
+  "slug": "lenskart-solutions-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2025-10-31",
+  "endDt": "2025-11-04",
+  "listedDt": "2025-11-10",
+  "allotDt": "2025-11-06",
+  "creditOfShares": "2025-11-07",
+  "initiationOfRefunds": "2025-11-07",
+  "compCategory": "Mainboard",
+  "lowLt": 382,
+  "uppLt": 402,
+  "lotSize": null,
+  "exchange": [
+   "NSE",
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 7278.02
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 14594.78,
+    "totalProfit": 493.61,
+    "totalRevenue": 8814.04
+   },
+   {
+    "year": 2025,
+    "totalAssets": 10668.2,
+    "totalProfit": 295.59,
+    "totalRevenue": 6652.52
+   },
+   {
+    "year": 2024,
+    "totalAssets": 9690.95,
+    "totalProfit": -17.46,
+    "totalRevenue": 5427.7
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 12427.11,
+    "totalProfit": 475.88,
+    "totalRevenue": 5247.84
+   },
+   {
+    "year": 2025,
+    "totalAssets": 8994.84,
+    "totalProfit": 188.07,
+    "totalRevenue": 4039.24
+   },
+   {
+    "year": 2024,
+    "totalAssets": 7798.67,
+    "totalProfit": 144.04,
+    "totalRevenue": 3186.63
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2025-10-31",
+   "qib": 40.3458257548374,
+   "nii": 18.226696197895,
+   "employee": 4.95967255977367,
+   "retail": 7.53501377800503,
+   "total": 28.26
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Centralized Supply Chain and Automated Manufacturing."
+  },
+  {
+   "id": 2,
+   "desc": "In-House Frame and Lens Engineering and Manufacturing Capabilities."
+  },
+  {
+   "id": 3,
+   "desc": "Customer-Focused Product Design Capabilities."
+  },
+  {
+   "id": 4,
+   "desc": "Lenskart Brand and Portfolio of Owned Sub-brands."
+  },
+  {
+   "id": 5,
+   "desc": "Technology First Approach to Customer Experience and Operational Efficiency."
+  },
+  {
+   "id": 6,
+   "desc": "Omnichannel Retail Platform."
+  },
+  {
+   "id": 7,
+   "desc": "Track Record of Financial."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company's cost of raw materials consumed constitutes a significant portion of its expenses (amounting to Rs.4,673.39\r\nmillion, or 25.45% and Rs.16,229.74 million, or 24.52%, of the company's total expenses in the three months ended June 30,\r\n2025 and the Financial Year 2025, respectively) and delays, interruptions or reduction in the supply of raw\r\nmaterials to manufacture the company's prescription eyeglasses or fluctuations in the prices of its raw materials could\r\nadversely affect the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 2,
+   "desc": "The company manufacture some of its frames in, and import some of the company's raw materials from, the People's Republic of\r\nChina, including through import of frames through Baofeng Framekart Technology Limited, the company's Joint Venture.\r\nAny delay, interruption or reduction in the supply of such frames or other raw materials could adversely affect its\r\nbusiness, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 3,
+   "desc": "An inability to maintain or improve the company's capacity utilization levels at the company's manufacturing facilities could have an\r\nadverse effect on its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 4,
+   "desc": "The Directorate of Enforcement, Gurugram under the Foreign Exchange Management Act, 1999, requested the company for\r\ncertain information and documents. While the company has provided such requested documents, The company cannot assure you that\r\nno regulatory or other actions will be initiated against the Company in the future, in relation to such orders, which\r\ncould adversely affect its business, reputation, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 5,
+   "desc": "The company's manufacturing facilities are subject to environmental, health, and safety laws and regulations that impose\r\nsignificant compliance costs and liabilities on the company's operations, and any non-compliance or violation could expose\r\nthe company to legal actions, penalties, and reputational harm."
+  },
+  {
+   "id": 6,
+   "desc": "Slowdowns, breakdowns or shutdowns at any of the company's manufacturing facilities could have an adverse effect on its\r\nbusiness, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 7,
+   "desc": "The company's reliance on manufacturing facilities located in the Gurugram industrial cluster across the states of Haryana\r\nand Rajasthan (which are our Bhiwadi and Gurugram facilities) exposes us to concentration risks across\r\nproduction and logistics, which could adversely affect its business, results of operations, financial condition and\r\ncash flows."
+  },
+  {
+   "id": 8,
+   "desc": "The company has entered into a memorandum of understanding with the Government of Telangana to set up a greenfield\r\nmanufacturing facility in Hyderabad, Telangana and may encounter delays in the planning, construction and\r\ncommercialization of its proposed manufacturing facility, which could adversely affect the company's business, results of\r\noperations, financial condition and cash flows."
+  },
+  {
+   "id": 9,
+   "desc": "The location, size and performance of the company's retail store network component of its omnichannel retail network are\r\ncritical to the company's success. The company cannot assure you that its retail store network will expand and operate as expected or\r\nthat the current locations of the company's retail stores will continue to be attractive as demographic patterns change."
+  },
+  {
+   "id": 10,
+   "desc": "The company's historical performance may not be indicative of its future growth or financial results and if the company fails to manage\r\nits growth or implement the company's growth strategies, the company's business, financial condition, results of operations and cash\r\nflows may be adversely affected."
+  },
+  {
+   "id": 11,
+   "desc": "The company's global operations expose the company to management, legal, tax, political, economic and foreign exchange risks, and\r\nthe company's failures to address such risks could adversely affect its business, results of operations, financial condition and\r\ncash flows."
+  },
+  {
+   "id": 12,
+   "desc": "The company does not exercise complete operational or financial control over its franchisee-operated retail stores. As a result,\r\nfranchisees may take actions that are inconsistent with our brand standards, operational policies, or strategic\r\nobjectives. Any such actions could adversely affect the company's reputation, customer experience, and, consequently, the company's\r\nbusiness, results of operations, financial condition, and cash flows."
+  },
+  {
+   "id": 13,
+   "desc": "The company is dependent on its Promoters, Key Managerial Personnel, members of the company's Senior Management and other\r\nkey personnel for its business and growth, and the loss of, or an inability to attract or retain qualified personnel\r\ncould adversely affect the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 14,
+   "desc": "Certain of its Subsidiaries and Group Companies have incurred losses in the past. If the company's Subsidiaries and Group\r\nCompanies continue to incur losses, we may be required to continue providing financial support to them and its\r\nconsolidated results of operations and financial condition could be adversely affected."
+  },
+  {
+   "id": 15,
+   "desc": "Medical advancements in the eyecare industry may adversely affect the demand for its eyewear products."
+  },
+  {
+   "id": 16,
+   "desc": "The company has entered into joint venture arrangements for frame manufacturing and distribution capabilities. Noncompliance\r\nwith the terms of these joint venture arrangements may adversely affect its business, results of\r\noperations, financial condition and cash flows."
+  },
+  {
+   "id": 17,
+   "desc": "The company is dependents on third-party contractual labour for several aspects of our manufacturing activities, who are\r\nprimarily sourced through labour contractors. Any disruptions in the supply of such contractual labour could\r\nadversely affect its business, results of operations, financial conditions and cash flows."
+  },
+  {
+   "id": 18,
+   "desc": "If the company is not able to attract and retain vision care professionals (comprising optometrists and opticians) for the company's\r\nretail stores, the company's business, results of operations, financial condition and cash flows could be adversely affected."
+  },
+  {
+   "id": 19,
+   "desc": "The launch of new sub-brands, eyewear categories or designs that prove to be unsuccessful could affect its growth\r\nplans, which could adversely affect the company's business, results of operations, financial condition, and cash flows."
+  },
+  {
+   "id": 20,
+   "desc": "There have been certain instances of delays in payment of statutory dues by the Company. Any further delays in\r\npayment of statutory dues may attract financial penalties from the respective government authorities and in turn\r\nmay have a material adverse impact on its financial condition and cash flows."
+  },
+  {
+   "id": 21,
+   "desc": "Errors or inaccuracies in eye examinations conducted by the company's vision care professionals could adversely affect its\r\nreputation, business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 22,
+   "desc": "The company has not entered into any definitive arrangements to utilise certain portions of the Net Proceeds of the Offer\r\nand the company's funding requirements and the proposed deployment of Net Proceeds are based on management estimates."
+  },
+  {
+   "id": 23,
+   "desc": "The company is yet to finalize the exact locations or properties for setting up Company owned and Company operated stores,\r\nfor which the company intend to utilise the amount from Net Proceeds. If the company is unable to find suitable locations or if the\r\nlease or license payments for these locations are in excess of its estimates, our operations and financial conditions\r\nmay be adversely impacted."
+  },
+  {
+   "id": 24,
+   "desc": "The company intend to utilize a portion of the Net Proceeds for unidentified inorganic acquisitions. Further, if the allocated\r\nportion of the Net Proceeds is insufficient to cover for the cost of the relevant inorganic acquisition, the company may need\r\nto seek alternative forms of funding."
+  },
+  {
+   "id": 25,
+   "desc": "The company's investments in marketing and branding may not result in proportionate increases in revenue, which could\r\nadversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 26,
+   "desc": "The company's Registered Office, corporate headquarters, three of its manufacturing facilities, all of the company's retail stores and\r\nmultiple offices across India and in international markets, are operated from leased premises. The company is subject to\r\nrisks associated with leasing real estate, including the potential inability to renew leases on commercially\r\nreasonable terms, unexpected increases in rental costs, lease terminations, or disputes with landlords. Any such\r\nadverse developments could disrupt the company's operations and could have a material adverse effect on its business, results\r\nof operations, financial condition, and cash flows."
+  },
+  {
+   "id": 27,
+   "desc": "The company depends significantly on sales of its eyewear products to the company's Lenskart Gold members in India. Any failures to\r\nretain such customers could lead to a decline in the sales of the company's products, which could have an adverse effect on the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 28,
+   "desc": "The company has experienced losses and negative cash flows from investing and financing activities in the past and any\r\nincreases in expenses, decline in revenues or negative cash flows in future periods could adversely affect its\r\nbusiness, results of operations, financial condition and the trading price of the company's Equity Shares."
+  },
+  {
+   "id": 29,
+   "desc": "The company's success depends on our ability to identify market trends and meet evolving customer demands, including\r\nthrough ongoing research and development and innovation in the company's omnichannel model. If the company is unable to do so,\r\nthe company's business, results of operations, financial condition and cash flows could be adversely affected."
+  },
+  {
+   "id": 30,
+   "desc": "The company's commission and incentive expenses are linked to network expansion and sales performance and may fluctuate\r\nwith changes in sales volumes and employee incentive structures, which could adversely affect its business, results\r\nof operations, financial condition and cash flows."
+  },
+  {
+   "id": 31,
+   "desc": "The company's Statutory Auditors' audit reports for the past three Financial Years have included certain modifications in\r\ntheir reports and annexures to their report on certain matters specified in the Companies (Auditor's Report) Order,\r\n2020. If similar modifications and comments are included in the Statutory Auditors' reports for our financial\r\nstatements in the future, the trading price of its Equity Shares could be adversely affected."
+  },
+  {
+   "id": 32,
+   "desc": "The company's brands, sub-brands and reputation are critical to the success of its business. Failures to maintain and enhance\r\nthe company's brand equity and reputation, including on account of negative publicity and unfavourable media coverage, may\r\nadversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 33,
+   "desc": "The company has pursued and are likely to continue to pursue acquisitions for inorganic growth. The company's inability to\r\nsuccessfully complete and integrate suitable acquisitions on acceptable terms in the future could adversely affect\r\nits business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 34,
+   "desc": "The eyewear industry in India is largely unorganized, which exposes the company to competition from a fragmented base of\r\nsmaller retailers and may affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 35,
+   "desc": "Any disruptions in the availability of, or fluctuations in the price of, electricity and water at the company's manufacturing\r\nfacilities may adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 36,
+   "desc": "Globally, the company faces competition from other eyewear product manufacturers, distributors and brands. If the company is unable\r\nto compete effectively, the company's business, results of operations, financial condition and cash flows may be adversely\r\naffected."
+  },
+  {
+   "id": 37,
+   "desc": "The company's operations are labour intensive and the company's business, results of operations, financial condition and cash flows\r\ncould be adversely affected by strikes, lockouts or increased wage demands by, disputes with, or misconduct by, the company's\r\nemployees."
+  },
+  {
+   "id": 38,
+   "desc": "Technology failures or interruptions in the availability of its online channel, operations at the company's manufacturing\r\nfacilities, the company's point-of-sale systems or of its network infrastructure, could have an adverse effect on the company's business,\r\nresults of operations, financial condition and cash flows."
+  },
+  {
+   "id": 39,
+   "desc": "The global eyewear industry is subject to a range of threats and challenges, which if unaddressed by the company, could\r\nadversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 40,
+   "desc": "Inability to convert existing customers into repeat buyers, retain existing customers or acquire new customers costeffectively\r\nmay adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 41,
+   "desc": "The company relies upon the services of third-party data hosting facilities and other third-party technology service providers\r\nfor the company's business and operations. Failures or outages attributable to third-party technology service providers or\r\nothers could have an adverse effect on its business, results of operations, financial condition, and cash flows."
+  },
+  {
+   "id": 42,
+   "desc": "Failures to deliver an efficient omnichannel experience may adversely affect customer satisfaction and retention,\r\nwhich could adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 43,
+   "desc": "The company subjects to risks associated with product liability, warranty and recall if the company's eyewear products are found to\r\nbe defective, which may adversely affect its reputation, business, results of operations, financial condition and\r\ncash flows."
+  },
+  {
+   "id": 44,
+   "desc": "The company's inability to accurately forecast demand for its eyewear products and manage the company's inventory may have an\r\nadverse effect on its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 45,
+   "desc": "The company's intellectual property rights may be exposed to misappropriation and infringement claims by third parties and\r\nour eyewear products and brands are vulnerable to counterfeiting. The company's inability to effectively address these risks\r\nand eliminate counterfeit products from the market could adversely affect its business, results of operations,\r\nfinancial condition, cash flows and prospects."
+  },
+  {
+   "id": 46,
+   "desc": "The company has in the past entered into related party transactions and may continue to do so in the future. The company cannot\r\nassure you that the company could not have achieved more favourable terms had such transactions not been entered into\r\nwith related parties."
+  },
+  {
+   "id": 47,
+   "desc": "The company's business exposes us to risks inherent to the operation of complex automated lens cutting and other equipment\r\nand machinery, which may experience failures or cause injury either because of defects, faulty maintenance or\r\nrepair, or improper use, which may adversely affect its business, results of operations, financial condition and\r\ncash flows."
+  },
+  {
+   "id": 48,
+   "desc": "The company relies on third-party logistics providers for the transportation and delivery of its eyewear products to customers\r\nand any disruption, delay, or quality issues in such logistics operations, or increases in the company's logistics costs, could\r\nadversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 49,
+   "desc": "The Unaudited Proforma Financial Information included in this Red Herring Prospectus, which has been prepared\r\nto illustrate the effects of the acquisition of Dealskart Online Services Private Limited during the Financial Year\r\n2025 and the acquisitions of Stellio Ventures, S.L. and Quantduo Technologies Private Limited during the\r\nFinancial Year 2026 on our Restated Consolidated Financial Information, is not indicative of our expected results\r\nof operations in future periods or of our future financial position, or a substitute for our past results."
+  },
+  {
+   "id": 50,
+   "desc": "The company's business business is subject to seasonality and our quarterly results published upon listing may not be indicative of the company's\r\nannual financial performance and results of operations."
+  },
+  {
+   "id": 51,
+   "desc": "There are outstanding legal proceedings involving the Company, Directors, Promoters, Subsidiaries, Key\r\nManagerial Personnel and Senior Management Personnel. An unfavourable outcome in such proceedings may\r\nhave an adverse effect on its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 52,
+   "desc": "There may be discrepancies in corporate filings made by us from time to time. Further, the company has filed a compounding\r\napplication with RBI. The company cannot assure you that regulatory proceedings or actions will not be initiated against the company\r\nin the future and that the company will not be subject to any penalty imposed by the competent regulatory authority in this\r\nregard."
+  },
+  {
+   "id": 53,
+   "desc": "The company's business inability to meet its obligations, including financial and other covenants under the company's business debt financing\r\narrangements could adversely affect its business, results of operations, financial condition, and cash flows."
+  },
+  {
+   "id": 54,
+   "desc": "The company may requires additional capital to finance the company's business operations (and in particular, the company's business capital expenditure\r\nrequirements), and the unavailability of such capital on terms acceptable to the company, or at all, could adversely affect its\r\nbusiness, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 55,
+   "desc": "The company requires certain statutory and regulatory licenses and approvals to conduct the company's business business and an inability to\r\nobtain, retain or renew such licenses and approvals could have an adverse effect on its business, results of\r\noperations, financial condition and cash flows."
+  },
+  {
+   "id": 56,
+   "desc": "The company's business insurance coverage may not adequately protect the company against losses and claims that exceed its insurance coverage\r\ncould adversely affect the company's business business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 57,
+   "desc": "If the company is unable to establish and maintain effective internal financial and operational controls, the company's business business and\r\nreputation could be adversely affected."
+  },
+  {
+   "id": 58,
+   "desc": "The company is subject to anti-bribery, anti-corruption and sanctions laws and regulations and a failures to comply with\r\nsuch laws and regulations could have an adverse effect on its business, reputation, financial condition, results of\r\noperations, investor confidence and the trading price of the company's business Equity Shares."
+  },
+  {
+   "id": 59,
+   "desc": "The company's business actual or perceived failure to appropriately handle personal information of its customers could have an\r\nadverse effect on the company's business business, reputation, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 60,
+   "desc": "The company has contingent liabilities, and our results of operations, financial condition and cash flows could be adversely\r\naffected if any of these contingent liabilities materialize."
+  },
+  {
+   "id": 61,
+   "desc": "Information relating to the installed manufacturing capacity, actual production and capacity utilization of the company's business\r\nmanufacturing facilities included in this Red Herring Prospectus are based on several assumptions and estimates\r\nand actual future results may differ."
+  },
+  {
+   "id": 62,
+   "desc": "This Red Herring Prospectus contains information from third parties including an industry report prepared by an\r\nindependent third-party research agency, Redseer Management Consulting Private Limited, which the company has\r\ncommissioned and paid for to confirm the company's business understanding of its industry exclusively in connection with the Offer,\r\nand reliance on such information for making an investment decision in the Offer is subject to inherent risks."
+  },
+  {
+   "id": 63,
+   "desc": "The company tracks certain operating metrics through its internal systems and tools, which may result in inaccurate data or\r\nmay be subject to changes in the future."
+  },
+  {
+   "id": 64,
+   "desc": "Certain non-generally accepted accounting principle financial measures and other statistical information relating\r\nto the company's business operations and financial performance have been included in this Red Herring Prospectus. These non-GAAP\r\nfinancial measures are not measures of operating performance or liquidity defined by Ind AS and may not be\r\ncomparable with those presented by other companies."
+  },
+  {
+   "id": 65,
+   "desc": "Certain of its Promoters, Directors, Key Managerial Personnel and Senior Management Personnel may be\r\ninterested in the Company and its Subsidiaries other than in terms of remuneration, perquisites or benefits and\r\nreimbursement of expenses."
+  },
+  {
+   "id": 66,
+   "desc": "The company's business ability to pay dividends in the future will depend on its earnings, financial condition, working capital\r\nrequirements, capital expenditures and restrictive covenants of the company's business financing arrangements."
+  },
+  {
+   "id": 67,
+   "desc": ""
+  }
+ ],
+ "about": "We are a technology-driven eyewear company with integrated operations spanning designing, manufacturing, branding and\r\nretailing of eyewear products. We primarily sell prescription eyeglasses, sunglasses, and other products such as contact lenses and eyewear accessories, under multiple brands and sub-brands. Our focus markets are India, Southeast Asia, Japan and the Middle East. We operate frame and lens design and eyeglass manufacturing facilities at two locations in India, supplemented by regional facilities in Singapore and the United Arab Emirates. We have an established presence across channels, including our websites, mobile applications and retail stores.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 37,
+   "amt": 14874
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 481,
+   "amt": 193362
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 518,
+   "amt": 208236
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 67,
+   "shares": 2479,
+   "amt": 996558
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 68,
+   "shares": 2516,
+   "amt": 1011432
+  }
+ ],
+ "slug": "lenskart-solutions-ltd"
+}

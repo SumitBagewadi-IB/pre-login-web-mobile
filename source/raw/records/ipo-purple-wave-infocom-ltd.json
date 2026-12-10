@@ -1,0 +1,331 @@
+{
+ "compDetails": {
+  "ipoId": 95469,
+  "compName": "Purple Wave Infocom Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0VDK01019",
+  "slug": "purple-wave-infocom-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2025-11-28",
+  "endDt": "2025-12-02",
+  "listedDt": "2025-12-05",
+  "allotDt": "2025-12-03",
+  "creditOfShares": "2025-12-04",
+  "initiationOfRefunds": "2025-12-04",
+  "compCategory": "SME",
+  "lowLt": 120,
+  "uppLt": 126,
+  "lotSize": 1000,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 31.45
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 93.81,
+    "totalProfit": 13.43,
+    "totalRevenue": 146.1
+   },
+   {
+    "year": 2025,
+    "totalAssets": 56.09,
+    "totalProfit": 9.06,
+    "totalRevenue": 127.75
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 93.81,
+    "totalProfit": 13.43,
+    "totalRevenue": 146.1
+   },
+   {
+    "year": 2025,
+    "totalAssets": 56.09,
+    "totalProfit": 9.06,
+    "totalRevenue": 127.75
+   },
+   {
+    "year": 2024,
+    "totalAssets": 31.6,
+    "totalProfit": 5.44,
+    "totalRevenue": 89.91
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2025-11-28",
+   "qib": 11.8479166666667,
+   "nii": 5.99407114624506,
+   "employee": 0,
+   "retail": 3.8013698630137,
+   "total": 6.47
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Wide product portfolio having applications across various customer segments."
+  },
+  {
+   "id": 2,
+   "desc": "Well established relationship with clients."
+  },
+  {
+   "id": 3,
+   "desc": "Leveraging the experience of our Promoters and Directors."
+  },
+  {
+   "id": 4,
+   "desc": "Wide geographical reach."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company is highly dependent on certain key customers for a substantial portion of its revenues. Loss of relationship with\r\nany of these customers may have a material adverse effect on the company profitability and results of operations."
+  },
+  {
+   "id": 2,
+   "desc": "The Company has not entered into any long-term contracts with its customers and the company typically operates on the basis\r\nof orders received on hand. Inability to maintain regular order flow would adversely impact its revenues and\r\nprofitability."
+  },
+  {
+   "id": 3,
+   "desc": "Its business and profitability heavily relies on the consistent and timely availability of products. Any disruption in\r\nsupply or price volatility of these products can negatively impact its operations and financial health. Additionally,\r\nthe company dependence on third-party suppliers, without firm supply commitments or exclusive arrangements, poses a risk.\r\nThe loss of any suppliers could adversely affect its business, operational outcomes, and financial condition."
+  },
+  {
+   "id": 4,
+   "desc": "The company's future growth is dependent upon the company ability to identify and maintain new products, technologies and customers\r\nthat achieve market acceptance with acceptable margins."
+  },
+  {
+   "id": 5,
+   "desc": "Its business is dependent on global suppliers/manufacturers effectively maintaining, promoting or developing their\r\nbrands and maintaining standard quality products including launching new AV (Audio-Video) products at regular\r\nintervals."
+  },
+  {
+   "id": 6,
+   "desc": "Most projects the company operate have been awarded primarily through a competitive bidding process and its financial\r\nperformance is largely dependent on the company successful bidding for new projects. Its may not always be able to qualify\r\nfor, compete and win projects. If the company is not able to successfully bid for new projects, it may adversely affect its business\r\noperations and financial conditions."
+  },
+  {
+   "id": 7,
+   "desc": "The company has certain outstanding litigation against it, an adverse outcome of which may adversely affect its business,\r\nreputation and results of operations."
+  },
+  {
+   "id": 8,
+   "desc": "Any Penalty or demand raised by statutory authorities in future will affect financial position of the Company."
+  },
+  {
+   "id": 9,
+   "desc": "There are certain discrepancies/errors/delay filings noticed in some of its corporate records relating to forms filed\r\nwith the Registrar of Companies and other provisions of Companies Act, 2013. Any penalty or action taken by any\r\nregulatory authorities in future, for non-compliance with provisions of corporate or any other law could impact the\r\nfinancial position of the Company to that extent."
+  },
+  {
+   "id": 10,
+   "desc": "The Company had negative cash flows in the past years, details of which are given below. Sustained negative cash\r\nflow could impact its growth and business."
+  },
+  {
+   "id": 11,
+   "desc": "The restated financial statements have been provided by peer reviewed chartered accountants who is not statutory\r\nauditor of the Company."
+  },
+  {
+   "id": 12,
+   "desc": "The company's revenue is heavily reliant on the company operations within certain geographical regions. Any adverse developments, such\r\nas economic downturns, political instability, or natural disasters, in these regions could significantly impact its\r\nrevenue and overall financial performance."
+  },
+  {
+   "id": 13,
+   "desc": "The company  could be subject to product liability claims, refunds and recalls or return of products, warranty claims which may\r\nhave a material adverse impact, in which case its business and revenues, and ultimately the company reputation, could be\r\nnegatively affected."
+  },
+  {
+   "id": 14,
+   "desc": "Any disruption or shutdown of its warehouse facilities, could adversely affect the company business, results of operations and\r\nfinancial condition."
+  },
+  {
+   "id": 15,
+   "desc": "The Company has entered into related party transactions in the past and may continue to enter into related party\r\ntransactions in the future, which may potentially involve conflicts of interest with the equity shareholders."
+  },
+  {
+   "id": 16,
+   "desc": "Its business and results of operations are dependent on the contracts/ purchase orders that the company enter into. Any breach\r\nof the conditions under these contracts/ purchase orders may adversely affect its business and results of operations."
+  },
+  {
+   "id": 17,
+   "desc": "Its funding requirements and the proposed deployment of Net Proceeds have not been appraised by a public financial\r\ninstitution or a scheduled commercial bank and its management will have broad discretion over utilization of the Net\r\nProceeds."
+  },
+  {
+   "id": 18,
+   "desc": "The company does not own the registered office, branch offices, warehouse, service centre from which its carry out the company business\r\nactivities. In case of nonrenewal of rent agreements or dispute in relation to use of the said premise, its business and\r\nresults of operations can be adversely affected."
+  },
+  {
+   "id": 19,
+   "desc": "There may be potential conflict of interests between the Company and other venture or enterprises promoted by its\r\npromoters or directors."
+  },
+  {
+   "id": 20,
+   "desc": "The company relies on financing from banks or financial institutions to carry on its business operations, and inability to obtain\r\nadditional financing on terms favourable to it or at all could have an adverse impact on its financial condition.\r\nFurther, certain of its financing agreements involve variable interest rates and an increase in interest rates may\r\nadversely affect the company results of operations and financial condition. If the company is unable to raise additional capital, its\r\nbusiness and future financial performance could be adversely affected."
+  },
+  {
+   "id": 21,
+   "desc": "Currently the Company has no experience centres for display of its products.."
+  },
+  {
+   "id": 22,
+   "desc": "The Company's customers operate in various industry segments/verticals and fluctuations in the performance of the\r\nindustries in which the customers operate may result in a loss of customers, a decrease in the volume of work\r\nundertake or the price at which the company offer its products."
+  },
+  {
+   "id": 23,
+   "desc": "Its may seek to expand the company product portfolio and target emerging product areas. If such products does not witness\r\ndemand that the company expect them to, its business and results of operations may be adversely affected."
+  },
+  {
+   "id": 24,
+   "desc": "Its historical performance is not indicative of the company future growth or financial results and its may not be able to sustain\r\nor increase the company historical growth rates."
+  },
+  {
+   "id": 25,
+   "desc": "The company is dependent on third-party transportation providers for the delivery of products distributed and traded by it."
+  },
+  {
+   "id": 26,
+   "desc": "The Company is subject to foreign exchange control regulations which can pose a risk of currency fluctuation."
+  },
+  {
+   "id": 27,
+   "desc": "The company's insurance coverage may not be adequate to protect it against certain operating hazards and this may have a\r\nmaterial adverse effect on its business."
+  },
+  {
+   "id": 28,
+   "desc": "The company is exposed to credit risk from its customers and the recoverability of the company trade receivables is subject to\r\nuncertainties."
+  },
+  {
+   "id": 29,
+   "desc": "The company's operations requires a significant amount of working capital. Any inability to meet the company working capital\r\nrequirements may adversely affect its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 30,
+   "desc": "Any IT system failures or lapses on part of any of its employees may lead to operational interruption, liabilities or\r\nreputational harm."
+  },
+  {
+   "id": 31,
+   "desc": "The markets the company serve are subject to cyclical demand and vulnerable to economic downturn, which could harmour\r\nbusiness and make it difficult to project long-term performance."
+  },
+  {
+   "id": 32,
+   "desc": "If the company fails to maintain an effective system of internal controls, its may not be able to successfully manage, or accurately\r\nreport, its financial risks. Despite the company internal control systems, its may be exposed to operational risks, including\r\nfraud, petty theft and embezzlement, which may adversely affect the company reputation, business, financial condition, results\r\nof operations and cash flows."
+  },
+  {
+   "id": 33,
+   "desc": "Its expansion into product categories and business verticals and increase in the number of products offered may\r\nexpose the company to new challenges and more risks."
+  },
+  {
+   "id": 34,
+   "desc": "The company is required to obtain, renew or maintain statutory and regulatory permits, licenses and approvals to operate its\r\nbusiness and in case of its inability to obtain, renew or maintain the statutory and regulatory licenses, permits and\r\napprovals required to operate the company business it may have a material adverse effect on its business."
+  },
+  {
+   "id": 35,
+   "desc": "The Company is not having any exact comparable Indian peer which have similar business to the Company."
+  },
+  {
+   "id": 36,
+   "desc": "The company depends on skilled personnel and if the company is unable to recruit and retain skilled personnel, its ability to operate or\r\ngrow its business could be affected. Further the company may be subject to employee unrest, slowdowns and increased wage\r\ncosts, which may have an adverse effect on its business, operations, the company cash flow and financial condition."
+  },
+  {
+   "id": 37,
+   "desc": "Its success largely depends upon the knowledge and experience of the company Promoters, Directors, its Key Managerial\r\nPersonnel and Senior Management as well as its ability to attract and retain them. Any loss of the company Promoter,\r\nDirectors, Key Managerial Personnel, Senior Management or its ability to attract and retain them could adversely\r\naffect its business, financial condition and results of operations."
+  },
+  {
+   "id": 38,
+   "desc": "The company faces substantial and increasingly intense competition in the AV (Audio-Video) Industry & Automation Industry.\r\nIf its unable to compete effectively, its business, financial condition, results of operations and prospects would\r\nbe materially and adversely affected."
+  },
+  {
+   "id": 39,
+   "desc": "Adverse publicity regarding any product we sell could negatively impact it."
+  },
+  {
+   "id": 40,
+   "desc": "The trademark PURPLEWAVE is originally registered in the name of its Group Company M/s. Purplewave India\r\nPrivate Limited. The Company has acquired the same on the basis of a trademark assignment agreement dated July\r\n12, 2024."
+  },
+  {
+   "id": 41,
+   "desc": "Fraud, theft, employee negligence or similar incidents may adversely affect its results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 42,
+   "desc": "The company has incurred indebtedness and an inability to comply with repayment and other covenants in its financing\r\nagreements could adversely affect its business and financial condition."
+  },
+  {
+   "id": 43,
+   "desc": "The company's Promoter, members of Promoter Group and director have mortgaged their properties and provided personal\r\nguarantees to certain loan facilities availed by it, which if revoked may requires alternative guarantees, repayment of\r\namounts due or termination of the facilities."
+  },
+  {
+   "id": 44,
+   "desc": "The company's Promoters and promoter group members are interested in the Company's performance in addition to their\r\nremuneration and reimbursement of expenses."
+  },
+  {
+   "id": 45,
+   "desc": "The company has not made any alternate arrangements for meeting its capital requirements for the Objects of the Issue. Any\r\nshortfall in raising / meeting the same could adversely affect its growth plans, operations and financial performance."
+  },
+  {
+   "id": 46,
+   "desc": "The company's ability to pay dividends will depends upon future earnings, financial condition, cash flows, working capital\r\nrequirements, capital expenditures and other factors."
+  },
+  {
+   "id": 47,
+   "desc": "The company cannot guarantee the accuracy or completeness of facts and other statistics with respect to India, the Indian\r\neconomy and industry in which the company operates contained in the Red Herring Prospectus."
+  },
+  {
+   "id": 48,
+   "desc": "Its Promoters and members of the Promoter Group will continue jointly to retain majority control over the Company\r\nafter the Issue, which will allow them to determine the outcome of matters submitted to shareholders for approval."
+  },
+  {
+   "id": 49,
+   "desc": "Its future funds requirements, in the form of issue of capital or securities and/or loans taken by it, may be prejudicial\r\nto the interest of the shareholders depending upon the terms on which they are eventually raised."
+  },
+  {
+   "id": 50,
+   "desc": "The average cost of acquisition of Equity Shares by the Promoters may be less than the Issue Price."
+  },
+  {
+   "id": 51,
+   "desc": "The Promoters and Executive Directors of the Company does not have experience of being a director of a public listed\r\ncompany."
+  }
+ ],
+ "about": "$2c",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 252000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 252000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3000,
+   "amt": 378000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 7000,
+   "amt": 882000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 8000,
+   "amt": 1008000
+  }
+ ],
+ "slug": "purple-wave-infocom-ltd"
+}

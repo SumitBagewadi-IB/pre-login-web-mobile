@@ -1,0 +1,461 @@
+{
+ "compDetails": {
+  "ipoId": 93515,
+  "compName": "Srinibas Pradhan Constructions Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0TPJ01019",
+  "slug": "srinibas-pradhan-constructions-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-03-06",
+  "endDt": "2026-03-10",
+  "listedDt": "2026-03-13",
+  "allotDt": "2026-03-11",
+  "creditOfShares": "2026-03-12",
+  "initiationOfRefunds": "2026-03-12",
+  "compCategory": "SME",
+  "lowLt": 91,
+  "uppLt": 98,
+  "lotSize": 1200,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 20.32
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 80.38,
+    "totalProfit": 8.21,
+    "totalRevenue": 90.21
+   },
+   {
+    "year": 2025,
+    "totalAssets": 55.78,
+    "totalProfit": 6.59,
+    "totalRevenue": 89.68
+   },
+   {
+    "year": 2024,
+    "totalAssets": 20.82,
+    "totalProfit": 3.55,
+    "totalRevenue": 35.27
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 51.91,
+    "totalProfit": 5.66,
+    "totalRevenue": 60.35
+   },
+   {
+    "year": 2025,
+    "totalAssets": 26.4,
+    "totalProfit": 3.71,
+    "totalRevenue": 38.28
+   },
+   {
+    "year": 2024,
+    "totalAssets": 20.8,
+    "totalProfit": 3.51,
+    "totalRevenue": 35.27
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-03-06",
+   "qib": 1.125,
+   "nii": 1.51444444444444,
+   "employee": 0,
+   "retail": 0.694581280788177,
+   "total": 1.1255787037037
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Focused on Infrastructure and civil construction."
+  },
+  {
+   "id": 2,
+   "desc": "Experienced management team."
+  },
+  {
+   "id": 3,
+   "desc": "Experienced workforce."
+  },
+  {
+   "id": 4,
+   "desc": "Strong Backward Integrations."
+  },
+  {
+   "id": 5,
+   "desc": "Strong Order Book from various government agencies, local bodies and private companies."
+  },
+  {
+   "id": 6,
+   "desc": "Strong execution capabilities with industry experience."
+  },
+  {
+   "id": 7,
+   "desc": "Experienced management team."
+  },
+  {
+   "id": 8,
+   "desc": "Regulatory relationship with government and local regulations."
+  },
+  {
+   "id": 9,
+   "desc": "Focus on safety and reliability of services."
+  },
+  {
+   "id": 10,
+   "desc": "Focused on Infrastructure and civil construction."
+  },
+  {
+   "id": 11,
+   "desc": "Strong Order Book from various government agencies, local bodies and private companies, collectively in the\r\nCompany and its wholly-owned Subsidiary."
+  },
+  {
+   "id": 12,
+   "desc": "Strong execution capabilities with industry experience."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "Its business operations are focused primarily in the State of Odisha. The company relies heavily on projects undertaken or awarded within Odisha, by entities such as the local authorities, municipal bodies, and other organizations operating in the state. As a result, its revenue streams are derived entirely from contracts with a limited number of entities, exposing it to risks arising from economic, regulatory, and other changes specific to Odisha. Any adverse changes in central or state government policies could potentially lead to foreclosure, termination, restructuring, or renegotiation of its contracts. Such developments could significantly impact the company business operations and financial results."
+  },
+  {
+   "id": 2,
+   "desc": "The company depends on certain key customers for its revenues. A decrease in the revenues the company derives from them could materially and adversely affect its business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 3,
+   "desc": "The Company depends on the knowledge and experience of its Promoters, Ramakanta Pradhan\r\nand Srinibas Pradhan for its growth. The loss of their services may have a material adverse effect on its business, financial condition and results of operations."
+  },
+  {
+   "id": 4,
+   "desc": "The company has in past entered into related party transactions and its may continue to do so in the future."
+  },
+  {
+   "id": 5,
+   "desc": "Its may not maintain profitability in the future."
+  },
+  {
+   "id": 6,
+   "desc": "The Company has a negative cash flow from its operating and investing activities in past three years, details of which are given below, sustained negative cash flow could impact its growth and business."
+  },
+  {
+   "id": 7,
+   "desc": "The company may be exposed to liabilities arising from defects during construction, which may adversely affect its business, financial condition, results of operations and prospects."
+  },
+  {
+   "id": 8,
+   "desc": "Its business is capital intensive because of which the company may experience insufficient cash flows to meet required payments on its debt and working capital requirements, there may be an adverse effect on the results of its operations."
+  },
+  {
+   "id": 9,
+   "desc": "The company operates in a competitive industry and its failures to successfully compete may adversely affect the company business, financial condition and results of operations, and prospects."
+  },
+  {
+   "id": 10,
+   "desc": "Increases in the prices of materials & services such as construction materials, fuel, labor, equipment maintenance, and other construction related expenses could have an adverse effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 11,
+   "desc": "Obsolescence, destruction, theft, breakdowns of its major plants or equipment or failures to repair or maintain the same may adversely affect its business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 12,
+   "desc": "The company operations could be adversely affected by strikes, work stoppages or increased wage demands by its employees or any other kind of disputes with the company employees and contract labour."
+  },
+  {
+   "id": 13,
+   "desc": "There have been certain inadvertent inaccuracies, delay and non-compliances with respect to certain\r\nregulatory filings and corporate actions taken by the Company. Consequently, its may be subject to\r\nregulatory actions and penalties for any past or future non-compliance and its business and financial condition may be adversely affected."
+  },
+  {
+   "id": 14,
+   "desc": "The company does not own certain premises used by the Company. Disruption of its rights as licensee/ lessee or termination of the agreements with the company licensors/ lessors would adversely impact its manufacturing operations and, consequently, the company business."
+  },
+  {
+   "id": 15,
+   "desc": "There are pending litigations against the company, its Promoters, the company Directors and its Wholly Owned Subsidiary and any adverse decision in these proceedings may render it/them liable to liabilities/penalties and may adversely affect its business, result of operations and financial\r\nconditions."
+  },
+  {
+   "id": 16,
+   "desc": "Compliance with, and changes in, environmental, health and safety laws and regulations or stringent enforcement of existing environmental, health and safety laws and regulations may result in increased liabilities and increased capital expenditures may adversely affect its cash flows, business results of operations and financial condition."
+  },
+  {
+   "id": 17,
+   "desc": "The Company has applied for registration of certain trademarks in its name. Until such registrations are granted, its may not be able to prevent unauthorised use of such trademarks by third parties, which may lead to the dilution of its goodwill."
+  },
+  {
+   "id": 18,
+   "desc": "The company agreements with various banks for financial arrangements contain restrictive covenants for certain activities and if the company is unable to get their approval, it might restrict its scope of activities and impede the company growth plans."
+  },
+  {
+   "id": 19,
+   "desc": "Its Promoter and a member of the company Promoter Group have extended personal guarantees with respect to loan facilities availed by the Company. Further, its Promoter has provided his property as\r\ncollateral security for loan facilities availed by the Company. Revocation of any or all of these\r\npersonal guarantees or withdrawal of such property may adversely affect its business operations and\r\nfinancial condition."
+  },
+  {
+   "id": 20,
+   "desc": "Its operations are subject to accidents and other risks and could expose it to material liabilities, loss in revenues and increased expenses."
+  },
+  {
+   "id": 21,
+   "desc": "The company Promoters and members of Promoter Group hold Equity Shares and have interests in its\r\nperformance in addition to their normal remuneration or benefits and reimbursement of expenses incurred."
+  },
+  {
+   "id": 22,
+   "desc": "Its inability to procure and/or maintain adequate insurance cover in connection with the company business may adversely affect its operations and profitability."
+  },
+  {
+   "id": 23,
+   "desc": "The average cost of acquisition of Equity Shares held by its Promoter could be lower than the Issue\r\nPrice."
+  },
+  {
+   "id": 24,
+   "desc": "The company has issued the following shares (other than bonus issues) within the last twelve months prior to the date of this Draft Red Herring Prospectus at a price lower than the issue price."
+  },
+  {
+   "id": 25,
+   "desc": "The company future fund requirements, in the form of further issue of capital or securities and/or loans taken by it, may be prejudicial to the interest of the Shareholders depending upon the terms on which they are eventually raised."
+  },
+  {
+   "id": 26,
+   "desc": "In addition to its existing indebtedness for the company existing operations, its may incur further indebtedness during the course of business. The company cannot assure that its would be able to service the company existing and/ or additional indebtedness."
+  },
+  {
+   "id": 27,
+   "desc": "The company has not made any alternate arrangements for meeting its capital requirements for the Objects of the Issue. Further, the company has not identified any alternate source of financing the `Objects of the Issue'. Any shortfall in raising / meeting the same could adversely affect its growth plans, operations and financial performance."
+  },
+  {
+   "id": 28,
+   "desc": "The Company has not paid any dividends in the past and its may not be able to pay dividends in the\r\nfuture."
+  },
+  {
+   "id": 29,
+   "desc": "The deployment of funds is entirely at its discretion and as per the details mentioned in the chapter titled \"Objects of the Issue\"."
+  },
+  {
+   "id": 30,
+   "desc": " The company's business operations are focused primarily in the State of Odisha.The company relies heavily on projects undertaken or\r\nawarded within Odisha, by entities such as the local authorities, municipal bodies, and other organizations\r\noperating in the state. As a result,  the company's revenue streams are derived entirely from contracts with a limited number\r\nof entities, exposing the company to risks arising from economic, regulatory, and other changes specific to Odisha. Any\r\nadverse changes in central or state government policies could potentially lead to foreclosure, termination,\r\nrestructuring, or renegotiation of  the company's contracts. Such developments could significantly impact its business\r\noperations and financial results."
+  },
+  {
+   "id": 31,
+   "desc": "The company depends on certain key customers for  the company's revenues. A decrease in the revenues the company derives from them could\r\nmaterially and adversely affect its business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 32,
+   "desc": "As of February 15, 2026,  the company's Order Book, on a consolidated basis, was Rs. 18406.95Lakhs Projects included in the company's \r\nOrder Book may be delayed, modified or cancelled for reasons beyond  the company's control, or not fully paid for by the company's \r\nclients, which could materially harm its cash flow position, revenues or profits."
+  },
+  {
+   "id": 33,
+   "desc": "The company has in past entered into related party transactions and the company may continue to do so in the future."
+  },
+  {
+   "id": 34,
+   "desc": "The company may be exposed to liabilities arising from defects during construction, which may adversely affect its business,\r\nfinancial condition, results of operations and prospects."
+  },
+  {
+   "id": 35,
+   "desc": "The Company is dependent on few suppliers for purchase. Loss of any of these large suppliers may affect its\r\nbusiness operations."
+  },
+  {
+   "id": 36,
+   "desc": "The Company depends on the knowledge and experience of  the company's  Promoters, Ramakanta Pradhan and Srinibas\r\nPradhan and other key managerial personnel for its growth. The loss of their services may have a material adverse\r\neffect on  the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 37,
+   "desc": "The Company has a negative cash flow from its operating and investing activities in past three years and stub\r\nperiod, details of which are given below, sustained negative cash flow could impact its growth and business."
+  },
+  {
+   "id": 38,
+   "desc": " The company's business is capital intensive because of which the company may experience insufficient cash flows to meet required\r\npayments on  the company's debt and working capital requirements, there may be an adverse effect on the results of  the company's \r\noperations."
+  },
+  {
+   "id": 39,
+   "desc": "Some of  the company's promoter group entities are engaged in the same line of business as that of the company and there can\r\nbe conflict of interests between the company and promoter group entities"
+  },
+  {
+   "id": 40,
+   "desc": "There have been certain inadvertent inaccuracies, delay and non-compliances with respect to certain regulatory\r\nfilings and corporate actions taken by the Company. Consequently, the company may be subject to regulatory actions and\r\npenalties for any past or future non-compliance and  the company's business and financial condition may be adversely affected."
+  },
+  {
+   "id": 41,
+   "desc": "There are pending litigations against the company,  the company's Promoters, the company's Directors and  the company's  Wholly Owned\r\nSubsidiary and any adverse decision in these proceedings may render the company/them liable to liabilities/penalties and may\r\nadversely affect its business, result of operations and financial conditions."
+  },
+  {
+   "id": 42,
+   "desc": "The company operates in a competitive industry and  the company's failures to successfully compete may adversely affect its business,\r\nfinancial condition and results of operations, and prospects."
+  },
+  {
+   "id": 43,
+   "desc": "Increases in Construction and Operating Expenses such as raw materials, machine hire charges, site expenses,\r\nfuel, labour, repair & maintenance of machinery could have an adverse effect on  the company's business, results of operations\r\nand financial condition."
+  },
+  {
+   "id": 44,
+   "desc": "Obsolescence, destruction, theft, breakdowns of  the company's machinery or equipment or failures to repair or maintain the\r\nsame may adversely affect its business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 45,
+   "desc": " The company's operations could be adversely affected by strikes; work stoppages or increased wage demands by  the company's employees\r\nor any other kind of disputes with its employees and contract labour."
+  },
+  {
+   "id": 46,
+   "desc": "The company does not own certain premises used by the Company. Disruption of  the company's rights as licensee/ lessee or termination\r\nof the agreements with its licensors/ lessors would adversely impact  the company's  manufacturing operations and,\r\nconsequently,  the company's business."
+  },
+  {
+   "id": 47,
+   "desc": "There have been certain instances of delays in payment of statutory dues in the past. Any delay in payment of\r\nstatutory dues in future, may result in the imposition of penalties and in turn may have an adverse effect on the company's \r\nbusiness, financial condition, results of operation and cash flows."
+  },
+  {
+   "id": 48,
+   "desc": "Compliance with, and changes in, environmental, health and safety laws and regulations or stringent enforcement\r\nof existing environmental, health and safety laws and regulations may result in increased liabilities and increased\r\ncapital expenditures may adversely affect its cash flows, business results of operations and financial condition."
+  },
+  {
+   "id": 49,
+   "desc": "The Company does not have sanction letters of certain secured and unsecured loans availed by the Company and\r\nby wholly owned subsidiary."
+  },
+  {
+   "id": 50,
+   "desc": "The Company has applied for registration of certain trademarks in its name. Until such registrations are granted,\r\nthe company may not be able to prevent unauthorised use of such trademarks by third parties, which may lead to the dilution\r\nof its goodwill."
+  },
+  {
+   "id": 51,
+   "desc": "The company's agreements with various banks for financial arrangements contain restrictive covenants for certain activities\r\nand if the company is unable to get their approval, it might restrict the company's  scope of activities and impede its growth plans."
+  },
+  {
+   "id": 52,
+   "desc": "The company has provided corporate guarantees in relation to a loan obtained by the company's  wholly owned Subsidiary and any\r\ndefault by the company's  wholly owned Subsidiary may result in invocation of the parent guarantee."
+  },
+  {
+   "id": 53,
+   "desc": " The company's Promoter and a member of  the company's Promoter Group have extended personal guarantees with respect to loan\r\nfacilities availed by the Company. Further,  the company's Promoter has provided his property as collateral security for loan\r\nfacilities availed by the Company. Revocation of any or all of these personal guarantees or withdrawal of such\r\nproperty may adversely affect its business operations and financial condition."
+  },
+  {
+   "id": 54,
+   "desc": "The company may be unable to pre-qualify to bid on certain larger construction projects on  the company's own, and if the company is unable to\r\nforge alliances with third parties, the company may be precluded from bidding for those large construction projects, which\r\ncould have an adverse effect on  the company's growth prospects."
+  },
+  {
+   "id": 55,
+   "desc": "Any delays in the schedule of implementation of  the company's proposed objects could have an adverse impact on  the company's business,\r\nfinancial condition and results of operations."
+  },
+  {
+   "id": 56,
+   "desc": " The company's operations are subject to accidents and other risks and could expose the company to material liabilities, loss in revenues\r\nand increased expenses."
+  },
+  {
+   "id": 57,
+   "desc": " The company's contingent liabilities could materially and adversely affect its business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 58,
+   "desc": " The company's Promoters and members of Promoter Group hold Equity Shares and have interests in  the company's performance in\r\naddition to their normal remuneration or benefits and reimbursement of expenses incurred."
+  },
+  {
+   "id": 59,
+   "desc": " The company's inability to procure and/or maintain adequate insurance cover in connection with the company's  business may adversely\r\naffect its operations and profitability."
+  },
+  {
+   "id": 60,
+   "desc": "The company requires working capital for its smooth day-to-day operations of business and any discontinuance or  the company's \r\ninability to acquire adequate working capital timely and on favourable terms may have an adverse effect on  the company's \r\noperations, profitability and growth prospects."
+  },
+  {
+   "id": 61,
+   "desc": "Potential Legal and Accounting Risks Due to Loans Remaining in the Name of Promoter Post Business Transfer."
+  },
+  {
+   "id": 62,
+   "desc": "Unsecured loans taken by the Company can be recalled at any time."
+  },
+  {
+   "id": 63,
+   "desc": "After the completion of the Issue,  the company's Promoters will continue to collectively hold substantial shareholding in  the \r\nCompany."
+  },
+  {
+   "id": 64,
+   "desc": " The company's operations may include activities that could be harmful to the health of labour/worker and other risks which\r\ncould expose the company to material liabilities and increased expenses and negatively impact employee morale."
+  },
+  {
+   "id": 65,
+   "desc": "The directors of the company don't have the experience of the listed company and the requirements of being a\r\nlisted company may strain its resources."
+  },
+  {
+   "id": 66,
+   "desc": "The company has a large work force and the company's employee benefits expense is one of the components of its fixed operating\r\ncosts. An increase in employee benefits expense could reduce  the company's profitability. Further,  the company's operations could be\r\nadversely affected by work stoppages, shortage of labour, or increased wage demands by  the company's employees or any other\r\nkind of disputes with its employees."
+  },
+  {
+   "id": 67,
+   "desc": "The company has obtained various approvals, licenses, registration and permits for  the company's business and failures to renew them\r\nin a timely manner may adversely affect its operations."
+  },
+  {
+   "id": 68,
+   "desc": "The average cost of acquisition of Equity Shares held by  the company's Promoter could be lower than the Offer Price."
+  },
+  {
+   "id": 69,
+   "desc": " The company's  future fund requirements, in the form of further issue of capital or securities and/or loans taken by the company, may be\r\nprejudicial to the interest of the Shareholders depending upon the terms on which they are eventually raised."
+  },
+  {
+   "id": 70,
+   "desc": "In addition to  the company's  existing indebtedness for its existing operations,the company may incur further indebtedness during the\r\ncourse of business. The company cannot's assure that the company would be able to service its existing and/ or additional indebtedness."
+  },
+  {
+   "id": 71,
+   "desc": "The company has not made any alternate arrangements for meeting its capital requirements for the Objects of the Offer.\r\nFurther, the company has not identified any alternate source of financing the `Objects of the Offer'. Any shortfall in raising\r\n/ meeting the same could adversely affect its growth plans, operations and financial performance."
+  },
+  {
+   "id": 72,
+   "desc": "The Company has not paid any dividends in the past and the company may not be able to pay dividends in the future."
+  },
+  {
+   "id": 73,
+   "desc": "The company has issued equity shares pursuant to bonus in the last 12 months and will be eligible to issue further equity\r\nshares pursuant to a bonus issue only when the company has sufficient reserves. Any future bonus issue may dilute the\r\nvalue of the equity shares and affect investor holdings."
+  },
+  {
+   "id": 74,
+   "desc": "The deployment of funds is entirely at the company's discretion and as per the details mentioned in the chapter titled \"Objects\r\nof the Offer\"."
+  }
+ ],
+ "about": "The Company is engaged in infrastructure development across various domains, with a primary focus on Roads and Highways, including Rural, Major District, and Urban roads. The Company utilizing a range of materials such as Aggregate, Sand, Tar, and Cement to ensure durable and reliable construction. In addition to roads, it focuses on construction of High-Level Bridges and Steel Structures, both for bridges and sheds. its Civil Construction Services encompass a wide spectrum, from Foundations and Superstructures to Multi-Storied Structures, Factories, and Industrial Facilities. The Company engages in competitive bidding processes by participating in tenders/ bids/ quotations and complete the process for getting contracts/ work orders for diverse projects in the State of Odisha, such as Roads, Bridges, Irrigation &amp; Canals, Civil, and Industrial construction.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 235200
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 235200
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3600,
+   "amt": 352800
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 8,
+   "shares": 9600,
+   "amt": 940800
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 9,
+   "shares": 10800,
+   "amt": 1058400
+  }
+ ],
+ "slug": "srinibas-pradhan-constructions-ltd"
+}

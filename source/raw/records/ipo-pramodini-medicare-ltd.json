@@ -1,0 +1,425 @@
+{
+ "compDetails": {
+  "ipoId": 96828,
+  "compName": "Pramodini Medicare Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE2JG601017",
+  "slug": "pramodini-medicare-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-08-12",
+  "endDt": "2026-08-14",
+  "listedDt": "2026-08-19",
+  "allotDt": "2026-08-17",
+  "creditOfShares": "2026-08-18",
+  "initiationOfRefunds": "2026-08-17",
+  "compCategory": "SME",
+  "lowLt": 110,
+  "uppLt": 118,
+  "lotSize": 1200,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 69.04
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 93.62,
+    "totalProfit": 17.38,
+    "totalRevenue": 62.29
+   },
+   {
+    "year": 2025,
+    "totalAssets": 56.47,
+    "totalProfit": 11.03,
+    "totalRevenue": 38.24
+   },
+   {
+    "year": 2024,
+    "totalAssets": 48.78,
+    "totalProfit": 6.93,
+    "totalRevenue": 35.23
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 93.48,
+    "totalProfit": 17.38,
+    "totalRevenue": 62.29
+   },
+   {
+    "year": 2025,
+    "totalAssets": 56.71,
+    "totalProfit": 11,
+    "totalRevenue": 38.24
+   },
+   {
+    "year": 2024,
+    "totalAssets": 48.99,
+    "totalProfit": 6.87,
+    "totalRevenue": 35.23
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-08-12",
+   "qib": 3.65676229508197,
+   "nii": 3.93148148148148,
+   "employee": 0,
+   "retail": 3.48635824436536,
+   "total": 3.65927311598076
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Establishing a Strategic presence across various states of India."
+  },
+  {
+   "id": 2,
+   "desc": "Strengthening Our Network with Diversified Models."
+  },
+  {
+   "id": 3,
+   "desc": "Technical Capability with robust IT Infrastructure."
+  },
+  {
+   "id": 4,
+   "desc": "Dedicated Management Team with Significant Industry Experience."
+  },
+  {
+   "id": 5,
+   "desc": "Track record of revenue and financial performance."
+  },
+  {
+   "id": 6,
+   "desc": "Diverse Customer cum Patient Base."
+  }
+ ],
+ "risks": [
+  {
+   "id": 72,
+   "desc": "A significant portion of the company's revenue from operations is derived from MOUs with government authorities under Public\r\nPrivate Partnership (PPP) arrangements. Any non-renewal, modification, or termination of such MOUs, or delays or\r\nfailures in realizing payments from government authorities, may materially and adversely affect its business, financial\r\ncondition and results of operations."
+  },
+  {
+   "id": 73,
+   "desc": "Concentrated emphasis on radiology services also exposes it to substantial risks that could adversely impact the company's \r\noperations, financial performance, and long-term growth prospects."
+  },
+  {
+   "id": 74,
+   "desc": "The company derives substantial portion of its revenue from the state of Andhra Pradesh and any loss of business in such regions\r\ncould have an adverse effect on the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 75,
+   "desc": "The company is majorly dependent on certain key customers cum patients for a substantial portion of its revenues. Loss of\r\nrelationship with any of these customers cum patients may have a material adverse effect on the company's profitability and results\r\nof operations."
+  },
+  {
+   "id": 76,
+   "desc": "The company derives a significant portion of its revenue from government authorities (B2G). Any reduction in revenue from them\r\nor delays in payments by government authorities, may adversely affect the company's business, financial condition and results of\r\noperations."
+  },
+  {
+   "id": 77,
+   "desc": "Failures to establish and comply with appropriate quality standards when performing diagnostics services could result\r\nin litigation and liability for it and could materially and adversely affect its reputation and results of operations."
+  },
+  {
+   "id": 78,
+   "desc": "The company relies on its information technology systems in providing the company's diagnostic services and managing its operations, and\r\nany disruption to such systems or networks could adversely affect the company's business operations, reputation and financial\r\nperformance."
+  },
+  {
+   "id": 79,
+   "desc": "Any inadequacy in packaging, collection of, or failures or delay in the delivery of, specimens to the company's diagnostic centres\r\ncould compromise or destroy the integrity of such specimens, which could adversely affect the company's business, results of\r\noperations and financial condition."
+  },
+  {
+   "id": 80,
+   "desc": "The Company is not having any exact comparable Indian peer which have similar business to the Company."
+  },
+  {
+   "id": 81,
+   "desc": "The company is required to furnish bank guarantees as part of its business under Strategic Partnership with PSU Govt of India.\r\nThe company's inability to arrange such guarantees or the invocation of such guarantees may adversely affect its cash flows and\r\nfinancial condition."
+  },
+  {
+   "id": 82,
+   "desc": "The prices that the company can charge for its diagnostic services are dependent on recommended or mandatory fees fixed under\r\nthe terms of the MOUs entered into with public sector enterprises, state governments and some of private medical\r\nestablishments."
+  },
+  {
+   "id": 83,
+   "desc": "The company has not yet placed orders in relation to the capital expenditure requirements of the Company towards purchase of\r\ncertain medical equipments for its existing and proposed diagnostic centres. In the event of any delay in placing the\r\norders, or if the vendors are unable to provide the equipments in a timely manner, or at all, the same may result in time\r\nand cost overruns."
+  },
+  {
+   "id": 84,
+   "desc": "The company is subject to extensive regulatory requirements governing its operations, and any failures to comply with such\r\nrequirements may expose it to penalties and adversely affect the company's business, operations and financial condition."
+  },
+  {
+   "id": 85,
+   "desc": "The company's utilisation of a portion of the Net Proceeds towards unidentified acquisitions is based on management estimates,\r\nwhich have not been independently appraised by a bank or a financial institution and its inability to identify or complete\r\nsuch acquisitions may adversely affect the company's growth and competitiveness."
+  },
+  {
+   "id": 86,
+   "desc": "Certain licenses for the Company's diagnostic equipment are held in the name of the Company and individual personnel\r\nin accordance with the prescribed regulatory format and requirements of Atomic Energy Regulatory Board, and any\r\ndelay in updating the name of employees in such licenses may affect the Company's ability to use such equipment."
+  },
+  {
+   "id": 87,
+   "desc": "Certain diagnostic centres have been established and are operated under Public Private Partnership contracts awarded\r\nby government agencies through a competitive bidding process. There can be no assurance that the company will qualify for, or\r\nthat its will successfully compete and win such tenders."
+  },
+  {
+   "id": 88,
+   "desc": "The company has certain outstanding litigation against it, an adverse outcome of which may adversely affect its business,\r\nreputation and results of operations."
+  },
+  {
+   "id": 89,
+   "desc": "The company relies on third parties for certain aspects of its operations, and any deficiency in services provided by them could\r\nadversely affect the company's business and reputation."
+  },
+  {
+   "id": 90,
+   "desc": "The Company has negative cash flows in the past years, details of which are given below. Sustained negative cash flow\r\ncould impact its growth and business."
+  },
+  {
+   "id": 91,
+   "desc": "The Company has extended a corporate guarantee in favour of Sri Ram Medicare Private Limited, a promoter group\r\nentity, in relation to its borrowings, and any invocation of such guarantee may adversely affect its business, financial\r\ncondition, cash flows and results of operations; further, such related party arrangements may give rise to conflicts of\r\ninterest."
+  },
+  {
+   "id": 92,
+   "desc": "Failures to introduce new tests, services, equipment and technologies could adversely affect the company's business, results of\r\noperations and financial condition."
+  },
+  {
+   "id": 93,
+   "desc": "The company may be unable to retain or recruit trained professionals, which may adversely impact the reputation of the Company\r\nand materially and adversely affect its results of operations and cash flows."
+  },
+  {
+   "id": 94,
+   "desc": "There are certain discrepancies/errors/delay filings noticed in some of the company's corporate records relating to forms filed with\r\nthe Registrar of Companies and other provisions of Companies Act, 2013. Any penalty or action taken by any regulatory\r\nauthorities in future, for non-compliance with provisions of corporate or any other law could impact the financial\r\nposition of the Company to that extent."
+  },
+  {
+   "id": 95,
+   "desc": "There are certain discrepancies and non-compliances noticed in some of the company's financial reporting and/or records relating\r\nto filing of returns and deposit of statutory dues with the taxation and other statutory authorities."
+  },
+  {
+   "id": 96,
+   "desc": "The company may become subject to professional malpractice liability claims, which could be costly and, therefore, could\r\nnegatively affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 97,
+   "desc": "The diagnostics industry in India is highly competitive and the company's inability to compete effectively may adversely affect its \r\nbusiness, results of operations and financial condition."
+  },
+  {
+   "id": 98,
+   "desc": "The company has certain contingent liabilities that have not been provided for in the company's financial statements, which if they\r\nmaterialise, may adversely affect its financial condition."
+  },
+  {
+   "id": 99,
+   "desc": "The Company has entered into related party transactions in the past and may continue to enter into related party\r\ntransactions in the future, which may potentially involve conflicts of interest with the equity shareholders."
+  },
+  {
+   "id": 100,
+   "desc": "The company depends on third-parties to purchase diagnosis and imaging equipments, and any failures to continue to do so could\r\nadversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 101,
+   "desc": "Although the company's endeavour to ensure compliance with all applicable laws through its internal processes and third-party\r\nconsultants, there can be no assurance that inadvertent lapses or interpretational differences will not arise in the future.\r\nAny such instances may have a material adverse effect on the company's business, financial performance, and operational\r\ncontinuity."
+  },
+  {
+   "id": 102,
+   "desc": "The company is required to comply with certain restrictive covenants under its financing agreements. Any noncompliance may\r\nlead to, amongst others, suspension of further drawdowns, which may adversely affect the company's business, results of\r\noperations, financial condition and cash flows."
+  },
+  {
+   "id": 103,
+   "desc": "Certain of the Company's agreements may be insufficiently stamped and, accordingly, may not be admissible in evidence\r\nor enforceable unless the applicable stamp duty and penalties are paid, which could adversely affect the Company's\r\nability to enforce its rights."
+  },
+  {
+   "id": 104,
+   "desc": "Employee misconduct or failures of the company's internal processes or procedures could harm it by impairing its ability to attract\r\nand retain patients and subject it to significant legal liability and reputational harm."
+  },
+  {
+   "id": 105,
+   "desc": "Failures or malfunction of the company's equipment could adversely affect its ability to conduct the company's operations."
+  },
+  {
+   "id": 106,
+   "desc": "Disruption to or failures of transportation services for samples or test kits and other materials could materially and\r\nadversely affect the company's business and financial results."
+  },
+  {
+   "id": 107,
+   "desc": "The company is dependent on a number of key personnel, including its senior management and qualified and experienced\r\nlaboratory professionals, and the loss of, or the company's inability to attract or retain such persons could adversely affect its \r\nbusiness, results of operations and financial condition."
+  },
+  {
+   "id": 108,
+   "desc": "Certain of the Company's registration records contain minor discrepancies in address details, and any delay in rectifying\r\nsuch discrepancies may requires administrative actions and regulatory interactions."
+  },
+  {
+   "id": 109,
+   "desc": "The Company has received a notice dated November 25, 2020 in relation to non-payment of tax deducted at source, and\r\nany adverse outcome or further action by the tax authorities may expose it to liabilities."
+  },
+  {
+   "id": 110,
+   "desc": "Business interruption at the company's diagnostic centres could result in significant losses and reputational damage to its \r\nbusiness."
+  },
+  {
+   "id": 111,
+   "desc": "Its Group Companies namely, Infer Radiological and Imaging Services Private Limited and Vista Pramodini Medicare\r\nPrivate Limited have incurred losses in the past and may incur losses in the future which could have an adverse effect\r\non the company's business and results of operations."
+  },
+  {
+   "id": 112,
+   "desc": "Financial difficulties of patients or third-party payers may result in payment delays or requires it to write off debts."
+  },
+  {
+   "id": 113,
+   "desc": "The Company is subject to performance obligations under certain of its contracts, including requirements to furnish\r\nperformance guarantees and exposure to liquidated damages, and any failures to meet such obligations may result in\r\nfinancial liabilities and impact its operations."
+  },
+  {
+   "id": 114,
+   "desc": "The company's business is capital intensive. If its experience insufficient cash flows from the company's operations or are unable to borrow\r\nto meet its capital requirements, it may materially and adversely affect the company's business and results of operations."
+  },
+  {
+   "id": 115,
+   "desc": "Certain of the Company's employee and consultant arrangements may not be fully formalised or may not contain all\r\nstandard contractual provisions."
+  },
+  {
+   "id": 116,
+   "desc": "The company is subject to data privacy and information security requirements, and any failures to protect patient information or\r\ncomply with applicable laws may expose it to liabilities and adversely affect the company's business and reputation."
+  },
+  {
+   "id": 117,
+   "desc": "Certain details relating to one of the company's Independent Director Eshwar Chandra Nandury has not been provided to the\r\nCompany due to his unwillingness to furnish such information."
+  },
+  {
+   "id": 118,
+   "desc": "The company has not commissioned an industry report for the disclosures made in the section titled `Industry Overview' and\r\nmade disclosures on the basis of the data available on the internet and such data has not been independently verified by\r\nit."
+  },
+  {
+   "id": 119,
+   "desc": "The company's operations is conducted from leased premises where certain approvals are dependent on third parties, and any\r\ndeficiencies in such approvals may affect its ability to operate from such locations."
+  },
+  {
+   "id": 120,
+   "desc": "The company is significantly dependent on the patients of the healthcare facilities within which its deploy and operates the company's \r\ndiagnostic centres. A failures to obtain and retain new patients by such facilities or the loss of existing patients could\r\nimpact its ability to successfully grow the company's business."
+  },
+  {
+   "id": 121,
+   "desc": "The company's business and operations would suffer in the event of computer system failures, cyber-attacks or deficiencies in the company's \r\ncyber-security."
+  },
+  {
+   "id": 122,
+   "desc": "The company's insurance coverage may not be sufficient or may not adequately protect it against all material hazards, which may\r\nadversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 123,
+   "desc": "The Company's logo \"Pramodini Medicare Limited\" is not registered with Registrar of Trademark; any infringement of its brand name or\r\nfailures to get it registered may adversely affect the company's business."
+  },
+  {
+   "id": 124,
+   "desc": "The company may, in the future, engage in acquisitions and joint ventures. Its may not be able to complete such transactions, and\r\nsuch transactions, if executed, pose significant risks."
+  },
+  {
+   "id": 125,
+   "desc": "The company is subject to risks arising from interest rate, which could adversely affect its business, financial condition and\r\nresults of operations."
+  },
+  {
+   "id": 126,
+   "desc": "Significant differences exist between Indian GAAP and other accounting principles, such as US GAAP and IFRS, which\r\nmay be material to investors assessments of the Company's financial condition. Its failures to successfully adopt IFRS\r\nmay have an adverse effect on the price of the company's Equity Shares. The proposed adoption of IFRS could result in the company's \r\nfinancial condition and results of operations appearing materially different than under Indian GAAP."
+  },
+  {
+   "id": 127,
+   "desc": "In addition to normal remuneration, other benefits and reimbursement of expenses, some of the company's directors (including\r\nits Promoters) are interested in the Company to the extent of their shareholding, rent and dividend entitlement in the \r\nCompany."
+  },
+  {
+   "id": 128,
+   "desc": "Any variation in the utilisation of the Net Proceeds would be subject to certain compliance requirements, including prior\r\nshareholders' approval."
+  },
+  {
+   "id": 129,
+   "desc": "After the completion of the Offer, the company's Promoters along with the Promoter Group will continue to control the Company."
+  },
+  {
+   "id": 130,
+   "desc": "The company's operations is human capital intensive and its operations may be materially adversely affected by strikes, work\r\nstoppages or increased salary demands by the company's employees."
+  },
+  {
+   "id": 131,
+   "desc": "The company has issued Equity Shares during the preceding twelve months at a price which may be below the Offer Price."
+  },
+  {
+   "id": 132,
+   "desc": "If the company fails to maintain an effective system of internal controls, its may not be able to successfully manage, or accurately\r\nreport, the company's financial risks. Despite its internal control systems, the company may be exposed to operational risks, including fraud,\r\npetty theft and embezzlement, which may adversely affect its reputation, business, financial condition, results of\r\noperations and cash flows."
+  },
+  {
+   "id": 133,
+   "desc": "The company is dependent on government policies and budget allocations for diagnostic centres that its intend to establish in\r\nfuture and the company's overall growth."
+  },
+  {
+   "id": 134,
+   "desc": "The company's ability to pay dividends in the future will depends on its earnings, financial condition, working capital requirements,\r\ncapital expenditures and restrictive covenants of the company's financing arrangements."
+  },
+  {
+   "id": 135,
+   "desc": "The company will not receive any proceeds from the Offer for Sale. The Promoter Selling Shareholders will receive the net\r\nproceeds from the Offer for Sale."
+  },
+  {
+   "id": 136,
+   "desc": "The company's Group Companies namely, Infer Radiological and Imaging Services Private Limited and Vista Pramodini Medicare\r\nPrivate Limited have been formed to engage in line of business that is synergistic to its business and consequently the\r\ninterest of these Companies may be in conflict with the interest of the Company in the future."
+  },
+  {
+   "id": 137,
+   "desc": "The company's directors are associated with other companies which are in businesses similar to its."
+  },
+  {
+   "id": 138,
+   "desc": "Some of the company's Directors and Promoters have interests its Associate Companies engaged in businesses similar to it."
+  },
+  {
+   "id": 139,
+   "desc": "The determination of the Price Band is based on various factors and assumptions and the Offer Price of the Equity\r\nShares may not be indicative of the market price of the Equity Shares upon listing on the Stock Exchange."
+  },
+  {
+   "id": 140,
+   "desc": "The company has presented certain supplemental information of its performance and liquidity which is not prepared under or\r\nrequired under AS."
+  },
+  {
+   "id": 141,
+   "desc": "Pursuant to listing of the Equity Shares, the company may be subject to pre-emptive surveillance measures like Additional\r\nSurveillance Measure (ASM) and Graded Surveillance Measures (GSM) by the Stock Exchange in order to enhance\r\nmarket integrity and safeguard the interest of investors."
+  },
+  {
+   "id": 142,
+   "desc": "Some of the company's Directors do not have experience of being a director of a public listed company."
+  }
+ ],
+ "about": "$2c",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 283200
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 283200
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3600,
+   "amt": 424800
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 8400,
+   "amt": 991200
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 9600,
+   "amt": 1132800
+  }
+ ],
+ "slug": "pramodini-medicare-ltd"
+}

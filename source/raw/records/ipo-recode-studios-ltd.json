@@ -1,0 +1,370 @@
+{
+ "compDetails": {
+  "ipoId": 96385,
+  "compName": "Recode Studios Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE2B6701015",
+  "slug": "recode-studios-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-05-05",
+  "endDt": "2026-05-07",
+  "listedDt": "2026-05-12",
+  "allotDt": "2026-05-08",
+  "creditOfShares": "2026-05-11",
+  "initiationOfRefunds": "2026-05-11",
+  "compCategory": "SME",
+  "lowLt": 150,
+  "uppLt": 158,
+  "lotSize": 800,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 44.59
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 35.48,
+    "totalProfit": 11.22,
+    "totalRevenue": 82.49
+   },
+   {
+    "year": 2025,
+    "totalAssets": 23.17,
+    "totalProfit": 3.11,
+    "totalRevenue": 50.36
+   },
+   {
+    "year": 2024,
+    "totalAssets": 16.73,
+    "totalProfit": 0.27,
+    "totalRevenue": 38.2
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-05-05",
+   "qib": 137.985052316891,
+   "nii": 298.071532846715,
+   "employee": 0,
+   "retail": 216.646757679181,
+   "total": 217.89
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Omnichannel presence integrating offline and online platforms."
+  },
+  {
+   "id": 2,
+   "desc": "COCO and FOFO retail network."
+  },
+  {
+   "id": 3,
+   "desc": "Diverse product range beauty and personal care categories."
+  },
+  {
+   "id": 4,
+   "desc": "Digital reach and online customer engagement."
+  },
+  {
+   "id": 5,
+   "desc": "Led by experienced promoters and management team."
+  }
+ ],
+ "risks": [
+  {
+   "id": 59,
+   "desc": "The company outsource the manufacturing of all our products to third-party manufacturers and do not own any manufacturing\r\nfacilities. Its reliance on such third-party manufacturers exposes us to several operational, regulatory and business risks\r\nthat may adversely affect its operations, financial condition and results of operations."
+  },
+  {
+   "id": 60,
+   "desc": "Its business is dependent on the recognition, perception and acceptance of the \"Recode\" brand, and any damage to the company's\r\nbrand reputation could adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 61,
+   "desc": "The company operates in the beauty, cosmetics and personal care segment in India, which is subject to rapidly changing consumer\r\npreferences, and any failures to respond effectively to such changes could adversely affect its business, results of operations\r\nand financial condition."
+  },
+  {
+   "id": 62,
+   "desc": "The company's reliance on online retail channels and third-party e-commerce platforms exposes the company to risks relating to platform policies,\r\npricing pressures, customer reviews and rapid amplification of adverse publicity, which could adversely affect its business,\r\nresults of operations and financial condition."
+  },
+  {
+   "id": 63,
+   "desc": "The company's limited control over franchise-operated stores may result in inconsistent service quality, regulatory non-compliance and\r\nadverse impact on its brand and business."
+  },
+  {
+   "id": 64,
+   "desc": "The company's dependence on a limited number of third-party manufacturers, and adverse changes in commercial terms, regulatory\r\ncompliance or operational continuity at such manufacturers, may adversely affect its business, financial condition and\r\nresults of operations."
+  },
+  {
+   "id": 65,
+   "desc": "The company does not have long-term agreements with its customers, and its revenues are significantly dependent on recurring orders\r\nfrom the company's B2B and online customers. Any loss or reduction of business from such customers could adversely affect its results\r\nof operations and financial condition."
+  },
+  {
+   "id": 66,
+   "desc": "The company's business is significantly dependent on sales from the Face Make-Up category, and any decline in demand for products\r\nin this category could adversely affect its business, financial condition and cash flows."
+  },
+  {
+   "id": 67,
+   "desc": "Certain trademarks used by the Company, including trademarks under Class 3 that are central to our cosmetics and personal\r\ncare business, are subject to objections, oppositions or pending ownership record updates, and any adverse outcome may\r\nrestrict its ability to use such trademarks and adversely affect our business."
+  },
+  {
+   "id": 68,
+   "desc": "The company operates in a highly competitive beauty and personal care industry, and increased competition may lead to a reduction in\r\nour revenues, reduced profit margins or a loss of market share."
+  },
+  {
+   "id": 69,
+   "desc": "The company's registered office, warehouses and company-owned retail stores are located on leased premises, and any inability to\r\nrenew such leases, manage increasing rental costs or continue operations from such premises may adversely affect its\r\nbusiness, operations and financial condition."
+  },
+  {
+   "id": 70,
+   "desc": "The company requires various statutory and regulatory approvals, licenses, registrations and permits to operate the company's business, and any\r\nfailures to obtain, maintain or renew such approvals, or to comply with applicable laws and regulations, may adversely affect\r\nits business, financial condition and results of operations."
+  },
+  {
+   "id": 71,
+   "desc": "The Company has experienced negative operating cash flows in the past. Any operating losses or negative cash flows in the\r\nfuture could adversely affect its results of operations and financial conditions."
+  },
+  {
+   "id": 72,
+   "desc": "There have been instances of delays in payment of certain statutory dues, including Employees' State Insurance (\"ESIC\"),\r\nProvident Fund (\"PF\"), Professional Tax (\"PT\"), Tax Deducted at Source (\"TDS\"), Tax Collected at Source (\"TCS\"), Labour\r\nWelfare Fund (\"LWF\") and Goods and Services Tax (\"GST\"). Any cognizance taken by the respective authorities, or future\r\ndelays or non-compliance, may result in penalties, interest liabilities or regulatory actions, which could adversely affect its\r\nbusiness, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 73,
+   "desc": "There are certain discrepancies noticed in some of the company's corporate records, including forms filed with the Registrar of\r\nCompanies (\"ROC\") and other provisions under the Companies Act, 2013. Any penalty or action that may be taken by the\r\nregulatory authorities in the future for such non-compliances could adversely impact the reputation and financial position\r\nof the Company to that extent."
+  },
+  {
+   "id": 74,
+   "desc": "There are outstanding legal, tax and regulatory proceedings involving our Company, Directors and Promoters. Any adverse\r\ndecisions could impact on its cash flows and profit or loss to the extent of demand amount, interest and penalty, divert\r\nmanagement time and attention and have an adverse effect on the company's business, prospects, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 75,
+   "desc": "The company outsource the manufacturing of its products and do not directly procure or control the sourcing of raw materials, which\r\nmay expose the company to operational, quality, compliance and supply-chain risks."
+  },
+  {
+   "id": 76,
+   "desc": "The company does not have an in-house information technology team and rely on third-party service providers for the development,\r\noperation and maintenance of its website, mobile application and related technology systems, which expose the company to operational\r\nand business risks."
+  },
+  {
+   "id": 77,
+   "desc": "The Company has made an advance payment towards the purchase of land for its proposed warehousing facility, and failures\r\nto complete the balance payment within time may result in loss of the advance and adversely impact its expansion plans."
+  },
+  {
+   "id": 78,
+   "desc": "Any actual or perceived product quality issues, defects or safety concerns relating to the company's products may adversely affect its\r\nbrand reputation, business, financial condition and results of operations."
+  },
+  {
+   "id": 79,
+   "desc": "Inventories and trade receivables constitute a significant portion of the company's current assets, and ineffective management of the\r\nsame could adversely affect its business, cash flows, profitability and liquidity."
+  },
+  {
+   "id": 80,
+   "desc": "The company relies on third-party logistics and courier service providers for order fulfilment, and any disruption, deficiency or\r\ntermination of such services could adversely affect its business, brand reputation, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 81,
+   "desc": "Any delay, default or failures by logistics partners in remitting COD collections, or inefficiencies in receivables reconciliation,\r\ncould adversely affect the company's cash flows, working capital and financial condition."
+  },
+  {
+   "id": 82,
+   "desc": "Any failures in handling, storage or transportation of its products, or any real or perceived product quality or contamination\r\nissue, could result in regulatory action, reputational harm and adversely affect the company's business."
+  },
+  {
+   "id": 83,
+   "desc": "The company's business operations are majorly concentrated in certain geographical regions and any adverse developments affecting\r\nits operations in these regions could have a significant impact on the company's revenue and results of operations."
+  },
+  {
+   "id": 84,
+   "desc": "High merchandise returns or interruption in the company's shipping operations could negatively impact on its business."
+  },
+  {
+   "id": 85,
+   "desc": "Any actual or perceived cybersecurity, data or privacy breach could interrupt the company's operations and adversely affect its\r\nreputation, brand, business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 86,
+   "desc": "The company's business operations are significantly concentrated in Ludhiana, Punjab, and any adverse developments affecting this\r\nregion could materially and adversely affect its business, revenue and results of operations."
+  },
+  {
+   "id": 87,
+   "desc": "Setting up a new warehouse in Ludhiana will require significant capital expenditure and management resources, and any\r\ndelay, cost overrun or failures to realise the intended operational benefits may adversely affect its business and financial\r\nperformance."
+  },
+  {
+   "id": 88,
+   "desc": "The company's business depends on its ability to ensure timely supply and delivery of products to customers, and any failures or delay\r\nin fulfilling customer orders may adversely affect its business, reputation and financial performance."
+  },
+  {
+   "id": 89,
+   "desc": "The company may be subject to customer complaints, claims, returns and product-related disputes, and any adverse outcomes arising\r\ntherefrom may harm its reputation and adversely affect the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 90,
+   "desc": "The company's business depends on timely payments to contract manufacturers, suppliers and logistics service providers, and any delay\r\nor inability to make such payments may disrupt its operations and adversely affect the company's business, financial condition and\r\ncash flows."
+  },
+  {
+   "id": 91,
+   "desc": "The Company has entered into lease arrangements with related parties, and any adverse changes in the terms of such\r\narrangements or disputes may adversely affect its business operations."
+  },
+  {
+   "id": 92,
+   "desc": "The company's business requires continued investment in marketing, advertising and brand-building activities, and such expenditure\r\nmay not result in proportionate increases in revenue, profitability or brand recognition, which could adversely affect its\r\nbusiness and financial performance."
+  },
+  {
+   "id": 93,
+   "desc": "The company proposes to utilize a portion of the Net Proceeds towards capital expenditure for the proposed setting up of a new warehouse,\r\nand any delay, cost overrun or inability to implement such capital expenditure as planned may adversely affect its business,\r\nfinancial condition and results of operations."
+  },
+  {
+   "id": 94,
+   "desc": "The company's failure to identify and adapt to evolving industry trends, technological developments and customer preferences may\r\nmaterially and adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 95,
+   "desc": "The Company has entered into related party transactions in the past and may continue to do so in the future, which may adversely\r\naffect its business, results of operations and financial condition."
+  },
+  {
+   "id": 96,
+   "desc": "The Company will not receive any proceeds from the Offer for Sale portion amounting to Rs. [*] lakhs, and the Selling\r\nShareholders shall be entitled to the Offer Proceeds to the extent of the Equity Shares offered by them in the Offer for Sale."
+  },
+  {
+   "id": 97,
+   "desc": "The company's digital marketing activities may be subject to advertising and consumer protection regulations, and any non-compliance\r\ncould adversely affect its business and reputation."
+  },
+  {
+   "id": 98,
+   "desc": "The company is exposed to payment-related risks, including those associated with cash-on-delivery transactions and reliance on thirdparty\r\npayment processing systems, which may adversely affect its cash flows and business operations."
+  },
+  {
+   "id": 99,
+   "desc": "There may be potential conflicts of interest if the company's Promoters or Directors get involved in any business activities that compete\r\nwith or are in the same line of activity as its business operations."
+  },
+  {
+   "id": 100,
+   "desc": "If the company is unable to successfully manage its growth and expansion, the company's business, results of operations and financial condition\r\nmay be adversely affected."
+  },
+  {
+   "id": 101,
+   "desc": "The company's operations are subject to high working capital requirements, and any inability to maintain adequate working capital may\r\nadversely affect its business, financial condition and results of operations. The company's operations are subject to high working capital\r\nrequirements."
+  },
+  {
+   "id": 102,
+   "desc": "Fluctuations in foreign currency exchange rates could adversely affect the Company's business, results of operations and\r\nfinancial condition."
+  },
+  {
+   "id": 103,
+   "desc": "The company is exposed to risks relating to imports of goods, including foreign currency exchange rate fluctuations, which may adversely\r\naffect its costs, margins and financial condition."
+  },
+  {
+   "id": 104,
+   "desc": "The Company has incurred indebtedness, and any inability to service or manage such indebtedness may adversely affect its\r\nbusiness, results of operations and financial condition."
+  },
+  {
+   "id": 105,
+   "desc": "The company is dependent upon the experience and skill of its Promoters, Key Managerial Personnel and Senior Management\r\nPersonnel for conducting the company's business and undertaking its day to day operations. The loss of or the company's inability to retain, such\r\npersons could materially and adversely affect its business performance. In addition, excess rate of attrition amongst the\r\npersonnel engaged by the Company may have an adverse impact on its business operations."
+  },
+  {
+   "id": 106,
+   "desc": "The average cost of acquisition of Equity Shares by its Promoters could be lower than the Offer price."
+  },
+  {
+   "id": 107,
+   "desc": "The company's insurance coverage may not be adequate to protect the company against certain operating hazards and this may have a material\r\nadverse effect on its business."
+  },
+  {
+   "id": 108,
+   "desc": "The company's business is dependent on the availability of skilled personnel, and any labour shortages, work stoppages or increase in\r\nemployee-related costs may adversely affect its operations, customer relationships and financial performance."
+  },
+  {
+   "id": 109,
+   "desc": "The company is dependent upon its Promoters, Key Managerial Personnel and Senior Management Personnel and high employee\r\nattrition may adversely affect the company's business operations."
+  },
+  {
+   "id": 110,
+   "desc": "Loans availed by the Company have been secured on personal guarantees of its Promoters. The company's business, financial condition,\r\nresults of operations, cash flows and prospects may be adversely affected in case of invocation of any personal guarantees\r\nprovided by its Promoters."
+  },
+  {
+   "id": 111,
+   "desc": "Fraud, theft, employee misconduct, negligence or similar incidents, whether physical or digital, may adversely affect its\r\nbusiness, results of operations, financial condition and reputation."
+  },
+  {
+   "id": 112,
+   "desc": "The company has not identified any alternate source of funding and hence any failures or delay on its part to mobilize the required\r\nresources or any shortfall in the Offer proceeds may delay the implementation schedule."
+  },
+  {
+   "id": 113,
+   "desc": "The Objects of the Offer for which funds are being raised, are based on the company's management estimates and have not been appraised\r\nby any bank or financial institution or any independent agency."
+  },
+  {
+   "id": 114,
+   "desc": "Any variation in the utilization of Net Proceeds would be subject to certain compliance requirements, including prior\r\nshareholders' approval."
+  },
+  {
+   "id": 115,
+   "desc": "The Company has not paid dividends during Fiscals 2025, 2024 and 2023 and from April 1, 2025, until the filing of this Red\r\nHerring Prospectus and may not be able to pay dividends in the future."
+  },
+  {
+   "id": 116,
+   "desc": "The company's Equity Shares may be delayed in listing or may not be listed at all on the SME Platform of the Stock Exchange."
+  },
+  {
+   "id": 117,
+   "desc": "The company's Promoters and the Promoter Group will jointly continue to retain majority shareholding in the Company after the issue,\r\nwhich will allow them to determine the outcome of the matters requiring the approval of shareholders."
+  },
+  {
+   "id": 118,
+   "desc": "Certain data mentioned in this Red Herring Prospectus has not been independently verified."
+  },
+  {
+   "id": 119,
+   "desc": "Certain sections of this Red Herring Prospectus disclose information from \"Infomerics Analytics & Research\" cosmetics\r\nindustry report and any reliance on such information for making an investment decision in the Issue is subject to inherent risks."
+  },
+  {
+   "id": 120,
+   "desc": "The company is subject to the restrictive covenants of banks in respect of the Loans/ Credit Limits and other banking facilities availed\r\nfrom them."
+  },
+  {
+   "id": 121,
+   "desc": "The requirements of being a public listed company may strain its resources and impose additional requirements."
+  }
+ ],
+ "about": "The Company is a beauty and personal care (\"BPC\") company operating in the beauty, cosmetics and personal care segment in India. Its business primarily involves the branding, procurement and distribution of beauty and personal care products under the \"Recode\" brand. The Company operates through an omnichannel distribution network, which comprises Company-Owned Company-Operated (\"COCO\") retail stores, Franchisee-Owned Franchisee-Operated (\"FOFO\") stores, third-party e-commerce platforms and our proprietary website and mobile application.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 1600,
+   "amt": 252800
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 1600,
+   "amt": 252800
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 2400,
+   "amt": 379200
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 5600,
+   "amt": 884800
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 6400,
+   "amt": 1011200
+  }
+ ],
+ "slug": "recode-studios-ltd"
+}

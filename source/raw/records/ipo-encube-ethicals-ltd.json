@@ -1,0 +1,611 @@
+{
+ "compDetails": {
+  "ipoId": 81443,
+  "compName": "Encube Ethicals Ltd",
+  "ind": null,
+  "logoUrl": "http://complogosapi.cmots.com/complogodata/EncubeEthicalsLtd_78180343_81443.png",
+  "isin": "INE302V01026",
+  "slug": "encube-ethicals-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-12-03",
+  "endDt": "2026-12-07",
+  "listedDt": "2026-12-10",
+  "allotDt": "2026-12-08",
+  "creditOfShares": "2026-12-09",
+  "initiationOfRefunds": "2026-12-09",
+  "compCategory": "Mainboard",
+  "lowLt": 625,
+  "uppLt": 657,
+  "lotSize": 22,
+  "exchange": [],
+  "discount": null,
+  "issueSize": 2830
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 2857.5,
+    "totalProfit": 437,
+    "totalRevenue": 1848.7
+   },
+   {
+    "year": 2025,
+    "totalAssets": 2357.1,
+    "totalProfit": 250,
+    "totalRevenue": 1344.8
+   },
+   {
+    "year": 2024,
+    "totalAssets": 1871.8,
+    "totalProfit": 156.1,
+    "totalRevenue": 1085.9
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 2605.7,
+    "totalProfit": 440.9,
+    "totalRevenue": 1760.9
+   },
+   {
+    "year": 2025,
+    "totalAssets": 2163.7,
+    "totalProfit": 290,
+    "totalRevenue": 1311.6
+   },
+   {
+    "year": 2024,
+    "totalAssets": 1746.1,
+    "totalProfit": 200.7,
+    "totalRevenue": 1036.9
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-12-03",
+   "qib": 226.360918856206,
+   "nii": 62.8228144932672,
+   "employee": 5.66931039118161,
+   "retail": 7.51433810873747,
+   "total": 81.55
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Large scale and regulated market approved manufacturing operations supported by robust compliance track-record."
+  },
+  {
+   "id": 2,
+   "desc": "Focus on R&D driving innovation pipeline depth and conversion to commercial products."
+  },
+  {
+   "id": 3,
+   "desc": "Fastest growing US topical generics player with an integrated manufacturing and front-end presence."
+  },
+  {
+   "id": 4,
+   "desc": "Long-standing relationships with marquee customers with consistent growth in wallet share."
+  },
+  {
+   "id": 7,
+   "desc": "Synergistic and integrated business verticals delivering accelerating growth."
+  },
+  {
+   "id": 8,
+   "desc": "Professional leadership driving value creation and business transformation."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "We derive a substantial portion of our revenue from operations from our Global Generics business vertical (59.44%, 48.36%, 46.61%, 40.43% and 32.36% of our total revenue from operations in the six months period ended September 30, 2026 and September 30, 2025 and Fiscals 2026, 2025 and 2024, respectively) and Global CDMO business vertical (31.83%, 39.79%, 42.34%, 47.81% and 54.35% of our total revenue from operations in the six months period ended September 30, 2026 and September 30, 2025 and Fiscals 2026, 2025 and 2024, respectively). Any downturn or reduction in demand in either of these businesses could have an adverse effect on our business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 2,
+   "desc": "We manufacture a significant portion of our products for geographies outside India (79.59%, 70.76%, 74.00%, 68.59% and 71.39% of our total revenue from operations in the six months period ended September 30, 2026 and September 30, 2025 and Fiscals 2026, 2025 and 2024, respectively) with a concentration in United States and Europe. We are exposed to risks associated with such foreign countries and any inability to manage those associated risks, could adversely affect our business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 3,
+   "desc": "We are subject to strict technical specifications and quality requirements, and our manufacturing facilities are subject to periodic inspections and audits by regulatory authorities and our customers. Any manufacturing and/or quality control failure may subject us to regulatory action and/or termination of customer contracts any of which could have an adverse effect on our reputation, business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 4,
+   "desc": "Any quality control concerns in relation to products manufactured by us could result in the cancellation of purchase orders, breaches of relevant agreements, and termination of agreements by our customers and distributors, which could have an adverse effect on our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 5,
+   "desc": "We depend on certain key customers for a significant portion of our revenue from operations (our top 10 customers contributed to 60.35%, 60.36%, 59.74%, 58.79% and 61.69% of our total revenue from operations in the six months period ended September 30, 2026 and September 30, 2025 and Fiscals 2026, 2025 and 2024, respectively). Any decrease in revenue from any of our key customers or any loss of these customers may adversely affect our business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 6,
+   "desc": "We have in the past spent and expect to continue to spend significant resources on our research and development efforts that may not result in marketable products. Our research and development expenditure represented 6.22%, 7.47%, 7.44%, 6.91% and 11.05% of our total revenue from operations in the six months period ended September 30, 2026 and September 30, 2025 and Fiscals 2026, 2025 and 2024, respectively. Any failure to successfully develop and commercialize products could have an adverse effect on our business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 7,
+   "desc": "Our manufacturing facilities are critical to our operations, and our Goa Facility contributed 89.22%, 83.48%, 85.12%, 81.96% and 86.55% of our revenue from operations in the six months period ended September 30, 2026 and September 30, 2025 and Fiscals 2026, 2025 and 2024, respectively. Any disruption, slowdown or shutdown of our facilities, particularly our Goa Facility, could have a material adverse effect on our business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 8,
+   "desc": "We rely on certain domestic and international third-party suppliers for our raw materials and packaging materials that contribute to a significant portion of our expenses (our top ten suppliers contributed to 33.66%, 32.64%, 35.40%, 31.24% and 35.02% of our total purchases of raw materials and packaging materials in the six months period ended September 30, 2026 and September 30, 2025 and Fiscals 2026, 2025 and 2024, respectively). Any inability to procure the required quality and quantity, at competitive prices could adversely affect our business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 9,
+   "desc": "We operate in a highly competitive industry. Our inability to respond to increased competition or pricing pressure could result in loss of market share, revenue and profitability. Any of these could adversely affect our business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 10,
+   "desc": "A significant portion of our revenue from operations was attributable to our products manufactured for the United States which represented 71.11%, 62.49%, 64.70%, 57.51% and 58.59% of our total revenue from operations in the six months period ended September 30, 2026 and September 30, 2025 and Fiscals 2026, 2025 and 2024, respectively. The imposition of tariffs by the United States could adversely affect our business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 11,
+   "desc": "We have significant working capital requirements. If we experience insufficient cash flows to fund our working capital requirements or if we are unable to provide collateral to obtain letters of credit and bank guarantees in sufficient quantities, there may be an adverse effect on our business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 12,
+   "desc": "We may grow our business through acquisitions, joint ventures, joint development or consortiums, which may prove to be difficult to integrate and manage or may not be successful."
+  },
+  {
+   "id": 13,
+   "desc": "Our Subsidiaries, Encube Ethicals, Inc, Tioga Research, Inc and EnZen Therapeutics, Inc have incurred losses (representing (1.53)%, (1.23)%, (2.43)%, (8.73)% and (51.12)% of our consolidated profit after tax during the six months ended September 30, 2026 and 2025 and Fiscals 2026, 2025 and 2024) and witnessed negative operating cash flows (on a standalone basis) (representing 66.67%, (9.40)%, (1.95)%, (1.63)% and (9.46)% of our consolidated operating cash flows during the six months ended September 30, 2026 and 2025 and Fiscals 2026, 2025 and 2024) in the past."
+  },
+  {
+   "id": 14,
+   "desc": "There are outstanding litigation against our Company, Directors, Promoter, Subsidiaries, Key Managerial Personnel, and Senior Management. An adverse outcome in any of these proceedings may affect our reputation and standing and impact our future business and could have a material adverse effect on our business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 15,
+   "desc": "Our Statutory Auditors have included certain emphasis of matters and other observations in their audit reports relating to, among others, maintenance of audit trail features in our accounting software and matters reported under the Companies (Auditor's Report) Order, 2020. We cannot assure you that similar observations will not arise in the future, which may adversely affect our business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 16,
+   "desc": "We may be unable to adequately obtain, maintain, protect and enforce our or our customers' intellectual property rights. We may also be subject to intellectual property infringement claims, which may be expensive to defend and may disrupt our business and operations."
+  },
+  {
+   "id": 17,
+   "desc": "The global pharmaceutical industry is subject to extensive regulation and any failure to comply with regulatory requirements in any pharmaceutical market could expose us to litigation and other liabilities, which could adversely affect our reputation, business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 18,
+   "desc": "If we are found to have promoted any of our products for uses not approved by the applicable regulatory authorities, we may be subject to significant penalties and liabilities, which could materially and adversely affect our business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 19,
+   "desc": "Certain of our corporate records are not traceable. Further, certain filings may have inadvertent errors or inaccuracies. We cannot assure you that legal proceedings or regulatory actions will not be initiated against us in the future, which could adversely affect our financial condition and reputation."
+  },
+  {
+   "id": 20,
+   "desc": "Reforms in the healthcare industry and the uncertainty associated with pharmaceutical pricing, reimbursement and related matters could adversely affect the marketing, pricing and demand for our products."
+  },
+  {
+   "id": 21,
+   "desc": "We have in the past entered into related party transactions and will continue to do so in the future. We cannot assure you that we could not have achieved more favourable terms had such transactions not been entered into with related parties, which may adversely affect our business and results of operations."
+  },
+  {
+   "id": 22,
+   "desc": "One of our Group Companies (also a member of our Promoter Group) is authorised through its constitutional documents to operate in a similar line of business, which may lead to competition with this entity and could potentially result in a loss of business opportunity for our Company. Further, our Promoter and Managing Director is interested in this entity which may lead to a potential conflict of interest."
+  },
+  {
+   "id": 23,
+   "desc": "We are subject to risks resulting from foreign exchange rate fluctuations which could adversely affect our business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 24,
+   "desc": "We do not own the properties on which our Registered and Corporate Office and certain other office premises are located as well as the properties on which our manufacturing facilities are located. Any termination or failure by us to renew the leave and license arrangements for our Registered and Corporate Office, office premises and our lease agreements for manufacturing facilities in a timely manner and on acceptable terms, or at all, could adversely affect our business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 25,
+   "desc": "Any decrease in, withdrawal of, or failure to qualify for government incentives and export promotion schemes may adversely affect our business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 26,
+   "desc": "If we are unable to introduce our generic products in a timely manner, or if the regulatory approval process for our product candidates is delayed, our business, results of operations, cash flows and financial condition could be materially and adversely affected."
+  },
+  {
+   "id": 27,
+   "desc": "We are required to obtain, renew or maintain statutory and regulatory permits, licenses and approvals to operate our business, and any delay or inability in obtaining, renewing or maintaining such permits, licenses and approvals could result in an adverse effect on our business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 28,
+   "desc": "Our Goa Facility operated at capacity utilizations of 64.11% and 77.45%, our Hormone Unit operated at capacity utilizations of 45.02% and 40.28%, and our Indore Facility operated at a capacity utilization of 27.45% and 96.67% in the six months period ended September 30, 2026 and Fiscal 2026, respectively. Under-utilization of our manufacturing capacities, and inability to effectively utilize our expanded manufacturing capacities or capacity constraints at our manufacturing facilities could adversely affect our business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 29,
+   "desc": "We engage third-party laboratories for bioavailability and bioequivalence studies including clinical trials. Any failure by these laboratories to perform their obligations, maintain requisite regulatory approvals, comply with applicable regulatory standards or complete studies within anticipated timelines could delay or prevent regulatory approvals for our product candidates and adversely affect our business, financial condition and results of operations."
+  },
+  {
+   "id": 30,
+   "desc": "Our success depends in large part upon our Promoter, Key Managerial Personnel, Senior Management and certain other employees and our inability to attract, train and retain such persons could adversely affect our business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 31,
+   "desc": "We are exposed to counterparty credit risk and our inability to collect receivables from our customers (our trade receivables increased by 48.03% between Fiscal 2025 and Fiscal 2026 compared to our revenue from operations that increased by 37.47% during the same period) or default or delays in payment by them could adversely affect our business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 32,
+   "desc": "Our approved products are subject to ongoing regulatory obligations and continued oversight by regulatory authorities. Failure to comply with such obligations, or the emergence of previously unknown safety or efficacy concerns, could result in significant penalties, restrictions on our products or the withdrawal of regulatory approvals, which could materially and adversely affect our business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 33,
+   "desc": "Our business is capital intensive and we have incurred indebtedness. Further, our lenders have created charges over our movable and immovable properties in respect of finance availed by us. Our inability to obtain further financing or meet our obligations, including financial and other covenants under our debt financing arrangements could adversely affect our business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 34,
+   "desc": "Regulatory scrutiny of settlement arrangements between manufacturers of innovator and generic pharmaceutical products could expose us to antitrust claims and adversely affect our business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 35,
+   "desc": "Any inability to maintain and grow our \"Soframycin\" brand could adversely affect our India Branded Formulations business vertical which in turn could affect our overall business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 36,
+   "desc": "We are subject to anti-kickback, false claims, fraud and abuse and data protection laws. Any failure to comply with such laws may adversely affect our business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 37,
+   "desc": "We depend on certain third-party distributors, carrying and forwarding agents, logistics providers and other intermediaries for the sale and distribution of our products. Any disruption in these arrangements, or any failure by such parties to effectively perform their obligations, could materially and adversely affect our business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 38,
+   "desc": "An inability to grow our business in additional geographic regions or international markets could have an adverse impact on our business, results of operations, cash flows and financial condition and prospects."
+  },
+  {
+   "id": 39,
+   "desc": "If any of our products cause, or are perceived to cause, adverse side effects, our business, results of operations, cash flows and financial condition could be materially and adversely affected."
+  },
+  {
+   "id": 40,
+   "desc": "Our business has grown rapidly in recent years, and we may not be able to successfully implement our growth strategies or sustain our rate of growth in the future."
+  },
+  {
+   "id": 41,
+   "desc": "We have certain contingent liabilities as of September 30, 2026, which if they materialize, may adversely affect our business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 42,
+   "desc": "Any non-availability of contract workers at reasonable cost or any strikes, work stoppages or increased wage demands could lead to disruption in our manufacturing facilities and R&D facility, which could adversely impact on our business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 43,
+   "desc": "We have significant water, power and fuel requirements and any disruption to water, power or fuel sources could increase our production costs and adversely affect our business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 44,
+   "desc": "There were certain instances of delays in payment/filings pertaining to statutory dues by us. Future delays in payment of statutory dues could attract financial penalties or other regulatory actions from the respective government authorities and in turn adversely affect our financial condition and cash flows."
+  },
+  {
+   "id": 45,
+   "desc": "Failure to accurately forecast customer demand could lead to excess inventories or inventory shortages, which could result in decreased operating margins and reduced cash flows and adversely affect to our business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 46,
+   "desc": "Our insurance coverage may not be sufficient or may not adequately protect us against risks and unexpected events, which may adversely affect our business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 47,
+   "desc": "The activities carried out at our manufacturing facilities and R&D facility may result in injury to persons or property, which could result in a suspension of operations and/or the imposition of civil or criminal liabilities. These may adversely affect our business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 48,
+   "desc": "Certain sections of this Red Herring Prospectus disclose information from the F&S Report which has been prepared exclusively for the Offer and commissioned and paid for by us and any reliance on such information for making an investment decision in the Offer is subject to inherent risks."
+  },
+  {
+   "id": 49,
+   "desc": "Any significant disruptions of information technology systems or breaches or inadequacy of data security or any violation of data protection laws could adversely affect our business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 50,
+   "desc": "An inability to establish and maintain effective internal controls could lead to an adverse effect on our business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 51,
+   "desc": "We have in this Red Herring Prospectus included certain non-GAAP measures and certain other industry measures related to our operations and financial performance that may vary from any standard methodology that is applicable across the industry we operate."
+  },
+  {
+   "id": 52,
+   "desc": "Increased losses due to fraud, employee misconduct, employee negligence, theft or similar incidents may have a negative impact on our business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 53,
+   "desc": "Our Promoter, members of the Promoter Group, Directors, Key Managerial Personnel and Senior Management have interests in our Company other than reimbursement of expenses incurred and normal remuneration or benefits."
+  },
+  {
+   "id": 54,
+   "desc": "Our Promoter and members of the Promoter Group will continue to retain significant shareholding in our Company after the Offer, which will allow them to exercise significant influence over us."
+  },
+  {
+   "id": 55,
+   "desc": "Significant differences exist between Ind AS and other accounting principles, such as Indian GAAP, U.S. GAAP and IFRS, which investors may be more familiar with and may consider material to their assessment of our business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 56,
+   "desc": "We cannot assure payment of dividends on the Equity Shares in the future and our ability to pay dividends in the future will depend on our earnings, financial condition, cash flows, working capital requirements, capital expenditures and restrictive covenants of our financing arrangements and we may not be able to pay dividends in future."
+  },
+  {
+   "id": 57,
+   "desc": "Some of our Directors do not have prior experience as directors of companies listed on recognised stock exchanges in India."
+  },
+  {
+   "id": 58,
+   "desc": "We are subject to transfer pricing regulations in respect of transactions with our Subsidiaries. If the income tax authorities review any of our tax returns and determine that the transfer price applied was not appropriate, we may incur increased tax liabilities, including accrued interest and penalties."
+  },
+  {
+   "id": 59,
+   "desc": "We have, in the last 12 months, issued Equity Shares at a price that could be lower than the Offer Price. Further, our Promoter and certain members of the Promoter Group have, in the last 12 months, preceding this Red Herring Prospectus, undertaken secondary transactions of Equity Shares at a price per Equity Share which may be lower than the Offer Price."
+  },
+  {
+   "id": 60,
+   "desc": "The Offer comprises an Offer for Sale by the Selling Shareholders and our Company will not receive any proceeds from the Offer."
+  },
+  {
+   "id": 63,
+   "desc": "The company is subject to strict technical specifications and quality requirements, and its manufacturing facilities are subject to periodic inspections and audits by regulatory authorities and the company's customers. Any manufacturing and/or quality control failures may subject it to regulatory action and/or termination of customer contracts any of which could have an adverse effect on the company's reputation, business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 64,
+   "desc": "Any quality control concerns in relation to products manufactured by the company could result in the cancellation of purchase orders, breaches of relevant agreements, and termination of agreements by its customers and distributors, which could have an adverse effect on the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 65,
+   "desc": "The company depends on certain key customers for a significant portion of its revenue from operations (The company's top 10 customers contributed to 60.35%, 60.36%, 59.74%, 58.79% and 61.69% of its total revenue from operations in the six months period ended September 30, 2026 and September 30, 2025 and Fiscals 2026, 2025 and 2024, respectively). Any decrease in revenue from any of the company's key customers or any loss of these customers may adversely affect its business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 66,
+   "desc": "The company has in the past spent and expect to continue to spend significant resources on its research and development efforts that may not result in marketable products. The company's research and development expenditure represented 6.22%, 7.47%, 7.44%, 6.91% and 11.05% of its total revenue from operations in the six months period ended September 30, 2026 and September 30, 2025 and Fiscals 2026, 2025 and 2024, respectively. Any failures to successfully develop and commercialize products could have an adverse effect on the company's business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 67,
+   "desc": "The company's manufacturing facilities are critical to its operations, and the company's Goa Facility contributed 89.22%, 83.48%, 85.12%, 81.96% and 86.55% of its revenue from operations in the six months period ended September 30, 2026 and September 30, 2025 and Fiscals 2026, 2025 and 2024, respectively. Any disruption, slowdown or shutdown of the company's facilities, particularly its Goa Facility, could have a material adverse effect on the company's business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 68,
+   "desc": "The company relies on certain domestic and international third-party suppliers for its raw materials and packaging materials that contribute to a significant portion of the company's expenses (its top ten suppliers contributed to 33.66%, 32.64%, 35.40%, 31.24% and 35.02% of the company's total purchases of raw materials and packaging materials in the six months period ended September 30, 2026 and September 30, 2025 and Fiscals 2026, 2025 and 2024, respectively). Any inability to procure the required quality and quantity, at competitive prices could adversely affect its business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 69,
+   "desc": "The company operates in a highly competitive industry. The company's inability to respond to increased competition or pricing pressure could result in loss of market share, revenue and profitability. Any of these could adversely affect its business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 70,
+   "desc": "A significant portion of the company's revenue from operations was attributable to its products manufactured for the United States which represented 71.11%, 62.49%, 64.70%, 57.51% and 58.59% of the company's total revenue from operations in the six months period ended September 30, 2026 and September 30, 2025 and Fiscals 2026, 2025 and 2024, respectively. The imposition of tariffs by the United States could adversely affect its business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 71,
+   "desc": "The company has significant working capital requirements. If the company's experience insufficient cash flows to fund its working capital requirements or if the company is unable to provide collateral to obtain letters of credit and bank guarantees in sufficient quantities, there may be an adverse effect on its business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 72,
+   "desc": "The company may grow its business through acquisitions, joint ventures, joint development or consortiums, which may prove to be difficult to integrate and manage or may not be successful."
+  },
+  {
+   "id": 73,
+   "desc": "The company's Subsidiaries, Encube Ethicals, Inc, Tioga Research, Inc and EnZen Therapeutics, Inc have incurred losses (representing (1.53)%, (1.23)%, (2.43)%, (8.73)% and (51.12)% of its consolidated profit after tax during the six months ended September 30, 2026 and 2025 and Fiscals 2026, 2025 and 2024) and witnessed negative operating cash flows (on a standalone basis) (representing 66.67%, (9.40)%, (1.95)%, (1.63)% and (9.46)% of the company's consolidated operating cash flows during the six months ended September 30, 2026 and 2025 and Fiscals 2026, 2025 and 2024) in the past."
+  },
+  {
+   "id": 74,
+   "desc": "There are outstanding litigation against the Company, Directors, Promoter, Subsidiaries, Key Managerial Personnel, and Senior Management. An adverse outcome in any of these proceedings may affect its reputation and standing and impact the company's future business and could have a material adverse effect on its business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 75,
+   "desc": "The company's Statutory Auditors have included certain emphasis of matters and other observations in their audit reports relating to, among others, maintenance of audit trail features in its accounting software and matters reported under the Companies (Auditor's Report) Order, 2020. The company cannot assure you that similar observations will not arise in the future, which may adversely affect its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 76,
+   "desc": "The company may be unable to adequately obtain, maintain, protect and enforce the company or its customers intellectual property rights. The company may also be subject to intellectual property infringement claims, which may be expensive to defend and may disrupt its business and operations."
+  },
+  {
+   "id": 77,
+   "desc": "The global pharmaceutical industry is subject to extensive regulation and any failures to comply with regulatory requirements in any pharmaceutical market could expose it to litigation and other liabilities, which could adversely affect the company's reputation, business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 78,
+   "desc": "If the company is found to have promoted any of its products for uses not approved by the applicable regulatory authorities, the company may be subject to significant penalties and liabilities, which could materially and adversely affect its business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 79,
+   "desc": "Certain of the company's corporate records are not traceable. Further, certain filings may have inadvertent errors or inaccuracies. Its cannot assure you that legal proceedings or regulatory actions will not be initiated against the company in the future, which could adversely affect its financial condition and reputation."
+  },
+  {
+   "id": 80,
+   "desc": "Reforms in the healthcare industry and the uncertainty associated with pharmaceutical pricing, reimbursement and related matters could adversely affect the marketing, pricing and demand for the company's products."
+  },
+  {
+   "id": 81,
+   "desc": "The company has in the past entered into related party transactions and will continue to do so in the future. The company cannot assure you that its could not have achieved more favourable terms had such transactions not been entered into with related parties, which may adversely affect the company's business and results of operations."
+  },
+  {
+   "id": 82,
+   "desc": "One of its Group Companies (also a member of the company's Promoter Group) is authorised through its constitutional documents to operates in a similar line of business, which may lead to competition with this entity and could potentially result in a loss of business opportunity for the Company. Further, its Promoter and Managing Director is interested in this entity which may lead to a potential conflict of interest."
+  },
+  {
+   "id": 83,
+   "desc": "The company is subject to risks resulting from foreign exchange rate fluctuations which could adversely affect its business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 84,
+   "desc": "The company does not own the properties on which its Registered and Corporate Office and certain other office premises are located as well as the properties on which the company's manufacturing facilities are located. Any termination or failures by the company to renew the leave and license arrangements for its Registered and Corporate Office, office premises and the company's lease agreements for manufacturing facilities in a timely manner and on acceptable terms, or at all, could adversely affect its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 85,
+   "desc": "Any decrease in, withdrawal of, or failures to qualify for government incentives and export promotion schemes may adversely affect the company's business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 86,
+   "desc": "If the company is unable to introduce its generic products in a timely manner, or if the regulatory approval process for the company's product candidates is delayed, its business, results of operations, cash flows and financial condition could be materially and adversely affected."
+  },
+  {
+   "id": 87,
+   "desc": "The company is required to obtain, renew or maintain statutory and regulatory permits, licenses and approvals to operates its business, and any delay or inability in obtaining, renewing or maintaining such permits, licenses and approvals could result in an adverse effect on the company's business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 88,
+   "desc": "The company's Goa Facility operated at capacity utilizations of 64.11% and 77.45%, its Hormone Unit operated at capacity utilizations of 45.02% and 40.28%, and the company's Indore Facility operated at a capacity utilization of 27.45% and 96.67% in the six months period ended September 30, 2026 and Fiscal 2026, respectively. Under-utilization of its manufacturing capacities, and inability to effectively utilize the company's expanded manufacturing capacities or capacity constraints at its manufacturing facilities could adversely affect the company's business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 89,
+   "desc": "The company engages third-party laboratories for bioavailability and bioequivalence studies including clinical trials. Any failures by these laboratories to perform their obligations, maintain requisite regulatory approvals, comply with applicable regulatory standards or complete studies within anticipated timelines could delay or prevent regulatory approvals for the company's product candidates and adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 90,
+   "desc": "The company's success depends in large part upon its Promoter, Key Managerial Personnel, Senior Management and certain other employees and the company's inability to attract, train and retain such persons could adversely affect its business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 91,
+   "desc": "The company is exposed to counterparty credit risk and its inability to collect receivables from the company's customers (its trade receivables increased by 48.03% between Fiscal 2025 and Fiscal 2026 compared to the company's revenue from operations that increased by 37.47% during the same period) or default or delays in payment by them could adversely affect its business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 92,
+   "desc": "The company approved products are subject to ongoing regulatory obligations and continued oversight by regulatory authorities. Failures to comply with such obligations, or the emergence of previously unknown safety or efficacy concerns, could result in significant penalties, restrictions on the company's products or the withdrawal of regulatory approvals, which could materially and adversely affect its business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 93,
+   "desc": "The company's business is capital intensive and the company has incurred indebtedness. Further, its lenders have created charges over the company's movable and immovable properties in respect of finance availed by it. The company's inability to obtain further financing or meet its obligations, including financial and other covenants under the company's debt financing arrangements could adversely affect its business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 94,
+   "desc": "Regulatory scrutiny of settlement arrangements between manufacturers of innovator and generic pharmaceutical products could expose it to antitrust claims and adversely affect the company's business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 95,
+   "desc": "Any inability to maintain and grow the company's \"Soframycin\" brand could adversely affect its India Branded Formulations business vertical which in turn could affect the company's overall business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 96,
+   "desc": "The company is subject to anti-kickback, false claims, fraud and abuse and data protection laws. Any failures to comply with such laws may adversely affect the company's business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 97,
+   "desc": "The company depends on certain third-party distributors, carrying and forwarding agents, logistics providers and other intermediaries for the sale and distribution of its products. Any disruption in these arrangements, or any failures by such parties to effectively perform their obligations, could materially and adversely affect the company's business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 98,
+   "desc": "An inability to grow the company's business in additional geographic regions or international markets could have an adverse impact on its business, results of operations, cash flows and financial condition and prospects."
+  },
+  {
+   "id": 99,
+   "desc": "If any of the company's products cause, or are perceived to cause, adverse side effects, its business, results of operations, cash flows and financial condition could be materially and adversely affected."
+  },
+  {
+   "id": 100,
+   "desc": "The company's business has grown rapidly in recent years, and its may not be able to successfully implement the company's growth strategies or sustain its rate of growth in the future."
+  },
+  {
+   "id": 101,
+   "desc": "The company has certain contingent liabilities as of September 30, 2026, which if they materialize, may adversely affect its business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 102,
+   "desc": "Any non-availability of contract workers at reasonable cost or any strikes, work stoppages or increased wage demands could lead to disruption in the company's manufacturing facilities and R&D facility, which could adversely impact on its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 103,
+   "desc": "The company has significant water, power and fuel requirements and any disruption to water, power or fuel sources could increase its production costs and adversely affect the company's business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 104,
+   "desc": "There were certain instances of delays in payment/filings pertaining to statutory dues by the company. Future delays in payment of statutory dues could attract financial penalties or other regulatory actions from the respective government authorities and in turn adversely affect the company's financial condition and cash flows."
+  },
+  {
+   "id": 105,
+   "desc": "Failures to accurately forecast customer demand could lead to excess inventories or inventory shortages, which could result in decreased operating margins and reduced cash flows and adversely affect to the company's business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 106,
+   "desc": "The company's insurance coverage may not be sufficient or may not adequately protect it against risks and unexpected events, which may adversely affect the company's business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 107,
+   "desc": "The activities carried out at the company's manufacturing facilities and R&D facility may result in injury to persons or property, which could result in a suspension of operations and/or the imposition of civil or criminal liabilities. These may adversely affect the company's business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 108,
+   "desc": "Certain sections of this Red Herring Prospectus disclose information from the F&S Report which has been prepared exclusively for the Offer and commissioned and paid for by the company and any reliance on such information for making an investment decision in the Offer is subject to inherent risks."
+  },
+  {
+   "id": 109,
+   "desc": "Any significant disruptions of information technology systems or breaches or inadequacy of data security or any violation of data protection laws could adversely affect the company's business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 110,
+   "desc": "An inability to establish and maintain effective internal controls could lead to an adverse effect on the company's business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 111,
+   "desc": "The company has in this Red Herring Prospectus included certain non-GAAP measures and certain other industry measures related to its operations and financial performance that may vary from any standard methodology that is applicable across the industry the company operates."
+  },
+  {
+   "id": 112,
+   "desc": "Increased losses due to fraud, employee misconduct, employee negligence, theft or similar incidents may have a negative impact on the company's business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 113,
+   "desc": "The company's Promoter, members of the Promoter Group, Directors, Key Managerial Personnel and Senior Management have interests in the Company other than reimbursement of expenses incurred and normal remuneration or benefits."
+  },
+  {
+   "id": 114,
+   "desc": "The company's Promoter and members of the Promoter Group will continue to retain significant shareholding in the Company after the Offer, which will allow them to exercise significant influence over the company."
+  },
+  {
+   "id": 115,
+   "desc": "Significant differences exist between Ind AS and other accounting principles, such as Indian GAAP, U.S. GAAP and IFRS, which investors may be more familiar with and may consider material to their assessment of the company's business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 116,
+   "desc": "The company cannot assure payment of dividends on the Equity Shares in the future and its ability to pay dividends in the future will depends on the company's earnings, financial condition, cash flows, working capital requirements, capital expenditures and restrictive covenants of its financing arrangements and the company may not be able to pay dividends in future."
+  },
+  {
+   "id": 117,
+   "desc": "Some of the company's Directors does not have prior experience as directors of companies listed on recognised stock exchanges in India."
+  },
+  {
+   "id": 118,
+   "desc": "The company is subject to transfer pricing regulations in respect of transactions with its Subsidiaries. If the income tax authorities review any of the company's tax returns and determine that the transfer price applied was not appropriate, its may incur increased tax liabilities, including accrued interest and penalties."
+  },
+  {
+   "id": 119,
+   "desc": "The company has, in the last 12 months, issued Equity Shares at a price that could be lower than the Offer Price. Further, its Promoter and certain members of the Promoter Group have, in the last 12 months, preceding this Red Herring Prospectus, undertaken secondary transactions of Equity Shares at a price per Equity Share which may be lower than the Offer Price."
+  },
+  {
+   "id": 120,
+   "desc": "The Offer comprises an Offer for Sale by the Selling Shareholders and the Company will not receive any proceeds from the Offer."
+  }
+ ],
+ "about": "We are a global pharmaceutical formulations platform with deep domain expertise in technically complex topical and transdermal dosage forms, serving 50 countries including regulated markets such as the United States, UK and Europe, and India as of March 31, 2026. We operate through three business verticals: our global generics business (\"Global Generics\"), global contract development and manufacturing organization (\"CDMO\") business (\"Global CDMO\") and our India branded formulations business (\"India Branded Formulations\"), each serving different end markets and customer segments supported by a unified platform of R&amp;D, manufacturing infrastructure, quality management systems and supply chain. The strength of this integrated platform is reflected across our market position, customer relationships and financial performance.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 22,
+   "amt": 14454
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 286,
+   "amt": 187902
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 308,
+   "amt": 202356
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 69,
+   "shares": 1518,
+   "amt": 997326
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 70,
+   "shares": 1540,
+   "amt": 1011780
+  }
+ ],
+ "slug": "encube-ethicals-ltd"
+}

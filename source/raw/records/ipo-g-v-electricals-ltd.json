@@ -1,0 +1,346 @@
+{
+ "compDetails": {
+  "ipoId": 96754,
+  "compName": "G V Electricals Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1ZGR01024",
+  "slug": "g-v-electricals-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-07-31",
+  "endDt": "2026-08-07",
+  "listedDt": "2026-08-12",
+  "allotDt": "2026-08-10",
+  "creditOfShares": "2026-08-11",
+  "initiationOfRefunds": "2026-08-11",
+  "compCategory": "SME",
+  "lowLt": 123,
+  "uppLt": 130,
+  "lotSize": 1000,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 42.25
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 78.4,
+    "totalProfit": 10.47,
+    "totalRevenue": 156.41
+   },
+   {
+    "year": 2025,
+    "totalAssets": 51.44,
+    "totalProfit": 4.66,
+    "totalRevenue": 131.24
+   },
+   {
+    "year": 2024,
+    "totalAssets": 42.05,
+    "totalProfit": 2.8,
+    "totalRevenue": 111.8
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-07-31",
+   "qib": 91.5506756756757,
+   "nii": 168.542465753425,
+   "employee": 0,
+   "retail": 168.690384615385,
+   "total": 149.31
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Presence Across Electrical Infrastructure Activities with O&M-based Revenue Contribution."
+  },
+  {
+   "id": 2,
+   "desc": "Order Book Providing Revenue Visibility."
+  },
+  {
+   "id": 3,
+   "desc": "Majority of Revenue from Repetitive Customers."
+  },
+  {
+   "id": 4,
+   "desc": "Experienced Management Team and Manpower Strength."
+  }
+ ],
+ "risks": [
+  {
+   "id": 52,
+   "desc": "A major portion of the company's revenue is derived from power distribution utilities, and any reduction in business from\r\nsuch customers, adverse changes in procurement practices or failures to secure new contracts may adversely\r\naffect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 53,
+   "desc": "The company's revenue from operations is substantially dependent on Network Operation and Maintenance (\"O&M\")\r\nServices, and any adverse changes affecting this service vertical may have a material adverse effect on its \r\nbusiness."
+  },
+  {
+   "id": 54,
+   "desc": "The company's business is dependent on securing contracts through competitive tendering processes, and its inability to\r\nsuccessfully participate in or secure such tenders, or maintain competitive pricing, may adversely affect the company's \r\nbusiness."
+  },
+  {
+   "id": 55,
+   "desc": "A significant portion of the company's revenue from operations is derived from a limited number of customers, and any\r\nreduction in business from such customers may adversely affect its business, results of operations, financial\r\ncondition and cash flows."
+  },
+  {
+   "id": 56,
+   "desc": "The company is required to obtain and maintain various statutory licenses, registrations and approvals for its business\r\noperations, and any failures to obtain, renew or update such approvals may adversely affect its business,\r\noperations and financial condition."
+  },
+  {
+   "id": 57,
+   "desc": "A significant portion of the company's revenue is derived from repeat customers. Any reduction, delay, cancellation or\r\nnon-receipt of work orders from such customers may adversely affect its business, results of operations, cash\r\nflows and financial condition."
+  },
+  {
+   "id": 58,
+   "desc": "The company's business is dependent on procurement of electrical materials and equipment from third-party suppliers,\r\nand any significant fluctuation in prices or disruption in supply of such materials, including dependence on a\r\nlimited number of suppliers, may adversely affect its business."
+  },
+  {
+   "id": 59,
+   "desc": "The company's business operations is dependent on availability and deployment of skilled and semi-skilled manpower,\r\nand any inability to effectively manage or deploy such workforce may adversely affect its business, results of\r\noperations, financial condition and cash flows."
+  },
+  {
+   "id": 60,
+   "desc": "The company's ongoing order book may not be indicative of assured revenues, as a significant portion of its projects are\r\nexecuted under rate contracts, maintenance arrangements and work order-based engagements, where actual\r\nexecution is dependent on issuance of specific work orders and operational requirements of customers."
+  },
+  {
+   "id": 61,
+   "desc": "The company's business is working capital intensive and any inability to arrange adequate funding or efficiently manage\r\nits working capital, including trade receivables, inventories and project-related cash flows, may adversely\r\naffect its liquidity, operations and financial condition."
+  },
+  {
+   "id": 62,
+   "desc": "There are certain outstanding legal proceedings involving the Company, primarily relating to labour matters\r\nand tax proceedings, and any adverse outcome in such proceedings may adversely affect its business, results\r\nof operations, financial condition and cash flows."
+  },
+  {
+   "id": 63,
+   "desc": "The Company has experienced negative cash flows in the past and may experience negative cash flows in the\r\nfuture, which may adversely affect its business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 64,
+   "desc": "Certain of the company's premises, including its registered office, area offices, warehouses and guest houses, are\r\noccupied under lease, rent or leave and license arrangements, and any non-renewal, termination or dispute in\r\nrelation to such arrangements may adversely affect the company's business, results of operations, cash flows and financial\r\ncondition."
+  },
+  {
+   "id": 65,
+   "desc": "The company's business is dependent on timely and efficient execution of operation and maintenance services as well as\r\nelectrical infrastructure works, and any delay or deficiency in execution may adversely affect its business,\r\nresults of operations, financial condition and cash flows."
+  },
+  {
+   "id": 66,
+   "desc": "A significant portion of the company's revenue from operations is concentrated in certain geographical regions, and any\r\nadverse developments affecting such regions may adversely affect its business, results of operations, financial\r\ncondition and cash flows."
+  },
+  {
+   "id": 67,
+   "desc": "There has been certain delays in payment of statutory dues in the past. Any delay in payment of statutory dues\r\nin future, may result in the imposition of penalties and in turn may have an adverse effect on the company's business,\r\nfinancial condition, results of operation and cash flows."
+  },
+  {
+   "id": 68,
+   "desc": "Certain discrepancies, clerical errors and delays in filings with the Registrar of Companies may expose it to\r\nregulatory action and penalties, which could adversely affect the company's business, financial condition and reputation."
+  },
+  {
+   "id": 69,
+   "desc": "The Company has previously delayed compliance with Corporate Social Responsibility (\"CSR\") obligations\r\nunder the Companies Act, 2013 and any future non-compliance with applicable CSR provisions may expose it \r\nto penalties and regulatory action."
+  },
+  {
+   "id": 70,
+   "desc": "The company has been unable to trace certain historical corporate and secretarial records, which may expose it to\r\nregulatory scrutiny and could adversely affect its business and reputation."
+  },
+  {
+   "id": 71,
+   "desc": "The company's operations is spread across multiple project locations, and any inability to effectively manage and\r\ncoordinate such geographically dispersed operations may adversely affect its business, results of operations,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 72,
+   "desc": "The company's operations involve engagement of third-party contractors and subcontractors for certain activities, and\r\nany failures on their part to perform their obligations in a timely and satisfactory manner may adversely affect\r\nits business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 73,
+   "desc": "Any inability to pass on increases in labour, material, logistics and subcontracting costs to the company's customers may\r\nadversely affect its margins and financial performance."
+  },
+  {
+   "id": 74,
+   "desc": "The company has certain contingent liabilities and commitments, which, if they materialize, may adversely affect its \r\nresults of operations, financial condition and cash flows."
+  },
+  {
+   "id": 75,
+   "desc": "The Company uses certain trademarks which are not yet registered in its name under the Trade Marks Act,\r\n1999, and any delay or failures in obtaining such registration may expose it to risks relating to intellectual\r\nproperty claims or restrictions on the use of such trademarks."
+  },
+  {
+   "id": 76,
+   "desc": "The company's payroll processing is outsourced to third-party service providers, and any errors, delays or non-compliance\r\nin payroll processing may adversely affect its operations and statutory compliance."
+  },
+  {
+   "id": 77,
+   "desc": "The company's operations involve execution and maintenance of electrical distribution systems, which expose it to\r\noperational and safety risks that could result in injury to persons or damage to property and adversely affect\r\nits business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 78,
+   "desc": "The company's business requires it to furnish bank guarantees in favour of the company's customers, and any invocation of such\r\nbank guarantees may adversely affect its financial condition, liquidity and reputation."
+  },
+  {
+   "id": 79,
+   "desc": "The company relies on third-party logistics and transportation providers for procurement and movement of materials and\r\nequipment required for execution of its projects, and any disruption in such services may adversely affect the company's \r\nbusiness, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 80,
+   "desc": "The company operates in a competitive industry, and increased competition may adversely affect its ability to secure\r\nprojects and service assignments, which may result in reduced revenues, lower margins or loss of market share."
+  },
+  {
+   "id": 81,
+   "desc": "The company's failure to identify and adapt to evolving industry trends, technological developments and customer\r\nrequirements in the power distribution and electrical infrastructure sector may materially and adversely affect\r\nits business, results of operations and financial condition."
+  },
+  {
+   "id": 82,
+   "desc": "The company's business is dependent on the experience and expertise of its Promoters, Key Managerial Personnel and\r\nSenior Management Personnel, and any inability to retain such personnel may adversely affect the company's business,\r\nresults of operations, financial condition and cash flows."
+  },
+  {
+   "id": 83,
+   "desc": "The company may be subject to third-party claims, contractual liabilities or invocation of performance guarantees arising\r\nfrom defects in execution of projects, accidents at project sites or damage to third-party property or\r\ninfrastructure, which may adversely affect its business, financial condition, results of operations and\r\nreputation."
+  },
+  {
+   "id": 84,
+   "desc": "The Promoters (including Promoter Group) and Directors hold 95.65% of the Equity Shares of the Company\r\nand are therefore interested in the Company's performance in addition to their remuneration and\r\nreimbursement of expenses."
+  },
+  {
+   "id": 85,
+   "desc": "The company has in the past entered into related party transactions and may continue to does so in the future."
+  },
+  {
+   "id": 86,
+   "desc": "The company's insurance coverage may not be adequate to protect it against certain operating hazards, and this may\r\nhave a material adverse effect on its business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 87,
+   "desc": "The company's trade licenses are subject to verification, renewal and cancellation by municipal authorities, and any\r\nadverse action may affect its operations."
+  },
+  {
+   "id": 88,
+   "desc": "The average cost of acquisition of Equity Shares by the company's Promoters could be lower than the Offer price."
+  },
+  {
+   "id": 89,
+   "desc": "The company's industry is labour intensive, and its business operations may be materially adversely affected by strikes,\r\nwork stoppages or increased wage demands by the company's employees or those of its suppliers."
+  },
+  {
+   "id": 90,
+   "desc": "Employee misconduct, fraud, negligence or errors may expose it to operational, regulatory and reputational\r\nrisks, which may adversely affect the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 91,
+   "desc": "The company has incurred significant indebtedness which exposes it to various risks which may have an adverse effect\r\non its business and results of operations."
+  },
+  {
+   "id": 92,
+   "desc": "The company is subject to the restrictive covenants of banks in respect of the Loans/Credit Limits and other banking\r\nfacilities availed from them."
+  },
+  {
+   "id": 93,
+   "desc": "Loans availed by the Company has been secured on personal guarantees of the company's promoters. Its business,\r\nfinancial condition, results of operations, cash flows and prospects may be adversely affected in case of\r\ninvocation of any personal guarantees provided by the company's Promoters."
+  },
+  {
+   "id": 94,
+   "desc": "The company could be harmed by employee misconduct or errors that are difficult to detect, and any such incidence could\r\nadversely affect its financial condition, results of operations and reputation."
+  },
+  {
+   "id": 95,
+   "desc": "The company has not identified any alternate source of funding and hence any failures or delay on its part to mobilize\r\nthe required resources or any shortfall in the Offer proceeds may delay the implementation schedule."
+  },
+  {
+   "id": 96,
+   "desc": "The Company will not receive any proceeds from the Offer for Sale portion of the Offer."
+  },
+  {
+   "id": 97,
+   "desc": "The Objects of the Offer for which funds are being raised, are based on the company's management estimates and has \r\nnot been appraised by any bank or financial institution or any independent agency."
+  },
+  {
+   "id": 98,
+   "desc": "Any variation in the utilization of the Net Proceeds will be subject to certain compliance requirements,\r\nincluding prior shareholders' approval."
+  },
+  {
+   "id": 99,
+   "desc": "The company's ability to pay any dividends will depends upon future earnings, financial condition, cash flows, working\r\ncapital requirements and capital expenditures."
+  },
+  {
+   "id": 100,
+   "desc": "Certain key performance indicators for certain listed industry peers included in this Red Herring Prospectus\r\nhas been sourced from public sources and there is no assurance that such financial and other industry\r\ninformation is complete."
+  },
+  {
+   "id": 101,
+   "desc": "The company's Promoter and the Promoter Group will jointly continue to retain majority shareholding in the Company\r\nafter the Offer, which will allow them to determine the outcome of the matters requiring the approval of\r\nshareholders."
+  },
+  {
+   "id": 102,
+   "desc": "There is no guarantee that the Equity Shares of the Company will be listed on the Stock Exchanges in a timely\r\nmanner or at all."
+  },
+  {
+   "id": 103,
+   "desc": "Certain sections of this Red Herring Prospectus disclose information from industry report commissioned and\r\npaid for by it and any reliance on such information for making an investment decision in the Issue is subject\r\nto inherent risks."
+  },
+  {
+   "id": 104,
+   "desc": "Risks inherent to power sector and electrical infrastructure projects may adversely affect the company's business,\r\nfinancial condition, cash flows and results of operations."
+  },
+  {
+   "id": 105,
+   "desc": "Prior to handing over completed projects, inspections are undertaken by officials of public sector units to\r\nascertain errors or deviations from approved procedures or drawings while executing projects, and any adverse\r\nfindings may adversely affect the company's business and results of operations."
+  },
+  {
+   "id": 106,
+   "desc": "Maintaining the company's reputation and relationships with existing and potential customers is important to its \r\nbusiness. Any damage to the company's reputation may adversely affect its ability to secure new projects, obtain repeat\r\norders and maintain customer relationships, which may adversely affect the company's business, financial condition and\r\nresults of operations."
+  },
+  {
+   "id": 107,
+   "desc": "The company's operations is subject to safety, health, environmental, labour and other applicable laws and regulations.\r\nAny non-compliance with such laws or occurrence of accidents or safety-related incidents may expose it to\r\npenalties, liabilities, operational restrictions and project delays, which may adversely affect the company's business,\r\nfinancial condition and results of operations."
+  },
+  {
+   "id": 108,
+   "desc": "The Offer price of the company's Equity Shares may not be indicative of the market price of its Equity Shares after the\r\nIssue and the market price of the company's Equity Shares may decline below the offer price and you may not be able to\r\nsell your Equity Shares at or above the offer Price."
+  },
+  {
+   "id": 109,
+   "desc": "The company's Promoters or directors does not possess experience in managing publicly listed companies."
+  }
+ ],
+ "about": "Incorporated in 1985, we are a power distribution infrastructure services provider engaged in providing operation\r\nand maintenance (\"O&amp;M\") and allied support services primarily to electricity distribution utilities in India. Our services support such utilities in the operation, maintenance and field-level execution of works relating to their electricity distribution networks (\"Network(s)\") and associated infrastructure, including distribution lines, feeders, substations, poles and cables forming part of electricity distribution systems used for distribution of electricity to consumers.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 260000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 260000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3000,
+   "amt": 390000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 7000,
+   "amt": 910000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 8000,
+   "amt": 1040000
+  }
+ ],
+ "slug": "g-v-electricals-ltd"
+}

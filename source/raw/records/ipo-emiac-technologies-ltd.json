@@ -1,0 +1,326 @@
+{
+ "compDetails": {
+  "ipoId": 95964,
+  "compName": "Emiac Technologies Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1OSW01015",
+  "slug": "emiac-technologies-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-03-27",
+  "endDt": "2026-04-08",
+  "listedDt": "2026-04-13",
+  "allotDt": "2026-04-09",
+  "creditOfShares": "2026-04-10",
+  "initiationOfRefunds": "2026-04-10",
+  "compCategory": "SME",
+  "lowLt": 93,
+  "uppLt": 98,
+  "lotSize": 1200,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 31.75
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 28.5,
+    "totalProfit": 3.62,
+    "totalRevenue": 32.32
+   },
+   {
+    "year": 2025,
+    "totalAssets": 16.94,
+    "totalProfit": 4.23,
+    "totalRevenue": 19.86
+   },
+   {
+    "year": 2024,
+    "totalAssets": 3.19,
+    "totalProfit": 0.84,
+    "totalRevenue": 5.33
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-03-27",
+   "qib": 1.02,
+   "nii": 3.91,
+   "employee": 0,
+   "retail": 3.74,
+   "total": 3.06
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Diverse customer base spread across various industries."
+  },
+  {
+   "id": 2,
+   "desc": "Recurring and non-recurring, repeat revenues from long standing customer relationships."
+  },
+  {
+   "id": 3,
+   "desc": "Well experienced management team with proven project management and implementation skills."
+  },
+  {
+   "id": 4,
+   "desc": "ROI-First, Data-Driven Strategy."
+  },
+  {
+   "id": 5,
+   "desc": "Transparent & Scalable Pricing Models."
+  }
+ ],
+ "risks": [
+  {
+   "id": 55,
+   "desc": "The company is highly dependent on certain key customers for a substantial portion of its revenues. Loss of relationship with\r\nany of these customers may have a material adverse effect on the company's profitability and results of operations."
+  },
+  {
+   "id": 56,
+   "desc": "The Company has not entered into any long-term contracts with its customers and the company typically operates on the basis\r\nof orders received on hand. Inability to maintain regular order flow would adversely impact the company's revenues and\r\nprofitability."
+  },
+  {
+   "id": 57,
+   "desc": "The company's operations are dependent on a limited number of key suppliers. Any disruption or change in terms with these\r\nsuppliers could impact its ability to deliver services, affecting the company's business, financial condition, and results of\r\noperations."
+  },
+  {
+   "id": 58,
+   "desc": "The Company, Promoters, Directors, KMP and SMP are involved in certain legal proceedings and litigations. Any\r\nadverse decision in such proceedings may render the company/them liable to liabilities/penalties which may adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 59,
+   "desc": "There are certain discrepancies and non-compliances noticed in some of its statutory dues and obligations and/or\r\nrecords relating to filing of returns with other statutory authorities."
+  },
+  {
+   "id": 60,
+   "desc": "The company's revenue is reliant on its operations within certain geographical regions. Any region-specific developments such\r\nas economic downturns, regulatory changes, or competitive pressures may impact the company's revenue and business\r\nperformance."
+  },
+  {
+   "id": 61,
+   "desc": "The company's revenues are highly dependent on certain key industries. Any decrease in demand for marketing services in these\r\nindustry verticals could reduce its revenues and adversely affect the company's business, financial condition and results of\r\noperations."
+  },
+  {
+   "id": 62,
+   "desc": "The company's historical performance is not indicative of its future growth or financial results and the company may not be able to sustain\r\nor increase its historical growth rates."
+  },
+  {
+   "id": 63,
+   "desc": "There are certain discrepancies/errors/delay filings noticed in some of our corporate records relating to forms filed\r\nwith the Registrar of Companies and other provisions of Companies Act, 2013. Any penalty or action taken by any\r\nregulatory authorities in future, for non-compliance with provisions of corporate or any other law could impact the\r\nfinancial position of the Company to that extent."
+  },
+  {
+   "id": 64,
+   "desc": "Digital marketing service is a substantial part of its offerings and hence is the company's major source of income. Any changes\r\nin trend, decrease in digital marketing-spend by its clients could have a material adverse effect on the company's business,\r\nrevenue growth and results of operations and financial condition."
+  },
+  {
+   "id": 65,
+   "desc": "The company may faces the risk of becoming obsolete due to rapid technological changes and digital disruptions."
+  },
+  {
+   "id": 66,
+   "desc": "Companies may undertake their content creation and marketing projects functions inhouse and setting up dedicated\r\ndepartments to service their marketing needs, thus reducing its prospective customer base. This may adversely affect\r\nthe company's revenues and growth prospects."
+  },
+  {
+   "id": 67,
+   "desc": "The company's inability to maintain and enhance its brand name and reputation can have a material adverse effect on the company's\r\nrevenue of operations."
+  },
+  {
+   "id": 68,
+   "desc": "The company's growth and profitability may be affected due to intense competition and market disruptions."
+  },
+  {
+   "id": 69,
+   "desc": "The Company had negative cash flows in the past years, details of which are given below. Sustained negative cash\r\nflow could impact its growth and business."
+  },
+  {
+   "id": 70,
+   "desc": "The company is routinely engaged to create advertisement campaigns and social media campaigns with persuasive messaging\r\nthat may become subject to negative backlash from its client's target audience and may become a topic of negative\r\ndebate on social media platforms."
+  },
+  {
+   "id": 71,
+   "desc": "The commercial success of its services depends to a large extent on the success of its end use customers. If there is\r\nany downturn in the industries in which the company's customers operate, it could have a material adverse effect on  its business,\r\nfinancial condition and results of operations."
+  },
+  {
+   "id": 72,
+   "desc": "The industry in which the company operates possess various risks and challenges could have a material adverse effect on the company's\r\nbusiness, financial condition, cash flow, and results of operations."
+  },
+  {
+   "id": 73,
+   "desc": "The company's dependence on third-party platforms poses operational and financial threat to the company."
+  },
+  {
+   "id": 74,
+   "desc": "The company's reliance on field infrastructure, workforce key personnel and creative talent poses operational risks."
+  },
+  {
+   "id": 75,
+   "desc": "The company may be subject to claims of infringement of third-party intellectual property rights that are costly to\r\ndefend, result in the diversion of management's time and efforts, require the payment of damages and limit its ability\r\nto use particular technologies in the future."
+  },
+  {
+   "id": 76,
+   "desc": "The company's Registered Office is operated on leave and license basis premises and its inability to renew such lease agreement\r\nor leave and license agreement may adversely affect the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 77,
+   "desc": "The company's business and results of operations are dependent on the contracts that the company enters into. Any breach of the conditions\r\nunder these contracts may adversely affect its business and results of operations."
+  },
+  {
+   "id": 78,
+   "desc": "The company's funding requirements and the proposed deployment of Net Proceeds have not been appraised by a public financial\r\ninstitution or a scheduled commercial bank and the company's management will have broad discretion over utilization of the Net\r\nProceeds."
+  },
+  {
+   "id": 79,
+   "desc": "The company has not yet placed orders in relation to the capital expenditure requirement towards Purchase of computers,\r\nlaptops, other related accessories which are proposed to be funded out of the Net Proceeds. If there is any delay in\r\nplacing the orders, or in the event the vendor is unable to perform its obligations, in part or at all, it may result in time\r\nand cost overruns and the company's business, prospects and results of operations may be adversely affected."
+  },
+  {
+   "id": 80,
+   "desc": "Interruption or failures of the company's information technology or data backup systems could impair its ability to\r\nprovide the company's services effectively and in a timely manner, and could result in loss of work product, customer files or\r\nother valuable data."
+  },
+  {
+   "id": 81,
+   "desc": "Any Penalty or demand raised by statutory authorities in future will affect financial position of the Company."
+  },
+  {
+   "id": 82,
+   "desc": "The Company is subject to foreign exchange control regulations which can pose a risk of currency fluctuation."
+  },
+  {
+   "id": 83,
+   "desc": "The company's insurance coverage may not be adequate to protect us against certain operating hazards and this may have a\r\nmaterial adverse effect on its business."
+  },
+  {
+   "id": 84,
+   "desc": "The company works with multiple clients and delays or defaults in their payments could disrupt its cash flows. This may impact\r\nthe company's working capital and profitability."
+  },
+  {
+   "id": 85,
+   "desc": "As of September 30, 2025, the company has contingent liabilities which have not been provided for in the company's financial statements and\r\ncould adversely affect its financial condition."
+  },
+  {
+   "id": 86,
+   "desc": "The company's operations require a significant amount of working capital. Any inability to meet its working capital requirements\r\nmay adversely affect the company's business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 87,
+   "desc": "The Company has entered into related party transactions in the past and may continue to enter into related party\r\ntransactions in the future, which may potentially involve conflicts of interest with the equity shareholders."
+  },
+  {
+   "id": 88,
+   "desc": "If the company fails to maintain an effective system of internal controls, the company may not be able to successfully manage, or accurately\r\nreport, the company's financial risks. Despite its internal control systems, the company may be exposed to operational risks, including\r\nfraud, petty theft and embezzlement, which may adversely affect its reputation, business, financial condition, results\r\nof operations and cash flows."
+  },
+  {
+   "id": 89,
+   "desc": "In case of its inability to obtain, renew or maintain the statutory and regulatory licenses, permits and approvals\r\nrequired to operate the company's business it may have a material adverse effect on its business."
+  },
+  {
+   "id": 90,
+   "desc": "The company depends on skilled personnel and if the company is unable to recruit and retain skilled personnel, the company's ability to operate or\r\ngrow its business could be affected. Further the company may be subject to employee unrest, slowdowns and increased wage\r\ncosts, which may have an adverse effect on its business, operations, the company's cash flow and financial condition."
+  },
+  {
+   "id": 91,
+   "desc": "Internal or external fraud or misconduct by the company's employees could adversely affect its reputation and the company's results of\r\noperations."
+  },
+  {
+   "id": 92,
+   "desc": "The company's success largely depends upon the knowledge and experience of its Promoters, Directors, the company's Key Managerial\r\nPersonnel and Senior Management as well as its ability to attract and retain them. Any loss of the company's Promoter, Directors, Key Managerial Personnel, Senior Management or its ability to attract and retain them could affect the company's\r\nbusiness, financial condition and results of operations."
+  },
+  {
+   "id": 93,
+   "desc": "The company's Directors and Promoters may enter into ventures which are in businesses similar to the company's."
+  },
+  {
+   "id": 94,
+   "desc": "The company relies on financing from banks or financial institutions to carry on the company's business operations, and inability to obtain\r\nadditional financing on terms favourable to us or at all could have an adverse impact on its financial condition.\r\nFurther, certain of the company's financing agreements involve variable interest rates and an increase in interest rates may\r\nadversely affect its results of operations and financial condition. If the company is unable to raise additional capital, the company's\r\nbusiness and future financial performance could be adversely affected."
+  },
+  {
+   "id": 95,
+   "desc": "The company has incurred indebtedness and an inability to comply with repayment and other covenants in the company's financing\r\nagreements could adversely affect its business and financial condition."
+  },
+  {
+   "id": 96,
+   "desc": "The Company is not having any exact comparable Indian peer which have similar business to the Company."
+  },
+  {
+   "id": 97,
+   "desc": "The company's Promoters and promoter group members are interested in the Company's performance in addition to their\r\nremuneration and reimbursement of expenses."
+  },
+  {
+   "id": 98,
+   "desc": "The company has not made any alternate arrangements for meeting its capital requirements for the Objects of the Issue. Any\r\nshortfall in raising / meeting the same could adversely affect the company's growth plans, operations and financial performance."
+  },
+  {
+   "id": 99,
+   "desc": "The company's ability to pay dividends will depends upon future earnings, financial condition, cash flows, working capital\r\nrequirements, capital expenditures and other factors."
+  },
+  {
+   "id": 100,
+   "desc": "The company cannot's guarantee the accuracy or completeness of facts and other statistics with respect to India, the Indian\r\neconomy and industry in which the company operates contained in the Red Herring Prospectus."
+  },
+  {
+   "id": 101,
+   "desc": "The company's Promoters and members of the Promoter Group will continue jointly to retain majority control over the Company\r\nafter the Issue, which will allow them to determine the outcome of matters submitted to shareholders for approval."
+  },
+  {
+   "id": 102,
+   "desc": "The objects of the Issue include funding incremental working capital requirements, which is based on certain\r\nassumptions and estimates. Any failures in arranging adequate working capital for its operations may adversely affect\r\nits business, results of operations, cash flows and financial conditions."
+  },
+  {
+   "id": 103,
+   "desc": "The company's marketing campaigns may not be successful in increasing brand awareness of the Company. If the company's marketing\r\ninitiatives are not effective, this may affect its business and results of operations."
+  },
+  {
+   "id": 104,
+   "desc": "The company's future funds requirements, in the form of issue of capital or securities and/or loans taken by the company, may be prejudicial\r\nto the interest of the shareholders depending upon the terms on which they are eventually raised."
+  },
+  {
+   "id": 105,
+   "desc": "The average cost of acquisition of Equity Shares by the Promoters may be less than the Issue Price."
+  },
+  {
+   "id": 106,
+   "desc": "The company has issued Equity Shares during the last one year at a price below the Issue Price."
+  }
+ ],
+ "about": "The Company is an AI-driven, technology-enabled digital solutions company committed to empowering brands with scalable and results-oriented digital services. Its integrated approach enables organizations to scale efficiently, optimize operations, and build a strong and sustainable digital presence. With a comprehensive suite of services spanning content creation, branding &amp; online reputation management, digital marketing, and technical services &amp; business automation, the company serves as a one-stop partner for brands seeking long-term growth and digital transformation. The Company works closely with its clients to understand their business goals, challenges, and future potential, and then provide tailored solution that help them achieve their objectives.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 235200
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 235200
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3600,
+   "amt": 352800
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 8,
+   "shares": 9600,
+   "amt": 940800
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 9,
+   "shares": 10800,
+   "amt": 1058400
+  }
+ ],
+ "slug": "emiac-technologies-ltd"
+}

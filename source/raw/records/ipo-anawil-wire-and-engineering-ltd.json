@@ -1,0 +1,370 @@
+{
+ "compDetails": {
+  "ipoId": 95907,
+  "compName": "Anawil Wire and Engineering Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1J5V01013",
+  "slug": "anawil-wire-and-engineering-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-08-03",
+  "endDt": "2026-08-05",
+  "listedDt": "2026-08-10",
+  "allotDt": "2026-08-06",
+  "creditOfShares": "2026-08-07",
+  "initiationOfRefunds": "2026-08-07",
+  "compCategory": "SME",
+  "lowLt": 257,
+  "uppLt": 270,
+  "lotSize": 400,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 177.81
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 291.63,
+    "totalProfit": 36.63,
+    "totalRevenue": 143.27
+   },
+   {
+    "year": 2025,
+    "totalAssets": 114.43,
+    "totalProfit": 12.31,
+    "totalRevenue": 78.59
+   },
+   {
+    "year": 2024,
+    "totalAssets": 89.65,
+    "totalProfit": 4.39,
+    "totalRevenue": 54.07
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-08-03",
+   "qib": 164.594101842375,
+   "nii": 172.746691871456,
+   "employee": 0,
+   "retail": 104.222506393862,
+   "total": 138.717537154989
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "In-house manufacturing facility with a stringent quality control mechanism."
+  },
+  {
+   "id": 2,
+   "desc": "Order Book."
+  },
+  {
+   "id": 3,
+   "desc": "Strategically located manufacturing facility resulting in Operational Efficiency."
+  },
+  {
+   "id": 4,
+   "desc": "Well-positioned to capture growth opportunities."
+  }
+ ],
+ "risks": [
+  {
+   "id": 65,
+   "desc": "The company has a limited operating history in its current line of business and the company's Promoters does not has prior significant\r\nexperience in this industry segment."
+  },
+  {
+   "id": 66,
+   "desc": "Majority of the company's revenue is dependent on single business segment i.e., Tower Division. An inability to anticipate or adapt to\r\nevolving upgradation of products or inability to ensure product quality or reduction in the demand of such products may\r\nadversely impact its revenue from operations and growth prospects."
+  },
+  {
+   "id": 67,
+   "desc": "The company's business is subject to seasonal and cyclical variations that could result in fluctuations in the company's results of operations,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 68,
+   "desc": "The company's revenues is concentrated in certain regions of India, and adverse developments in these regions or its inability to\r\nexpand into new geographic markets may adversely affect the company's business, results of operations, financial condition and cash\r\nflows."
+  },
+  {
+   "id": 69,
+   "desc": "Substantial portion of the company's revenues has been dependent upon few customers, with which the company does not has any firm\r\ncommitments. The loss of any one or more of its major customers would have a material adverse effect on the company's business,\r\ncash flows, results of operations and financial condition."
+  },
+  {
+   "id": 70,
+   "desc": "One of the company's vendors has used the address of its manufacturing facility as its place of business for GST registration purposes,\r\nwhich may result in regulatory scrutiny or adverse perception."
+  },
+  {
+   "id": 71,
+   "desc": "The company is primarily dependent upon few key suppliers within limited geographical location for procurement of raw materials.\r\nAny disruption in the supply of the raw materials or fluctuations in their prices could have a material adverse effect on its \r\nbusiness operations and financial conditions."
+  },
+  {
+   "id": 72,
+   "desc": "Restated financial statements has been verified and certified by Peer Reviewed Chartered Accountant who is not the\r\nStatutory Auditor of the company."
+  },
+  {
+   "id": 73,
+   "desc": "Under-utilization of the company's manufacturing capacities and an inability to effectively utilize its expanded manufacturing\r\ncapacities could have an adverse effect on the company's business, future prospects and future financial performance."
+  },
+  {
+   "id": 74,
+   "desc": "The company's current order book value is not necessarily indicative of future growth. These orders that constitute its current order\r\nbook could be cancelled, put in abeyance, delayed, or not paid for by the company's customers, which could adversely affect its \r\nfinancial condition."
+  },
+  {
+   "id": 75,
+   "desc": "Any adverse revision, suspension, or withdrawal of the company's credit rating by the rating agency may adversely affect its ability\r\nto raise debt financing, the terms on which such financing is available, and the company's overall financial flexibility."
+  },
+  {
+   "id": 76,
+   "desc": "There are outstanding legal proceedings involving the Company, its Directors and the company's Promoters. Any adverse decisions\r\ncould impact its cash flows and profit or loss to the extent of demand amount, interest and penalty, divert management time\r\nand attention and have an adverse effect on the company's business, prospects, results of operations and financial condition."
+  },
+  {
+   "id": 77,
+   "desc": "There are certain discrepancies/errors noticed in some of the company's corporate records relating to forms filed with the Registrar of\r\nCompanies and other provisions of Companies Act, 2013. Any penalty or action taken by any regulatory authorities in future,\r\nfor non-compliance with provisions of corporate and other law could impact the reputation and financial position of the\r\nCompany to that extent."
+  },
+  {
+   "id": 78,
+   "desc": "The company has incurred indebtedness which exposes it to various risks which may have an effect on its business and results of\r\noperations."
+  },
+  {
+   "id": 79,
+   "desc": "The company is subject to restrictive covenants under its credit facilities that limit the company's operational flexibility."
+  },
+  {
+   "id": 80,
+   "desc": "The company requires certain approvals, licenses, registrations and permits to operates its business, and failures to obtain or renew\r\nthem in a timely manner or maintain the statutory and regulatory permits and approvals required to operates the company's business\r\nmay adversely affect its operations and financial conditions."
+  },
+  {
+   "id": 81,
+   "desc": "The company's contingent liabilities and commitments could adversely affect its financial condition and results of operations."
+  },
+  {
+   "id": 82,
+   "desc": "The company's business is working capital intensive and Inventories and trade receivables form a major part of its current assets.\r\nFailure to manage the company's inventory and trade receivables could have an adverse effect on its sales, profitability, cash flow and\r\nliquidity."
+  },
+  {
+   "id": 83,
+   "desc": "The company has experienced negative cash flows in the recent past, and its may have negative cash flows in the future."
+  },
+  {
+   "id": 84,
+   "desc": "Any Penalty or demand raised by statutory authorities in future may adversely affect its financial position of the Company."
+  },
+  {
+   "id": 85,
+   "desc": "The company does not own registered office from where its carry out the company's business activities. Any dispute in relation to use of the premises\r\ncould have a material adverse effect on its business and results of operations."
+  },
+  {
+   "id": 86,
+   "desc": "The Company's logo is not registered as on Red Herring Prospectus. Its may be unable to protect the company's intellectual property\r\nagainst third party infringement or are found to infringe on the intellectual property rights of others, it could have a material\r\nadverse effect on its business, result of operations, and financial conditions."
+  },
+  {
+   "id": 87,
+   "desc": "Excessive dependence on Bank of Baroda in respect of loan facilities obtained by the Company."
+  },
+  {
+   "id": 88,
+   "desc": "Any variation in the utilization of the Net Proceeds as disclosed in this Red Herring Prospectus shall be subject to certain\r\ncompliance requirements, including prior approval of the shareholders of the Company."
+  },
+  {
+   "id": 89,
+   "desc": "The company's insurance coverage may not be adequate to protect it against certain operating hazards and this may have a material\r\nadverse effect on its business."
+  },
+  {
+   "id": 90,
+   "desc": "The company's business is dependent on its factory. Any disruption, breakdown or failures of machinery, disruption to power sources\r\nor any temporary shutdown of the company's factory, may have a material adverse effect on its business, results of operations,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 91,
+   "desc": "The company's Promoter and Promoter Group members & Group Company has provided personal guarantees for loans availed by the \r\nCompany. Its business, financial condition, results of operations and cash flows may be adversely affected by the invocation\r\nof all or any personal guarantees provided by the company's Promoter and Promoter Group members and Group Company."
+  },
+  {
+   "id": 92,
+   "desc": "Compliance with labour law, labour shortage, strikes, work stoppages or increased wages demands by the company's employees or any\r\nother kind of disputes with its employees could adversely affect the company's business and results of operations."
+  },
+  {
+   "id": 93,
+   "desc": "The company is subject to strict quality requirements, and is consequently required to incur significant expenses to maintain its \r\nservice quality. Any failures to comply with such quality standards may lead to cancellation of existing and future orders\r\nwhich may adversely affect the company's reputation, financial conditions, cash flows and results of operations."
+  },
+  {
+   "id": 94,
+   "desc": "The company could be adversely affected by employee misconduct or errors that are difficult to detect and any such incidences could\r\nadversely affect its financial condition, results of operations and reputation."
+  },
+  {
+   "id": 95,
+   "desc": "The Company does not has any similar and comparable listed peer which is involved in same line of business for\r\ncomparison of performance and therefore, investors must rely on their own examination of accounting ratios of the\r\nCompany for the purposes of investment in the Offer."
+  },
+  {
+   "id": 96,
+   "desc": "Fraud, theft, employee negligence or similar incidents may adversely affect the company's results of operations and financial condition."
+  },
+  {
+   "id": 97,
+   "desc": "Compliance with, and changes in, safety, health and environmental laws and labour regulations may adversely affect the company's \r\nbusiness, prospects, financial condition and results of operations."
+  },
+  {
+   "id": 98,
+   "desc": "If the company is unable to manage its growth effectively or if the company's estimates or assumptions used in developing its strategic plan\r\nare inaccurate or the company is unable to execute its strategic plan effectively, the company's business and prospects may be materially and\r\nadversely affected."
+  },
+  {
+   "id": 99,
+   "desc": "Delays or defaults in client payments could affect the company's operations."
+  },
+  {
+   "id": 100,
+   "desc": "The company's actual results could differ from the estimates and projections used to prepare its financial statements."
+  },
+  {
+   "id": 101,
+   "desc": "Unsecured loans taken by the company may be recalled at any time."
+  },
+  {
+   "id": 102,
+   "desc": "The company is heavily dependent on its Promoters and Key Managerial Personnel for the continued success of the company's business\r\nthrough their continuing services and strategic guidance and support."
+  },
+  {
+   "id": 103,
+   "desc": "Dependence upon transportation services for supply and transportation of the company's products is subject to various uncertainties\r\nand risks, and delays in delivery may result in rejection of products by customer."
+  },
+  {
+   "id": 104,
+   "desc": "Liquidity Risk and Dependence on Market Maker Continuity on the SME Platform of NSE (\"NSE EMERGE\")."
+  },
+  {
+   "id": 105,
+   "desc": "In addition to normal remuneration, other benefits and reimbursement of expenses some of its promoters are interested in\r\nthe Company to the extent of their shareholding and dividend entitlement in the Company."
+  },
+  {
+   "id": 106,
+   "desc": "Information relating to the company's installed capacities and the historical capacity utilization of its manufacturing facility included\r\nin this Red Herring Prospectus is based on various assumptions and estimates and future production and capacity utilization\r\nmay vary."
+  },
+  {
+   "id": 107,
+   "desc": "The company has in the past entered into related party transactions and may continue to does so in the future."
+  },
+  {
+   "id": 108,
+   "desc": "Changes in technology may render the company's current technologies obsolete or requires it to undertake substantial capital\r\ninvestments, which could adversely affect its results of operations."
+  },
+  {
+   "id": 109,
+   "desc": "Adverse publicity regarding the company's products could negatively impact it."
+  },
+  {
+   "id": 110,
+   "desc": "The company may not be successful in implementing its business strategies."
+  },
+  {
+   "id": 111,
+   "desc": "The company has not identified any alternate source of funding and hence any failures or delay on its part to mobilize the required\r\nresources or any shortfall in the Offer proceeds may delay the implementation schedule."
+  },
+  {
+   "id": 112,
+   "desc": "The company's lenders have charge over assets in respect of finance availed by it."
+  },
+  {
+   "id": 113,
+   "desc": "The Company will not receive any proceeds from the Offer for Sale portion, and the Promoter Selling Shareholder shall be\r\nentitled to the Offer Proceeds to the extent of the Equity Shares offered by the Promoter Selling Shareholder in the Offer\r\nfor Sale."
+  },
+  {
+   "id": 114,
+   "desc": "None of the company's Directors has prior experience serving on the board of a listed company, which may affect its ability to\r\nefficiently discharge certain responsibilities as a listed entity."
+  },
+  {
+   "id": 115,
+   "desc": "The company has made investment in equity instruments (unquoted) and the company has not made any provision for a decline in\r\nthe value of its investments."
+  },
+  {
+   "id": 116,
+   "desc": "The company is subject to the risk of failures of, or a material weakness in, its internal control systems. If the company is unable\r\nto establish and maintain an effective system of internal controls and compliances business and reputation could be\r\nadversely affected."
+  },
+  {
+   "id": 117,
+   "desc": "The average cost of acquisition of Equity Shares by the company's Promoter is lower than the faces value of Equity Share."
+  },
+  {
+   "id": 118,
+   "desc": "The Objects of the Offer for which funds are being raised has not been appraised by any bank or financial institution. Any\r\nvariation between the estimation and actual expenditure as estimated by the management could result in execution delays\r\nor influence the company's profitability adversely."
+  },
+  {
+   "id": 119,
+   "desc": "The company's ability to pay dividends in the future will depends upon its future earnings, financial condition, cash flows, working\r\ncapital requirements, capital expenditure and restrictive covenants in the company's financing arrangements."
+  },
+  {
+   "id": 120,
+   "desc": "Any future issuance of Equity Shares, or convertible securities or other equity linked securities by the company and any sale of Equity\r\nShares by its significant shareholders may dilute your shareholding and adversely affect the trading price of the Equity\r\nShares."
+  },
+  {
+   "id": 121,
+   "desc": "The company's Promoter and Promoter Group will jointly continue to retain majority shareholding in the company after this Offer\r\nwhich will allow them to determine the outcome of the matters requiring the approval of shareholders."
+  },
+  {
+   "id": 122,
+   "desc": "The Offer Price of the company's Equity Shares may not be indicative of the market price of its Equity Shares after the Offer and the\r\nmarket price of the company's Equity Shares may decline below the Offer Price and you may not be able to sell your Equity Shares at\r\nor above the Offer Price."
+  },
+  {
+   "id": 123,
+   "desc": "There is no guarantee that the Equity Shares issued pursuant to the Offer will be listed on the SME Platform of NSE in a\r\ntimely manner or at all."
+  },
+  {
+   "id": 124,
+   "desc": "Certain data mentioned in this Red Herring Prospectus has not been independently verified."
+  },
+  {
+   "id": 125,
+   "desc": "The Company has during the preceding one year from the date of the Red Herring Prospectus have allotted Equity Shares\r\nat a price which may be lower than the Offer Price."
+  },
+  {
+   "id": 126,
+   "desc": "Significant differences exist between Ind AS and other accounting principles, such as Indian GAAP, IFRS and U.S. GAAP,\r\nwhich may be material to investors' assessments of the company's financial condition, result of operations and cash flows."
+  },
+  {
+   "id": 127,
+   "desc": "Any of the Bidders is not permitted to withdraw or lower their Bids (in terms of quantity of Equity Shares or the Bid\r\nAmount) at any stage after submitting a Bid."
+  },
+  {
+   "id": 128,
+   "desc": "The company may be subject to surveillance measures, such as the Additional Surveillance Measures (ASM) and the Graded\r\nSurveillance Measures (GSM) by the Stock Exchanges which may adversely affect trading price of its Equity Shares."
+  }
+ ],
+ "about": "We are engaged in the business of manufacturing of windmill towers, with primary focus on the fabrication of towers\r\nfrom heavy and precision steel components customized to meet the specific requirements of client in the wind energy\r\nsector. These towers are generally fabricated as tubular steel structures consisting of multiple cylindrical sections. These\r\nsections are rolled from heavy steel plates, longitudinally and circumferentially welded, and joined through flanges and\r\nbolts during erection at the project site. The weight of an individual tower can vary significantly based on its height and\r\ndesign specifications.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 800,
+   "amt": 216000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 800,
+   "amt": 216000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 1200,
+   "amt": 324000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 9,
+   "shares": 3600,
+   "amt": 972000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 10,
+   "shares": 4000,
+   "amt": 1080000
+  }
+ ],
+ "slug": "anawil-wire-and-engineering-ltd"
+}

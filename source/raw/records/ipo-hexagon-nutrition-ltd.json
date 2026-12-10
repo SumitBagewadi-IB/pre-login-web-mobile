@@ -1,0 +1,433 @@
+{
+ "compDetails": {
+  "ipoId": 69779,
+  "compName": "Hexagon Nutrition Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0JUI01012",
+  "slug": "hexagon-nutrition-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-06-05",
+  "endDt": "2026-06-09",
+  "listedDt": "2026-06-12",
+  "allotDt": "2026-06-10",
+  "creditOfShares": "2026-06-11",
+  "initiationOfRefunds": "2026-06-11",
+  "compCategory": "Mainboard",
+  "lowLt": 42,
+  "uppLt": 45,
+  "lotSize": 333,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 138.87
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 318.41,
+    "totalProfit": 37.94,
+    "totalRevenue": 382.63
+   },
+   {
+    "year": 2025,
+    "totalAssets": 261.36,
+    "totalProfit": 24.31,
+    "totalRevenue": 324.93
+   },
+   {
+    "year": 2024,
+    "totalAssets": 251.21,
+    "totalProfit": 12.21,
+    "totalRevenue": 297.73
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 305.49,
+    "totalProfit": 38.15,
+    "totalRevenue": 319.12
+   },
+   {
+    "year": 2025,
+    "totalAssets": 241.11,
+    "totalProfit": 26.97,
+    "totalRevenue": 267.45
+   },
+   {
+    "year": 2024,
+    "totalAssets": 140.96,
+    "totalProfit": 10.46,
+    "totalRevenue": 132.19
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-06-05",
+   "qib": 19.7721068249258,
+   "nii": 161.492435227295,
+   "employee": 0,
+   "retail": 26.8529247154195,
+   "total": 53.68
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "A fully integrated holistic nutrition company offering end-to-end solutions across the value chain and a market\r\nleader in customized micronutrient formulations."
+  },
+  {
+   "id": 2,
+   "desc": "Recognized wellness and clinical nutrition brand in the market."
+  },
+  {
+   "id": 3,
+   "desc": "Long Standing Relationships with our customers."
+  },
+  {
+   "id": 4,
+   "desc": "Established R&D capabilities with focus on innovation."
+  },
+  {
+   "id": 5,
+   "desc": "Manufacturing capabilities of products with quality and food safety procedures."
+  },
+  {
+   "id": 6,
+   "desc": "Well established pan India omnichannel distribution with presence across various geographies."
+  },
+  {
+   "id": 7,
+   "desc": "Professional turned entrepreneur promoters with experienced management team."
+  },
+  {
+   "id": 8,
+   "desc": "Track record of growth in financial performance."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company is significantly dependent on the premix formulation segment for a substantial portion of its \r\nrevenues. During the nine month period ended December 31, 2025, Fiscal 2025, Fiscal 2024, and\r\nFiscal 2023, revenue from the premix formulations segment amounted to Rs. 1,377.26 million, Rs.\r\n1,546.95 million, Rs. 1,333.13 million, and Rs. 1,527.99 million, respectively, contributing 51.47%,\r\n47.61%, 44.78%, and 54.86% of the company revenue from operations for the respective Fiscals. Any adverse\r\ndevelopment affecting this segment may has a material adverse effect on its business, financial\r\ncondition, and results of operations."
+  },
+  {
+   "id": 2,
+   "desc": "The company is dependent on a limited number of customers for a significant portion of its revenue. During the nine month period ended December 31, 2025, Fiscal 2025, Fiscal 2024, and Fiscal 2023, revenue\r\nfrom its top 10 customers aggregated to Rs. 1,118.97 million, Rs. 1,490.49 million, Rs. 1,453.69 million,\r\nand Rs. 1,271.29 million, constituting approximately 41.82%, 45.87%, 48.83%, and 45.65% of the company \r\nrevenue from operations, respectively. Loss of one or more such customers or a reduction in their\r\norder volumes may adversely affect its business, financial condition, and results of operations."
+  },
+  {
+   "id": 3,
+   "desc": "Reconstruction of a portion of the company Nashik Facility pursuant to past regulatory actions may lead to\r\ntemporary production disruptions, operational inefficiencies, and potential revenue impact."
+  },
+  {
+   "id": 4,
+   "desc": "Sale of expired, defective, or non-compliant products, or failures to meet applicable quality standards,\r\ncould expose the company to significant liability, damage its reputation, and adversely affect the company business,\r\nresults of operations, and financial condition."
+  },
+  {
+   "id": 5,
+   "desc": "The company does not has long-term contracts with its raw material suppliers, and volatility in raw material\r\nprices or adverse sourcing conditions may adversely impact the company operations, profitability, and financial\r\nperformance."
+  },
+  {
+   "id": 6,
+   "desc": "The company efforts to introduce new products is dependent on the success of its research and development\r\ninitiatives. The company inability to successfully develop and commercialise new products in a timely manner\r\ncould adversely impact its business, growth, and financial condition."
+  },
+  {
+   "id": 7,
+   "desc": "The presence of counterfeit and look-alike products, particularly in the domestic market, may harm\r\nthe company brand reputation, erode customer trust, and adversely impact its business and financial\r\nperformance."
+  },
+  {
+   "id": 8,
+   "desc": "Majority of the company revenue from operations is generated from key states of India, including\r\nMaharashtra, Karnataka, Tamil Nadu and Gujarat which exposes its operations to potential\r\ngeographical concentration risks arising from local and regional factors which may adversely affect\r\nthe company operations and in turn its business, results of operations and cash flows."
+  },
+  {
+   "id": 9,
+   "desc": "Exposure to cross-border operational, regulatory, and macroeconomic risks across multiple\r\njurisdictions may materially and adversely affect the company business, cash flows, results of operations, and\r\nfuture prospects."
+  },
+  {
+   "id": 10,
+   "desc": "Suboptimal capacity utilisation at the company manufacturing facilities may limit operational efficiency and\r\nadversely affect its business and financial condition."
+  },
+  {
+   "id": 11,
+   "desc": "The company operations is subject to evolving health, safety and environmental laws and regulatory\r\nstandards."
+  },
+  {
+   "id": 12,
+   "desc": "The company is exposed to foreign currency exchange rate fluctuations, which may adversely affect its \r\nfinancial condition, cash flows, and results of operations."
+  },
+  {
+   "id": 13,
+   "desc": "Any disruption in production at, or shutdown of, the company manufacturing facilities, or breakdown of\r\nmachinery could materially and adversely affect its business operations, financial condition, and\r\ngrowth prospects."
+  },
+  {
+   "id": 14,
+   "desc": "Inability to obtain, maintain or renew requisite statutory and regulatory permits and approvals for the company \r\nbusiness operations could materially and adversely affect its business, prospects, cash flows, results\r\nof operations, and financial condition."
+  },
+  {
+   "id": 15,
+   "desc": "The company inability to collect trade receivables and default in payment from its customers could adversely\r\naffect the company business, financial condition and results of operations and cash flows"
+  },
+  {
+   "id": 16,
+   "desc": "There may has been certain instances of non-compliances with respect to certain corporate actions\r\ntaken by the Company in the past. Consequently, its may be subject to regulatory actions and penalties."
+  },
+  {
+   "id": 17,
+   "desc": "The company failures in maintaining its quality accreditations and certifications may negatively impact\r\nmaterially and adversely affect the company revenue generation, brand credibility, and overall business\r\noperations."
+  },
+  {
+   "id": 18,
+   "desc": "The company growth and market position depends on strengthening its brand portfolio and executing effective\r\nmarketing strategies. Failures to does so may impact consumer trust and financial performance."
+  },
+  {
+   "id": 19,
+   "desc": "The company facilities is subject to client inspections and quality audits. Any failures to meet prescribed\r\nstandards or customer expectations may lead to loss of business, reputational damage, and financial liabilities."
+  },
+  {
+   "id": 20,
+   "desc": "The company has certain contingent liabilities which, if materialized, may adversely affect its financial\r\ncondition."
+  },
+  {
+   "id": 21,
+   "desc": "The company has experienced a significant reduction in revenue contribution from repeat customers, primarily\r\nin the company ESG segment, which may adversely affect its revenue visibility, profitability and financial\r\nstability."
+  },
+  {
+   "id": 22,
+   "desc": "The company depends significantly on its distribution network, including domestic and international channel\r\npartners, for the sale and delivery of the company branded nutrition products."
+  },
+  {
+   "id": 23,
+   "desc": "Improper handling, processing, or storage of the company products or raw materials or any real or perceived\r\ncontamination could result in regulatory action, product recalls, reputational harm, and adversely\r\naffect its business, financial condition, and results of operations."
+  },
+  {
+   "id": 24,
+   "desc": "The company has not entered into long-term or definitive agreements with its customers. The absence of\r\ncommitted contracts may lead to revenue volatility and could adversely affect the company business, financial\r\ncondition, and results of operations."
+  },
+  {
+   "id": 25,
+   "desc": "The company does not own some of the premises from where its operates."
+  },
+  {
+   "id": 26,
+   "desc": "The company enter into certain related party transactions in the ordinary course of its business and the company cannot\r\nassure you that such transactions will not adversely affect its business, results of operations,\r\nprofitability and margins, cash flows and financial condition."
+  },
+  {
+   "id": 27,
+   "desc": "There is certain outstanding proceedings involving the Company, Subsidiaries, Promoters, Directors\r\nand Key Managerial Personnel and Senior Management. Failures to defend these proceedings\r\nsuccessfully may has an adverse effect on the company business prospects, financial condition, results of\r\nongoing operations and reputation."
+  },
+  {
+   "id": 28,
+   "desc": "There is certain instances of delays in payment of statutory dues. Any delay in payment of statutory\r\ndues or non-payment of statutory dues in dispute may attract financial penalties from the respective\r\ngovernment authorities, which may has  an adverse impact on the company financial condition and cash flows."
+  },
+  {
+   "id": 29,
+   "desc": "The company ability to access capital at attractive costs depends on its credit ratings. Non-availability of credit\r\nratings or a poor rating may restrict the company access to capital and thereby adversely affect its business\r\nand results of operations."
+  },
+  {
+   "id": 30,
+   "desc": "The Company's Directors or Promoters may enter into ventures that may lead to real or potential\r\nconflicts of interest with its business."
+  },
+  {
+   "id": 31,
+   "desc": "Inability to accurately forecast demand or manage inventory levels may adversely affect the company \r\noperations, financial performance, and brand reputation."
+  },
+  {
+   "id": 32,
+   "desc": "The company relies on contract labour for carrying out certain of its operations and the company may be held responsible\r\nfor paying the wages of such workers, if the independent contractors through whom such workers is \r\nhired default on their obligations, and such obligations could has an adverse effect on its results of\r\noperations, cash flows and financial condition."
+  },
+  {
+   "id": 33,
+   "desc": "The company has significant working capital requirements and its inability to meet such working capital\r\nrequirements may has an adverse effect on the company results of operations."
+  },
+  {
+   "id": 34,
+   "desc": "Certain of the company business transactions is entered into with government or government-funded entities\r\nin India and overseas and any change in the government policies, practices or focus may adversely\r\naffect its business, cash flows and results of operations."
+  },
+  {
+   "id": 35,
+   "desc": "The company relies on third-party transportation providers for inbound raw materials and outbound finished\r\ngoods, and any disruption or inefficiency in such logistics arrangements may adversely affect its \r\nbusiness, financial condition, results of operations, and cash flows."
+  },
+  {
+   "id": 36,
+   "desc": "The company faces competition in relation to its offerings, including from competitors that may has greater\r\nfinancial and marketing resources. Failures to compete effectively may has an adverse impact on the company\r\nbusiness, financial condition, results of operations and prospects."
+  },
+  {
+   "id": 37,
+   "desc": "The company may not be able to correctly assess the demand for its products, which may adversely affect the company \r\nbusiness, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 38,
+   "desc": "If the company fail to keep pace with the rapid changes in the industry and market, it will result in a decline in\r\ndemand for its products and revenues."
+  },
+  {
+   "id": 39,
+   "desc": "The company failures to protect confidential information like its product recipes, formulations, pricing or\r\nlaunch information could adversely affect the company competitive position."
+  },
+  {
+   "id": 40,
+   "desc": "If the company is unable to protect its intellectual property and technical know-how against third party\r\ninfringement or breaches of confidentiality or are found to infringe on the intellectual property rights\r\nof others, it could has a material adverse effect on its business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 41,
+   "desc": "Restrictions imposed in the secured credit facilities and the company other outstanding indebtedness may limit\r\nits ability to operates the company business and to finance its future operations or capital needs."
+  },
+  {
+   "id": 42,
+   "desc": "The company insurance coverage may not be sufficient or adequate to protect its against all material hazards,\r\nwhich may adversely affect the company business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 43,
+   "desc": "The company may not be able to implement its business strategies or sustain and manage the company growth."
+  },
+  {
+   "id": 44,
+   "desc": "The attrition rate of the company employees for the nine month period ended December 31, 2025, Fiscal 2025,\r\nFiscal 2024 and Fiscal 2023 was 23.48%, 34.48%, 35.73% and 62.54%, respectively. High or increased\r\nattrition rate among its workforce could adversely affect the company operational efficiency and business\r\nperformance."
+  },
+  {
+   "id": 45,
+   "desc": "The company manufacturing facilities in Chennai and Thoothukudi has been established on a land in special\r\neconomic zone which is allotted to its on a leasehold basis. Failures to comply with the conditions of\r\nuse of such land could result in an adverse impact on the company business and financial condition."
+  },
+  {
+   "id": 46,
+   "desc": "The company had negative cash flows from operations in the past, and may continue to does so in the near term\r\nas its expand the company business and enhance its products and services. Failures to generate sufficient cash\r\nfrom operations could adversely affect its liquidity and the company ability to fund its operations."
+  },
+  {
+   "id": 47,
+   "desc": "The company Subsidiaries has incurred losses in the past and may continue to incur losses in the future. Its \r\nmay be required to continue providing financial support to these subsidiaries which may adversely\r\naffect the company consolidated results of operations and financial condition."
+  },
+  {
+   "id": 48,
+   "desc": "The company profitability, including PAT margins and returns on capital employed, has improved in recent\r\nyears; however, such performance may not be sustained and is dependent on several factors that may\r\nmaterially and adversely affect its financial results."
+  },
+  {
+   "id": 49,
+   "desc": "The Company had previously filed draft offer documents with the regulatory authorities; however, the\r\nproposed issue at that time Withdrawal of Previously Filed Draft Offer Documents Upon Expiry of\r\nRegulatory Validity."
+  },
+  {
+   "id": 50,
+   "desc": "The Company was incorporated in 1993 and certain documents filed by its with the RoC and certain\r\ncorporate records and other documents, is not traceable. The company cannot assure you that such forms or\r\nrecords will be available at all or any time in the future."
+  },
+  {
+   "id": 51,
+   "desc": "Shortage or unavailability of electricity or fuel could affect the company manufacturing operations and may\r\nhas an adverse effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 52,
+   "desc": "Some of the company Promoters and Promoter Group individuals has provided personal guarantees as\r\nsecurity for certain facilities availed by its Company and the company subsidiaries. If these guarantees are\r\nrevoked, its may be unable to procure alternative guarantees satisfactory to the company lenders, which may\r\nadversely affect its business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 53,
+   "desc": "If the company is unable to maintain an effective system of internal controls, its may not be able to successfully\r\nmanage or accurately report, the company financial risks."
+  },
+  {
+   "id": 54,
+   "desc": "The company currently relies extensively on its systems including information technology systems and products\r\nprocessing/quality assurance systems and their failures could adversely affect the company manufacturing\r\noperations."
+  },
+  {
+   "id": 55,
+   "desc": "Certain sections of this Red Herring Prospectus contain information from the CARE Report which\r\nthe company commissioned and purchased and any reliance on such information for making an investment\r\ndecision in the Offer is subject to inherent risks."
+  },
+  {
+   "id": 56,
+   "desc": "Certain Promoters, Directors and Key Managerial Personnel are interested in the Company's\r\nperformance in addition to their remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 57,
+   "desc": "Any damages caused by fraud or other misconduct by the company employees could adversely affect its \r\nbusiness, results of operations and financial condition."
+  },
+  {
+   "id": 58,
+   "desc": "The company will not receive any proceeds from the Offer for Sale by the Selling Shareholder. The Selling\r\nShareholder will receive the entire proceeds from the Offer for Sale."
+  },
+  {
+   "id": 59,
+   "desc": "Any non-compliance by the Company with the regulatory and sanction regimes of various countries\r\ncould harm its reputation or result in regulatory action which could materially and adversely affect\r\nthe company business."
+  },
+  {
+   "id": 60,
+   "desc": "Some of the company business operations is being conducted on leased premises. Its inability to seek renewal\r\nor extension of such leases may adversely affect the company business operations."
+  },
+  {
+   "id": 61,
+   "desc": "Rights of shareholders under Indian laws may be more limited than under the laws of other\r\njurisdictions."
+  },
+  {
+   "id": 62,
+   "desc": "QIB and Non-Institutional Investors is not permitted to withdraw or lower their Bids (in terms of\r\nquantity of Equity Shares or the Bid Amount) at any stage after submitting a Bid."
+  },
+  {
+   "id": 63,
+   "desc": "The Company has declared dividends in the previous fiscals. Its ability to pay dividends in the future\r\nwill depends upon the company future earnings, financial condition, cash flows, working capital requirements\r\nand capital expenditures."
+  },
+  {
+   "id": 64,
+   "desc": "The company is dependent on its Promoters for functioning of the company business and its believe that the company senior\r\nmanagement team and other key managerial personnel in its business are critical to the company continued\r\nsuccess and its may be unable to attract and retain such personnel in the future."
+  },
+  {
+   "id": 65,
+   "desc": "The company Promoters and members of the Promoter Group will continue jointly to retain majority control\r\nover its Company after the Offer, which will allow them to determine the outcome of matters\r\nsubmitted to shareholders for approval."
+  },
+  {
+   "id": 66,
+   "desc": "The Offer Price, market capitalisation to revenue multiple and price to earnings ratio based on the\r\nOffer Price of the Company, may not be indicative of the market price of the Equity Shares on listing."
+  },
+  {
+   "id": 67,
+   "desc": "The company has in this Red Herring Prospectus included certain non-GAAP financial measures and certain\r\nother industry measures related to its operations and financial performance. These non-GAAP\r\nmeasures and industry measures may vary from any standard methodology that is applicable across\r\nthe industry, and therefore may not be comparable with financial or industry related statistical\r\ninformation of similar nomenclature computed and presented by other companies."
+  },
+  {
+   "id": 68,
+   "desc": "None of the Directors of the Company has experience of being a director of a public listed company."
+  },
+  {
+   "id": 69,
+   "desc": "The company estimates and forward-looking statements may prove to be inaccurate."
+  },
+  {
+   "id": 70,
+   "desc": "The company subsidiary, Hexagon Nutrition Proprietary Limited, has been subject to Emphasis of Matter\r\nparagraphs in its audit reports relating to material uncertainty regarding its ability to continue as a\r\ngoing concern."
+  },
+  {
+   "id": 71,
+   "desc": "The company financial statements has been restated pursuant to the Scheme of Amalgamation, and any risks arising from the implementation or integration of the amalgamated entity could adversely affect its \r\nbusiness and financial condition."
+  }
+ ],
+ "about": "We are a differentiated and research-oriented pure play nutrition Company. We are holistic nutrition player that offers products across a whole range starting with micronutrient premixes, right up to therapeutic and clinical products (Source: CARE Report). We are also one of the largest premix players in India, offering customised vitamin and mineral premixes to leading Indian and multinational FMCG companies. It is also one of the largest licensed suppliers of Micronutrient Powders (MNPs) under UN programmes, supporting global food fortification and public health initiatives (Source: CARE Report). Our product portfolio addresses a broad spectrum of nutritional aspects such as fortification of foods, therapeutic nutrition, clinical nutrition and alleviation of malnutrition. We are a fully integrated company engaged across the entire value chain, right from research and product development to manufacturing and marketing, with a focus on quality.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 333,
+   "amt": 14985
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 4329,
+   "amt": 194805
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 4662,
+   "amt": 209790
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 66,
+   "shares": 21978,
+   "amt": 989010
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 67,
+   "shares": 22311,
+   "amt": 1003995
+  }
+ ],
+ "slug": "hexagon-nutrition-ltd"
+}

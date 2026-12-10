@@ -1,0 +1,634 @@
+{
+ "compDetails": {
+  "ipoId": 94645,
+  "compName": "Hannah Joseph Hospital Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0JVH01012",
+  "slug": "hannah-joseph-hospital-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-01-22",
+  "endDt": "2026-01-28",
+  "listedDt": "2026-02-02",
+  "allotDt": "2026-01-29",
+  "creditOfShares": "2026-01-30",
+  "initiationOfRefunds": "2026-01-30",
+  "compCategory": "SME",
+  "lowLt": 67,
+  "uppLt": 70,
+  "lotSize": 2000,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 42
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 133.31,
+    "totalProfit": 11.18,
+    "totalRevenue": 92.05
+   },
+   {
+    "year": 2025,
+    "totalAssets": 97.27,
+    "totalProfit": 7.21,
+    "totalRevenue": 77.53
+   },
+   {
+    "year": 2024,
+    "totalAssets": 89.96,
+    "totalProfit": 4.07,
+    "totalRevenue": 63.41
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-01-22",
+   "qib": 1.08,
+   "nii": 1.73,
+   "employee": 0,
+   "retail": 1.62,
+   "total": 1.51
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Founder led company supported by a highly experienced and professional management team."
+  },
+  {
+   "id": 2,
+   "desc": "Company is reputed for providing quality health care and wellness."
+  },
+  {
+   "id": 3,
+   "desc": "High consistency and success rates in handling complicated surgeries."
+  },
+  {
+   "id": 4,
+   "desc": "Growth opportunities in existing facilities and diversification into new services."
+  },
+  {
+   "id": 5,
+   "desc": "Ability to attract and retain high quality doctors, consultants and medical support staff."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "We intend to utilize a portion of the Net Proceeds for setting up the Proposed Radiation Oncology Centre adjacent to the current hospital campus. We are yet to place orders for medical equipments and apply for requisite government approvals for the Proposed Radiation Oncology Centre. If we are unable to commission our Proposed Radiation Oncology Centre without time and cost overruns or unable to adhere to the schedule of implementation it may adversely affect our business, results of operations and financial conditions."
+  },
+  {
+   "id": 2,
+   "desc": "We are required to obtain statutory and regulatory approvals, licenses or permits for our proposed radiation oncology centre. If we fail to obtain, maintain or renew our statutory and regulatory approvals or permits, our business, results of operations, financial condition, and cash flows could be adversely affected."
+  },
+  {
+   "id": 3,
+   "desc": "There are outstanding legal proceedings involving our Company. Any adverse decisions could impact our net worth, profitability, cashflows and divert management time and attention and have an adverse effect on our business, prospects, results of operations and financial condition."
+  },
+  {
+   "id": 4,
+   "desc": "Our Company did not open a separate bank account for private placements made in the past, utilized the proceeds from the issuance prior filing of Form PAS- 3, and issued private placement offer cum application letter before filing the Form MGT-14 with registrar and determined the relevant date within 30 days prior to the date of general meeting in violation of Section 42 of the Companies Act, 2013 and the rules made thereunder, which may have a material adverse effect on our business."
+  },
+  {
+   "id": 5,
+   "desc": "There may have been certain instances of irregularities, discrepancies and non-compliances with respect to certain corporate actions taken by our Company in the past. Consequently, we may be subject to regulatory actions and penalties.\r\n"
+  },
+  {
+   "id": 6,
+   "desc": "Our company failed to obtain prior shareholder approval for a loan conversion option as required under Section 62(3) of the Companies Act, 2013 nor did it obtain the necessary valuation report for the same. "
+  },
+  {
+   "id": 7,
+   "desc": "We are dependent on a number of key personnel, including our Promoters and senior management, and the loss of or our inability to attract or retain such persons could adversely affect our business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 8,
+   "desc": "Our revenues are significantly dependent on our single hospital in Madurai. Any change in the economic or political circumstances in or around the areas of Madurai, could materially affect our business, financial condition and results of operations."
+  },
+  {
+   "id": 9,
+   "desc": "We are dependent on certain field of specialty for a substantial portion of our revenue, i.e. neurosciences, interventional neuro-radiology, trauma services and radiology services. Any material impact on our earnings from these fields will impact our financial condition and results of operations significantly.\r\n"
+  },
+  {
+   "id": 10,
+   "desc": "Discontinuation of association by doctors and other healthcare professionals with our hospitals for any reason, and our inability to retain them may adversely affect our business and results of operations."
+  },
+  {
+   "id": 11,
+   "desc": "If we are unable to maintain bed occupancy rates at sufficient levels or if it is underutilized, we may not be able to generate adequate returns on our capital expenditure, which could adversely affect our operating efficiencies and our\r\nprofitability."
+  },
+  {
+   "id": 12,
+   "desc": "Our revenue is primarily dependent on in-patient treatments, which could decline due to a variety of factors. Any such decline will adversely affect our financial condition and results of operations."
+  },
+  {
+   "id": 13,
+   "desc": "We do not own the certain premises which we use for the purpose of our business operations."
+  },
+  {
+   "id": 14,
+   "desc": "Failure to obtain or renew approvals, licenses, registrations and permits to operate our business in a timely manner, or at all, may adversely affect our business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 15,
+   "desc": "If we are unable to keep pace with technological changes, new equipment and service introductions, changes in patients' needs and evolving industry standards, our business and financial condition may be adversely affected."
+  },
+  {
+   "id": 16,
+   "desc": "There is a slight likelihood that the Income Tax Survey could be reopened, potentially impacting the hospital's financial health."
+  },
+  {
+   "id": 17,
+   "desc": "There is a possibility of Penalties for Delayed Submission of Specified Financial Transactions (SFT) Statements."
+  },
+  {
+   "id": 18,
+   "desc": "Potential Delays and Additional Efforts Due to Company Name Discrepancy in AERB Application."
+  },
+  {
+   "id": 19,
+   "desc": "Our Company has experienced multiple instances of minor delays in filing of returns required under the CGST Act, 2017, and Income-tax Act, 1961."
+  },
+  {
+   "id": 20,
+   "desc": "We generate certain revenues from the arrangements with government sponsored health schemes, any adverse change in these regulations/government policies related to such schemes may adversely affect our business, results of operations, cash flows and prospects."
+  },
+  {
+   "id": 21,
+   "desc": "Our lenders have a charge over our movable and immoveable properties in respect of finance availed by us."
+  },
+  {
+   "id": 22,
+   "desc": "Our Promoters and Promoter Group will be able to exercise significant influence and control over our operations after the issue and may have interests that are different from those of our other shareholders."
+  },
+  {
+   "id": 23,
+   "desc": "Our Promoter is involved in a number of businesses, in her personal capacities, which are independent of our Company, and we may not be aware of events or circumstances related to the Promoters that could have a negative impact on our businesses."
+  },
+  {
+   "id": 24,
+   "desc": "Delay in receipt of payment from our patients / customers/insurance companies and government bodies may affect our cash flows, which may, in turn affect our financial condition and results of operations."
+  },
+  {
+   "id": 25,
+   "desc": "The failure to maintain the quality of services provided at our facilities may negatively impact our brand or reputation."
+  },
+  {
+   "id": 26,
+   "desc": "If we fail to achieve favourable pricing on medical consumables, pharmacy items, drugs, and surgical instruments from our suppliers or are unable to pass on any cost increases to our payers, our profitability could be materially and adversely affected."
+  },
+  {
+   "id": 27,
+   "desc": "Our Company is dependent on limited number of external suppliers for its medicine and consumables requirements. Any delay or failure on the part of such suppliers to deliver products at acceptable prices, may adversely affect our business, profitability and reputation."
+  },
+  {
+   "id": 28,
+   "desc": "We administer certain educational courses to student's post-MBBS and doctors. Resultantly, we are required to meet accreditation requirements and standards stipulated by third parties as a result. Failure to meet such requirements and standards could result in our being unable to provide these courses."
+  },
+  {
+   "id": 29,
+   "desc": "We may not be able to protect our brand name and trademark."
+  },
+  {
+   "id": 30,
+   "desc": "Our insurance coverage may not adequately protect us against potential risk, and this may have a material adverse effect on our business."
+  },
+  {
+   "id": 31,
+   "desc": "Certain of our Promoters, Directors and Key Managerial Personnel and members of senior management hold Equity Shares in our Company and are therefore interested in our performance in addition to their remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 32,
+   "desc": "Some of the details mentioned in the respective KYC Documents of our promoters and Directors are not same as other KYC documents.\r\n"
+  },
+  {
+   "id": 33,
+   "desc": "The experience of our Promoters, Mosesjoseph Arunkumar and Fenn Kavitha Fenn Arunkumar, is substantiated based on their degree certificates and undertakings, as they are unable to locate their experience certificates."
+  },
+  {
+   "id": 34,
+   "desc": "Its ability to provide high- quality healthcare depends on effective capital management, optimising occupancy rate, and controlling operating costs. Any significant increase in these costs could adversely impact the company business, financial condition and overall operations."
+  },
+  {
+   "id": 35,
+   "desc": "Its faces competition from other hospitals and healthcare facilities. If the company unable to compete effectively, its business and results of operations may be materially and adversely affected."
+  },
+  {
+   "id": 36,
+   "desc": "Any downtime for maintenance and repair of it medical equipment could lead to business interruptions that could be expensive and harmful to our reputation and to the company business."
+  },
+  {
+   "id": 37,
+   "desc": "Any downtime for maintenance and repair of its medical equipment could lead to business interruptions that could be expensive and harmful to our reputation and to the company business."
+  },
+  {
+   "id": 38,
+   "desc": "The company mays be subject to manpower unrest, slowdowns and work stoppages, which could affect its reputation, business, financial condition and results of operations."
+  },
+  {
+   "id": 39,
+   "desc": "Changes in healthcare laws, rules and regulations may materially adversely affect its business."
+  },
+  {
+   "id": 40,
+   "desc": "The deployment of funds raised through this Issue shall not be subject to any monitoring agency and shall be purely dependent on the discretion of the management of the Company."
+  },
+  {
+   "id": 41,
+   "desc": "The company has in past entered into related party transactions and its mays continue to do so in the future."
+  },
+  {
+   "id": 42,
+   "desc": "The company has not identified any alternate source of funding and hence any failures or delay on its part to mobilize the required resources or any shortfall in the Issue proceeds may delay the implementation schedule."
+  },
+  {
+   "id": 43,
+   "desc": "Its funding requirements and the proposed deployment of Net Proceeds have not been appraised by any bank or financial institution or any other independent agency and the company management will have broad discretion over the use of the Net Proceeds.\r\n"
+  },
+  {
+   "id": 44,
+   "desc": "Any variation in the utilizations of the Net Proceeds would be subject to certain compliance requirements, including prior shareholders' approval."
+  },
+  {
+   "id": 45,
+   "desc": "The determination of the Prices Band is based on various factors and assumptions and the Issue Price of the Equity Shares may not be indicative of the market price of the Equity Shares upon listing on the Stock Exchanges."
+  },
+  {
+   "id": 46,
+   "desc": "Its hospital is susceptible to risks arising on account of fire and other incidents."
+  },
+  {
+   "id": 47,
+   "desc": "The average cost of acquisition of Equity Shares by its Promoters, could be lower than the price determineds at time of filing the Draft Red Herring Prospectus."
+  },
+  {
+   "id": 48,
+   "desc": "The company mays not be successful in implementing its business strategies."
+  },
+  {
+   "id": 49,
+   "desc": "Its ability to pay dividends in the future will depend upon future earnings, financial condition, cash flows, working capital requirements and capital expenditures."
+  },
+  {
+   "id": 50,
+   "desc": "Requirements of being a listed company may strain its resources."
+  },
+  {
+   "id": 51,
+   "desc": "Certain key performance indicators for certain listed industry peers included in this Draft Red Herring Prospectus have been sourced from public sources and there is no assurance that such financial and other industry information is complete."
+  },
+  {
+   "id": 52,
+   "desc": "The company cannot guarantee the accuracy or completeness of facts and other statistics with respect to India, the Indian economy and industry in which its operate contained in the Draft Red Herring Prospectus."
+  },
+  {
+   "id": 53,
+   "desc": "The trading volumes and market price of the equity shares may be volatile following the issue."
+  },
+  {
+   "id": 54,
+   "desc": "There are restrictions on daily weekly monthly movement in the price of the equity shares, which may adversely affect the shareholder's ability to sell for the price at which it can sell, equity shares at a particular point in time."
+  },
+  {
+   "id": 55,
+   "desc": "The Equity Shares have never been publicly traded, and, after the issue, the equity shares may experience price and volume fluctuations, and an active trading market for the equity shares may not developes. Further, the price of the equity shares may be volatile, and you may be unable to resell the equity shares at or above the issue price, or at all.\r\n"
+  },
+  {
+   "id": 56,
+   "desc": "There is no guarantee that its Equity Shares will be listed on the SME Platform of BSE Limited in a timely manner or at all."
+  },
+  {
+   "id": 57,
+   "desc": "There are restrictions on daily movements in the price of the Equity Shares, which mays adversely affect a shareholder's ability to sell, or the price at which it can sell, Equity Shares at a particular point in time."
+  },
+  {
+   "id": 58,
+   "desc": "The investors will not be able to sell immediately on an Indian stocks exchange any of the Equity Shares they purchase in the Issue."
+  },
+  {
+   "id": 59,
+   "desc": "Any futures issuance of Equity Shares may dilute the investors' shareholdings or sales of its Equity Shares by its Promoters or Promoter Group may adversely affect the trading price of the company Equity Shares."
+  },
+  {
+   "id": 60,
+   "desc": "You may be subject to Indian taxes arising out of capital gains on sale of Equity Shares."
+  },
+  {
+   "id": 61,
+   "desc": "Investors including non-institutional investors and Corporate Bodies are not permitted to withdraw or lower their Applications (in terms of quantity of Equity Shares or the Amount) at any stages after submitting an Application."
+  },
+  {
+   "id": 62,
+   "desc": "Applicants to this Issue are not allowed to withdraw their Applications after the Issues Closing Date."
+  },
+  {
+   "id": 63,
+   "desc": "Rights of shareholders under Indian laws may be more limited than under the laws of other jurisdictions."
+  },
+  {
+   "id": 64,
+   "desc": "Pursuant to listing of the Equity Shares, the company mays be subject to pre-emptive surveillance measures like Additional Surveillance Measure (ASM) and Graded Surveillance Measures (GSM) by the Stock Exchanges in order to enhance market integrity and safeguard the interest of investors."
+  },
+  {
+   "id": 65,
+   "desc": "The company intend to utilize a portion of the Net Proceeds for setting up the Proposed Radiation Oncology Centre adjacent to\r\nthe current hospital campus. The company is yet to place orders for medical equipments and apply for requisite government approvals\r\nfor the Proposed Radiation Oncology Centre. If the company is unable to commission its Proposed Radiation Oncology Centre\r\nwithout time and cost overruns or unable to adhere to the schedule of implementation, it may adversely affect its business,\r\nresults of operations and financial conditions."
+  },
+  {
+   "id": 66,
+   "desc": "The company is required to obtain statutory and regulatory approvals, licenses or permits for its proposed radiation oncology\r\ncentre. If the company fails to obtain, maintain or renew its statutory and regulatory approvals or permits,the company's business, results of\r\noperations, financial condition, and cash flows could be adversely affected."
+  },
+  {
+   "id": 67,
+   "desc": "There are outstanding legal proceedings involving the Company. Any adverse decisions could impact its net worth,\r\nprofitability, cashflows and divert management time and attention and have an adverse effect on the company's business, prospects,\r\nresults of operations and financial condition."
+  },
+  {
+   "id": 68,
+   "desc": "The Company did not open a separate bank account for private placements made in the past, utilized the proceeds\r\nfrom the issuance prior filing of Form PAS- 3, and issued private placement offer cum application letter before filing the\r\nForm MGT-14 with registrar and determined the relevant date within 30 days prior to the date of general meeting in violation\r\nof Section 42 of the Companies Act, 2013 and the rules made thereunder, which may have a material adverse effect on its\r\nbusiness."
+  },
+  {
+   "id": 69,
+   "desc": "While generating the UDIN for the Re-audited financial statements for FY 2023-24, the 'Certificate' category was\r\nselected due to unavailability of a specific 'Re-audit' or 'Restatement' option on the ICAI UDIN portal, which may be viewed\r\nas a procedural irregularity."
+  },
+  {
+   "id": 70,
+   "desc": "There may have been certain instances of irregularities, discrepancies and non-compliances with respect to certain\r\ncorporate actions taken by the Company in the past. Consequently, the company may be subject to regulatory actions and penalties."
+  },
+  {
+   "id": 71,
+   "desc": "The company failed to obtain prior shareholder approval for a loan conversion option as required under Section 62(3)\r\nof the Companies Act, 2013 nor did it obtain the necessary valuation report for the same. Any penalty or actions take by\r\nregulatory authorities for such non-compliance may have an adverse impact on its business."
+  },
+  {
+   "id": 72,
+   "desc": "The company is dependents on a number of key personnel, including its Promoters and senior management, and the loss of\r\nor its inability to attract or retain such persons could adversely affect the company's business, financial condition, results of operations\r\nand cash flows."
+  },
+  {
+   "id": 73,
+   "desc": "The company's revenues are significantly dependent on its single hospital in Madurai. Any change in the economic or political\r\ncircumstances in or around the areas of Madurai, could materially affect the company's business, financial condition and results of\r\noperations."
+  },
+  {
+   "id": 74,
+   "desc": "The company generates certain revenues from the arrangements with government sponsored health schemes, any adverse change\r\nin these regulations/government policies related to such schemes may adversely affect its business, results of operations,\r\ncash flows and prospects."
+  },
+  {
+   "id": 75,
+   "desc": "The company is dependents on certain field of specialty for a substantial portion of its revenue, i.e. neurosciences,\r\ninterventional neuro-radiology, trauma services and radiology services. Any material impact on the company's earnings from these\r\nfields will impact its financial condition and results of operations significantly."
+  },
+  {
+   "id": 76,
+   "desc": "Discontinuation of association by doctors and other healthcare professionals with its hospitals for any reason,\r\nand its inability to retain them may adversely affect the company's business and results of operations."
+  },
+  {
+   "id": 77,
+   "desc": "If the company is unable to maintain bed occupancy rates at sufficient levels or if it is underutilized, the company may not be able to\r\ngenerate adequate returns on the company's capital expenditure, which could adversely affect its operating efficiencies and its\r\nprofitability."
+  },
+  {
+   "id": 78,
+   "desc": "The company's revenue is primarily dependent on in-patient treatments, which could decline due to a variety of factors. Any such\r\ndecline will adversely affect its financial condition and results of operations."
+  },
+  {
+   "id": 79,
+   "desc": "The company's Registered Office, Pharmacy, Hostel etc are situated in land not owned by the company. In the event of any disruption of\r\nits rights as licensee / lessee or termination of the agreements with our licensors/ lessors, the company's Business, Financial\r\nCondition and Results of Operations and Cash Flows could be adversely affected."
+  },
+  {
+   "id": 80,
+   "desc": "Failures to obtain or renew approvals, licenses, registrations and permits to operate its business in a timely manner,\r\nor at all, may adversely affect the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 81,
+   "desc": "If the company is unable to keep pace with technological changes, new equipment and service introductions, changes in\r\npatients' needs and evolving industry standards, the company's business and financial condition may be adversely affected."
+  },
+  {
+   "id": 82,
+   "desc": "There is a slight likelihood that the Income Tax Survey could be reopened, potentially impacting the hospital's\r\nfinancial health."
+  },
+  {
+   "id": 83,
+   "desc": "There is a possibility of Penalties for Delayed Submission of Specified Financial Transactions (SFT) Statements\r\nwhich might affect financial health of the Company."
+  },
+  {
+   "id": 84,
+   "desc": "The Company has experienced multiple instances of minor delays in filing of returns required under the CGST Act,\r\n2017, and Income-tax Act, 1961 and the company cannot guarantee that this might not happen in future."
+  },
+  {
+   "id": 85,
+   "desc": "The company's lenders have a charge over its movable and immoveable properties in respect of finance availed by the company and and\r\nin the event of any default under the company's existing financing arrangements, the company's lenders hold a prior charge over substantially\r\nof its movable and immovable properties, which could lead to foreclosure, seizure of assets, and a material adverse effect\r\non its business operations and financial condition."
+  },
+  {
+   "id": 86,
+   "desc": "The company's Promoters and Promoter Group will be able to exercise significant influence and control over its operations\r\nafter the issue and may have interests that are different from those of its other shareholders."
+  },
+  {
+   "id": 87,
+   "desc": "The company's Promoter is involved in a number of businesses, in her personal capacities, which are independent of its\r\nCompany, and the company may not be aware of events or circumstances related to the Promoters that could have a negative impact\r\non its businesses."
+  },
+  {
+   "id": 88,
+   "desc": "Delay in receipt of payment from the company's patients / customers/insurance companies and government bodies may affect\r\nits cash flows, which may, in turn affect the company's financial condition and results of operations."
+  },
+  {
+   "id": 89,
+   "desc": "The failures to maintain the quality of services provided at its facilities may negatively impact the company's brand or reputation\r\nand operations of its business."
+  },
+  {
+   "id": 90,
+   "desc": "If the company fails to achieve favourable pricing on medical consumables, pharmacy items, drugs, and surgical instruments\r\nfrom its suppliers or are unable to pass on any cost increases to its payers, the company's profitability could be materially and\r\nadversely affected."
+  },
+  {
+   "id": 91,
+   "desc": "The Company is dependent on limited number of external suppliers for its medicine and consumables requirements.\r\nAny delay or failures on the part of such suppliers to deliver products at acceptable prices or failures of third parties to meet their obligation may adversely affect its business, profitability and reputation."
+  },
+  {
+   "id": 92,
+   "desc": "The company administers certain educational courses to student's post-MBBS and doctors. Resultantly, the company is required to meet\r\naccreditation requirements and standards stipulated by third parties as a result. Failures to meet such requirements and\r\nstandards could result in discontinuation of each educational courses and which can ultimately effect on financials of the\r\nCompany"
+  },
+  {
+   "id": 93,
+   "desc": "The company may may fails to protect its intellectual property rights and may be exposed to misappropriation and\r\ninfringement claims by third parties, which may have an adverse effect on its business and reputation."
+  },
+  {
+   "id": 94,
+   "desc": "The company's insurance coverage may not adequately protect the company against potential risk, and this may have a material adverse\r\neffect on its business."
+  },
+  {
+   "id": 95,
+   "desc": "Certain of its Promoters, Directors and Key Managerial Personnel and members of senior management hold Equity\r\nShares in the Company and are therefore interested in the company's performance in addition to their remuneration and\r\nreimbursement of expenses."
+  },
+  {
+   "id": 96,
+   "desc": "Some of the details mentioned in the respective KYC Documents of its Promoters and Directors are not same as other\r\nKYC documents which may result in verification or compliance challenges."
+  },
+  {
+   "id": 97,
+   "desc": "The experience of its Promoters, Mosesjoseph Arunkumar and Fenn Kavitha Fenn Arunkumar, is substantiated\r\nbased on their degree certificates and undertakings, as they are unable to locate their experience certificates which may\r\nhinder independent verification and attract regulatory scrutiny."
+  },
+  {
+   "id": 98,
+   "desc": "The company's ability to provide high- quality healthcare depends on effective capital management, optimising occupancy rate,\r\nand controlling operating costs. Any significant increase in these costs could adversely impact its business, financial\r\ncondition and overall operations."
+  },
+  {
+   "id": 99,
+   "desc": "The company faces competition from other hospitals and healthcare facilities. If the company is unable to compete effectively, the company's\r\nbusiness and results of operations may be materially and adversely affected."
+  },
+  {
+   "id": 100,
+   "desc": "Most of its radiology and diagnostic imaging equipment contain radioactive and nuclear materials or emit radiation\r\nduring operation which could make the company liable for damages."
+  },
+  {
+   "id": 101,
+   "desc": "Any downtime for maintenance and repair of its medical equipment could lead to business interruptions that\r\ncould be expensive and harmful to the company's reputation and to its business."
+  },
+  {
+   "id": 102,
+   "desc": "The company may be subject to manpower unrest, slowdowns and work stoppages, which could affect its reputation, business,\r\nfinancial condition and results of operations."
+  },
+  {
+   "id": 103,
+   "desc": "Changes in healthcare laws, rules and regulations may materially adversely affect its business."
+  },
+  {
+   "id": 104,
+   "desc": "The deployment of funds raised through this Issue shall not be subject to any monitoring agency and shall be purely\r\ndependent on the discretion of the management of the Company the company cannot entirely rule out the risk of unintended deviations\r\nin their use"
+  },
+  {
+   "id": 105,
+   "desc": "The company has in past entered into related party transactions and the company may continue to do so in the future, however, there can\r\nbe no assurance that such transactions, individually or taken together, will not have an adverse effect on its business, prospects,\r\nresults of operations and financial conditions."
+  },
+  {
+   "id": 106,
+   "desc": "The company has not identified any alternate source of funding and hence any failures or delay on its part to mobilize the\r\nrequired resources or any shortfall in the Issue proceeds may delay the implementation schedule, the company's growth plans, business\r\noperations and financial conditions."
+  },
+  {
+   "id": 107,
+   "desc": "The company's funding requirements and the proposed deployment of Net Proceeds have not been appraised by any bank or\r\nfinancial institution or any other independent agency and its management will have broad discretion over the use of the\r\nNet Proceeds."
+  },
+  {
+   "id": 108,
+   "desc": "Any variation in the utilization of the Net Proceeds would be subject to certain compliance requirements,\r\nincluding prior shareholders' approval."
+  },
+  {
+   "id": 109,
+   "desc": "The determination of the Price Band is based on various factors and assumptions and the Issue Price of the Equity\r\nShares may not be indicative of the market price of the Equity Shares upon listing on the Stock Exchanges"
+  },
+  {
+   "id": 110,
+   "desc": "The company's hospital is susceptible to risks arising on account of fire and other incidents which might lead to additional\r\nliabilities, litigations and that will effect the Company's financial conditions."
+  },
+  {
+   "id": 111,
+   "desc": "The average cost of acquisition of Equity Shares by its Promoters, could be lower than the price determined at time\r\nof filing the Red Herring Prospectus"
+  },
+  {
+   "id": 112,
+   "desc": "The Company's success depends on successful implementation of its business strategies and the company might not be\r\nsuccessful in implementing these strategies successfully that may affect its potential future growth."
+  },
+  {
+   "id": 113,
+   "desc": "The company's ability to pay dividends in the future will depend upon future earnings, financial condition, cash flows, working\r\ncapital requirements and capital expenditures."
+  },
+  {
+   "id": 114,
+   "desc": "The company is not a publicly listed company, the company has not historically operated under the heightened scrutiny and regulatory\r\nobligations typically associated with public listing. Meeting such requirements may place a considerable demand on its\r\nresources"
+  },
+  {
+   "id": 115,
+   "desc": "Certain key performance indicators for certain listed industry peers included in this Red Herring Prospectus have\r\nbeen sourced from public sources and there is no assurance that such financial and other industry information is complete."
+  },
+  {
+   "id": 116,
+   "desc": "The company cannot guarantee the accuracy or completeness of facts and other statistics with respect to India, the Indian\r\neconomy and industry in which the company operates contained in the Red Herring Prospectus."
+  },
+  {
+   "id": 117,
+   "desc": "The trading volume and market price of the equity shares may be volatile following the issue."
+  },
+  {
+   "id": 118,
+   "desc": "There are restrictions on daily weekly monthly movement in the price of the equity shares, which may adversely affect\r\nthe shareholder's ability to sell for the price at which it can sell, equity shares at a particular point in time."
+  },
+  {
+   "id": 119,
+   "desc": "The Equity Shares have never been publicly traded, and, after the issue, the equity shares may experience price and\r\nvolume fluctuations, and an active trading market for the equity shares may not develop. Further, the price of the equity\r\nshares may be volatile, and you may be unable to resell the equity shares at or above the issue price, or at all."
+  },
+  {
+   "id": 120,
+   "desc": "There is no guarantee that the company's Equity Shares will be listed on the SME Platform of BSE Limited in a timely manner\r\nor at all."
+  },
+  {
+   "id": 121,
+   "desc": "There are restrictions on daily movements in the price of the Equity Shares, which may adversely affect a\r\nshareholder's ability to sell, or the price at which it can sell, Equity Shares at a particular point in time."
+  },
+  {
+   "id": 122,
+   "desc": "The investors will not be able to sell immediately on an Indian stock exchange any of the Equity Shares they purchase\r\nin the Issue."
+  },
+  {
+   "id": 123,
+   "desc": "Any future issuance of Equity Shares may dilute the investors' shareholdings or sales of our Equity Shares by its\r\nPromoters or Promoter Group may adversely affect the trading price of the company's Equity Shares."
+  },
+  {
+   "id": 124,
+   "desc": "You may be subject to Indian taxes arising out of capital gains on sale of Equity Shares."
+  },
+  {
+   "id": 125,
+   "desc": "Investors including non-institutional investors and Corporate Bodies are not permitted to withdraw or lower their\r\nApplications (in terms of quantity of Equity Shares or the Amount) at any stage after submitting an Application."
+  },
+  {
+   "id": 126,
+   "desc": "Applicants to this Issue are not allowed to withdraw their Applications after the Issue Closing Date."
+  },
+  {
+   "id": 127,
+   "desc": "Rights of shareholders under Indian law may be more limited than under the laws of other jurisdictions"
+  },
+  {
+   "id": 128,
+   "desc": "Pursuant to listing of the Equity Shares, the company may be subject to pre-emptive surveillance measures like Additional\r\nSurveillance Measure (ASM) and Graded Surveillance Measures (GSM) by the Stock Exchanges in order to enhance market\r\nintegrity and safeguard the interest of investors"
+  },
+  {
+   "id": 129,
+   "desc": "The company's Equity Shares are quoted in Indian Rupees in India, and therefore investors may be subject to potential losses\r\narising out of exchange rate risk on the Indian Rupee and risks associated with the conversion of Indian Rupee proceeds\r\ninto foreign currency"
+  }
+ ],
+ "about": "With an objective to provide comprehensive range of neurosurgery and neurology services, Mosesjoseph Arunkumar established a hospital in the name of `Hannah Joseph Hospital' as a sole proprietorship in Madurai town of Tamil Nadu, in 2008. On September 9, 2008, the hospital became a member of Nursing Homes and Hospital Board, Indian Medical Association Tamil Nadu State.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 4000,
+   "amt": 280000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 4000,
+   "amt": 280000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 6000,
+   "amt": 420000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 14000,
+   "amt": 980000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 16000,
+   "amt": 1120000
+  }
+ ],
+ "slug": "hannah-joseph-hospital-ltd"
+}

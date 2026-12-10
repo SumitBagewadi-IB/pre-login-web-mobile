@@ -1,0 +1,422 @@
+{
+ "compDetails": {
+  "ipoId": 95925,
+  "compName": "Vivid Electromech Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE24H301028",
+  "slug": "vivid-electromech-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-03-25",
+  "endDt": "2026-03-30",
+  "listedDt": "2026-04-07",
+  "allotDt": "2026-04-02",
+  "creditOfShares": "2026-04-06",
+  "initiationOfRefunds": "2026-04-06",
+  "compCategory": "SME",
+  "lowLt": 528,
+  "uppLt": 555,
+  "lotSize": 240,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 130.54
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 194.81,
+    "totalProfit": 31.61,
+    "totalRevenue": 200.14
+   },
+   {
+    "year": 2025,
+    "totalAssets": 115.31,
+    "totalProfit": 19.52,
+    "totalRevenue": 155.32
+   },
+   {
+    "year": 2024,
+    "totalAssets": 62.38,
+    "totalProfit": 4.28,
+    "totalRevenue": 88.91
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-03-25",
+   "qib": 1.94516129032258,
+   "nii": 1.36661384046487,
+   "employee": 0,
+   "retail": 0.36441717791411,
+   "total": 1.05418508484244
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Integrated Manufacturing Facilities."
+  },
+  {
+   "id": 2,
+   "desc": "Diverse Product Portfolio with wide geographic reach."
+  },
+  {
+   "id": 3,
+   "desc": "Strategic Partnerships with leading brands."
+  },
+  {
+   "id": 4,
+   "desc": "Commitment to Quality Control and Safety."
+  },
+  {
+   "id": 5,
+   "desc": "Growing Presence in the Data Centre Segment."
+  },
+  {
+   "id": 6,
+   "desc": "Experienced promoters and senior management team."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company's business is significantly dependent on the availability and cost of key raw materials such as CRCA sheets, GI sheets,\r\naluminum, copper, and switchgears. Volatility in their prices or disruption in supply may adversely affect its business,\r\nfinancial condition, results of operations, and cash flows."
+  },
+  {
+   "id": 2,
+   "desc": "The company is dependent on a limited number of suppliers located within a concentrated geographical region for the supply of the company's\r\nraw materials, and the company does not have long-term agreements with most of its suppliers. Any disruption in supply, increase in\r\nprices, or adverse developments in the region could materially and adversely affect the company's business, financial condition and\r\nresults of operations."
+  },
+  {
+   "id": 3,
+   "desc": "The company is dependent on a few customers for a major part of its revenues. Further the company does not have any long-term commitments\r\nfrom customers and any failures to continue the company's existing arrangements could adversely affect its business and results of\r\noperations."
+  },
+  {
+   "id": 4,
+   "desc": "If there are delays in setting up the Proposed manufacturing unit or if the costs of setting up and the possible time or cost\r\noverruns related to the Proposed manufacturing unit or the purchase of plant and machinery for the Proposed\r\nmanufacturing unit are higher than expected, it could have a material adverse effect on the company's financial condition, results of\r\noperations and growth prospects."
+  },
+  {
+   "id": 5,
+   "desc": "The company is yet to place final orders for a portion of the capital expenditure relating to the company's proposed manufacturing facility. Any\r\ndelay in procurement, installation or cost escalation may adversely affect the implementation of its expansion plan and the company's\r\nbusiness, financial condition and results of operations."
+  },
+  {
+   "id": 6,
+   "desc": "The company's business is dependent on the continuous and efficient operation of its manufacturing units. Any disruption, breakdown\r\nor failures of critical machinery, disruption in power supply, or temporary shutdown of the company's facilities may have a material\r\nadverse effect on the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 7,
+   "desc": "The company is dependent on its arrangement with ABB India Limited for manufacturing and integrating ArTu K low-voltage\r\nswitchboards, and any modification, suspension, or non-renewal of this arrangement may materially and adversely affect\r\nits business, results of operations and financial condition."
+  },
+  {
+   "id": 8,
+   "desc": "Any failures to meet stringent quality, safety, or compliance standards, or any defects in the company's products or warranty-related\r\nobligations, could result in financial losses, reputational harm, and an adverse impact on the company's business, financial condition,\r\nand results of operations."
+  },
+  {
+   "id": 9,
+   "desc": "The company's operations are subject to high working capital requirements. If the company is unable to generate sufficient cash flows to allow\r\nthe company to make required payments, there may be an adverse effect on the company's results of operations."
+  },
+  {
+   "id": 10,
+   "desc": "The company's proposed new manufacturing facility may not achieve the expected capacity utilization, breakeven, or profitability, and\r\nmarket demand for its products may not absorb the additional supply, which may adversely affect its business, financial\r\ncondition, results of operations, and cash flows"
+  },
+  {
+   "id": 11,
+   "desc": "The Company is party to certain legal proceedings. Any adverse decision in such proceedings may have a material adverse\r\neffect on the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 12,
+   "desc": "The company's business is dependent on demand from key industries such as electrical, infrastructure, renewable energy, and\r\nmanufacturing, and any slowdown or disruption in these sectors could materially and adversely affect its business,\r\nfinancial condition, results of operations, and growth prospects."
+  },
+  {
+   "id": 13,
+   "desc": "The company's current order book may not be indicative of future revenues or growth. Any cancellation, modification, delay in\r\nexecution or non-payment in respect of its orders could adversely affect the company's business, cash flows and results of operations."
+  },
+  {
+   "id": 14,
+   "desc": "The company's revenue and operations are concentrated in certain geographical regions, particularly Maharashtra, and any adverse\r\ndevelopments in these regions may adversely affect its business, results of operations and financial condition. Further, the company's\r\ninability to successfully expand into new markets may impact its growth prospects."
+  },
+  {
+   "id": 15,
+   "desc": "The company is exposed to counterparty credit risk, and any delay or default in payment by the company's customers may adversely affect its\r\nworking capital, cash flows, and results of operations."
+  },
+  {
+   "id": 16,
+   "desc": "The Company has encountered certain issues and discrepancies in its corporate records and regulatory compliance, which\r\npresent potential risks."
+  },
+  {
+   "id": 17,
+   "desc": "Certain of the company's corporate records relating to forms filed with the Registrar of Companies prior to the year 2006 in respect of\r\nAllotment of Equity Shares, appointment of Statutory Auditor, appointment & resignation of directors (if any), Change in\r\nregistered office, filing of financial statements & annual returns etc. and other certain records are not traceable."
+  },
+  {
+   "id": 18,
+   "desc": "The company's business operations depends on the availability and retention of skilled technical workforce, and any failures to attract,\r\ntrain, or retain such talent may adversely affectits business, results of operations, and financial condition."
+  },
+  {
+   "id": 19,
+   "desc": "Changes in technology may render its current fleet of equipment and systems obsolete and require the company to make substantial\r\ncapital investments."
+  },
+  {
+   "id": 20,
+   "desc": "The Company requires several statutory and regulatory approvals in respect of its operations. Failures to obtain or maintain\r\nlicenses, registrations, permits and approvals may affect the company's business and results of operations."
+  },
+  {
+   "id": 21,
+   "desc": "The Company had negative cash flows in the past, details of which are given below. Sustained negative cash flow could\r\nimpact its growth and business. The company has experienced negative cash flows in the past which have been set out below."
+  },
+  {
+   "id": 22,
+   "desc": "Inventories and trade receivables constitute a significant portion of the company's current assets, and any failures to manage them\r\neffectively could adversely affect its business, financial condition, results of operations, and cash flows."
+  },
+  {
+   "id": 23,
+   "desc": "Certain Offices of the company operates from a premise taken by the company on lease basis. If the company is unable to comply with the\r\nterms of the lease deed, the same may adversely affect the Company's ability to operate its current operations thus affecting\r\nits financial performance."
+  },
+  {
+   "id": 24,
+   "desc": "The Objects of the Offer for which funds are being raised have not been appraised by any bank or financial institution. Any\r\nvariation between the estimation and actual expenditure as estimated by the management could result in execution delays\r\nor influence its profitability adversely."
+  },
+  {
+   "id": 25,
+   "desc": "The company's leased premises at Navi Mumbai, which are not being used as its factory or as an active place of business, are subject\r\nto litigation and non-compliance with lease conditions, which may expose the company to legal and financial risks."
+  },
+  {
+   "id": 26,
+   "desc": "The company operates in a labour-intensive industry and are subject to stringent labour laws, and any strike, work stoppage, or\r\nincreased wage demand by the company's employees or disputes with its workforce could adversely affect the company's business, financial\r\ncondition, results of operations, and cash flows."
+  },
+  {
+   "id": 27,
+   "desc": "The company's ability to effectively utilize its installed manufacturing capacities is subject to various factors, and the disclosed capacity\r\nand utilization levels are based on management estimates and assumptions that may differ from actual performance."
+  },
+  {
+   "id": 28,
+   "desc": "If the company is unable to manage its growth effectively and further expand into new markets the company's business, future financial\r\nperformance and results of operations could be materially and adversely affected."
+  },
+  {
+   "id": 29,
+   "desc": "Any failures to protect or enforce the company's rights to own or use trademarks and brand names and identities could have an adverse\r\neffect on the company's business and competitive position."
+  },
+  {
+   "id": 30,
+   "desc": "The Company is exposed to risks relating to improper or delayed installation and commissioning of products, which may\r\nadversely affect its reputation, operations, and financial performance."
+  },
+  {
+   "id": 31,
+   "desc": "Any Penalty or demand raised by statutory authorities in future will affect its financial position of the Company."
+  },
+  {
+   "id": 32,
+   "desc": "The Statutory Auditor of the Company have included certain remarks in their CARO Report."
+  },
+  {
+   "id": 33,
+   "desc": "The Company may not be successful in penetrating new export markets, and the company is also exposed to foreign exchange\r\nfluctuation risks."
+  },
+  {
+   "id": 34,
+   "desc": "The company's contingent liabilities and commitments as stated in the company's Restated Financial Statements could affect its financial\r\ncondition."
+  },
+  {
+   "id": 35,
+   "desc": "The company's Business is Subject to Seasonality, with a Significant Portion of Revenues Typically Earned in the Second Half of Each\r\nFiscal Year, Which May Result in Volatility in the company's Results of Operations and Cash Flows"
+  },
+  {
+   "id": 36,
+   "desc": "The company's PAT and PAT margins have fluctuated in the past and may not be sustainable in the future"
+  },
+  {
+   "id": 37,
+   "desc": "The company is dependent on third-party transportation providers for delivery of its raw materials and finished products, and any\r\ndisruption or increase in related costs may adversely affect the company's business, financial condition, results of operations and\r\nprospects."
+  },
+  {
+   "id": 38,
+   "desc": "Activities involving the company's manufacturing process can cause injury to people or property in certain circumstances. A significant\r\ndisruption at any of its manufacturing facility may adversely affect the company's production schedules, costs, sales and ability to\r\nmeet customer demand."
+  },
+  {
+   "id": 39,
+   "desc": "The company operates in a competitive business environment with relatively low entry barriers, and the company's inability to compete effectively\r\nor adapt to technological changes may materially and adversely affect its business, results of operations, financial condition\r\nand cash flows."
+  },
+  {
+   "id": 40,
+   "desc": "The company's operations are subject to risks inherent in the company's business, and its insurance coverage may not adequately protect the company\r\nagainst all potential losses."
+  },
+  {
+   "id": 41,
+   "desc": "The company's operations are energy-intensive, and any disruption in power supply or significant increase in electricity costs could\r\nadversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 42,
+   "desc": "The company's profitability and business operations are significantly dependent on its ability to anticipate industry trends and\r\ncustomer requirements, and any failures to do so may adversely affect its business, financial condition, results of operations,\r\ncash flows, and reputation."
+  },
+  {
+   "id": 43,
+   "desc": "The Company will not receive any proceeds from the Offer for Sale portion, and the Selling Shareholder shall be entitled to\r\nthe Offer Proceeds to the extent of the Equity Shares offered by the Selling Shareholder in the Offer for Sale."
+  },
+  {
+   "id": 44,
+   "desc": "The company's historical performance is not indicative of its future growth or financial results and the company may not be able to sustain its\r\nhistorical growth rates."
+  },
+  {
+   "id": 45,
+   "desc": "The company's Group Company had incurred losses and any operating losses in the future could adversely affect the results of\r\noperations and financial conditions of its group company."
+  },
+  {
+   "id": 46,
+   "desc": "The company is subject to restrictive covenants under its credit facilities that limit the company's operational flexibility."
+  },
+  {
+   "id": 47,
+   "desc": "The company has incurred indebtedness which exposes us to various risks which may have an effect on its business and results of\r\noperations."
+  },
+  {
+   "id": 48,
+   "desc": "Compliance with and changes in safety, health and environmental laws and regulations may adversely affect its  business,\r\nprospects, financial condition and results of operations."
+  },
+  {
+   "id": 49,
+   "desc": "The company is dependent on the company's Board, Promoters, key managerial personnel and senior management, and the loss of, or the company's\r\ninability to attract or retain, such persons could affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 50,
+   "desc": "The company's business is exposed to risks arising from employee misconduct, fraud, theft, negligence, or damage to the company's inventory\r\nand assets, which may be difficult to detect and could adversely affect its operations, financial performance, and reputation."
+  },
+  {
+   "id": 51,
+   "desc": "The company may not be successful in implementing its business strategies."
+  },
+  {
+   "id": 52,
+   "desc": "Loans availed by the Company has been secured on personal guarantees of its Director. the company's business, financial condition,\r\nresults of operations, cash flows and prospects may be adversely affected in case of invocation of any personal guarantees\r\nprovided by its Directors."
+  },
+  {
+   "id": 53,
+   "desc": "Excessive dependence on ICICI Bank Limited and Kotak Mahindra Bank Limited in respect of Loan facilities obtained by\r\nthe Company."
+  },
+  {
+   "id": 54,
+   "desc": "The company's lenders have charge over properties in respect of finance availed by the company."
+  },
+  {
+   "id": 55,
+   "desc": "The company's estimates and forward-looking statements may prove to be inaccurate."
+  },
+  {
+   "id": 56,
+   "desc": "The company's directors have no prior experience in managing a listed company, which may pose challenges in complying with\r\nregulatory requirements."
+  },
+  {
+   "id": 57,
+   "desc": "The company has not identified any alternate source of funding and hence any failures or delay on its part to mobilize the required\r\nresources or any shortfall in the Offer proceeds may delay the implementation schedule."
+  },
+  {
+   "id": 58,
+   "desc": "Adverse publicity regarding the company's products could negatively impact its."
+  },
+  {
+   "id": 59,
+   "desc": "Fraud, theft, or damage to the company's inventory and assets could materially and adversely affect its results of operations and\r\nfinancial condition."
+  },
+  {
+   "id": 60,
+   "desc": "The company has in the past entered into related party transactions and may continue to do so in the future. There can be no\r\nassurance that such transactions, individually or in the aggregate, will not have an adverse effect on the Company's\r\nfinancial condition and results of operations."
+  },
+  {
+   "id": 61,
+   "desc": "If the company fails to maintain an effective system of internal controls, the company's ability to manage operations and accurately report its\r\nfinancial results may be adversely affected."
+  },
+  {
+   "id": 62,
+   "desc": "The company's ability to pay any dividends will depends upon future earnings, financial condition, cash flows, working capital\r\nrequirements and capital expenditures."
+  },
+  {
+   "id": 63,
+   "desc": "Any future issuance or sale of Equity Shares by the Company or significant shareholders may dilute your shareholding and\r\nadversely affect the trading price of its Equity Shares."
+  },
+  {
+   "id": 64,
+   "desc": "Certain data mentioned in this Red Herring Prospectus has not been independently verified."
+  },
+  {
+   "id": 65,
+   "desc": "The average cost of acquisition of Equity Shares by the company's Promoters, is lower than the faces value of Equity Share."
+  },
+  {
+   "id": 66,
+   "desc": "The company's Promoters and the Promoter Group will jointly continue to retain majority shareholding in the Company post offer,\r\nwhich will allow them to determine the outcome of the matters requiring the approval of shareholders."
+  },
+  {
+   "id": 67,
+   "desc": "The Offer price of its Equity Shares may not be indicative of the market price of the company's Equity Shares after the Offer and the\r\nmarket price of its Equity Shares may decline below the Offer price and you may not be able to sell your Equity Shares at\r\nor above the Offer Price."
+  },
+  {
+   "id": 68,
+   "desc": "Industry information included in this Red Herring Prospectus has been derived from industry sources. There can be no\r\nassurance that such third-party statistical, financial and other industry information is complete, reliable or accurate."
+  },
+  {
+   "id": 69,
+   "desc": "The company has issued Equity Shares in the last 12 months at a price lower than the Offer Price."
+  },
+  {
+   "id": 70,
+   "desc": "Significant differences exist between Indian GAAP and other accounting principles, such as Ind AS, IFRS and U.S. GAAP,\r\nwhich may be material to investors' assessments of its financial condition, result of operations and cash flows."
+  },
+  {
+   "id": 71,
+   "desc": "There is no guarantee that the Equity Shares issued pursuant to the Offer will be listed on the SME Platform of NSE (NSE\r\nEmerge) in a timely manner or at all."
+  },
+  {
+   "id": 72,
+   "desc": "The company may be subject to surveillance measures, such as the Additional Surveillance Measures (ASM) and the Graded\r\nSurveillance Measures (GSM) by the Stock Exchanges which may adversely affect trading price of its Equity Shares."
+  },
+  {
+   "id": 73,
+   "desc": "The company may require additional financing in the future, and any equity issuance may lead to dilution of shareholding while debt\r\nfinancing may increase its leverage"
+  },
+  {
+   "id": 74,
+   "desc": "The Equity Shares have never been publicly traded, and, after the Offer, the Equity Shares may experience price and volume\r\nfluctuations, and an active trading market for the Equity Shares may not develop. Further, the price of the Equity Shares\r\nmay be volatile, and you may be unable to resell the Equity Shares at or above the Offer Price, or at all."
+  },
+  {
+   "id": 75,
+   "desc": "Any of the Bidders are not permitted to withdraw or lower their Bids (in terms of quantity of Equity Shares or the Bid\r\nAmount) at any stage after submitting a Bid."
+  }
+ ],
+ "about": "The Company is an ISO 9001:2015, certified manufacturer of Low-Voltage (\"LV\") and Medium-Voltage (\"MV\") electrical panels and automation systems, with over 30 years of operational history. It provides end-to-end solutions including design, fabrication, assembly, testing and commissioning of control and automation systems. Its LV electrical panel product range includes PCC, IMCC, MCC, DG Synchronization, Power Distribution Board and Outdoor Panels, while our MV electrical panel product range covers 3.3 kV to 33 kV panels and includes specialized product such as VCB Panel, Control &amp; Relay Panels, RMG and APFC Panels. Its products, type-tested under IEC standards, cater to sectors including Data Centre &amp; Technology, Infrastructure, Construction &amp; Real Estate including Metro Projects, Solar &amp; Renewable Energy, Industrial Manufacturing and Machinery etc.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 480,
+   "amt": 266400
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 480,
+   "amt": 266400
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 720,
+   "amt": 399600
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 1680,
+   "amt": 932400
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 1920,
+   "amt": 1065600
+  }
+ ],
+ "slug": "vivid-electromech-ltd"
+}

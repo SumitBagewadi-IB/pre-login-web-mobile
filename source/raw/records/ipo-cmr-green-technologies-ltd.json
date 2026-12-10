@@ -1,0 +1,441 @@
+{
+ "compDetails": {
+  "ipoId": 32473,
+  "compName": "CMR Green Technologies Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE00WV01027",
+  "slug": "cmr-green-technologies-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-06-03",
+  "endDt": "2026-06-05",
+  "listedDt": "2026-06-10",
+  "allotDt": "2026-06-08",
+  "creditOfShares": "2026-06-09",
+  "initiationOfRefunds": "2026-06-09",
+  "compCategory": "Mainboard",
+  "lowLt": 182,
+  "uppLt": 192,
+  "lotSize": 78,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 630.62
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 3872.61,
+    "totalProfit": 228.38,
+    "totalRevenue": 8640.19
+   },
+   {
+    "year": 2025,
+    "totalAssets": 2815.87,
+    "totalProfit": 155.05,
+    "totalRevenue": 6669.09
+   },
+   {
+    "year": 2024,
+    "totalAssets": 2247.33,
+    "totalProfit": -844.33,
+    "totalRevenue": 5952.44
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 2742.56,
+    "totalProfit": 126.8,
+    "totalRevenue": 5070.65
+   },
+   {
+    "year": 2025,
+    "totalAssets": 2212.87,
+    "totalProfit": 96.1,
+    "totalRevenue": 4594.76
+   },
+   {
+    "year": 2024,
+    "totalAssets": 2000.12,
+    "totalProfit": -563.45,
+    "totalRevenue": 4280.46
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-06-03",
+   "qib": 270.46163453707,
+   "nii": 172.345152232527,
+   "employee": 18.5334010774092,
+   "retail": 27.0336646077082,
+   "total": 127.04
+  }
+ ],
+ "strength": [
+  {
+   "id": 9,
+   "desc": "Leading recycler in the domestic aluminium recycling industry in India with significant entry barriers,\r\nalso positioned as a critical enabler of the aluminium industry's decarbonization imperative."
+  },
+  {
+   "id": 10,
+   "desc": "Key supplier of liquid aluminium alloy."
+  },
+  {
+   "id": 11,
+   "desc": "Strong and diversified supplier base for sourcing raw materials."
+  },
+  {
+   "id": 12,
+   "desc": "Long-standing relationships with our customers."
+  },
+  {
+   "id": 13,
+   "desc": "Strategic alliances through joint ventures."
+  },
+  {
+   "id": 14,
+   "desc": "Our facilities, technology, quality processes and engineering expertise."
+  },
+  {
+   "id": 15,
+   "desc": "Experienced and qualified management team with people focused culture."
+  },
+  {
+   "id": 16,
+   "desc": "Environment friendly business supported by green technologies and processes with focus on ESG."
+  }
+ ],
+ "risks": [
+  {
+   "id": 68,
+   "desc": "The company depends on a limited number of customers for significant portions of its revenues. For December 31,\r\n2025, 20.93% of the company consolidated revenue from operations was derived from its top 3 customers, and\r\n32.53% was contributed by the company top 5 customers. The loss of one or more of its top customers or\r\nsignificant reduction in production and sales of, or demand for its production from the company significant\r\ncustomers may adversely affect its business, financial condition, result of operations and cash flows."
+  },
+  {
+   "id": 69,
+   "desc": "The company derives a substantial portion of its revenue from the sale of key products such as liquid aluminium\r\nalloys and aluminium alloy ingots which contribute 81.85%, 78.42%, 76.95% and 73.13% of the company revenue\r\nfrom operations excluding export incentives, government subsidy/ other incentive for the nine months\r\nperiod ended December 31, 2025, Fiscal 2025, Fiscal 2024 and Fiscal 2023 respectively and any loss of\r\nsales dues to reduction in demand for these products could adversely affect its business, financial\r\ncondition, results of operations and cash flows. In addition, the company may not be able to diversify into new\r\nproduct lines which may adversely affect its business, revenue from operations, cash flows and financial\r\ncondition."
+  },
+  {
+   "id": 70,
+   "desc": "The company has experienced losses amounting to Rs.8,382.25 million in the Fiscal 2024 and its may continue to\r\nincur losses in the future which could has an adverse effect on its business, results of operations and\r\ncash flows."
+  },
+  {
+   "id": 71,
+   "desc": "The company has experienced negative cash flows from operating activities in previous Fiscals/ period where its \r\noperating cash flows reduced by 224.16% in Fiscal 2024 to Fiscal 2025 and the company cannot assure you that its \r\nwill not experience negative cash flows in future periods. Negative cash flows may adversely affect the company\r\nfinancial condition, results of operations and prospects."
+  },
+  {
+   "id": 72,
+   "desc": "The company has an outstanding proceeding initiated by Enforcement Directorate, Mumbai."
+  },
+  {
+   "id": 73,
+   "desc": "Conflicts of interest may arise out of common business objects shared by the Company and some of its\r\nGroup Companies. Additionally, the company Promoters may has in the past been associated with other companies\r\nwhich may has similar names and may be in the same line of business as that of the Company."
+  },
+  {
+   "id": 74,
+   "desc": "The company Statutory Auditors has included certain matters of emphasis in connection with the Companies\r\n(Auditor's Report) Order, 2020 in the examination report issued in respect of the Restated Consolidated\r\nFinancial Statements."
+  },
+  {
+   "id": 75,
+   "desc": "CCIIPL, CMRC and KAPL which has been identified as a group company of the Company and CCIIPL\r\nand CMRC which has been identified as a joint venture of the Company in terms of the SEBI ICDR\r\nRegulations, has not provided information or any confirmations or undertakings pertaining to itself that\r\nare required to be disclosed in relation to a company identified as a group company and/or joint venture\r\nin this Red Herring Prospectus."
+  },
+  {
+   "id": 76,
+   "desc": "As on December 31, 2025, the company had total borrowings comprising non-current borrowings and current\r\nborrowings aggregating to Rs.13,032.17 million, on a consolidated basis. Its indebtedness and the\r\nconditions and restrictions imposed on the company by its financing agreements could adversely affect the company ability\r\nto conduct its business."
+  },
+  {
+   "id": 77,
+   "desc": "There is outstanding litigation against the Company, its Subsidiaries, the company Directors, its Promoters, the company \r\nKMPs and SMPs, which if determined adversely, could affect its business, cash flows and results of\r\noperations."
+  },
+  {
+   "id": 78,
+   "desc": "Restrictions on import of raw materials into India or export of the company raw materials from the other\r\njurisdictions and an increase in shipment cost may adversely impact its business, cash flows and results\r\nof operations."
+  },
+  {
+   "id": 79,
+   "desc": "The domestic and global metal recycling industry is subject to certain threats and challenges, which if\r\nmaterialize will adversely affect the company business, results of operation, financial condition and cash flows."
+  },
+  {
+   "id": 80,
+   "desc": "The company operations involve melting of aluminium scrap in the furnaces as well as transportation of high\r\ntemperature liquid metal to its customers. These activities can be extremely dangerous and any accident,\r\nincluding any spill-over of high temperature liquid metal could cause serious injury to people or property\r\nand in certain circumstances, even death, during transit and this may adversely affect the company production\r\nschedules, costs, sales and ability to meet customer demand."
+  },
+  {
+   "id": 81,
+   "desc": "The company has recorded sharp decrease in Net worth from Rs.11,951.89 million in Fiscal 2023 to Rs.3,175.35 million\r\nin Fiscal 2024. Such event in the future may has a significant adverse impact on its financial condition\r\nand may lead to further erosion of the company net worth."
+  },
+  {
+   "id": 82,
+   "desc": "The company inability to successfully diversify its product offerings may adversely affect the company growth and negatively\r\nimpact its profitability."
+  },
+  {
+   "id": 83,
+   "desc": "The company has entered into a number of related party transactions and may continue to enter into such\r\ntransactions under Ind AS 24, in the future, and there can be no assurance that its could not has achieved\r\nmore favourable terms had such transactions not been entered into with related parties."
+  },
+  {
+   "id": 84,
+   "desc": "The company operations requires individuals to work under potentially dangerous circumstances. These activities\r\ncan be extremely dangerous and any accident, including any spill-over of high temperature liquid metal\r\ncould cause serious injury to people or property and in certain circumstances, even death, during transit\r\nand this may adversely affect its production schedules, costs, sales and ability to meet customer demand."
+  },
+  {
+   "id": 85,
+   "desc": "One of the company service providers has claimed that its has committed defaults in the repayment of certain\r\namounts under a facility availed by the Company and has initiated several litigation proceedings,\r\nincluding a corporate insolvency resolution process, against its Company. If any adverse findings are\r\nmade in any proceedings against its or the company is declared insolvent, its business, cash flows and financial\r\ncondition could be affected adversely."
+  },
+  {
+   "id": 86,
+   "desc": "The company has an outstanding proceeding initiated by the Commissioner of Central Excise, Faridabad - II,\r\nwhich in the event of an adverse ruling, may subject its to penalties and fines, which may impact the company\r\nbusiness operations."
+  },
+  {
+   "id": 87,
+   "desc": "One of the company manufacturing units, namely the Odisha Unit is entirely dependent on a single customer,\r\nHindalco Industries Limited, and any reduction, termination or non-renewal of business from this\r\ncustomer could has a material adverse effect on the company business, financial condition and results of\r\noperations."
+  },
+  {
+   "id": 88,
+   "desc": "The company is subject to stringent labour laws or other industry standards and any strike, labour unrest, work\r\nstoppage or increased wages demand by its employees or any other kind of disputes with the company employees\r\ncould adversely affect its business, financial condition, results of operations and cash flows. The company also\r\nappoint contract labour for carrying out certain operations and its may be held responsible for paying the\r\nwages of such workers if the independent contractors through whom such workers is hired default on\r\ntheir obligations, and such obligations could has an adverse effect on the company cash flows, results of operations\r\nand financial condition."
+  },
+  {
+   "id": 89,
+   "desc": "The company insurance coverage may not adequately protect its against all material hazards."
+  },
+  {
+   "id": 90,
+   "desc": "Information relating to the installed manufacturing capacity, actual production and capacity utilisation of\r\nthe company manufacturing facilities in India included in this Red Herring Prospectus are based on various\r\nassumptions and estimates and future production and capacity may vary."
+  },
+  {
+   "id": 91,
+   "desc": "The company heavily depends on its customers in the automotive industry and is significantly dependent on the\r\nperformance of the automotive sector in India and overseas. A loss of, or a significant decrease in business\r\nfrom these customers or a change in the preference of alloys used in the automotive industry or any\r\nadverse changes in the conditions affecting this sector can adversely impact its business, results of\r\noperations, cash flows and financial condition."
+  },
+  {
+   "id": 92,
+   "desc": "Volatility in the supply and pricing of the company raw materials may has an adverse effect on its business, cash\r\nflows, financial condition and results of operations. The company depends on third party suppliers for the supply of\r\nraw materials required for its business operations and the company raw material suppliers could fail to meet their\r\nobligations or availability of the raw materials or fluctuations in their prices, which may has a material\r\nadverse effect on its business, cash flows, results of operations and financial condition."
+  },
+  {
+   "id": 93,
+   "desc": "Industry information included in the Offer Documents has been derived from the ICRA Report, which was\r\nprepared by ICRA and exclusively commissioned and paid for by the Company for the purposes of the\r\nOffer, and any reliance on information from the ICRA Report for making an investment decision in the\r\nOffer is subject to inherent risks."
+  },
+  {
+   "id": 94,
+   "desc": "The company is subject to strict quality requirements and are consequently required to incur significant expenses\r\nto maintain its product quality. Any failures to comply with such quality standards may lead to\r\ncancellation of existing and future orders, costs incurred because of customer rejections which may\r\nadversely affect the company reputation, financial conditions, cash flows and results of operations."
+  },
+  {
+   "id": 95,
+   "desc": "The company inability to accurately forecast demand for its products, and accordingly manage the company inventory, may\r\nhas an adverse effect on its business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 96,
+   "desc": "The company does not has firm commitment long-term agreements with its customers. If the company customers choose not\r\nto source their requirements from its or manufacture such products in-house, the company business, cash flows\r\nand results of operations may be adversely affected."
+  },
+  {
+   "id": 97,
+   "desc": "Certain of the company Directors, Promoters and members of its Promoter Group has interests in the Company\r\nother than reimbursement of expenses incurred and normal remuneration or benefits."
+  },
+  {
+   "id": 98,
+   "desc": "The contingent liabilities as at December 31, 2025 as per Ind AS 37, as disclosed in its Restated Financial\r\nInformation could adversely affect the company financial condition."
+  },
+  {
+   "id": 99,
+   "desc": "Under-utilization of the company capacities in its recycling operations and an inability to effectively utilize the company\r\nexpanded capacities could has an adverse effect on its business, future prospects and future financial\r\nperformance."
+  },
+  {
+   "id": 100,
+   "desc": "The company relies on third-party transportation providers for procurement of raw materials and for supply of its\r\nproducts and failures by any of the company transportation providers could result in loss in sales."
+  },
+  {
+   "id": 101,
+   "desc": "A portion of the company revenues 2.50%, 1.54%, 4.72% and 6.81% of its total revenue from operations in the\r\nnine months period ended December 31, 2025, Fiscal 2025, Fiscal 2024 and Fiscal 2023 respectively are\r\ndependent on the company exports to its international customers which exposes the company to risks inherent to operations\r\nin these foreign jurisdictions. Any adverse developments in the international markets that its operates or\r\nintend to expand to, including but not limited to foreign currency exchange rate fluctuations, could has \r\nan adverse effect on the company business, financial condition, cash flows and results of operations. Any failures\r\nto fulfil the requirements of its international customers may adversely affect the company revenues, result of operations and cash flows."
+  },
+  {
+   "id": 102,
+   "desc": "The company continued operations is critical to its business and any disruption to essential utilities such as power\r\nor fuel sources or any shutdown of the company manufacturing facilities may has an adverse effect on its\r\nbusiness, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 103,
+   "desc": "Pricing pressure from customers may adversely affect the company profitability and ability to increase its prices,\r\nwhich in turn may materially adversely affect the company business, cash flows, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 104,
+   "desc": "The geographical concentration of the company manufacturing facilities may restrict its operations and adversely\r\naffect the company business, cash flows, results of operations and financial conditions."
+  },
+  {
+   "id": 105,
+   "desc": "The company may incur substantial relocation costs on account of its business or customers' requirement to locate\r\nthe company manufacturing facilities to be in proximity to its customers' facilities by availability of land or other\r\nlocation issues."
+  },
+  {
+   "id": 106,
+   "desc": "The company manufacturing process is dependent on a technology driven production system. Any inability to\r\nsuccessfully develop or procure specialized technology will adversely affect its business, financial\r\ncondition, result of operations and cash flows."
+  },
+  {
+   "id": 107,
+   "desc": "The company has undertaken and may continue to undertake joint ventures in the future, which may be difficult\r\nto integrate and manage. Further, its joint venture partners may not perform their obligations\r\nsatisfactorily and their interests may differ from the company, which could has a material adverse effect on its \r\nbusiness, cash flows and results of operations."
+  },
+  {
+   "id": 108,
+   "desc": "There has been certain delays in payment of statutory dues in the past. Any delay in payment of statutory\r\ndues, may result in the imposition of penalties and in turn may has an adverse effect on the company business, financial condition, results of operation and cash flows."
+  },
+  {
+   "id": 109,
+   "desc": "The company is unable to trace some of its historical corporate records. The company cannot assure you that no legal\r\nproceedings or regulatory actions will be initiated against its Company in future in relation to the missing\r\ncorporate records which may impact the company cash flows, financial condition and reputation."
+  },
+  {
+   "id": 110,
+   "desc": "The company is subject to risks arising from interest rate fluctuations, which could reduce the profitability of its \r\nprojects and adversely affect the company business, financial condition and results of operations."
+  },
+  {
+   "id": 111,
+   "desc": "The company may fail to protect its intellectual property, including the company designs and is susceptible to litigation for\r\ninfringement of intellectual property rights in relation to such designs. This could materially and adversely\r\naffect the company reputation, results of operations and financial condition."
+  },
+  {
+   "id": 112,
+   "desc": "The company faces competition in the recycled metals industry. Failures to compete effectively may has an adverse\r\nimpact on its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 113,
+   "desc": "The company failures to identify and understand evolving industry trends and preferences and to develop new\r\nproducts to meet its customers' demands may materially adversely affect the company business."
+  },
+  {
+   "id": 114,
+   "desc": "The company own a large range of equipment and has a large number of contract workers, resulting in increased\r\ncosts to its Company. In the event the company is not able to generate adequate cash flows, it may has a material\r\nadverse impact on its cash flows and operations."
+  },
+  {
+   "id": 115,
+   "desc": "The company is subject to various law and regulations, including environmental and health and safety laws and\r\nregulations, which may subject its to increased compliance costs, which may in turn result in an adverse\r\neffect on the company financial condition."
+  },
+  {
+   "id": 116,
+   "desc": "The company may not be successful in implementing its strategies, which could adversely affect the company business, cash\r\nflows, results of operations and future prospects."
+  },
+  {
+   "id": 117,
+   "desc": "The company is dependent on a number of key management personnel and senior management personnel and the\r\nloss of such persons, or its inability to attract and retain such personnel in the future, could adversely\r\naffect the company business, growth prospects, results of operations and cash flows."
+  },
+  {
+   "id": 118,
+   "desc": "The company is subject to stringent labour laws or other industry standards and any strike, labour unrest, work\r\nstoppage or increased wages demand by its employees or any other kind of disputes with the company employees could adversely affect its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 119,
+   "desc": "Fraud, theft, employee negligence or similar incidents may adversely affect the company results of operations and\r\ncash flows."
+  },
+  {
+   "id": 120,
+   "desc": "The company may be subject to counter party credit risk from its operating activities and the company financing activities."
+  },
+  {
+   "id": 121,
+   "desc": "Increases in interest rates may materially impact the company cash flows and results of operations."
+  },
+  {
+   "id": 122,
+   "desc": "Customer consolidation, integration and takeovers could adversely impact the company financial position, results\r\nof operations and cash flows."
+  },
+  {
+   "id": 123,
+   "desc": "The company has working capital requirements and may requires additional financing to meet those requirements,\r\nwhich could has an adverse effect on its business, cash flows, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 124,
+   "desc": "Failures or disruption of the company IT and/or ERP systems may adversely affect its business, financial condition,\r\ncash flows, results of operations and prospects."
+  },
+  {
+   "id": 125,
+   "desc": "The Offer Price, and price to earnings ratio based on the Offer Price of the Company may not be\r\nindicative of the market price of its Company on listing or after the Offer."
+  },
+  {
+   "id": 126,
+   "desc": "The company failures to keep its technical knowledge confidential could erode the company competitive advantage."
+  },
+  {
+   "id": 127,
+   "desc": "The land and premises for the company Registered and Corporate Office and certain of its manufacturing facilities\r\nare taken on lease by the company. If its or the company business partners is unable to renew existing leases or relocate\r\noperations on commercially reasonable terms, there may be an adverse effect on its business, financial\r\ncondition, result of operations and cash flows. Further, any failures or delay in the acquisition of land or\r\nan inability to acquire land at acceptable costs or on commercially reasonable terms may adversely affect\r\nthe company business, cash flows, results of operations and financial condition."
+  },
+  {
+   "id": 128,
+   "desc": "If the company fail to maintain an effective system of internal controls, its may not be able to successfully manage,\r\nor accurately report, the company financial risks."
+  },
+  {
+   "id": 129,
+   "desc": "The company Promoter and Promoter Group will continue to retain majority shareholding in its after the Offer,\r\nwhich will allow them to exercise significant influence over the company."
+  },
+  {
+   "id": 130,
+   "desc": "Majority of the company directors including its independent directors does not has any experience of being a\r\ndirector in a listed company. This may requires them to divert their attention from its business concerns\r\nto understand the detailed operations of a listed company."
+  },
+  {
+   "id": 131,
+   "desc": "Any downgrading of the company credit rating may increase interest rates for its future borrowings, which would\r\nincrease its cost of borrowings, and adversely affect the company ability to borrow on a competitive basis."
+  },
+  {
+   "id": 132,
+   "desc": "The company might infringe upon the intellectual property rights of others or others might infringe upon its \r\nintellectual property rights, which could harm the company competitive position."
+  },
+  {
+   "id": 133,
+   "desc": "The company has entered into certain credit facilities that is repayable on demand. Any unexpected demand for\r\nrepayment of such facilities by the lenders may adversely affect the company business, financial condition, cash\r\nflows and result of operations."
+  },
+  {
+   "id": 134,
+   "desc": "The company has claimed insurance in the past with respect to a haircut on outstanding dues from one of its\r\ncustomers. Any delays, shortfalls, or disputes in relation to insurance claims may affect the Company's\r\nbusiness, financial condition, results of operations, and cash flows."
+  },
+  {
+   "id": 135,
+   "desc": "Failures to manage its inventory could has an adverse effect on the company business, results of operations,\r\nprofitability and margins, cash flows and financial condition."
+  },
+  {
+   "id": 136,
+   "desc": "The company business operations is reliant on a customer relationship transfer agreement, termination of this agreement or disruption in relations with the identified customer, could disrupt its business and adversely\r\naffect the company financial condition."
+  },
+  {
+   "id": 137,
+   "desc": "The company has set up a joint venture Nikkei CMR Aluminium India Private Limited for setting up the business\r\nof manufacturing, marketing and selling aluminium ingots, liquid and molten metal and other products.\r\nTermination of the joint venture could disrupt its business and adversely affect the company financial condition."
+  },
+  {
+   "id": 138,
+   "desc": "Certain non-GAAP financial measures and certain other statistical information relating to the company operations\r\nand financial performance like EBITDA, Net Debt to Equity, Net Fixed Assets Turnover Ratio, Net Asset\r\nValue per Equity Share has been included in this Red Herring Prospectus. These non-GAAP financial\r\nmeasures is not measures of operating performance or liquidity defined by Ind AS and may not be\r\ncomparable."
+  },
+  {
+   "id": 139,
+   "desc": "The Company has not paid dividends in the last 3 Fiscals and during the current Fiscal. There can be no\r\nassurance that its Company will be in a position to pay dividends in the future."
+  },
+  {
+   "id": 140,
+   "desc": "The proceeds from the Offer for Sale will be paid to the Selling Shareholders, including the company Promoters."
+  }
+ ],
+ "about": "We are the leading non-ferrous metal recycler in terms of installed capacity as of March 31, 2025 and we have the highest market share in the Indian secondary aluminium market in terms of revenue from operations for the Fiscal 2025 amongst the peer companies (Source: ICRA Report). CMR Green Technologies Limited has a capacity advantage over domestic players, with an installed capacity of around 4 times of the nearest competitor in the domestic recycled aluminium space, as of March 31, 2025 (Source: ICRA Report). We rank among the largest players in the global aluminium recycling industry in terms of installed capacity as of March 31, 2025 (Source: ICRA Report). We manufacture recycled aluminium alloys (in ingot and liquid form), zinc alloy ingots, dross and\r\nsegregated furnace ready scrap of stainless steel, copper, brass, zinc, lead and magnesium, amongst others.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 78,
+   "amt": 14976
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 1014,
+   "amt": 194688
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 1092,
+   "amt": 209664
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 66,
+   "shares": 5148,
+   "amt": 988416
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 67,
+   "shares": 5226,
+   "amt": 1003392
+  }
+ ],
+ "slug": "cmr-green-technologies-ltd"
+}

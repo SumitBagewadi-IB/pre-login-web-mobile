@@ -1,0 +1,377 @@
+{
+ "compDetails": {
+  "ipoId": 90760,
+  "compName": "Caliber Mining and Logistics Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE11XY01018",
+  "slug": "caliber-mining-and-logistics-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-07-17",
+  "endDt": "2026-07-21",
+  "listedDt": "2026-07-24",
+  "allotDt": "2026-07-22",
+  "creditOfShares": "2026-07-23",
+  "initiationOfRefunds": "2026-07-23",
+  "compCategory": "Mainboard",
+  "lowLt": 402,
+  "uppLt": 424,
+  "lotSize": 35,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 450
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 2080.49,
+    "totalProfit": 157.14,
+    "totalRevenue": 1677.66
+   },
+   {
+    "year": 2024,
+    "totalAssets": 1279.29,
+    "totalProfit": 95.9,
+    "totalRevenue": 953.12
+   },
+   {
+    "year": 2023,
+    "totalAssets": 711.96,
+    "totalProfit": 80.3,
+    "totalRevenue": 865.45
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 2080.4,
+    "totalProfit": 157.09,
+    "totalRevenue": 1677.4
+   },
+   {
+    "year": 2025,
+    "totalAssets": 1404.69,
+    "totalProfit": 133.43,
+    "totalRevenue": 1430.4
+   },
+   {
+    "year": 2024,
+    "totalAssets": 1259.93,
+    "totalProfit": 95.12,
+    "totalRevenue": 953.12
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-07-17",
+   "qib": 240.707647606647,
+   "nii": 267.362788509355,
+   "employee": 0,
+   "retail": 41.1468560669193,
+   "total": 146.64
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "End-to-end coal mining and logistics solution provider."
+  },
+  {
+   "id": 2,
+   "desc": "Execution experience and operational efficiencies yielding opportunities for new L-1 orders."
+  },
+  {
+   "id": 3,
+   "desc": "Growing share of business in mining industry and from Coal India subsidiaries backed by order book of Rs.\r\n9,55,089.08 lakhs as at May 15, 2026."
+  },
+  {
+   "id": 4,
+   "desc": "Proven track record of growth with financial performance."
+  },
+  {
+   "id": 5,
+   "desc": "Industry experience and legacy led promoters supported by a management team and professionals."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company's mining operations is subject to operating risks. Accidents and other operating risks including\r\nflooding, disruptions due to truck machinery and equipment failures and unavailability of diesel fuel and\r\nwater which could result in decreased production or increased cost of production, which could adversely\r\naffect its business, results of operations and financial condition."
+  },
+  {
+   "id": 2,
+   "desc": "The company derives a significant portion (90.11% in Fiscal 2026) of its revenue from operations from the company's top three\r\ncustomers, with its single largest customer, Northern Coalfields Limited, contributing 44.16% of the company's \r\nrevenue from operations in Fiscal 2026. Loss of any of its top customers could adversely affect the company's\r\nbusiness, results of operations and financial condition."
+  },
+  {
+   "id": 3,
+   "desc": "The success of the company's logistics business depends on its ability to generate sufficient freight volumes of coal\r\nand iron ore and optimise revenue to achieve desired profit margins and avoid losses. Any failures on its \r\npart to achieve desired operating or net profit margins could have an adverse impact on the company's business,\r\nresults of operations and financial condition."
+  },
+  {
+   "id": 4,
+   "desc": "Increase in the cost of power and fuel and stores and spares used in the company's operations, or the inability to\r\nobtain the necessary power and fuel or a sufficient quantity of stores and spares, could increase its \r\noperating expenses, disrupt or delay the company's production and materially and adversely affect profitability."
+  },
+  {
+   "id": 5,
+   "desc": "The company is dependent on the award of large-scale mining contracts (over Rs.100,000 lakhs) which represented\r\n76.12% of its revenue from operations in Fiscal 2026 and may represent a significant part of the company's Order\r\nBook in the future, increasing the potential volatility of its results of operations and cash flows and\r\nexposure to individual contract risks. Further, the award of future mining services contracts is subject to\r\nuncertainty and the company's failure to win future awards could adversely impact its business, results of operations\r\nand financial condition."
+  },
+  {
+   "id": 6,
+   "desc": "The company will not receive any proceeds from the Offer for Sale. The Selling Shareholders will receive the net\r\nproceeds from the Offer for Sale."
+  },
+  {
+   "id": 7,
+   "desc": "The company has in the past entered into related party transactions and may continue to does so in the future."
+  },
+  {
+   "id": 8,
+   "desc": "The company's mining operations requires various approvals, licenses and permits which its mining customers must\r\nobtain or secure and any failures to obtain these approvals, licenses or permits in a timely manner may\r\nadversely impact on the company's business, results of operations and financial condition. The company is responsible for\r\nobtaining labour licenses and for approvals for the storage of diesel from the Indian Petroleum Explosive\r\nSafety Organisation (PESO). If its and the company's customers does not comply with all necessary licenses, permits\r\nand approvals required for its mining activities in a timely manner or at all the company's business results of\r\noperations and financial condition could be materially and adversely affected."
+  },
+  {
+   "id": 9,
+   "desc": "Extensive governmental regulation relating to employee safety and health impose significant costs to the company's \r\nmining operations. A violation of health and safety requirements and the occurrence of accidents could\r\ndisrupt its operations and increase operating costs as the company does not maintain insurance coverage against\r\nvarious potential risks associated with its operations, including any accidents or other hazards."
+  },
+  {
+   "id": 10,
+   "desc": "Delay/ default in payment of statutory dues may attract penalties and in turn have an adverse impact on\r\nthe company's financial condition."
+  },
+  {
+   "id": 11,
+   "desc": "There are certain assessment notices issued against the Company pursuant to search operations carried\r\nout by the Income Tax authorities at the premises of the Company and its Promoters. The Company has filed replies to the notices received. There can be no assurance that the Income Tax Department will\r\naccept these replies filed by the Company and that there will be no additional tax liability imposed on\r\nthe Company."
+  },
+  {
+   "id": 12,
+   "desc": "The company failed to appoint a company secretary during the period from December 8, 2022 to July 29, 2024.\r\nAdditionally, in the company's private placement of 20,83,333 Equity Shares on September 30, 2024, its does not open\r\na separate bank account, and the company's utilised the proceeds from the issuance prior filing of PAS-3, in violation\r\nof Section 42 of the Companies Act, 2013. Its cannot assure you that such non-compliances will not occur\r\nin future or that no legal proceedings or regulatory actions will be initiated against the company for such noncompliances."
+  },
+  {
+   "id": 13,
+   "desc": "The company's mining operations is concentrated in Maharashtra, Chhattisgarh and Madhya Pradesh. Any\r\nsignificant social, political, economic or seasonal disruption, natural calamities or civil disruptions in\r\nMaharashtra, Chhattisgarh and Madhya Pradesh could have an adverse effect on its business, results of\r\noperations and financial condition."
+  },
+  {
+   "id": 14,
+   "desc": "The Company may not be successful in expansion into Odisha and Jharkhand which may adversely affect\r\nits business, results of operations and financial condition."
+  },
+  {
+   "id": 15,
+   "desc": "The company operates in a competitive industry and may not be able to maintain its market position. Competitors\r\nin the company's peer group is both larger and smaller in size and scope of business, some are present in multiple\r\nsectors and its competitors may have better margins than the company and may perform better than its in terms of\r\nkey financial ratios. If the company is unable to compete successfully with competitors in its peer group, the company's\r\nbusiness, results of operations, cash flows may be adversely affected."
+  },
+  {
+   "id": 16,
+   "desc": "The company is dependent on third party suppliers for lubricants, tyres, steel and other materials, as well as spare\r\nparts and other consumables. Any disruption to the timely and adequate supply of such materials, spare\r\nparts or consumables or volatility in their prices may adversely impact its business, results of operations\r\nand financial condition."
+  },
+  {
+   "id": 17,
+   "desc": "The company is subject to various risks associated with the mining logistics industry and its may faces claims\r\nrelating to loss or damage to the company's coal or iron ore cargos, personal injury claims or other operating risks\r\nthat are not adequately insured."
+  },
+  {
+   "id": 18,
+   "desc": "There are two outstanding criminal proceedings against the company's Promoters and one pre-litigation notice\r\nagainst its Company. Any adverse decision in such proceedings may render the company/them liable to\r\nliabilities/penalties and may adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 19,
+   "desc": "The company's success largely depends upon the knowledge and experience of its Promoters, Directors, Key\r\nManagerial Personnel and Senior Management as well as the company's ability to attract and retain personnel with\r\ntechnical expertise. Its inability to retain the company's Directors, Key Managerial Personnel and Senior\r\nManagement or its ability to attract and retain other personnel with technical expertise could adversely\r\naffect the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 20,
+   "desc": "The company may be subject to industrial unrest and increased employee costs, which may adversely affect its \r\nbusiness and results of operations."
+  },
+  {
+   "id": 21,
+   "desc": "The company has significant capital expenditure and working capital requirements and may requires additional\r\nfinancing to meet those requirements, which could have an adverse effect on its business, results of\r\noperations and financial condition."
+  },
+  {
+   "id": 22,
+   "desc": "The company's inability to collect receivables in time or at all and default in payment from its customers could result\r\nin the reduction of the company's profits and affect its cash flows."
+  },
+  {
+   "id": 23,
+   "desc": "The company has incurred indebtedness, and an inability to comply with repayment and other covenants in the company's\r\nfinancing agreements could adversely affect its business and financial condition. In Fiscal 2026 and in\r\nFiscal 2025 and Fiscal 2024, the company has experienced a high debt to equity ratios of 1.63, 1.33 and 2.45,\r\nrespectively."
+  },
+  {
+   "id": 24,
+   "desc": "Any significant decline in the demand for the company's coal in the power industry in India due to increasing use of\r\nrenewable energy sources or otherwise could have a material adverse effect on its business, results of\r\noperations and financial condition."
+  },
+  {
+   "id": 25,
+   "desc": "Many of the company's key financial ratios have fluctuated from period to period and in some cases have declined\r\nin recent periods. A decline in the company's key financial ratios may indicate a decline in the performance of its \r\nresults of operations and financial condition."
+  },
+  {
+   "id": 26,
+   "desc": "The company has experienced negative cash flows in Fiscal 2025 and Fiscal 2024. Any negative cash flows in the\r\nfuture could adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 27,
+   "desc": "Any downgrade in the company's credit ratings may increase interest rates for refinancing its outstanding debt,\r\nwhich would increase the company's financing costs, and adversely affect its future issuances of debt and the company's ability to raise new capital on a competitive basis."
+  },
+  {
+   "id": 28,
+   "desc": "The company's contingent liabilities could materially and adversely affect its business, results of operations and\r\nfinancial condition."
+  },
+  {
+   "id": 29,
+   "desc": "The company's operations is sensitive to seasonal changes and an abnormal rainy monsoon season could materially\r\naffect its business, results of operations and financial condition."
+  },
+  {
+   "id": 30,
+   "desc": "Contracts awarded to the company by Western Coalfields Limited and Northern Coalfields Limited is standard\r\nform contracts and contain many terms that favour the counterparty and may be prejudicial to its rights\r\nunder such contracts. The company's inability to exercise control over the terms of its arrangements with Western\r\nCoalfields Limited and Northern Coalfields Limited may adversely affect the company's results of operations."
+  },
+  {
+   "id": 31,
+   "desc": "The company's mining contracts provide for a fixed rate based on its production of coal and the Company is exposed\r\nto increases in the cost of construction materials, fuel, and equipment other than for specified force\r\nmajeure events which cannot be passed on. This may affect the company's margins and in turn its operations,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 32,
+   "desc": "The company's mining contracts may be terminated or penalties demanded upon the occurrence of certain events.\r\nAny termination of its mining contracts or demand for penalties by the company's customers could materially and\r\nadversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 33,
+   "desc": "The company may not has sufficient insurance coverage to cover its economic losses as well as certain other risks,\r\nnot covered in the company's insurance policies, which could adversely affect business, results of operations and\r\nfinancial condition."
+  },
+  {
+   "id": 34,
+   "desc": "The company's coal production from open cast mines involve is subject to extensive environmental and hazardous\r\nwaste management laws and regulations in India, including the Environmental Protection Act, 1986.\r\nUnder its mining contracts, compliance costs and capital expenditures related to these environmental\r\nrequirements is the responsibility of the company's customers. Its may incur environmental liabilities in respect of\r\nthe company's operations which are not covered by the terms of its mining contracts with the company's customers."
+  },
+  {
+   "id": 35,
+   "desc": "The Company has experienced instances of delays in filing GST returns under the Goods and Services\r\nAct, 2017, as amended and other applicable laws. Any failures or delay in payment of such returns may\r\nexpose its to potential financial and reputational risks and may adversely impact the company's business, results of\r\noperations, cash flows and financial condition."
+  },
+  {
+   "id": 36,
+   "desc": "The company has a trademark application pending for its name and corporate logo. If the company is unable to protect\r\nits intellectual property rights, the company's business, results of operations and financial condition may be\r\nadversely affected. Its might infringe upon the intellectual property rights of others and any\r\nmisappropriation of the company's intellectual property could harm its competitive position."
+  },
+  {
+   "id": 37,
+   "desc": "Failures to maintain confidential information of the company's customers could adversely affect its reputation,\r\nbusiness, results of operations and financial condition."
+  },
+  {
+   "id": 38,
+   "desc": "Certain of the company's Directors and Promoter Shareholders has provided personal guarantees to lenders for\r\ncertain loan facilities availed by its Company, which if invoked could adversely affect their ability to\r\nmanage the company's affairs and which in turn may adversely impact its business, results of operations and\r\nfinancial condition."
+  },
+  {
+   "id": 39,
+   "desc": "The company has issued Equity Shares during the preceding one year at prices below the Offer Price."
+  },
+  {
+   "id": 40,
+   "desc": "After the completion of the Offer, the company's Promoters will continue to collectively hold substantial shareholding\r\nin the Company."
+  },
+  {
+   "id": 41,
+   "desc": "The company's Promoters, Directors, Key Managerial Personnel and members of Senior Management are interested\r\nin the Company other than reimbursement of expenses or normal remuneration or benefits which may\r\nresult in a conflict of interest with its. The company cannot assure you that its Promoters, Directors, Key Managerial\r\nPersonnel and members of Senior Management will exercise their rights for the benefit, or in the best\r\ninterests of the Company."
+  },
+  {
+   "id": 42,
+   "desc": "Conflicts of interest may arise out of business ventures in which certain of the company's Promoters and certain\r\nDirectors is interested by virtue of, inter alia, shareholding and partnerships. Such potential conflict of\r\ninterests could adversely affect its business, results of operations, profitability, margins, cash flows and\r\nfinancial condition."
+  },
+  {
+   "id": 43,
+   "desc": "Any variation in the utilisation of the Net Proceeds would be subject to certain compliance requirements,\r\nincluding prior shareholders' approval."
+  },
+  {
+   "id": 44,
+   "desc": "The company's funding requirements and the proposed deployment of Net Proceeds from the Fresh Issue has not\r\nbeen appraised by any bank or financial institution or any other independent agency and its management\r\nwill have broad discretion over the use of the Net Proceeds from the Fresh Issue."
+  },
+  {
+   "id": 45,
+   "desc": "The Company proposes to utilize an amount of Rs. 16,700 lakhs for funding capital expenditure towards\r\npurchase of trucks, equipment and machinery, based on its current estimates. The company is yet to place orders\r\nfor these capital expenditures. In the event of any delay in placement of such orders, the proposed schedule\r\nof implementation and deployment of the Net Proceeds may be extended or may vary."
+  },
+  {
+   "id": 46,
+   "desc": "The company's Subsidiary may not pay cash dividends on shares that its hold in it. Consequently, the Company may\r\nnot receive any return on investments in the company's Subsidiary."
+  },
+  {
+   "id": 47,
+   "desc": "The company depends on key equipment and machinery to conduct its coal mining operations. Acquisition of mining\r\nequipment is capital intensive, and if such equipment is not utilized in a productive and efficient manner,\r\nthe company may not realize the benefits its expect from such equipment and the company's business and results of operations\r\nmay be adversely affected."
+  },
+  {
+   "id": 48,
+   "desc": "The company outsources a portion of its coal logistics business to third party transportation and logistics service\r\nproviders. Any failures on the part of these third parties to meet the company's customer's requirements could\r\nadversely affect its logistics business."
+  },
+  {
+   "id": 49,
+   "desc": "The company is susceptible to risks relating to accidents due to human error, which can lead to injury or loss of\r\nhuman life and cause interruptions and disruptions to the company's mining and logistics operations. Moreover,\r\nmisconduct or errors by manpower engaged by its could expose the company to business risks."
+  },
+  {
+   "id": 50,
+   "desc": "Failures or disruption of the company's information technology and enterprise resource planning systems may\r\nadversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 51,
+   "desc": "The company's pursuit of joint ventures as consortium partners with third-parties on new coal mining services\r\ncontracts exposes its to risks that could adversely affect the company's business, results of operation and financial\r\ncondition."
+  },
+  {
+   "id": 52,
+   "desc": "The company leases its Registered Office, branch office, and site offices for operations. If some of these leases are\r\nterminated or not renewed on favourable terms, or at all, its business, results of operations and financial\r\nconditions could be adversely affected."
+  },
+  {
+   "id": 53,
+   "desc": "The company's inability to successfully implement some or all its business strategies in a timely manner or at all\r\ncould have an adverse effect on the company's business."
+  },
+  {
+   "id": 54,
+   "desc": "If the company does not continue to invest in new technologies and equipment, its machines and equipment may\r\nbecome obsolete and the company's production costs may increase relative to its competitors, which may have an\r\nadverse impact on the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 55,
+   "desc": "The company's associates may not pay cash dividends on shares that its hold in them. Consequently, the Company\r\nmay not receive any return on investments in its associates."
+  },
+  {
+   "id": 56,
+   "desc": "If the company is unable to establish and maintain an effective internal controls and compliance system, its \r\nbusiness and reputation could be adversely affected."
+  },
+  {
+   "id": 57,
+   "desc": "Information relating to the company's coal extraction production and overburden removal production included in\r\nthis Red Herring Prospectus are based on various assumptions and estimates and future production may\r\nvary."
+  },
+  {
+   "id": 58,
+   "desc": "Certain sections of this Red Herring Prospectus contain information from the CRISIL Report which the company's \r\ncommissioned and purchased and any reliance on such information for making an investment decision in\r\nthe Offer is subject to inherent risks."
+  },
+  {
+   "id": 59,
+   "desc": "The company has in this Red Herring Prospectus included certain Non-GAAP Measures that may vary from any\r\nstandard methodology that is applicable across the mining and logistics industries and may not be\r\ncomparable with financial information of similar nomenclature computed and presented by other\r\ncompanies."
+  },
+  {
+   "id": 60,
+   "desc": "The company has not obtained an independent valuation report in connection with the acquisition of equity shares\r\nof Caliber Natural Resources Private Limited and Caliber Mines and Minerals Private Limited from its \r\nPromoters, which may expose the company to regulatory scrutiny."
+  }
+ ],
+ "about": "$2c",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 35,
+   "amt": 14840
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 455,
+   "amt": 192920
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 490,
+   "amt": 207760
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 67,
+   "shares": 2345,
+   "amt": 994280
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 68,
+   "shares": 2380,
+   "amt": 1009120
+  }
+ ],
+ "slug": "caliber-mining-and-logistics-ltd"
+}

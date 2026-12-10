@@ -1,0 +1,353 @@
+{
+ "compDetails": {
+  "ipoId": 82923,
+  "compName": "Apollo Techno Industries Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0X4A01013",
+  "slug": "apollo-techno-industries-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2025-12-23",
+  "endDt": "2025-12-26",
+  "listedDt": "2025-12-31",
+  "allotDt": "2025-12-29",
+  "creditOfShares": "2025-12-30",
+  "initiationOfRefunds": "2025-12-30",
+  "compCategory": "SME",
+  "lowLt": 123,
+  "uppLt": 130,
+  "lotSize": 1000,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 47.96
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 117.01,
+    "totalProfit": 11.04,
+    "totalRevenue": 110.38
+   },
+   {
+    "year": 2025,
+    "totalAssets": 76.96,
+    "totalProfit": 13.73,
+    "totalRevenue": 99.14
+   },
+   {
+    "year": 2024,
+    "totalAssets": 67.08,
+    "totalProfit": 3.23,
+    "totalRevenue": 68.98
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 109.83,
+    "totalProfit": 5.32,
+    "totalRevenue": 103.63
+   },
+   {
+    "year": 2025,
+    "totalAssets": 75.71,
+    "totalProfit": 11.28,
+    "totalRevenue": 99.14
+   },
+   {
+    "year": 2024,
+    "totalAssets": 68.16,
+    "totalProfit": 3.8,
+    "totalRevenue": 71.66
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2025-12-23",
+   "qib": 25.2557142857143,
+   "nii": 72.7637130801688,
+   "employee": 0,
+   "retail": 44.8078175895765,
+   "total": 47.15
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Focus on quality and customer service."
+  },
+  {
+   "id": 2,
+   "desc": "Strong Market Presence Driven by Customer-Centric Approach."
+  },
+  {
+   "id": 3,
+   "desc": "Experienced promoter and management team."
+  },
+  {
+   "id": 4,
+   "desc": "In house engineering and design capabilities."
+  },
+  {
+   "id": 5,
+   "desc": "Strong Market Presence Across Key Regions."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "Geographically, the company revenues are highly dependent on its operations in the India more particularly in few selected\r\nStates. Any adverse development affecting its operations in these regions could have an adverse impact on the company\r\nbusiness, financial condition and results of operations."
+  },
+  {
+   "id": 2,
+   "desc": "The company derives a substantial portion of its revenue from the sale of Horizontal Directional Drilling (HDD) machines,\r\nrepresenting 62.69%, 59.34%, 79.41% and 97.39% of the company total sale of finished goods for the three months period\r\nended on June 30, 2025 and financial years ended on March 31, 2025, 2024 and 2023, respectively and loss of sales\r\ndues to a reduction in demand for these products would have a material adverse effect on its business, financial\r\ncondition, results of operations and cash flows."
+  },
+  {
+   "id": 3,
+   "desc": "The company business is dependent on few numbers of clients. Its Top 10 customers contributed 67.01%, 58.03%, 54.36%\r\nand 57.35% of revenue from operations for the three months period ended on June 30, 2025 and the financial years\r\nended on March 31, 2025, 2024 and 2023, respectively. The loss of any of these clients could have an adverse effect\r\non the company business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 4,
+   "desc": "Several of the company key raw materials and components are sourced from a limited group of suppliers, which exposes its \r\nto supplier concentration risks. Any restriction in supply or defects in quality could cause delays in project\r\nconstruction or implementation and impair the company ability to provide its products to clients at a price that is profitable\r\nto the company, which could have a material adverse effect on its business, financial condition and results of operations."
+  },
+  {
+   "id": 5,
+   "desc": "The Company has experienced negative cash flow in the past and may continue to does so in future, which could have\r\na material adverse effect on its business, prospects, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 56,
+   "desc": "The company are subject to strict compliance of quality requirements by its customers. Any failure in maintaining the company quality\r\naccreditations and certifications may negatively impact its brand and reputation which may adversely affect the company \r\nbusiness, results of operations, financial condition, cash flows and future prospects."
+  },
+  {
+   "id": 57,
+   "desc": "The company Restated Financial Statements are prepared and signed by the Peer Review Auditor who is not Statutory\r\nAuditors of its Company."
+  },
+  {
+   "id": 58,
+   "desc": "The company business is dependent on its manufacturing units and the company are subject to certain related risks. Unplanned\r\nslowdowns, unscheduled shutdowns or prolonged disruptions in its manufacturing operations, as well as an\r\ninability to effectively utilize the company production capacity, could adversely affect its business, operations results, cash\r\nflows, and financial condition."
+  },
+  {
+   "id": 59,
+   "desc": "The company does not have long term agreements with any of its customers, and hence may not realize all of the revenue\r\nexpected from the company existing or new customers and may not be able to accurately forecast demand for its products\r\nand plan production schedules in advance. If the company are unable to predict customer demands and maintain optimal\r\ninventory level, there may be an adverse effect on its results of operations, financial condition, and cash flows."
+  },
+  {
+   "id": 60,
+   "desc": "The company have entered into a number of related party transactions and may continue to enter into such transactions under\r\nInd AS 24 in the future. However, there can be no assurance that its could not have achieved more favourable terms\r\nhad such transactions not been entered into with related parties."
+  },
+  {
+   "id": 61,
+   "desc": "The company has experienced delayed filings of certain e-forms under Companies Act, 2013 with Registrar of\r\nCompanies which could potentially attract penalties, fines and other regulatory actions."
+  },
+  {
+   "id": 62,
+   "desc": "The company Statutory Auditors have included a qualification in the auditor's report on its audited consolidated financial\r\nstatements for the financial year ended March 31, 2023."
+  },
+  {
+   "id": 63,
+   "desc": "The company operations are subject to high working capital requirements. Its inability to maintain sufficient cash flow,\r\nadequate credit facilities and other sources of funding, in a timely manner, or at all, to meet requirement of working\r\ncapital or pay out debts, could adversely affect the company operations."
+  },
+  {
+   "id": 64,
+   "desc": "The company have high financial indebtedness which could adversely affect its financial condition and results of operations\r\nand further the company may not be able to meet its obligations under the debt financing agreements."
+  },
+  {
+   "id": 65,
+   "desc": "The Company has availed unsecured loans which are repayable on demand. Any demand from lenders for\r\nrepayment of such unsecured loans, may adversely affect its cash flows."
+  },
+  {
+   "id": 66,
+   "desc": "The company have acquired Land from its Promoter & Director, Manjulaben Rashmikant Patel, in the past, and the company cannot\r\nassure that its couldn't have acquired land from some other party at more favourable terms."
+  },
+  {
+   "id": 67,
+   "desc": "The company profit margins have grown rapidly in the past mainly because of revenue from single high-margin product and\r\nincreased exports sales; however, any decline in demand for this product or changes in export conditions could\r\nadversely affect its profitability, there can be no assurance that such growth or profitability will be sustained. The company \r\ngrowth strategy could also strain its management capabilities and available resources, and uncertainties in new\r\nproduct launches such as market acceptance, production delays, unforeseen technical challenges, and the risk of\r\ncost overruns could negatively impact the company business and financial performance. If its are unable to implement or\r\nsustain the company growth strategy effectively it could adversely affect its business, results of operations, cash flows and\r\nfinancial conditions."
+  },
+  {
+   "id": 68,
+   "desc": "There are certain discrepancies and non-compliances noticed in filing of returns and deposit of statutory dues with\r\nthe taxation and other statutory authorities in the past. Any delay in payment of statutory dues by the Company in\r\nfuture, may result in the imposition of penalties, which could adversely impact its financials."
+  },
+  {
+   "id": 69,
+   "desc": "There may be flaws or defects in the products the company manufacture that could result in liability claims against its , reduced\r\ndemand for the company products and damage to its reputation."
+  },
+  {
+   "id": 70,
+   "desc": "The company relies significantly on its Promoters and Directors, Rashmikant Haribhai Patel and Parth Rashmikant Patel, for\r\nthe operations of the company. If any of them is unable or unwilling to continue in their current roles, it can\r\nsignificantly affect its business operations and financial conditions."
+  },
+  {
+   "id": 71,
+   "desc": "The company have certain contingent liabilities that has not been provided for in its Company's financials which if\r\nmaterialized, could adversely affect the company financial condition."
+  },
+  {
+   "id": 72,
+   "desc": "The Company's manufacturing activities are labour intensives and depends on availability of skilled and unskilled\r\nlabourers as well as its business in dependent on the company ability to retain its key managerial personnel (KMP), senior\r\nmanagerial personnel (SMP), and the company design and engineering team. In case of unavailability of such labourers and\r\n/ or inability to retain such personnel could adversely affect its business operations."
+  },
+  {
+   "id": 73,
+   "desc": "The Company has outstanding trade payable to certain MSMEs. Any such delay in payment to MSME trade payables\r\nbeyond 45 days may attract penal provisions under the applicable laws."
+  },
+  {
+   "id": 74,
+   "desc": "Its lenders have charge over the company movable and immovable properties in respect of finance availed by its."
+  },
+  {
+   "id": 75,
+   "desc": "The company business requires its to obtain and renew certain registrations, licenses, approvals, NOCs and permits in the\r\nordinary course of the company business. Its inability to obtain, renew or maintain the company statutory and regulatory permits and\r\napprovals required to operates its business may have a material adverse effect on the company business, financial condition\r\nand results of operations."
+  },
+  {
+   "id": 76,
+   "desc": "Its are exposed to foreign currency fluctuation risks, particularly in relation to import of raw materials and export\r\nof products, which may adversely affect the company results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 77,
+   "desc": "The Company, Promoters, Directors, KMP, SMP and subsidiary company are party to certain tax proceedings, any\r\nadverses decision in such proceedings may have a material adverse effect on its business, results of operations and\r\nfinancial condition."
+  },
+  {
+   "id": 78,
+   "desc": "Any delay or default in receipt of payments from customers could adversely affect the company business, results of operations,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 79,
+   "desc": "Within the parameters as mentioned in the chapter titled \"Objects of the Issue\" of this Red Herring Prospectus, the \r\nCompany's management will have flexibility in applying the proceeds of this Issue. The fund requirement and\r\ndeployment mentioned in the Objects of the Issue has not been appraised by any bank or financial institution."
+  },
+  {
+   "id": 80,
+   "desc": "The industry segments in which the company operates are fragmented, exposing its to competition from various players, which\r\nmay affect the company business operational and financial conditions."
+  },
+  {
+   "id": 81,
+   "desc": "The shortage or non-availability of power facility may adversely affect the company manufacturing processes and have an\r\nadverse impact on its results of operations and financial condition."
+  },
+  {
+   "id": 82,
+   "desc": "Changes in technology may render the company current technologies obsolete or require its to make substantial capital\r\ninvestments."
+  },
+  {
+   "id": 83,
+   "desc": "Any delay in production, or shutdown, or any interruption for a significant period of time, at the company manufacturing\r\nfacility may in turn adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 84,
+   "desc": "The company ability to pay dividends in the future will depends on various factors, including the company future earnings, financial\r\ncondition, cash flows, working capital requirements, capital expenditure and any restrictive covenants in its \r\nfinancing arrangements."
+  },
+  {
+   "id": 85,
+   "desc": "The company insurance coverage may not be adequate."
+  },
+  {
+   "id": 86,
+   "desc": "Exposure to Fluctuating Interest Rates May Increase Finance Costs and Adversely Impact the company Profitability, Cash\r\nFlows, and Business Operations."
+  },
+  {
+   "id": 87,
+   "desc": "If the company are unable to sources business opportunities effectively, its may not achieve the company financial objectives."
+  },
+  {
+   "id": 88,
+   "desc": "The company failure to identify and adapt to evolving industry trends and customer preferences and to develop new products\r\nto meet its customers' demands may materially adversely affect the company business."
+  },
+  {
+   "id": 89,
+   "desc": "The company may not be successful in implementing its business strategies."
+  },
+  {
+   "id": 90,
+   "desc": "The company has not entered into any technical support services for the maintenance and smooth functioning of the company \r\nequipment's and machineries, which may affect its performance."
+  },
+  {
+   "id": 91,
+   "desc": "The company relies on third-party transportation providers for procurement of raw materials and for supply of its products and\r\nfailure by any of the company transportation providers could result in loss in sales."
+  },
+  {
+   "id": 92,
+   "desc": "There may be potential conflicts of interest if its Promoters, Promoter Group entities, and Group Companies are\r\ninvolved in same business activities that compete with or are in the same line of activity as the company business operations."
+  },
+  {
+   "id": 93,
+   "desc": "The company promoters and members of the Promoter Group will continue to retain significant control over its Company\r\nafter the Initial Public Offering (IPO)."
+  },
+  {
+   "id": 94,
+   "desc": "The company Promoters, Directors, Key Management Personnel (KMP) and Senior Managerial Personnel (SMP) may have\r\ninterest in its Company other than normal remuneration or benefits and reimbursement of expenses incurred."
+  },
+  {
+   "id": 95,
+   "desc": "The average cost of acquisition of Equity shares by the company Promoters may be lower than the Issue price."
+  },
+  {
+   "id": 96,
+   "desc": "The company could be harmed by employee misconduct or errors that are difficult to detect, and any such incidences could\r\nadversely affect its financial condition, results of operations, and reputation."
+  },
+  {
+   "id": 97,
+   "desc": "The company Promoters and Directors have provided personal guarantees to certain loan facilities availed by its, which if\r\nrevoked may require alternatives guarantees, repayment of amounts dues or termination of the facilities."
+  },
+  {
+   "id": 98,
+   "desc": "Delays or defaults in client payments could affect the company operations."
+  },
+  {
+   "id": 99,
+   "desc": "The Issue price of the company Equity Shares may not be indicative of the market price of its Equity Shares after the Issue\r\nand the market price of the company Equity Shares may declines below the issue price and you may not be able to sell your\r\nEquity Shares at or above the Issue Price."
+  },
+  {
+   "id": 100,
+   "desc": "In the event there is any delay in the completion of the Issue, or delay in the implementation schedule, there would\r\nbe a corresponding delay in the completion of the objects of the Issue which, which, in turn, could affect the company revenues\r\nand results of operations."
+  },
+  {
+   "id": 101,
+   "desc": "The company has not identified any alternates sources of raising the funds required for the object of the Issue and the\r\ndeployment of funds is entirely at its discretion and as per the details mentioned in the section titled \"Objects of the\r\nIssue\"."
+  },
+  {
+   "id": 102,
+   "desc": "Any future issuance of Equity Shares may dilutes your shareholdings, and sale of the Equity Shares by the company major\r\nshareholders may adversely affect the trading price of its Equity Shares."
+  },
+  {
+   "id": 103,
+   "desc": "The requirements of being a public listed company may strain the company resources and imposes additional requirements."
+  },
+  {
+   "id": 104,
+   "desc": "This Red Herring Prospectus contains information from third parties, including an industry report prepared by an\r\nindependent third-party research agency, Dun & Bradstreet (\"D&B\"), which the company have commissioned and paid for\r\npurposes of confirming its understanding of the industry exclusively in connection with the Issue."
+  }
+ ],
+ "about": "The Company is a manufacturer specializing in trenchless technology and foundation equipment for the construction industry. its product line-up includes Horizontal Directional Drilling (HDD) rigs, Diaphragm Drilling Rigs, Rotary Drilling Rigs and Spare parts. The Horizontal Directional Drilling rigs equipment is primarily utilized for the installation of essential utilities such as gas, water, sewer lines, optical fibre cables, and electrical conduits. Meanwhile, the Diaphragm Drilling Rig is designed for constructing foundations for deep basements, retaining walls in rail and metro stations, as well as  developments along riverfronts. The Rotary Drilling Rig is employed for creating foundation piles necessary for high-rise buildings and bridges. The Company also provides warranties, on-site support and technical training to ensure its customers are wellequipped to utilize its machinery  effectively.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 260000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 260000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3000,
+   "amt": 390000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 7000,
+   "amt": 910000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 8000,
+   "amt": 1040000
+  }
+ ],
+ "slug": "apollo-techno-industries-ltd"
+}

@@ -1,0 +1,358 @@
+{
+ "compDetails": {
+  "ipoId": 77966,
+  "compName": "Billionbrains Garage Ventures Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0HOQ01053",
+  "slug": "billionbrains-garage-ventures-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2025-11-04",
+  "endDt": "2025-11-07",
+  "listedDt": "2025-11-12",
+  "allotDt": "2025-11-10",
+  "creditOfShares": "2025-11-11",
+  "initiationOfRefunds": "2025-11-11",
+  "compCategory": "Mainboard",
+  "lowLt": 95,
+  "uppLt": 100,
+  "lotSize": null,
+  "exchange": [
+   "NSE",
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 6632.3
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 17852.48,
+    "totalProfit": 2083,
+    "totalRevenue": 4815.56
+   },
+   {
+    "year": 2025,
+    "totalAssets": 9467.93,
+    "totalProfit": 1824.37,
+    "totalRevenue": 4061.15
+   },
+   {
+    "year": 2024,
+    "totalAssets": 7570.83,
+    "totalProfit": -804.94,
+    "totalRevenue": 2793.65
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 8961.89,
+    "totalProfit": 1629.74,
+    "totalRevenue": 3331.15
+   },
+   {
+    "year": 2025,
+    "totalAssets": 4250.25,
+    "totalProfit": 1491.56,
+    "totalRevenue": 2908.52
+   },
+   {
+    "year": 2024,
+    "totalAssets": 4355.28,
+    "totalProfit": -1042.01,
+    "totalRevenue": 2113.44
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2025-11-04",
+   "qib": 22.0153873103539,
+   "nii": 14.2022033641882,
+   "employee": 0,
+   "retail": 9.42992932844343,
+   "total": 17.6
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "\"Groww\" is a well-known and preferred brand for investing across cities, towns and\r\nvillages in India"
+  },
+  {
+   "id": 2,
+   "desc": "We have high customer retention, engagement and price in-elasticity."
+  },
+  {
+   "id": 3,
+   "desc": "Customer-friendly design for enhancing investing experience."
+  },
+  {
+   "id": 4,
+   "desc": "In-house technology stack to deliver a differentiated experience at low cost."
+  },
+  {
+   "id": 5,
+   "desc": "Entrepreneurial and ownership-driven culture."
+  },
+  {
+   "id": 6,
+   "desc": "Strong execution delivering growth and profitability."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "Any downturn or disruption of the financial markets, which are affected by general\r\neconomic, policy and market conditions in India and globally, may have a material\r\nadverse effect on our business and financial condition."
+  },
+  {
+   "id": 2,
+   "desc": "Uninterrupted access to our technology platform is essential to our business. System\r\nfailures and interruptions could adversely affect the availability or performance of our\r\nwebsite, mobile applications or platform, and thereby adversely impact our business,\r\nfinancial condition and results of operations."
+  },
+  {
+   "id": 3,
+   "desc": "We derived 84.50% and 79.49% of our revenue from operations from our Broking services\r\nin Fiscal 2025 and in the three months ended June 30, 2025, respectively. Any downturn\r\nin customers' willingness to use our Broking services could have an adverse impact on\r\nour business, financial condition and cash flows."
+  },
+  {
+   "id": 4,
+   "desc": "Changing laws, rules and regulations may adversely affect our business, prospects and\r\nresults of operations."
+  },
+  {
+   "id": 5,
+   "desc": "Our success depends on our ability to acquire and retain customers on our platform. Any\r\nfailure to do so could have an adverse impact on our operations, financial condition and\r\nresults of operations."
+  },
+  {
+   "id": 6,
+   "desc": "We incurred losses in Fiscals 2024 and generated profits in Fiscal 2023, Fiscal 2025 and\r\nin the three months ending June 30, 2025 and 2024, respectively. If we are unable to\r\ngenerate adequate revenue growth and manage our expenses and cash flows as we grow,\r\nwe may not be able to sustain our profitability."
+  },
+  {
+   "id": 7,
+   "desc": "Any actual or perceived cybersecurity, data or privacy breach could interrupt our\r\noperations and adversely affect our reputation, brand, business, financial condition and\r\nresults of operations."
+  },
+  {
+   "id": 8,
+   "desc": "We derive a significant portion of our revenue from operations from our Material\r\nSubsidiaries, Groww Invest Tech Private Limited and Groww Creditserv Technology\r\nPrivate Limited. Any downturn in our subsidiaries performance could have a material\r\nadverse impact on our business, financial condition, cash flows, and results of\r\noperations."
+  },
+  {
+   "id": 9,
+   "desc": "Our Subsidiaries have incurred losses in the past and may continue to incur losses.\r\nFurther, a portion of the Net Proceeds will be invested in Groww Creditserv Technology\r\nPrivate Limited. We may be required to continue providing financial support to these\r\nsubsidiaries which may adversely affect our consolidated results of operations and\r\nfinancial condition."
+  },
+  {
+   "id": 10,
+   "desc": "We had negative cash flows from operations in the three months ended June 30, 2025\r\nand in Fiscal 2025, and may continue to do so in the near term as we expand our business\r\nand enhance our products and services. Failure to generate sufficient cash from\r\noperations could adversely affect our liquidity and our ability to fund our operations."
+  },
+  {
+   "id": 11,
+   "desc": "The \"Groww\" brand is critical to our success. If we are unable to maintain our brand or\r\nreputation, the customer acceptance of our platform and hence our operations could be\r\nmaterially adversely affected."
+  },
+  {
+   "id": 12,
+   "desc": "We are required to maintain statutory or regulatory licenses, registrations or\r\nauthorizations for our operations and are subject to extensive statutory and regulatory\r\ncompliance requirements. Failure to renew, maintain or obtain statutory or regulatory\r\nlicenses, registrations or authorizations and comply with the statutory and regulatory\r\nrequirements could have a material adverse effect on our business, financial condition,\r\nand results of operations."
+  },
+  {
+   "id": 13,
+   "desc": "The sustained success of our Company is dependent on the continued contributions of\r\nour Promoters, Key Managerial Personnel, Senior Management Personnel, and our\r\nemployees. Any inability to do so, or to preserve our organizational culture and core\r\nvalues during our growth journey, may have an adverse impact on our business."
+  },
+  {
+   "id": 14,
+   "desc": "The interests of our Directors may cause conflicts of interest in the ordinary course of\r\nour business."
+  },
+  {
+   "id": 15,
+   "desc": "We have witnessed rapid growth in the past three years and may not be able to sustain\r\nour historical growth levels. Further we have a limited operating history across some of\r\nour products and services. We may not be able to sustain our current growth levels,\r\nwhich could adversely affect our results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 16,
+   "desc": "We plan to build additional products, services and features for our customers. Failure to\r\nachieve the intended results with new products, services or features may adversely affect\r\nour business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 17,
+   "desc": "We depend on third-parties for our operations. Any failure by these third-parties to\r\nprovide their services to us could have a material adverse impact on our business,\r\nfinancial condition, cash flows and results of operations."
+  },
+  {
+   "id": 18,
+   "desc": "There are outstanding legal proceedings involving our Company and certain of our\r\nPromoters. Directors and our Subsidiaries. Failure to defend these proceedings\r\nsuccessfully may adversely affect our business, financial condition, results of\r\noperations, cash flows and prospects."
+  },
+  {
+   "id": 19,
+   "desc": "Strategic transactions, reorganizations, acquisitions, mergers, investments and\r\ncorporate actions, may result in significant costs, resources, and present integration\r\nchallenges and could adversely impact our business, financial condition, and operational\r\nperformance."
+  },
+  {
+   "id": 20,
+   "desc": "Our business operates in a highly competitive environment, including competition from\r\nadvanced innovation and technologies such as artificial intelligence and machine learning. If we are unable to effectively compete with existing or new market participants,\r\nour business, financial condition, cash flows, and results of operations may be materially\r\nadversely affected."
+  },
+  {
+   "id": 21,
+   "desc": "We may fail to manage our NBFC business, which may adversely affect our business,\r\nfinancial condition, results of operations and cash flows."
+  },
+  {
+   "id": 22,
+   "desc": "Our inability to protect or use our intellectual property rights or comply with intellectual\r\nproperty rights of others may have a material adverse effect on our business and\r\nreputation."
+  },
+  {
+   "id": 23,
+   "desc": "We are exposed to risks related to our MTF product. A significant decrease in our liquidity\r\ncould negatively affect our business and reduce customer confidence in us."
+  },
+  {
+   "id": 24,
+   "desc": "We will not receive any proceeds from the Offer for Sale portion. Further, the objects of\r\nthe Fresh Issue for which the funds are being raised have not been appraised by any\r\nbanks or financial institutions. There is no assurance that investments from our Net\r\nProceeds will proceed as planned and nor can we guarantee we will achieve results or\r\noutcomes as anticipated."
+  },
+  {
+   "id": 25,
+   "desc": "We may utilize a portion of the Net Proceeds to undertake inorganic growth for which the\r\ntarget may not be identified. In the event that our Net Proceeds to be utilized towards\r\ninorganic growth initiatives are insufficient for the cost of our proposed inorganic\r\nacquisition, we may have to seek alternative forms of funding."
+  },
+  {
+   "id": 26,
+   "desc": "We depend on the accuracy and completeness of KYC information about customers for\r\nour business. Any misrepresentation, errors in or incompleteness of such information\r\ncould adversely affect our business, financial condition, results of operations, cash flows\r\nand prospects."
+  },
+  {
+   "id": 27,
+   "desc": "Our indebtedness and the conditions and restrictions imposed by our financing\r\narrangements may limit our ability to grow our business and adversely impact our\r\nbusiness, results of operations, financial condition, and cash flows."
+  },
+  {
+   "id": 28,
+   "desc": "We are exposed to working capital risks, particularly during periods of elevated customer\r\nactivity and market volatility. Any failure in arranging adequate working capital for our\r\noperations may adversely affect our business and reputation."
+  },
+  {
+   "id": 29,
+   "desc": "We have entered into certain related-party transactions, and we may continue to do so in\r\nthe future that may potentially involve conflicts of interest."
+  },
+  {
+   "id": 30,
+   "desc": "We depend on digital application stores and third-party app marketplaces for the\r\ndistribution and accessibility of our mobile applications."
+  },
+  {
+   "id": 31,
+   "desc": "There are operational and financial risks associated with the financial services industry\r\nwhich may have a material adverse effect on our business, financial condition, results of\r\noperations, cash flows and prospects."
+  },
+  {
+   "id": 32,
+   "desc": "If we are unable to establish and maintain effective internal financial and operational\r\ncontrols, our business and reputation could be adversely affected."
+  },
+  {
+   "id": 33,
+   "desc": "There have been certain instances of delay with respect to certain regulatory filings\r\nrequired to be made with our regulators under applicable law and filings for corporate\r\nactions taken by our Company in the past. We cannot assure you that regulatory\r\nproceedings or actions will not be initiated against us in the future and that we will not\r\nbe subject to any penalty imposed by the competent regulatory authority in this regard."
+  },
+  {
+   "id": 34,
+   "desc": "We lease the premises for our offices and failing to renew our lease agreements could\r\nadversely affect our business, financial condition, results of operations, cash flows and\r\nprospects. Certain lease arrangements may also not be duly registered or adequately\r\nstamped and may not be able to be enforced in the event of a dispute."
+  },
+  {
+   "id": 35,
+   "desc": "Our insurance coverage may not adequately protect us, and this may have an adverse\r\neffect on our business, reputation, financial conditions, results of operations and cash\r\nflows."
+  },
+  {
+   "id": 36,
+   "desc": "We engage with third-party financial institutions for the distribution of our Consumer\r\nCredit products. Any failure to continue these relationships on favorable terms could\r\nhave an adverse impact on our business, financial condition, and results of operations."
+  },
+  {
+   "id": 37,
+   "desc": "The wide variety of payment methods that we accept subjects us to third-party payment\r\nprocessing-related risks."
+  },
+  {
+   "id": 38,
+   "desc": "We have been delayed in paying certain statutory dues in the past. Any failure or delay in\r\npayment of statutory dues in the future may expose us to statutory and regulatory action,\r\nas well as significant penalties, and may adversely affect our business, financial\r\ncondition, results of operations, cash flows and prospects."
+  },
+  {
+   "id": 39,
+   "desc": "Any variation in the utilization of the Net Proceeds would be subject to certain compliance\r\nrequirements, including prior Shareholders' approval."
+  },
+  {
+   "id": 40,
+   "desc": "We have issued specified securities during the preceding 12 months from the date of this\r\nRHP at a price which may be below the Offer Price."
+  },
+  {
+   "id": 41,
+   "desc": "Grants of stock options under our ESOP Scheme may result in a charge to our profit and\r\nloss account and reduce our profitability and adversely affect our financial condition."
+  },
+  {
+   "id": 42,
+   "desc": "Our inability to use software licensed from third parties, including open source software,\r\nand risks related to the use of open source software, could negatively impact the\r\nfunctionality of our platform, disrupt our operations, and expose us to potential litigation\r\nor compliance-related challenges."
+  },
+  {
+   "id": 43,
+   "desc": "We may require additional capital to support the growth of our business and this capital\r\nmight not be available on acceptable terms, if at all."
+  },
+  {
+   "id": 44,
+   "desc": "Our operations could be adversely affected by disputes with or misconduct by our\r\nemployees and third-party contractors, which in turn could have a material adverse\r\nimpact on our business, financial condition and results of operations."
+  },
+  {
+   "id": 45,
+   "desc": "Our failure to provide high-quality support services to our customers could adversely\r\nimpact our business, our financial condition and results of operations."
+  },
+  {
+   "id": 46,
+   "desc": "We have contingent liabilities and commitments, and our financial condition could be\r\nadversely affected if any of these contingent liabilities materialize."
+  },
+  {
+   "id": 47,
+   "desc": "We have experienced in the past and expect to continue to experience seasonality and\r\nfluctuations in our revenues."
+  },
+  {
+   "id": 48,
+   "desc": "Certain sections of this RHP contain information from the Redseer Report which has been\r\nexclusively commissioned and paid for by us in relation to the Offer and any reliance on\r\nsuch information for making an investment decision in this Offer is subject to inherent\r\nrisks."
+  },
+  {
+   "id": 49,
+   "desc": "We track certain operational and non-GAAP measures with internal systems and tools\r\nand do not independently verify such measures. Certain of our operational measures are\r\nsubject to inherent challenges in measurement and any real or perceived inaccuracies in\r\nsuch measures may adversely affect our business and reputation."
+  },
+  {
+   "id": 50,
+   "desc": "Our ability to pay dividends in the future will depend on our earnings, financial condition,\r\nworking capital requirements, capital expenditures and restrictive covenants of our\r\nfinancing arrangements."
+  },
+  {
+   "id": 51,
+   "desc": "Any deficiencies in India's telecommunication, internet infrastructure, UPI or India stack\r\ninfrastructure could impair the functioning of our technology system, our ability to\r\nprovide a seamless experience to our customers, and the operation of our business."
+  },
+  {
+   "id": 52,
+   "desc": "We are, and after the Offer will remain, a \"foreign owned and controlled\" company in\r\naccordance with the Consolidated FDI Policy and FEMA Rules and accordingly, we shall\r\nbe subject to Indian foreign investment laws."
+  },
+  {
+   "id": 53,
+   "desc": "Our Company is not, and does not intend to become, regulated as an investment\r\ncompany under the Investment Company Act and related rules. The Volcker Rule may\r\naffect the ability of certain types of entities to purchase the Equity Shares."
+  },
+  {
+   "id": 54,
+   "desc": "If we are classified as a passive foreign investment company for U.S. federal income tax\r\npurposes U.S. investors in Equity Shares may be subject to adverse U.S. federal income\r\ntax consequences."
+  }
+ ],
+ "about": "We are a direct-to-customer digital investment platform that provides multiple financial products and services. We were India's largest and fastest growing investment platform by active users on NSE as of June 30, 2025, according to the Redseer Report. With Groww, customers can invest and trade in stocks (including via IPOs), derivatives, bonds, mutual funds and other products. They can also avail margin trading facility and personal loans. We provide a customer friendly design on our Groww app and website and deploy an in-house technology platform to enhance the investing experience.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 150,
+   "amt": 15000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 1950,
+   "amt": 195000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 2100,
+   "amt": 210000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 66,
+   "shares": 9900,
+   "amt": 990000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 67,
+   "shares": 10050,
+   "amt": 1005000
+  }
+ ],
+ "slug": "billionbrains-garage-ventures-ltd"
+}

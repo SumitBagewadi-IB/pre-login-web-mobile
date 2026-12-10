@@ -1,0 +1,391 @@
+{
+ "compDetails": {
+  "ipoId": 93486,
+  "compName": "Swara Baby Products Ltd",
+  "ind": null,
+  "logoUrl": "http://complogosapi.cmots.com/complogodata/SwaraBabyProductsLtd_16374937_93486.png",
+  "isin": "INE1CDT01026",
+  "slug": "swara-baby-products-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-12-02",
+  "endDt": "2026-12-04",
+  "listedDt": "2026-12-09",
+  "allotDt": "2026-12-07",
+  "creditOfShares": "2026-12-08",
+  "initiationOfRefunds": "2026-12-08",
+  "compCategory": "Mainboard",
+  "lowLt": 105,
+  "uppLt": 111,
+  "lotSize": 135,
+  "exchange": [],
+  "discount": null,
+  "issueSize": 800
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 1377.22,
+    "totalProfit": 95.59,
+    "totalRevenue": 1163.9
+   },
+   {
+    "year": 2025,
+    "totalAssets": 1006.8,
+    "totalProfit": 80.67,
+    "totalRevenue": 942.98
+   },
+   {
+    "year": 2024,
+    "totalAssets": 784.53,
+    "totalProfit": 93.97,
+    "totalRevenue": 749.96
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 806.33,
+    "totalProfit": 28.68,
+    "totalRevenue": 741.81
+   },
+   {
+    "year": 2025,
+    "totalAssets": 510.02,
+    "totalProfit": 42.88,
+    "totalRevenue": 545.14
+   },
+   {
+    "year": 2024,
+    "totalAssets": 409.65,
+    "totalProfit": 58.67,
+    "totalRevenue": 686.5
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-12-02",
+   "qib": 1.60003148356955,
+   "nii": 0.309687867938162,
+   "employee": 1.76575871346274,
+   "retail": 0.275354366197183,
+   "total": 0.66
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Largest contract manufacturer in the large, fast-growing hygiene manufacturing industry in Fiscal\r\n2025, per the TKC Report."
+  },
+  {
+   "id": 2,
+   "desc": "We are a one-stop solution for the manufacturing of disposable consumer hygiene products."
+  },
+  {
+   "id": 3,
+   "desc": "Strong and trusted customer relationships developed across years of value addition."
+  },
+  {
+   "id": 4,
+   "desc": "High-quality, large-scale manufacturing expertise and centralized R&D capabilities."
+  },
+  {
+   "id": 5,
+   "desc": "Centralized, strategically located, production lines supported by an efficient supply chain and a\r\ndiversified vendor ecosystem."
+  },
+  {
+   "id": 6,
+   "desc": "Focus on environmental, social and governance initiatives."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company's manufacture its products at four Manufacturing Facilities, all of which are located in the state\r\nof Madhya Pradesh, India, which exposes  to regional and other risks that could adversely affect\r\nthe company's business, results of operations, financial condition, and cash flows."
+  },
+  {
+   "id": 2,
+   "desc": "Revenue from the company's top 10 customers comprises a significant portion of its revenue from operations\r\n(72.69% for the three months period ended June 30, 2026, 80.31% for Fiscal 2026, 84.47% for Fiscal\r\n2025 and 85.62% for Fiscal 2024), of which one of its Corporate Promoters is the company's top customer. Any\r\nfailures to maintain its relationship with these customers which leads to one or more of these customers\r\nchoosing not to source products from the company or reduce the volume of products sourced from it will have an\r\nadverse effect on the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 3,
+   "desc": "The company proposes to utilize a significant portion of the Net Proceeds towards funding its capital expenditure\r\nrequirements. The company's funding requirements and deployment of the Net Proceeds of the Offer are based on\r\nmanagement estimates and the Project Report and have not been independently appraised. Any delay in\r\nplacing orders, or delivery of machinery in a timely manner, or at all, may lead to time and cost overruns,\r\nwhich could adversely affect the company's business, prospects and results of operations."
+  },
+  {
+   "id": 4,
+   "desc": "The company incur significant capital expenditure and may requires additional capital and financing to support\r\nits operations and growth initiatives. If the company is unable to obtain such financing when required, or on\r\nfavourable terms, its business, financial performance and growth prospects could be adversely affected."
+  },
+  {
+   "id": 5,
+   "desc": "Purchases from the company's top ten suppliers comprise a significant portion of its total purchases of raw\r\nmaterial, traded goods and packing material (62.90% for the three months ended June 30, 2026, 69.43%\r\nfor Fiscal 2026, 68.06% for Fiscal 2025, and 71.94% for Fiscal 2024). Any failures to maintain the company's\r\nrelationship with these suppliers will have an adverse effect on its business, results of operations,\r\nfinancial condition and cash flows. Fluctuations in the prices and disruptions in the availability of raw\r\nmaterials may have an adverse effect on the company's business, results of operations, financial condition and cash\r\nflows."
+  },
+  {
+   "id": 6,
+   "desc": "The company's Promoter, Alok Birla's name reflected in the large Wilful Defaulter list published by TransUnion\r\nCIBIL from 2011 till 2014, in relation to wilful default of a loan availed by Sriniwas Synthetic Packers\r\nPrivate Limited, in his capacity as a `guarantor'. Such loan has been subsequently settled recently\r\nthrough a one-time settlement. Separately, certain recovery proceedings are ongoing against Alok Birla\r\nand Adesh Birla, a member of the company's Promoter Group. Its cannot assure you that no liability, additional\r\nor otherwise, will arise out of such proceedings against Alok Birla and/or Adesh Birla."
+  },
+  {
+   "id": 7,
+   "desc": "There are pending litigation against the Company, Subsidiaries, Directors and Promoters. Any adverse\r\ndecision in such proceedings may render its/them liable to liabilities/penalties and may adversely affect\r\nthe company's business, cash flows and reputation."
+  },
+  {
+   "id": 8,
+   "desc": "If the company is unable to maintain or improve the existing levels of capacity utilization at its Manufacturing\r\nFacilities, the company's margins and profitability may be adversely affected. Further, a slowdown or shutdown in\r\nits manufacturing operations could have an adverse effect on the company's business, results of operations,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 9,
+   "desc": "The company may utilize a portion of the Net Proceeds to undertake inorganic growth through acquisitions for\r\nwhich the target has not been identified. The company's inability to complete such transactions may adversely affect\r\nits competitiveness and growth prospects."
+  },
+  {
+   "id": 10,
+   "desc": "The company's inability to effectively execute its business plan and growth strategies could adversely affect the company's\r\nbusiness, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 11,
+   "desc": "The company's arrangements with its customers does not obligate them to place orders with the company and any reductions,\r\nmodifications or a decline in the production requirements of any of its customers may result in\r\nterminations of agreements/ purchase orders leading them to not source their requirements from the company,\r\nadversely affecting its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 12,
+   "desc": "The company derives a significant portion of its revenue from operations from the sale of baby diapers (67.65%\r\nfor the three months ended June 30, 2026, 78.34% for Fiscal 2026, 83.27% for Fiscal 2025 and 86.92%\r\nfor Fiscal 2024). Any decrease in demand for baby diapers or any development that makes the sale of\r\nbaby diapers less economically beneficial may adversely affect the company's business, results of operations,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 13,
+   "desc": "The company import certain key raw materials required in the production of its products, from United States and\r\nChina. The company also import certain key manufacturing equipment from China, which is crucial for its\r\nbusiness operations. Any restrictions on the import of such raw materials and manufacturing equipment\r\nmay adversely affect the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 14,
+   "desc": "The company's Statutory Auditors have included certain emphasis of matters and other matters in the Restated\r\nConsolidated Financial Information. Its cannot assure you that any similar emphasis of matter or\r\nremarks will not form part of the company's financial statements for the future fiscal periods, which could have an\r\nadverse effect on its reputation, the trading price of the Equity Shares, results of operations, cash flows\r\nand financial condition."
+  },
+  {
+   "id": 15,
+   "desc": "The discontinuance or non-availability of government grants and subsidies availed by the company may adversely\r\naffect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 16,
+   "desc": "If the company fails to obtain, maintain or renew the statutory and regulatory licenses, permits and approvals\r\nrequired for the company's business and operations, its business, results of operations, financial condition and\r\ncash flows may be adversely affected."
+  },
+  {
+   "id": 17,
+   "desc": "The company has entered into and may continue to enters into related party transactions. Its cannot assure you\r\nthat such transactions, individually or in the aggregate, will not have an adverse effect on the company's business,\r\nresults of operations, financial condition and cash flows."
+  },
+  {
+   "id": 18,
+   "desc": "If the company fails to identify and effectively respond to changing customer preferences, trends and spending\r\npatterns for consumer hygiene products, the demand for the products could decrease, causing the company's\r\nbusiness, results of operations, financial condition and cash flows to be adversely affected."
+  },
+  {
+   "id": 19,
+   "desc": "The company has undertaken, and may continue to undertake, strategic acquisitions and investments and may\r\nenters into joint ventures, which may not perform in line with its expectations or may be prone to other\r\ncontingencies."
+  },
+  {
+   "id": 20,
+   "desc": "The company's Promoters will continue to retain a significant shareholding in the company after this Offer, which will\r\nallow them to exercise significant influence over it and any substantial change in the company's Promoters\r\nshareholding may have an impact on the trading price of its Equity Shares which could have an\r\nadverse effect on the company's business, results of operations, financial condition and cash flows. Further, its\r\nPromoters will continue to have nomination rights post listing in accordance with the terms of the Letter\r\nAgreement dated June 27, 2026."
+  },
+  {
+   "id": 21,
+   "desc": "Pricing pressure from customers may adversely affect the company's profitability, which may in turn have an\r\nadverse effect on its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 22,
+   "desc": "The company's inability to accurately manage inventory and forecast demand for its products may have an adverse\r\neffect on the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 23,
+   "desc": "If the company is unable to continue its timely delivery of products, this could adversely affect the company's ability to\r\nattract new customers and retain existing customers."
+  },
+  {
+   "id": 24,
+   "desc": "Any adverse developments relating to the safety or quality of the company's products could have an adverse impact\r\non its reputation, result in increased operating costs or affect demand for the company's products. Further,\r\nchanges in, or increased enforcement of, product safety regulations may requires additional compliance\r\nefforts and could result in higher costs and liabilities."
+  },
+  {
+   "id": 25,
+   "desc": "If the company fails to obtain, maintain or renew the statutory and regulatory licenses, permits and approvals\r\nrequired for its business and operations, the company's business, results of operations, financial condition and\r\ncash flows may be adversely affected."
+  },
+  {
+   "id": 26,
+   "desc": "If the company fails to identify and effectively respond to changing customer preferences, trends and spending\r\npatterns for consumer hygiene products, or fails to adopt new technologies and develop new products to\r\nmeet evolving customer demands, the demand for the company's products could decrease and its competitive\r\nposition could weaken, adversely affecting the company's business, results of operations, financial condition and\r\ncash flows."
+  },
+  {
+   "id": 27,
+   "desc": "The company derives a portion of its revenue from operations from outside India and expect to grow the company's\r\ninternational business going forward. In the three months ended June 30, 2026, Fiscal 2026, Fiscal\r\n2025 and Fiscal 2024, its revenue from operations from outside India accounted for 0.99%, 1.50%,\r\n1.17% and 0.22% of the company's revenue from operations, respectively. The company's inability to handle risks associated\r\nwith its export sales, including the imposition of tariffs or other anti-outsourcing legislation, could\r\nadversely affect the company's sales to customers in foreign countries, its results of operations, financial condition\r\nand cash flows."
+  },
+  {
+   "id": 28,
+   "desc": "The company engages in foreign currency transactions and fluctuations in the exchange rate between the Rupee\r\nand other currencies may adversely affect its operating results."
+  },
+  {
+   "id": 29,
+   "desc": "The company's inability to meet its obligations, including financial and restrictive covenants, under the company's financing\r\narrangements could adversely affect its business, results of operations, financial condition and cash\r\nflows."
+  },
+  {
+   "id": 30,
+   "desc": "Certain of the company's Subsidiaries, Group Companies, Directors, Promoters and members of Promoter Group,\r\nare engaged in or are authorized by their constitutional documents to engage in business activities which\r\nare similar to those undertaken by the Company as applicable, which may result in conflicts of interest."
+  },
+  {
+   "id": 31,
+   "desc": "One of the company's Subsidiaries, KAEHPL has incurred losses in the last three Fiscals, and any similar losses\r\nin the future could adversely affect its business, financial condition and cash flows."
+  },
+  {
+   "id": 32,
+   "desc": "The company failures to identify and understand evolving industry trends and preferences and to adopt new\r\ntechnologies and develop new products to meet customer demands may adversely affect the company's business,\r\nresults of operations, financial condition and cash flows."
+  },
+  {
+   "id": 33,
+   "desc": "The company's Manufacturing Facilities are subject to periodic inspections and audits by customers. The company may be\r\nrecipient of adverse observations from such visits which may impact its business and reputation leading\r\nto an adverse effect on the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 34,
+   "desc": "The company's Manufacturing Facilities are subject to periodic inspections and audits by regulatory authorities.\r\nThe company may be recipient of adverse observations from such visits which may damage its business and\r\nreputation leading to an adverse effect on the company's business, results of operations, financial condition and\r\ncash flows."
+  },
+  {
+   "id": 35,
+   "desc": "Any disruption to the steady and regular supply of workforce for the company operations, including due to strikes,\r\nwork stoppages or increased wage demands by its workforce or any other kind of disputes with the company's\r\nworkforce or its inability to control the composition and cost of the company's workforce could adversely affect\r\nits business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 36,
+   "desc": "The company delivery schedules and ability to supply products to its customers may be adversely impacted due\r\nto disruptions in transportations services on account of events such as natural disasters, pandemics, civil\r\nunrest and mass protests."
+  },
+  {
+   "id": 37,
+   "desc": "Any disruptions in the availability of electricity, fuel and water at the company's Manufacturing Facilities may\r\nadversely affect its business operations."
+  },
+  {
+   "id": 38,
+   "desc": "The company regularly work with hazardous and flammable materials and activities in its operations can be\r\ndangerous, which may cause injuries to people or property."
+  },
+  {
+   "id": 39,
+   "desc": "Non-compliance with and changes in, safety, environmental and labour laws and other applicable laws\r\nand regulations, may adversely affect the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 40,
+   "desc": "The company's business is subject to seasonality, which may contribute to fluctuations in its results of operations\r\nand financial condition."
+  },
+  {
+   "id": 41,
+   "desc": "Adverse publicity and the use of social media may adversely affect the company's reputation or subject it to fines\r\nor other penalties."
+  },
+  {
+   "id": 42,
+   "desc": "The company does not own its Registered and Corporate Office, the company's Manufacturing Facilities and its warehouses,\r\nand thus the company is exposed to the risks associated with leasing real estate and any adverse developments\r\ncould affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 43,
+   "desc": "The company's success largely depends upon the knowledge and experience of its Directors, Key Managerial\r\nPersonnel and Senior Management as well as the company's ability to attract and retain personnel with technical\r\nexpertise. The company's inability to attract and retain them along with other personnel with technical expertise\r\ncould adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 44,
+   "desc": "Some of the company's Directors does not have prior experience with listed entities which may requires additional\r\ntime for them to fully understand their roles and responsibilities. This could potentially affect the company's\r\ncorporate governance standards, investor confidence and operational performance."
+  },
+  {
+   "id": 45,
+   "desc": "Significant disruptions of information technology systems or breaches of data security could have an\r\nadverse effect on the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 46,
+   "desc": "The company failures to keep its technical knowledge confidential could erode the company's competitive advantage."
+  },
+  {
+   "id": 47,
+   "desc": "The company's business prospects and continued growth depends on its ability to access financing at competitive\r\nrates and competitive terms, which amongst other factors is dependent on the company's credit rating. Any\r\ndowngrade of its credit ratings may restrict the company access to capital and thereby adversely affect its\r\nbusiness, cash flows and results of operations."
+  },
+  {
+   "id": 48,
+   "desc": "Certain sections of this Red Herring Prospectus disclose information from the TKC Report which is a\r\npaid report and is commissioned and paid for by the company exclusively in connection with the Offer and any\r\nreliance on such information for making an investment decision in the Offer is subject to inherent risks."
+  },
+  {
+   "id": 49,
+   "desc": "The company is exposed to counterparty credit risk and any delay in receiving payments or non-receipt of\r\npayments may adversely affect its business, results of operations and cash flows."
+  },
+  {
+   "id": 50,
+   "desc": "Failures in internal control systems could cause operational errors which may have an adverse effect\r\non the company's reputation, business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 51,
+   "desc": "This Red Herring Prospectus contains certain non-GAAP financial measures and other statistical\r\ninformation related to the company operations and financial performance. These non-GAAP measures and\r\nstatistical information may vary from any standard methodology that is applicable across the industry\r\nand therefore may not be comparable with financial or statistical information of similar nomenclature\r\ncomputed and presented by other companies."
+  },
+  {
+   "id": 52,
+   "desc": "If the company is unable to adequately protect its intellectual property rights, the company's competitive position and\r\nbusiness may be adversely affected."
+  },
+  {
+   "id": 53,
+   "desc": "The company's insurance coverage may not be adequate to protect it against all potential losses, which may have\r\nan adverse effect on the company's results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 54,
+   "desc": "Information relating to the installed manufacturing capacity, actual production and capacity utilization\r\nof the company's Manufacturing Facilities included in this Red Herring Prospectus are based on various\r\nassumptions and estimates and future production and capacity may vary."
+  },
+  {
+   "id": 55,
+   "desc": "Any variation in the utilization of the Net Proceeds would be subject to certain compliance requirements,\r\nincluding prior Shareholders approval."
+  },
+  {
+   "id": 56,
+   "desc": "There are certain delays in payment of statutory dues by the Company and Subsidiaries. Any failures or\r\ndelay in payment of statutory dues in the future may expose it to statutory and regulatory action, as well\r\nas significant penalties, and may adversely affect the company's business, results of operations, cash flows and\r\nfinancial condition."
+  },
+  {
+   "id": 57,
+   "desc": "The company has certain contingent liabilities that have been disclosed in the Restated Consolidated Financial\r\nInformation (Rs. 1.44 million as at June 30, 2026), which if they materialize, may adversely affect its\r\nbusiness, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 58,
+   "desc": "The company has issued Equity Shares during the last one year from the date of this Red Herring Prospectus at\r\na price which may not be indicative of the Offer Price."
+  },
+  {
+   "id": 59,
+   "desc": "There are no listed peers of the Company and potential investors may not have a peer to draw a\r\ncomparison with the Company."
+  },
+  {
+   "id": 60,
+   "desc": "Proceeds from the Offer for Sale portion of the Offer will not be available to the company. The Promoter Selling\r\nShareholders in the Offer for Sale will receive the proceeds of the Offer."
+  },
+  {
+   "id": 61,
+   "desc": "The Company may not be able to pay dividends in the future. The company's ability to pay dividends in the future\r\nwill depends upon various factors including its future earnings, financial condition, profit after tax\r\navailable for distribution, cash flows, working capital requirements and capital expenditure and the\r\nterms of the company's financing arrangements."
+  },
+  {
+   "id": 62,
+   "desc": "The current market price of some securities listed pursuant to certain previous issues managed by the\r\nBRLMs is below their respective offer prices. The determination of the Price Band is based on various\r\nfactors and assumptions, and the Offer Price of the Equity Shares may not be indicative of the market\r\nprice of the Equity Shares after the Offer."
+  },
+  {
+   "id": 63,
+   "desc": "Certain of the company's Promoters, Directors, Key Managerial Personnel and members of Senior Management\r\nhave interests in the Company in addition to their remuneration and reimbursement of expenses, as\r\napplicable."
+  }
+ ],
+ "about": "We are a specialized, independent manufacturer of disposable consumer hygiene products, across baby care, adult incontinence and feminine hygiene product categories, with a focus on research and development and quality. Our diversified product portfolio includes baby pant style diapers, baby tape style diapers, adult pant style diapers, adult tape style diapers, sanitary napkins and panty liners amongst a range of other products. We contract manufacture products for our customers for sale to their end consumers. In addition, we also manufacture, market and sell our home brand products (baby diapers under the \"Cuddles\" brand and adult diapers under the \"Shields\" brand) for sale to end consumers through Online Commerce and modern trade channels.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 135,
+   "amt": 14985
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 1755,
+   "amt": 194805
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 1890,
+   "amt": 209790
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 66,
+   "shares": 8910,
+   "amt": 989010
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 67,
+   "shares": 9045,
+   "amt": 1003995
+  }
+ ],
+ "slug": "swara-baby-products-ltd"
+}

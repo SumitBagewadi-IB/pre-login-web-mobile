@@ -1,0 +1,369 @@
+{
+ "compDetails": {
+  "ipoId": 94263,
+  "compName": "Knack Packaging Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE17QZ01016",
+  "slug": "knack-packaging-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-07-01",
+  "endDt": "2026-07-03",
+  "listedDt": "2026-07-08",
+  "allotDt": "2026-07-06",
+  "creditOfShares": "2026-07-07",
+  "initiationOfRefunds": "2026-07-07",
+  "compCategory": "Mainboard",
+  "lowLt": 161,
+  "uppLt": 170,
+  "lotSize": 88,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 439.5
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 596.37,
+    "totalProfit": 92.72,
+    "totalRevenue": 823.43
+   },
+   {
+    "year": 2025,
+    "totalAssets": 450.99,
+    "totalProfit": 73.81,
+    "totalRevenue": 736.49
+   },
+   {
+    "year": 2024,
+    "totalAssets": 381.33,
+    "totalProfit": 45.98,
+    "totalRevenue": 654.56
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 588.55,
+    "totalProfit": 89.42,
+    "totalRevenue": 809.75
+   },
+   {
+    "year": 2025,
+    "totalAssets": 448.01,
+    "totalProfit": 71.1,
+    "totalRevenue": 726.76
+   },
+   {
+    "year": 2024,
+    "totalAssets": 382.49,
+    "totalProfit": 45.1,
+    "totalRevenue": 642.79
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-07-01",
+   "qib": 154.340233957291,
+   "nii": 139.814314686467,
+   "employee": 9.26503831625958,
+   "retail": 20.0691151213713,
+   "total": 83.33
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Focus on operational efficiency through integrated and digitised processes."
+  },
+  {
+   "id": 2,
+   "desc": "Capability to deliver complex product design with accuracy."
+  },
+  {
+   "id": 3,
+   "desc": "Customer-centric custom packaging solutions."
+  },
+  {
+   "id": 4,
+   "desc": "Presence across Indian and global market catering to various industries."
+  },
+  {
+   "id": 5,
+   "desc": "Experienced and skilled management and Board of Directors."
+  }
+ ],
+ "risks": [
+  {
+   "id": 56,
+   "desc": "The company is significantly dependent on its key suppliers for sourcing raw materials and the company does not has any\r\ncontractual arrangements with them. Accordingly, the company inability to maintain relationship with key suppliers\r\nmay adversely impact its business, operations and financial results."
+  },
+  {
+   "id": 57,
+   "desc": "A significant portion of the company revenue from operations is derived from its existing customers. Additionally,\r\nthe company derives a substantial portion of its revenue from operations from few customers, and the company does not has\r\nany contractual arrangements with them. Its failures to retain these customers may adversely impact the company \r\nbusiness, operations, and financial performance."
+  },
+  {
+   "id": 58,
+   "desc": "The company manufacturing facilities is concentrated in a single region domestically i.e., Gujarat, which are\r\ncritical to the company business operations. Any shutdown of its manufacturing facilities dues to adverse\r\nconditions in the state of Gujarat or other reasons may adversely affect the company business, financial condition,\r\nresults of operations, cash flows and future business prospects."
+  },
+  {
+   "id": 59,
+   "desc": "A significant percentage of the company revenue (amounting to 23.66% of its revenue from operations during\r\nFiscal 2026) is derived from the company customers in the United States. Any adverse situation in the United States,\r\nincluding any breakdown in India-US bilateral relations may adversely affect its business, results of\r\noperations, and financial condition."
+  },
+  {
+   "id": 60,
+   "desc": "The estimated cost of the company Project has been reduced from Rs. 5,148.94 million to Rs. 3,649.56 million and the\r\nschedule for implementation of the Project has been extended from December 2026 to October 2027. Any\r\nfurther changes in the cost, delays cost overruns may adversely affect the expected benefits from the Project\r\nand its financial condition."
+  },
+  {
+   "id": 61,
+   "desc": "The company requires a number of approvals, NOCs, licences, registrations and permits in the ordinary course for\r\nits existing business and any failures to obtain the same will adversely affect the company operations, business and\r\nprofitability."
+  },
+  {
+   "id": 62,
+   "desc": "The company Statutory Auditors has made certain Emphasis of Matters in its Restated Consolidated Financial\r\nInformation. Any failures to timely address these concerns may adversely affect the company business, financial\r\ncondition, and reputation."
+  },
+  {
+   "id": 63,
+   "desc": "The company Registered and Corporate Office and manufacturing facilities are located on leased premises obtained\r\nfrom its Promoters. If the company is unable to renew these leases or relocate on commercially suitable terms, it\r\nmay has a material adverse effect on its business, results of operation and financial condition."
+  },
+  {
+   "id": 64,
+   "desc": "The Company extends credit facilities to customers, which may expose its to counterparty risks, adversely\r\nimpact the company cash flows and increase its working capital requirements."
+  },
+  {
+   "id": 65,
+   "desc": "The company lenders has charge over its movable and immovable properties in respect of the finance availed by\r\nthe company, and its inability to meet the company obligations under these debt financing arrangements could adversely\r\naffect its business, results of operations, and cash flows."
+  },
+  {
+   "id": 66,
+   "desc": "The company may not be able to successfully integrate or manage its joint venture and subsidiary, and any\r\nchallenges in aligning operations, systems, or management practices may adversely affect the company ability to\r\nrealise the anticipated benefits, synergies, or efficiencies from such arrangement."
+  },
+  {
+   "id": 67,
+   "desc": "The company has instances of delays in payments of statutory dues by its Company. Any delays in payment of\r\nstatutory dues may attract financial penalties from the respective government authorities and in turn may\r\nhas an adverse impact on its financial condition and cash flows."
+  },
+  {
+   "id": 68,
+   "desc": "The company is subject to diverse regulatory requirements in the jurisdiction where its Subsidiary operates, and\r\nnon-compliance with such laws or foreign exchange regulations could adversely impact the company \r\nmanufacturing operations, business, financial condition, and results of operations."
+  },
+  {
+   "id": 69,
+   "desc": "There are factual inaccuracies in certain of the company corporate records and corporate filings. Its cannot assure\r\nyou that regulatory proceedings or actions will not be initiated against the company in the future which may impact\r\nits financial condition and reputation and the company will not be subject to any penalty imposed by the competent\r\nregulatory authority in this regard."
+  },
+  {
+   "id": 70,
+   "desc": "The company Director and members of the Senior Management Personnel are unable to trace their educational\r\ndegrees, certificates and experience documents. Accordingly, its has relied on marksheets and alternate\r\ndocuments furnished by them for such details of their profile."
+  },
+  {
+   "id": 71,
+   "desc": "A downgrade in the company credit ratings could materially adversely affect its business and financial condition\r\nand the company ability to raise capital in the future."
+  },
+  {
+   "id": 72,
+   "desc": "The development or adoption of alternative packaging materials, changes in consumer preferences, or\r\nadvances in packaging technology may adversely affect the demand for the company products and impact its \r\nbusiness operations."
+  },
+  {
+   "id": 73,
+   "desc": "The company faces significant competition from domestic and international packaging businesses (including players\r\nfrom both organized and unorganized sector) which may lead to a reduction in its market share, which\r\nin turn may adversely affect the company business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 74,
+   "desc": "The company may be unable to detect, deter and prevent all instances of fraud or negligence or other misconduct\r\ncommitted by its employees, distributors, consumers or other third parties, which may has a material\r\nadverse effect on the company business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 75,
+   "desc": "The company business is significantly dependent on its printing cylinders, of which 43.08% of the total cylinders\r\nare owned by the Company. Any loss, damage, or misuse of these assets, or disruption in related services,\r\nmay materially and adversely impact its operations, customer relationships, and financial performance."
+  },
+  {
+   "id": 76,
+   "desc": "The company significant exposure to foreign currency exchange rate fluctuations may adversely affect its results\r\nof operations, cash flows, and financial condition."
+  },
+  {
+   "id": 77,
+   "desc": "In order to price the company products competitively, its depends on sourcing raw material and packing materials\r\nin a cost-efficient manner. Non-availability of long-term agreements with the company suppliers, among other\r\nreasons, may lead to inadequate or interrupted supply and price fluctuation of its raw materials and\r\npackaging materials, consequently and adversely affecting the company business, results of operations, cash flows,\r\nprofitability, and financial condition."
+  },
+  {
+   "id": 78,
+   "desc": "The company may be unable to protect its intellectual property or knowhow from third party infringement which\r\ncould harm the company brand and services."
+  },
+  {
+   "id": 79,
+   "desc": "The funds raised through this Offer are intended to be deployed for the implementation of Objects, which\r\nis critical to the company growth strategy. However, there is a risk that the implementation of this project may be\r\ndelayed dues to various factors, or there may be any cost overruns, which may, in turn, impact its financial\r\nperformance and growth prospects."
+  },
+  {
+   "id": 80,
+   "desc": "The company is yet to place orders for 100% of the plant and machinery, including electrical installations\r\namounting to Rs. 2,848.55 million. In the event of any delay in placing the orders, or in the event the vendors\r\nare not able to provide the above in a timely manner, or at all, it may result in time and cost over-runs and\r\nits business, results of operations, financial condition and cash flows may be adversely affected."
+  },
+  {
+   "id": 81,
+   "desc": "The company has in the past entered into related party transactions and may continue to does so in the future."
+  },
+  {
+   "id": 82,
+   "desc": "The Company requires significant amounts of working capital and significant portion of its working\r\ncapital is consumed in trade receivables and inventories. The company inability to meet its working capital\r\nrequirements including failures to realise receivables and inventories may has an adverse effect on its\r\nresults of operations and overall business."
+  },
+  {
+   "id": 83,
+   "desc": "Changing regulations in India may result in new compliance requirements that could adversely impact\r\nthe company business and operations."
+  },
+  {
+   "id": 84,
+   "desc": "The company has certain contingent liabilities, amounting to 10.22% of its net worth, as on March 31, 2026 ,\r\nwhich has not been provided for in the company financial statements, which, if they materialize, may adversely\r\naffect its business, results of operations and financial condition."
+  },
+  {
+   "id": 85,
+   "desc": "The company success is largely dependent upon its ability to design and develop new sustainable packaging\r\nsolutions suitable for evolving needs of the company customers and market trends. Any inability to does so could\r\nadversely affect its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 86,
+   "desc": "Lapses in precision, product design accuracy or quality control in the company products may lead to customer\r\ndissatisfaction, product rejections, reputational damage, or financial losses."
+  },
+  {
+   "id": 87,
+   "desc": "Certain customers or regulatory requirements necessitate process modifications, which may result in\r\nincreased costs, operational complexity or delays in implementation."
+  },
+  {
+   "id": 88,
+   "desc": "The company is dependent on the availability of timely and cost-efficient third-party transportation and logistics\r\nservice providers for delivery of its products to the company customers. Any failures by or loss of a third-party\r\ntransport service provider could result in delays and increased costs, which may adversely affect the company\r\nbusiness."
+  },
+  {
+   "id": 89,
+   "desc": "Non-compliance with Safety, Health, Environmental Laws, and Evolving Regulatory Restrictions on\r\nPlastic Products May Adversely Affect the company Business, Financial Condition, and Results of Operations."
+  },
+  {
+   "id": 90,
+   "desc": "The company Promoters has extended certain guarantees to third parties on behalf of its Company, aggregating\r\nto Rs. 4,510.00 million, as on May 31, 2026. Invocation of such guarantees or any liabilities arising\r\ntherefrom may adversely impact the company financial condition."
+  },
+  {
+   "id": 91,
+   "desc": "The company is dependent on contractual and payroll labour for its manufacturing activities, and any disruptions,\r\nincreased costs, or adverse regulatory changes relating to the company workforce could negatively impact its \r\noperations and financial performance."
+  },
+  {
+   "id": 92,
+   "desc": "If the company is unable to manage attrition and attract and retain skilled professionals, it may adversely affect\r\nits business prospects, reputation and future financial performance."
+  },
+  {
+   "id": 93,
+   "desc": "There are outstanding litigations involving the Company, if determined adversely, may adversely affect\r\nits business and financial condition."
+  },
+  {
+   "id": 94,
+   "desc": "The company operations is dependent on a consistent supply of electricity and power, and any disruption to the\r\nsupply of electricity and power could disrupt its manufacturing operations and increase the company production\r\ncosts, which could adversely affect its results of operations and profitability."
+  },
+  {
+   "id": 95,
+   "desc": "The company derives its revenue from the sale of products and packaging solutions. Any slowdown in the demand\r\nof these products, regulatory changes leading to changes in market demand could has a material adverse\r\neffect on the company business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 96,
+   "desc": "The company benefit from certain export incentives from the Government of India and certain other benefits, which\r\nif withdrawn or modified may has an adverse impact on its results of operations."
+  },
+  {
+   "id": 97,
+   "desc": "An inability to renew quality accreditations in a timely manner or at all, or any deficiencies in the quality\r\nof the company products may adversely affect its business prospects and financial performance."
+  },
+  {
+   "id": 98,
+   "desc": "The orders placed by customers may be delayed, modified or cancelled, which may has an adverse effect\r\non the company business, financial condition and results of operations. Further any defaults or delays in payment\r\nby a significant portion of its customers, may has an adverse effect on cash flows, results of operations\r\nand financial condition."
+  },
+  {
+   "id": 99,
+   "desc": "The company depends on its Promoters and Promoter Group, and upon completion of the Offer, its Promoters and\r\nPromoter Group will continue to retain control over the company."
+  },
+  {
+   "id": 100,
+   "desc": "Pricing pressure from customers may affect the company gross margins and ability to increase its prices, which in\r\nturn may adversely affect the company Revenue from Operations, profits and cash flows."
+  },
+  {
+   "id": 101,
+   "desc": "Failures or disruption to the company Information Technology and/or business resource planning systems may\r\nadversely affect its business, financial condition, results of operations, cash flows and prospects."
+  },
+  {
+   "id": 102,
+   "desc": "The company inability to effectively manage its growth or to successfully implement the company business plan and growth\r\nstrategies could has an adverse effect on its business, results of operations and financial condition. The success of the company business will depends greatly on its ability to effectively implement the company business and growth\r\nstrategies."
+  },
+  {
+   "id": 103,
+   "desc": "The company insurance may not be adequate to cover all risks, specifically risks like product defect/liability risk,\r\nloss of profits and loss dues to terrorism. As of March 31, 2026, 56.93% of its assets are insured and\r\n43.07% remain uninsured. In the event of the occurrence of such events, the company insurance coverage may not\r\nadequately protect its against possible risk of loss."
+  },
+  {
+   "id": 104,
+   "desc": "The company is significantly dependent on the continued services of its Chairman and Managing Director and\r\nWhole-Time Directors. Any loss of their services or inability to retain or replace them in a timely manner\r\ncould adversely affect the company business operations and financial condition."
+  },
+  {
+   "id": 105,
+   "desc": "The company Promoters, certain of its Directors, KMPs and SMPs may be interested in the company other than in terms of\r\nremuneration and reimbursement of expenses, and this may result in conflict of interest with the company."
+  },
+  {
+   "id": 106,
+   "desc": "The company ability to pay dividends in the future will depends upon its future earnings, financial condition, cash\r\nflows, working capital requirements, capital expenditure and restrictive covenants in the company financing\r\narrangements."
+  },
+  {
+   "id": 107,
+   "desc": "Any variation in the utilisation of the Net Proceeds would be subject to certain compliance requirements,\r\nincluding prior shareholders' approval."
+  },
+  {
+   "id": 108,
+   "desc": "Within the parameters as mentioned in the chapter titled `Objects of the Offer', the Company's\r\nmanagement will has flexibility in applying the proceeds of this Offer. The fund requirement and\r\ndeployment mentioned in the Objects of this Offer has not been appraised by any bank or financial\r\ninstitution."
+  },
+  {
+   "id": 109,
+   "desc": "Information relating to installed capacity, effective installed capacity, actual production and capacity\r\nutilization of the company Manufacturing Facilities included in this Red Herring Prospectus is based on various\r\nassumptions and estimates by the chartered engineer verifying such information and future production\r\nand capacity utilization may vary."
+  },
+  {
+   "id": 110,
+   "desc": "Industry information included in this Red Herring Prospectus has been derived from an industry report\r\nexclusively commissioned and paid for by the Company."
+  },
+  {
+   "id": 111,
+   "desc": "None of the Directors of the Company has experience of being a director of a public listed company."
+  },
+  {
+   "id": 112,
+   "desc": "The company has included certain Non-GAAP Measures, industry metrics and key performance indicators related\r\nto its operations and financial performance in this Red Herring Prospectus that are subject to inherent\r\nmeasurement challenges. These Non-GAAP Measures, industry metrics and key performance indicators\r\nmay not be comparable with financial, or industry-related statistical information of similar nomenclature\r\ncomputed and presented by other companies. Such supplemental financial and operational information is\r\ntherefore of limited utility as an analytical tool for investors and there can be no assurance that there will\r\nnot be any issues or such tools will be accurate going forward."
+  },
+  {
+   "id": 113,
+   "desc": "Threats and Challenges for the Flexible Packaging Industry may adversely affect the company business, financial\r\ncondition and results of operations."
+  }
+ ],
+ "about": "$2c",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 88,
+   "amt": 14960
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 1144,
+   "amt": 194480
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 1232,
+   "amt": 209440
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 66,
+   "shares": 5808,
+   "amt": 987360
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 67,
+   "shares": 5896,
+   "amt": 1002320
+  }
+ ],
+ "slug": "knack-packaging-ltd"
+}

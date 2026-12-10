@@ -1,0 +1,278 @@
+{
+ "compDetails": {
+  "ipoId": 96767,
+  "compName": "Acme Universal Safezone 9 Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1KUL01020",
+  "slug": "acme-universal-safezone-9-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-09-28",
+  "endDt": "2026-09-30",
+  "listedDt": "2026-10-06",
+  "allotDt": "2026-10-01",
+  "creditOfShares": "2026-10-05",
+  "initiationOfRefunds": "2026-10-05",
+  "compCategory": "SME",
+  "lowLt": 65,
+  "uppLt": 71,
+  "lotSize": 1600,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 35.93
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 146.72,
+    "totalProfit": -5.47,
+    "totalRevenue": 204
+   },
+   {
+    "year": 2025,
+    "totalAssets": 135.6,
+    "totalProfit": 7.53,
+    "totalRevenue": 188.03
+   },
+   {
+    "year": 2024,
+    "totalAssets": 119.07,
+    "totalProfit": 7.56,
+    "totalRevenue": 178.94
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-09-28",
+   "qib": 12.52368245497,
+   "nii": 23.9330065359477,
+   "employee": 0,
+   "retail": 15.2281368821293,
+   "total": 15.63
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Experienced Management Team."
+  },
+  {
+   "id": 2,
+   "desc": "Focus on Quality and Compliance."
+  },
+  {
+   "id": 3,
+   "desc": "Efficient Manufacturing Processes."
+  },
+  {
+   "id": 4,
+   "desc": "Cost-Competitive Offerings."
+  },
+  {
+   "id": 9,
+   "desc": "Diversified Customer Base."
+  },
+  {
+   "id": 10,
+   "desc": "Strong Customer Relationships."
+  },
+  {
+   "id": 11,
+   "desc": "Continuous Product Development."
+  },
+  {
+   "id": 12,
+   "desc": "Growth-Oriented Strategy."
+  }
+ ],
+ "risks": [
+  {
+   "id": 70,
+   "desc": "The company's Offices and Plants are located on leased premises and any disruption in these lease arrangements could adversely affect its business, operations, and financial performance."
+  },
+  {
+   "id": 71,
+   "desc": "Significant portion of the company's revenue has been generated from some states of India, any loss of business from these states may adversely affect its revenues and profitability."
+  },
+  {
+   "id": 72,
+   "desc": "The company's revenue is highly concentrated among a small number of customers, with the top 10 customers accounting for 47.71% for the Financial Year ended on March 31, 2026, any reduction in business from these key clients, may cause significant revenue disruption."
+  },
+  {
+   "id": 73,
+   "desc": "The company failures to perform in accordance with the standards prescribed in work order of its client could result in loss of business or payment of liquidated damages."
+  },
+  {
+   "id": 74,
+   "desc": "The Company has consolidated its manufacturing operations by shifting production from the company Dada Nagar units to its Banthar facility and any similar consolidation or shifting of the company other manufacturing facilities in the future, or any liabilities arising from the discontinuation of the Dada Nagar units, could adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 75,
+   "desc": "If the company's experience insufficient cash flows from its operations or are unable to borrow to meet the company's working capital requirements, it may materially and adversely affect the company's business, results of operations and cash flows."
+  },
+  {
+   "id": 76,
+   "desc": "The company is exposed to credit risk from its customers and the recoverability of the company trade receivables is subject to uncertainties."
+  },
+  {
+   "id": 77,
+   "desc": "Delays in depositing statutory dues including GST, Provident Fund or ESIC contributions may expose it to penalties and regulatory action."
+  },
+  {
+   "id": 78,
+   "desc": "The company is dependent on its Individual Promoters, the Key Managerial Personnel and the Senior Management Personnel and the loss of, or the company's inability to hire, retain, train, and motivate qualified personnel could adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 79,
+   "desc": "High dependence on key raw materials (PU/PVC Compound, Leather, Steel Toe Caps) subject to commodity price volatility and import dependency may adversely impact the company's cost structures and margins."
+  },
+  {
+   "id": 80,
+   "desc": "There are certain discrepancies/errors noticed in some of the company's corporate records relating to forms filed with the Registrar of Companies and other provisions of Companies Act, 2013. Any penalty or action taken by any regulatory authorizes in future for non-compliance with provisions of corporate and other law could impact the financial position of the Company to that extent."
+  },
+  {
+   "id": 81,
+   "desc": "Errors in the company's return of allotment filings due to incorrect reflection of shareholding details may expose it to regulatory action."
+  },
+  {
+   "id": 82,
+   "desc": "The company's BIS Certification and Quality Certifications under IS 15298 are critical business enablers. Any suspension, cancellation or non-renewal could result in immediate loss of orders and revenue."
+  },
+  {
+   "id": 84,
+   "desc": "There are certain outstanding legal proceedings pending against the Company and Group Companies. Any adverse outcome in any of these proceedings may adversely affect its profitability and reputation and may have an adverse effect on the company's results of operations and financial condition."
+  },
+  {
+   "id": 85,
+   "desc": "The Company is exposed to hazardous materials and industrial safety risks in manufacturing operations, any accident or injury could result in financial liability and operational disruption."
+  },
+  {
+   "id": 86,
+   "desc": "The company's ability to derives the anticipated benefits from the proposed solar power plants may be affected by variations in solar irradiance and weather conditions."
+  },
+  {
+   "id": 87,
+   "desc": "Non-fulfilment of export obligations under the EPCG Scheme may adversely affect the company's business and financial condition."
+  },
+  {
+   "id": 88,
+   "desc": "The company's manufacturing capacity utilisation levels and the returns on proposed capital expenditure expansion are subject to risk if operational efficiency not materialize as anticipated."
+  },
+  {
+   "id": 89,
+   "desc": "The Company has filed applications for certain trademarks that are currently subject to opposition proceedings, and any adverse outcome may adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 90,
+   "desc": "Discrepancy in the name of one of the company's Independent Director across statutory records and KYC documents."
+  },
+  {
+   "id": 91,
+   "desc": "Certain sections of this Red Herring Prospectus contain information from the D&B Report which has been prepared exclusively for the Issue and exclusively commissioned and paid for by the company. There can be no assurance that such report is complete, and any reliance on such information for making an investment decision in the Issue is subject to inherent risks."
+  },
+  {
+   "id": 92,
+   "desc": "The company has in the past entered into related party transactions and may continue to do so in the future, which may potentially have an adverse effect on its business."
+  },
+  {
+   "id": 93,
+   "desc": "Inability to Recruit, Retain, and Manage Skilled Manufacturing Personnel."
+  },
+  {
+   "id": 94,
+   "desc": "US Tariffs, raw material supply disruptions and middle east conflict exposure could materially adversely affect the Company's business, revenues, and export strategy."
+  },
+  {
+   "id": 95,
+   "desc": "The Objects of the Issue for which funds are being raised, are based on the company's management estimates and any bank or financial institution or any independent agency has not appraised the same. The deployment of funds in the project is entirely at its discretion, based on the parameters as mentioned in the chapter titles \"Objects of the Issue\"."
+  },
+  {
+   "id": 96,
+   "desc": "The company operates in highly competitive markets and its inability to compete effectively may lead to lower market share or reduced operating margins, and adversely affect the company's results of operations."
+  },
+  {
+   "id": 97,
+   "desc": "Any variation in the utilization of the Net Proceeds would be subject to certain compliance requirements, including prior shareholders approval."
+  },
+  {
+   "id": 98,
+   "desc": "Certain licenses, statutory approvals and certificates may be in the previous name of its, the company has to update the name of its in all the statutory approvals and certificates due to the conversion of the Company."
+  },
+  {
+   "id": 99,
+   "desc": "Any infringement of third-party intellectual property rights or failures to protect the company's intellectual property rights may adversely affect its business."
+  },
+  {
+   "id": 100,
+   "desc": "If the company fails to maintain an effective system of internal controls, its may not be able to successfully manage or accurately report the company's financial risk."
+  },
+  {
+   "id": 101,
+   "desc": "The company is subject to stringent labour laws or other industry standards and any strike, work stoppage, Lock-out or increased wage demand by its employees or any other kind of disputes with the company's employees could adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 102,
+   "desc": "The company's Promoters, together with its Promoter Group, will continue to retain majority shareholding in the Company after the Issue, which will allow them to exercise significant control over the company. Its cannot assure you that the company's Promoters and Promoter Group will always act in the best interests of the Company or you."
+  },
+  {
+   "id": 103,
+   "desc": "The company is subject to various laws and regulations and required to comply with several regulatory compliance requirement, in jurisdictions where the company operates, including environmental and health and safety laws and regulations, which may subject it to increased compliance costs, which may in turn result in an adverse effect on the company's financial condition."
+  },
+  {
+   "id": 104,
+   "desc": "There are certain restrictions on daily movements in the price of Equity Shares, which may adversely affect a shareholder's ability to sell, or the price at which it can sell, Equity Shares at a particular point in time."
+  },
+  {
+   "id": 105,
+   "desc": "There is no guarantee that the Equity Shares issued pursuant to the Issue will be listed on the SME Platform of BSE Limited (BSE SME) in a timely manner or at all."
+  },
+  {
+   "id": 106,
+   "desc": "After this Issue, the price of the Equity Shares may be highly volatile, or an active trading market for the Equity Shares may not develop."
+  },
+  {
+   "id": 107,
+   "desc": "Market price of the company's share will be decided by market forces and issue price of equity share may not be indicative of the market price its share price after the issue."
+  }
+ ],
+ "about": "$2c",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 3200,
+   "amt": 227200
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 3200,
+   "amt": 227200
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 4800,
+   "amt": 340800
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 8,
+   "shares": 12800,
+   "amt": 908800
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 9,
+   "shares": 14400,
+   "amt": 1022400
+  }
+ ],
+ "slug": "acme-universal-safezone-9-ltd"
+}

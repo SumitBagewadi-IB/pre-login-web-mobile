@@ -1,0 +1,506 @@
+{
+ "compDetails": {
+  "ipoId": 95966,
+  "compName": "Novus Loyalty Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1TFS01019",
+  "slug": "novus-loyalty-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-03-17",
+  "endDt": "2026-03-20",
+  "listedDt": "2026-03-25",
+  "allotDt": "2026-03-23",
+  "creditOfShares": "2026-03-24",
+  "initiationOfRefunds": "2026-03-24",
+  "compCategory": "SME",
+  "lowLt": 139,
+  "uppLt": 146,
+  "lotSize": 1000,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 60.15
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 72.37,
+    "totalProfit": 9.28,
+    "totalRevenue": 127.42
+   },
+   {
+    "year": 2025,
+    "totalAssets": 15.07,
+    "totalProfit": 3.74,
+    "totalRevenue": 104.62
+   },
+   {
+    "year": 2024,
+    "totalAssets": 12.37,
+    "totalProfit": 2.96,
+    "totalRevenue": 73.29
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-03-17",
+   "qib": 1.38,
+   "nii": 1.12,
+   "employee": 0,
+   "retail": 1.82,
+   "total": 1.51
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Comprehensive Loyalty Solutions."
+  },
+  {
+   "id": 2,
+   "desc": "Experienced promoters and management team."
+  },
+  {
+   "id": 3,
+   "desc": "Clients in International Market."
+  },
+  {
+   "id": 4,
+   "desc": "Quality assurance, quality certification and compliance."
+  },
+  {
+   "id": 5,
+   "desc": "Professional Management."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company is highly dependent on certain key customers for a substantial portion of its revenues. Loss of relationship\r\nwith any of the customers may have a material adverse effect on the Company's  profitability and results of operations."
+  },
+  {
+   "id": 2,
+   "desc": "The Company's  success is dependent on its ability to develop and innovate the Company's  platform, products and solutions in a cost\r\nefficient and timely manner. Any failure to do so or inability of its products/solutions to satisfy the Company's customers or\r\nperform as desired could adversely impact its business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 3,
+   "desc": "The Company has not entered into any long-term contracts with few of its customers. Inability to maintain\r\nregular order flow would adversely impact the Company's  revenues and profitability."
+  },
+  {
+   "id": 4,
+   "desc": "The success of its business hinges on the Company's  ability to continually innovate in response to shifting customer needs,\r\nadopt and develop new technologies, and adapt to evolving industry standards. Operating in an industry\r\ncharacterized by rapid technological advancements, dynamic industry standards, frequent service introductions,\r\nand changing customer demands, the company recognize the necessity to stay ahead."
+  },
+  {
+   "id": 5,
+   "desc": "Significant disruptions in the Company's  information technology systems or breaches of data security could affect the Company's \r\nbusiness and reputation."
+  },
+  {
+   "id": 6,
+   "desc": "The Company has negative cash flows in the past years, details of which are given below. Sustained negative cash\r\nflow could impact its growth and business."
+  },
+  {
+   "id": 7,
+   "desc": "Certain of the company Group companies have incurred losses and have negative Net Worth in the past years."
+  },
+  {
+   "id": 8,
+   "desc": "The company generates its majority of the sales from domestic market of which major portion of sales from the Company's  operations\r\nis generated from certain geographical regions especially, Telangana, Haryana, Uttar Pradesh, Maharashtra,\r\nPunjab, Tamil Nadu, Rajasthan, New Delhi, Karnataka and minority portion of sales is from international\r\nmarket. Any adverse developments affecting its operations in these regions could have an adverse impact on the Company's \r\nrevenue and results of operations."
+  },
+  {
+   "id": 9,
+   "desc": "The company has certain outstanding litigation against it, an adverse outcome of which may adversely affect the Company's  business,\r\nreputation and results of operations."
+  },
+  {
+   "id": 10,
+   "desc": "The company has relied on certain suppliers for its operations. Furthermore,the company has not entered into any long-term\r\nagreement or contract with the suppliers. The potential loss of any one or more of the Company's  major suppliers would have\r\na material effect on its business operations and profitability."
+  },
+  {
+   "id": 11,
+   "desc": "The restated financial statements have been provided by peer reviewed chartered accountants who is not statutory\r\nauditor of the\r\n Company."
+  },
+  {
+   "id": 12,
+   "desc": "The Company has entered into related party transactions in the past and may continue to enter into related party\r\ntransactions in the future, which may potentially involve conflicts of interest with the equity shareholders."
+  },
+  {
+   "id": 13,
+   "desc": "The company does not own the premises in which its registered office is located and the same is on lease arrangement. Any\r\ntermination of such lease/license and/or non-renewal thereof and attachment by Property Owner could adversely\r\naffect its operations."
+  },
+  {
+   "id": 14,
+   "desc": "The Company's contingent liabilities could materially and adversely affect its business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 15,
+   "desc": "Some of its trade names and The Company's logo are not registered as on date of this Red Herring Prospectus.\r\nthe company may be unable to adequately protect its intellectual property. Furthermore, the company may be subject to claims\r\nalleging breach of third-party intellectual property rights."
+  },
+  {
+   "id": 16,
+   "desc": "Any Penalty or demand raised by statutory authorities in future will affect financial position of the Company"
+  },
+  {
+   "id": 17,
+   "desc": "There are certain discrepancies/errors/delay filings noticed in some of the Company's  corporate records relating to forms\r\nfiled with the Registrar of Companies and other provisions of Companies Act, 2013. Any penalty or action taken\r\nby any regulatory authorities in future, for non-compliance with provisions of corporate or any other law could\r\nimpact the financial position of the Company to that extent."
+  },
+  {
+   "id": 18,
+   "desc": "The company is dependent on its ability to customize software products as per the demands and requirements of the\r\ncustomer based on latest technology. If the company is not able to enhance current portfolio in response to evolving\r\nindustry requirements, our operating results may be negatively affected."
+  },
+  {
+   "id": 19,
+   "desc": "A majority of the Company's  revenues are derived from a limited number of industry verticals. Customers in the Fintech,\r\nFinance, and E-commerce sectors have contributed significantly to its revenue from operations. Any decline in\r\ndemand for services within these key verticals could negatively impact the Company's revenues and materially adversely\r\naffect its business, results of operations, financial condition, and cash flows."
+  },
+  {
+   "id": 20,
+   "desc": "The Company's customers operate in various industry segments/verticals and fluctuations in the performance of\r\nthe industries in which the customers operate may result in a loss of customers, a decrease in the volume of work\r\nundertake or the price at which the company offer its products."
+  },
+  {
+   "id": 21,
+   "desc": "There may be potential conflict of interests between the Company and other venture or enterprises promoted by\r\nits promoters or directors."
+  },
+  {
+   "id": 22,
+   "desc": "One of the Company's objects of the Offer is to augment its business development, sales & marketing including manpower\r\nhiring and other related expenses for the company. The expenditure proposed to be incurred is subject to external\r\nfactors and uncertainty of the outcome of such expenditure."
+  },
+  {
+   "id": 23,
+   "desc": "The company may not earn a positive return from its investments in software development activities."
+  },
+  {
+   "id": 24,
+   "desc": "Software Product development is a long, expensive and uncertain process and the Company's  current expenditure in\r\nenhancement of existing products and development of new products may not provide a sufficient or timely return."
+  },
+  {
+   "id": 25,
+   "desc": "Any IT system failures or lapses on part of any of the Company's employees may lead to operational interruption, liabilities\r\nor reputational harm."
+  },
+  {
+   "id": 26,
+   "desc": "The Company's  historical performance is not indicative of its future growth or financial results and the company may not be able to\r\nsustain or increase its historical growth rates."
+  },
+  {
+   "id": 27,
+   "desc": "The company may become liable to its customers and lose customers if the company have defects or disruptions in its software\r\nproducts. The company may also be liable in the event of misuse of its software products or platforms."
+  },
+  {
+   "id": 28,
+   "desc": "The Company's  funding requirements with respect to unidentified acquisitions are based on management estimates and the\r\nentities proposed to be acquired are not yet identified."
+  },
+  {
+   "id": 29,
+   "desc": "The company propose to utilize a portion of the Net Proceeds to undertake acquisitions for which targets have not been\r\nidentified. The Company's  inability to complete such transactions may adversely affect its competitiveness and growth\r\nprospects. And the Company's  proposed deployment of the Net Proceeds with respect to unidentified acquisitions are based\r\non management estimates and the same have not been independently appraised by a bank or a financial\r\ninstitution."
+  },
+  {
+   "id": 30,
+   "desc": "The Company is subject to foreign exchange control regulations which can pose a risk of currency fluctuation."
+  },
+  {
+   "id": 31,
+   "desc": "The Company's  insurance coverage may not be adequate to protect it against certain operating hazards and this may have\r\na material adverse effect on its business."
+  },
+  {
+   "id": 32,
+   "desc": "The Company's  brand is integral to its success. If the Company's  fails to effectively maintain, promote and enhance its brand, the Company's \r\nbusiness and competitive advantage may be harmed."
+  },
+  {
+   "id": 33,
+   "desc": "If the company fails to maintain an effective system of internal controls, the company may not be able to successfully manage, or\r\naccurately report, the Company's  financial risks. Despite its internal control systems, the company may be exposed to operational\r\nrisks, including fraud, petty theft and embezzlement, which may adversely affect its reputation, business,\r\nfinancial condition, results of operations and cash flows."
+  },
+  {
+   "id": 34,
+   "desc": "The Company will not receive any proceeds from the Offer for Sale."
+  },
+  {
+   "id": 35,
+   "desc": "The Company's  expansion into product categories and business verticals and increase in the number of products offered may\r\nexpose it to new challenges and more risks."
+  },
+  {
+   "id": 36,
+   "desc": "Failures to offer client support in a timely and effective manner may adversely affect its relationships with the Company's \r\nclients."
+  },
+  {
+   "id": 37,
+   "desc": "Fluctuations in foreign currency exchange rates could materially affect the Company's  financial results."
+  },
+  {
+   "id": 38,
+   "desc": "In case of its inability to obtain, renew or maintain the statutory and regulatory licenses, permits and approvals\r\nrequired to operate the Company's  business it may have a material adverse effect on its business."
+  },
+  {
+   "id": 39,
+   "desc": "The Company's  Promoters and promoter group members are interested in the Company's performance in addition to their\r\nremuneration and reimbursement of expenses."
+  },
+  {
+   "id": 40,
+   "desc": "If the company is unable to establish and maintain an effective internal controls and compliance system the Company's business and\r\nreputation could be adversely affected."
+  },
+  {
+   "id": 41,
+   "desc": "The Company's  success largely depends upon the knowledge and experience of its Promoters, Directors, the Company's  Key Managerial\r\nPersonnel and Senior Management as well as its ability to attract and retain them. Any loss of the Company's  Promoter,\r\nDirectors, Key Managerial Personnel, Senior Management or its ability to attract and retain them could\r\nadversely affect the Company's  business, financial condition and results of operations."
+  },
+  {
+   "id": 42,
+   "desc": "Fraud, theft, employee negligence or similar incidents may adversely affect its results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 43,
+   "desc": "The Company's  Promoters and promoter group members are interested in the Company's performance in addition to their\r\nremuneration and reimbursement of expenses."
+  },
+  {
+   "id": 44,
+   "desc": "The Company's  ability to pay dividends will depend upon future earnings, financial condition, cash flows, working capital\r\nrequirements, capital expenditures and other factors."
+  },
+  {
+   "id": 45,
+   "desc": "The Company's  cannot guarantee the accuracy or completeness of facts and other statistics with respect to the industry data\r\ncontained in the Draft Red Herring Prospectus. Industry information included in this Draft Prospectus has been\r\nderived from publicly available industry reports. There can be no assurance that such third-party statistical,\r\nfinancial and other industry information is either complete or accurate."
+  },
+  {
+   "id": 46,
+   "desc": "The Company's cannot guarantee the accuracy or completeness of facts and other statistics with respect to India, the Indian\r\neconomy and industry in which the company operate contained in the Draft Red Herring Prospectus."
+  },
+  {
+   "id": 47,
+   "desc": "The Company's Promoters and members of the Promoter Group will continue jointly to retain majority control over its\r\nCompany after the Issue, which will allow them to determine the outcome of matters submitted to shareholders\r\nfor approval."
+  },
+  {
+   "id": 48,
+   "desc": "The average cost of acquisition of Equity Shares by the Promoters may be less than the Issue Price."
+  },
+  {
+   "id": 49,
+   "desc": "The company has issued Equity Shares during the last one year at a price below the Issue Price."
+  },
+  {
+   "id": 50,
+   "desc": "The Promoters and Executive Directors of the Company does not have experience of being a director of a public\r\nlisted company."
+  },
+  {
+   "id": 51,
+   "desc": "We are highly dependent on certain key customers for a substantial portion of our revenues. Loss of relationship\r\nwith any of the customers may have a material adverse effect on our profitability and results of operations."
+  },
+  {
+   "id": 52,
+   "desc": "The company's success is dependent on the company's ability to develop and innovate its platform, products and solutions in a cost\r\nefficient and timely manner. Any failures to does so or inability of its products/solutions to satisfy the company's customers or\r\nperform as desired could adversely impact its business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 53,
+   "desc": "Our Company has not entered into any long-term contracts with our customers. Inability to maintain regular\r\norder flow would adversely impact our revenues and profitability."
+  },
+  {
+   "id": 54,
+   "desc": "The success of its business hinges on the company's ability to continually innovate in response to shifting customer needs,\r\nadopt and develop new technologies, and adapt to evolving industry standards. Operating in an industry\r\ncharacterized by rapid technological advancements, dynamic industry standards, frequent service introductions,\r\nand changing customer demands, the company recognizes the necessity to stay ahead."
+  },
+  {
+   "id": 55,
+   "desc": "Significant disruptions in our information technology systems or breaches of data security could affect our\r\nbusiness and reputation."
+  },
+  {
+   "id": 56,
+   "desc": "The Company had negative cash flows in the past years, details of which are given below. Sustained negative cash\r\nflow could impact its growth and business."
+  },
+  {
+   "id": 57,
+   "desc": "Certain of our Group companies have incurred losses and have negative Net Worth in the past years."
+  },
+  {
+   "id": 58,
+   "desc": "We generate our majority of the sales from domestic market of which major portion of sales from our operations\r\nis generated from certain geographical regions especially, Telangana, Haryana, Uttar Pradesh, Maharashtra,\r\nPunjab, Tamil Nadu, Rajasthan, New Delhi, Karnataka and minority portion of sales is from international\r\nmarket. Any adverse developments affecting our operations in these regions could have an adverse impact on our\r\nrevenue and results of operations."
+  },
+  {
+   "id": 59,
+   "desc": "We have certain outstanding litigation against us, an adverse outcome of which may adversely affect our business,\r\nreputation and results of operations."
+  },
+  {
+   "id": 60,
+   "desc": "We have relied on certain suppliers for our operations. Furthermore, we have not entered into any long-term\r\nagreement or contract with the suppliers. The potential loss of any one or more of our major suppliers would have\r\na material effect on our business operations and profitability."
+  },
+  {
+   "id": 61,
+   "desc": "The restated financial statements have been provided by peer reviewed chartered accountants who is not statutory\r\nauditor of our Company."
+  },
+  {
+   "id": 62,
+   "desc": "Our Company has entered into related party transactions in the past and may continue to enter into related party\r\ntransactions in the future, which may potentially involve conflicts of interest with the equity shareholders."
+  },
+  {
+   "id": 63,
+   "desc": "We do not own the premises in which our registered office is located and the same is on lease arrangement. Any\r\ntermination of such lease/license and/or non-renewal thereof and attachment by Property Owner could adversely\r\naffect our operations."
+  },
+  {
+   "id": 64,
+   "desc": "Our contingent liabilities could materially and adversely affect our business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 65,
+   "desc": "Some of our trade names and our Company's logo are not registered as on date of this Red Herring Prospectus.\r\nWe may be unable to adequately protect our intellectual property. Furthermore, we may be subject to claims\r\nalleging breach of third-party intellectual property rights."
+  },
+  {
+   "id": 66,
+   "desc": "Any Penalty or demand raised by statutory authorities in future will affect financial position of the Company"
+  },
+  {
+   "id": 67,
+   "desc": "There are certain discrepancies/errors/delay filings noticed in some of our corporate records relating to forms\r\nfiled with the Registrar of Companies and other provisions of Companies Act, 2013. Any penalty or action taken\r\nby any regulatory authorities in future, for non-compliance with provisions of corporate or any other law could\r\nimpact the financial position of the Company to that extent."
+  },
+  {
+   "id": 68,
+   "desc": "We are dependent on our ability to customize software products as per the demands and requirements of the\r\ncustomer based on latest technology. If we are not able to enhance current portfolio in response to evolving\r\nindustry requirements, our operating results may be negatively affected."
+  },
+  {
+   "id": 69,
+   "desc": "A majority of our revenues are derived from a limited number of industry verticals. Customers in the Fintech,\r\nFinance, and E-commerce sectors have contributed significantly to our revenue from operations. Any decline in\r\ndemand for services within these key verticals could negatively impact our revenues and materially adversely\r\naffect our business, results of operations, financial condition, and cash flows."
+  },
+  {
+   "id": 70,
+   "desc": "The Company's customers operate in various industry segments/verticals and fluctuations in the performance of\r\nthe industries in which the customers operate may result in a loss of customers, a decrease in the volume of work\r\nundertake or the price at which the company offer its products."
+  },
+  {
+   "id": 71,
+   "desc": "There may be potential conflict of interests between our Company and other venture or enterprises promoted by\r\nour promoters or directors."
+  },
+  {
+   "id": 72,
+   "desc": "One of our objects of the Offer is to augment its business development, sales & marketing including manpower\r\nhiring and other related expenses for the company. The expenditure proposed to be incurred is subject to external\r\nfactors and uncertainty of the outcome of such expenditure."
+  },
+  {
+   "id": 73,
+   "desc": "We may not earn a positive return from our investments in software development activities."
+  },
+  {
+   "id": 74,
+   "desc": "Software Product development is a long, expensive and uncertain process and our current expenditure in\r\nenhancement of existing products and development of new products may not provide a sufficient or timely return."
+  },
+  {
+   "id": 75,
+   "desc": "Any IT system failures or lapses on part of any of our employees may lead to operational interruption, liabilities\r\nor reputational harm."
+  },
+  {
+   "id": 76,
+   "desc": "Our historical performance is not indicative of our future growth or financial results and we may not be able to\r\nsustain or increase our historical growth rates."
+  },
+  {
+   "id": 77,
+   "desc": "The company may become liable to the company's customers and lose customers if the company has defects or disruptions in the company's software\r\nproducts. The company may also be liable in the event of misuse of the company's software products or platforms.."
+  },
+  {
+   "id": 78,
+   "desc": "Our utilisation of a portion of the Net Proceeds towards unidentified acquisitions is based on management\r\nestimates, which have not been independently appraised by a bank or a financial institution., and our inability to\r\nidentify or complete such acquisitions may adversely affect our growth and competitiveness."
+  },
+  {
+   "id": 79,
+   "desc": "Our insurance coverage may not be adequate to protect us against certain operating hazards and this may have\r\na material adverse effect on our business."
+  },
+  {
+   "id": 80,
+   "desc": "Our Company is subject to foreign exchange control regulations, and any adverse fluctuations in foreign currency\r\nexchange rates could materially and adversely affect our financial results and overall financial condition.."
+  },
+  {
+   "id": 81,
+   "desc": "Our brand is integral to our success. If we fail to effectively maintain, promote and enhance our brand, our\r\nbusiness and competitive advantage may be harmed."
+  },
+  {
+   "id": 82,
+   "desc": "If we fail to maintain an effective system of internal controls, we may not be able to successfully manage, or\r\naccurately report, our financial risks. Despite our internal control systems, we may be exposed to operational\r\nrisks, including fraud, petty theft and embezzlement, which may adversely affect our reputation, business,\r\nfinancial condition, results of operations and cash flows."
+  },
+  {
+   "id": 83,
+   "desc": "Our Company will not receive any proceeds from the Offer for Sale."
+  },
+  {
+   "id": 84,
+   "desc": "Our expansion into product categories and business verticals and increase in the number of products offered may\r\nexpose us to new challenges and more risks."
+  },
+  {
+   "id": 85,
+   "desc": "Failure to offer client support in a timely and effective manner may adversely affect our relationships with our\r\nclients."
+  },
+  {
+   "id": 86,
+   "desc": "In case of our inability to obtain, renew or maintain the statutory and regulatory licenses, permits and approvals\r\nrequired to operate our business it may have a material adverse effect on our business."
+  },
+  {
+   "id": 87,
+   "desc": "Our Promoters and promoter group members are interested in our Company's performance in addition to their\r\nremuneration and reimbursement of expenses."
+  },
+  {
+   "id": 88,
+   "desc": "If we are unable to establish and maintain an effective internal controls and compliance system, our business and\r\nreputation could be adversely affected."
+  },
+  {
+   "id": 89,
+   "desc": "Our success largely depends upon the knowledge and experience of our Promoters, Directors, our Key Managerial\r\nPersonnel and Senior Management as well as our ability to attract and retain them. Any loss of our Promoter,\r\nDirectors, Key Managerial Personnel, Senior Management or our ability to attract and retain them could\r\nadversely affect our business, financial condition and results of operations."
+  },
+  {
+   "id": 90,
+   "desc": "Fraud, theft, employee negligence or similar incidents may adversely affect our results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 91,
+   "desc": "Our ability to pay dividends will depend upon future earnings, financial condition, cash flows, working capital\r\nrequirements, capital expenditures and other factors."
+  },
+  {
+   "id": 92,
+   "desc": "We cannot guarantee the accuracy or completeness of facts and other statistics with respect to the industry data\r\ncontained in the Red Herring Prospectus. Industry information included in this Red Herring Prospectus has been\r\nderived from publicly available industry reports. There can be no assurance that such third-party statistical,\r\nfinancial and other industry information is either complete or accurate."
+  },
+  {
+   "id": 93,
+   "desc": "We cannot guarantee the accuracy or completeness of facts and other statistics with respect to India, the Indian\r\neconomy and industry in which we operate contained in the Red Herring Prospectus."
+  },
+  {
+   "id": 94,
+   "desc": "Our Promoters will continue to retain majority control over our Company after the Offer, which will allow them\r\nto determine the outcome of matters submitted to shareholders for approval."
+  },
+  {
+   "id": 95,
+   "desc": "The average cost of acquisition of Equity Shares by the Promoters may be less than the Offer Price."
+  },
+  {
+   "id": 96,
+   "desc": "We have issued Equity Shares during the last one year at a price below the Offer Price."
+  },
+  {
+   "id": 97,
+   "desc": "The Promoters and Executive Directors of the Company does not have experience of being a director of a public\r\nlisted company."
+  }
+ ],
+ "about": "The company is a technology-driven company offering loyalty and rewards solutions tailored for industries such as Fintech, E-commerce, software, Finance, Banking, FMCG and Real Estate. Focused on enhancing customer engagement, retention, and acquisition, the company has developed a modern, scalable loyalty platform using the latest technology stack. This platform delivers comprehensive, data-driven solutions that help enterprises build meaningful relationships with their customers. The company provides both customizable and ready-to-use program models, including point-based rewards, event-triggered campaigns, cashback systems, purchase-linked promotions, and digital vouchers.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 292000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 292000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3000,
+   "amt": 438000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 6,
+   "shares": 6000,
+   "amt": 876000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 7,
+   "shares": 7000,
+   "amt": 1022000
+  }
+ ],
+ "slug": "novus-loyalty-ltd"
+}

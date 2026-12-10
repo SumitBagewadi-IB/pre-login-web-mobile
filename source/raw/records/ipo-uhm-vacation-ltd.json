@@ -1,0 +1,373 @@
+{
+ "compDetails": {
+  "ipoId": 86890,
+  "compName": "UHM Vacation Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0YZ901011",
+  "slug": "uhm-vacation-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-06-04",
+  "endDt": "2026-06-08",
+  "listedDt": "2026-06-11",
+  "allotDt": "2026-06-09",
+  "creditOfShares": "2026-06-10",
+  "initiationOfRefunds": "2026-06-10",
+  "compCategory": "SME",
+  "lowLt": 157,
+  "uppLt": 166,
+  "lotSize": 800,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 36.02
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 40.99,
+    "totalProfit": 6.24,
+    "totalRevenue": 47.65
+   },
+   {
+    "year": 2025,
+    "totalAssets": 39.06,
+    "totalProfit": 7.14,
+    "totalRevenue": 40.14
+   },
+   {
+    "year": 2024,
+    "totalAssets": 19.34,
+    "totalProfit": 5.23,
+    "totalRevenue": 30.61
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 18.76,
+    "totalProfit": 1.64,
+    "totalRevenue": 37.41
+   },
+   {
+    "year": 2025,
+    "totalAssets": 21.97,
+    "totalProfit": 2.59,
+    "totalRevenue": 30.01
+   },
+   {
+    "year": 2022,
+    "totalAssets": 2.58,
+    "totalProfit": 0.09,
+    "totalRevenue": 10.91
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-06-04",
+   "qib": 1,
+   "nii": 0.836909871244635,
+   "employee": 0,
+   "retail": 3.48527131782946,
+   "total": 2.1
+  }
+ ],
+ "strength": [
+  {
+   "id": 8,
+   "desc": "Comprehensive Service Offering."
+  },
+  {
+   "id": 9,
+   "desc": "Convenient and User-Friendly Platform."
+  },
+  {
+   "id": 10,
+   "desc": "International Market Access."
+  },
+  {
+   "id": 11,
+   "desc": "Scalable Business Model."
+  },
+  {
+   "id": 12,
+   "desc": "Experienced management team with proven project management and implementation skills."
+  }
+ ],
+ "risks": [
+  {
+   "id": 60,
+   "desc": "The company derives a significant portion of its revenue from the company top customer, top 3 customer top 5 customer and top 10 customers. The loss of one or more such customers, the deterioration of their financial condition or prospects, or a reduction in their demand for the company products could adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 61,
+   "desc": "The company revenue is entirely dependent on the domestic and global travel and tourism sector. Consequently, any downturns or disruptions in this industry could adversely affect its business performance, operating results, and overall financial health of the company."
+  },
+  {
+   "id": 62,
+   "desc": "The company derives a significant portion of its revenue from certain of the company services. If sales volume or price of such services declines in the future, or if its is unable to sell such services for any reason, the company business, financial condition, cash flows and results of operations could be adversely affected."
+  },
+  {
+   "id": 63,
+   "desc": "The Company is dependent on the Gulf Countries market for its consolidated revenue and any downturn in it could reduce the company sales."
+  },
+  {
+   "id": 64,
+   "desc": "The company derives a significant part of its revenue from major agents. If one or more of such agents choose not to source their requirements from its, the company business, financial condition and results of operations may be adversely affected."
+  },
+  {
+   "id": 65,
+   "desc": "The company propose to utilize a portion of its Net Proceeds towards setting up of Customer Support Office. Any delay or failures in successfully setting up of Customer Support Office may affect the company business growth, thereby affecting its future business plans, business operations and financial conditions."
+  },
+  {
+   "id": 66,
+   "desc": "The company requires working capital for its smooth day-to-day operations and insufficient working capital may result in the company being unable to meet its daily operational needs. This could lead to delays in paying service providers, salaries, or other operational expenses, affecting operation of business."
+  },
+  {
+   "id": 67,
+   "desc": "The company is subject to risks related to online payment methods which may affect its business, brand, results of operations and financial condition."
+  },
+  {
+   "id": 68,
+   "desc": "If the company is unable to continue to increase the number of agents and suppliers using its platform, the company business and results of operations may be adversely affected."
+  },
+  {
+   "id": 69,
+   "desc": "Any adverse developments affecting the company aggregation-based business model may materially impact its operations, profitability and financial condition."
+  },
+  {
+   "id": 70,
+   "desc": "The company has not yet placed orders in relation to the funding Capital Expenditure towards Capital Expenditure for B2B travel portal enhancement and integrations covering Mid Office, GDS, API, App, and Other Core Modules, Capital Expenditure for setting up Customer Support Office and Capital Expenditure towards Purchase of Vehicles for Business Purpose, which is proposed to be financed from the offer proceeds of the IPO. In the event of any delay in placing the orders, or in the event the vendors are not able to provide the services and products in a timely manner, or at all, may result in time and cost over-runs and its business, prospects and results of operations may be adversely affected."
+  },
+  {
+   "id": 71,
+   "desc": "If the company is unable to continue to provide an attractive travel distribution platform to its service providers and agents the company business and results of operations may be adversely affected."
+  },
+  {
+   "id": 72,
+   "desc": "The Company had negative cash flows in the past years and may continue to has negative cash flows in the future."
+  },
+  {
+   "id": 73,
+   "desc": "Investments in pre-purchased airline and accommodation inventory expose the company to demand uncertainty, pricing volatility and potential losses."
+  },
+  {
+   "id": 74,
+   "desc": "The company Sales office and proposed Customer Support Office are located on premises taken on a lease basis and there can be no assurance that the Lease agreement will be renewed upon termination or that its will be able to obtain other premises on leave and license on same or similar commercial terms."
+  },
+  {
+   "id": 75,
+   "desc": "The objects of the Fresh Issue for which the funds are being raised has not been appraised by any bank or financial institution. Any variation in the utilization of the company Net Proceeds as disclosed in this Red Herring Prospectus would be subject to certain compliance requirements, including prior Shareholders' approval."
+  },
+  {
+   "id": 76,
+   "desc": "The company is involved in certain legal proceedings, which, if determined adversely, may affect its business and financial condition."
+  },
+  {
+   "id": 77,
+   "desc": "There has been instances of delays in payment of statutory dues, i.e. ESIC and EPF by the Company. In case of any delay in payment of statutory dues in future by the Company, the Regulatory Authorities may impose monetary penalties on its or take certain punitive actions against the Company in relation to the same which may have adverse impact on its business, financial condition and results of operations."
+  },
+  {
+   "id": 78,
+   "desc": "The company business is subject to economic cycles and seasonality, which could materially affect its operations and financial performance."
+  },
+  {
+   "id": 79,
+   "desc": "The company may incur costs, including those not within its control, which the company may not be able to pass on to its Agents."
+  },
+  {
+   "id": 80,
+   "desc": "The company contingent liabilities as stated in its Restated Financial Statements could affect the company financial condition."
+  },
+  {
+   "id": 81,
+   "desc": "There has been instances of delays in filings of certain forms which were required to be filed as per the reporting requirements under the Companies Act, 1956 and 2013 to ROC."
+  },
+  {
+   "id": 82,
+   "desc": "The company insurance coverage may not fully address all material hazards or if there is exclusions in the policy, the company may not receive adequate compensation for certain losses. This could result in significant financial strain, as the company may has to cover these costs out of pocket."
+  },
+  {
+   "id": 83,
+   "desc": "Any inefficiencies in or failures of the company billing and management information systems may adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 84,
+   "desc": "Certain experience details of the company Directors is based on self-declarations and may not be independently verifiable."
+  },
+  {
+   "id": 85,
+   "desc": "The company inability to collect receivables in time or at all and default in payment from its customers could result in the reduction of the company profits and affect its cash flows."
+  },
+  {
+   "id": 86,
+   "desc": "The company brand image is integral to its success and if the company is unable to effectively maintain, promote and enhance its brand, and conduct the company sales and marketing activities effectively, its business and reputation may be adversely affected."
+  },
+  {
+   "id": 87,
+   "desc": "Failures to protect the company intellectual property could harm its ability to compete effectively."
+  },
+  {
+   "id": 88,
+   "desc": "Any non-compliance with the Foreign Exchange Management Act, 1999 (FEMA) and applicable regulations may adversely affect the company business and financial condition."
+  },
+  {
+   "id": 89,
+   "desc": "The Company and its Subsidiary, Arabian Wonder FZC LLC, is engaged in similar lines of business, which may give rise to potential conflicts of interest and could adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 90,
+   "desc": "The company Promoters and Directors hold Equity Shares in its Company and is therefore interested in the Company's performance in addition to their remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 91,
+   "desc": "The company acknowledges that the success of the business heavily depends on the leadership and expertise of its Promoters and Directors and on Senior Management. The risk arises if the company faces challenges in attracting, retaining, or replacing key personnel (including executive director) and senior management."
+  },
+  {
+   "id": 92,
+   "desc": "The company directors does not has any prior experience of being a director in any other listed company in India and this may present certain potential challenges for its Company and in the event of any material non- compliance where the company directors is held liable and responsible, its may has to appoint new directors."
+  },
+  {
+   "id": 93,
+   "desc": "This Red Herring Prospectus contains information from an industry report prepared by Infomerics Analytics & Research, commissioned by the company for the purpose of the Offer for an agreed fee."
+  },
+  {
+   "id": 94,
+   "desc": "If the Company cannot anticipate shifting service trends or industry preferences, it may continue to produce outdated or less desirable services. This could lead to a significant decline in market demand, affecting sales and overall revenue generation."
+  },
+  {
+   "id": 95,
+   "desc": "Inability to maintain adequate internal controls may affect the company ability to effectively manage its operations, resulting in errors or information lapses."
+  },
+  {
+   "id": 96,
+   "desc": "The deployment of Offer Proceeds is not subject to monitoring by an external independent agency."
+  },
+  {
+   "id": 97,
+   "desc": "The company could be harmed by employee misconduct or errors that are difficult to detect, and any such incidences could adversely affect its financial condition, results of operations and reputation."
+  },
+  {
+   "id": 98,
+   "desc": "If the company is unable to manage attrition and attract and retain skilled professionals, it may adversely affect its business prospects, reputation and future financial performance."
+  },
+  {
+   "id": 99,
+   "desc": "Any significant disruption in service on the company website or platform could damage its reputation and result in a loss of customers, which may adversely affect the company business, brand, results of operations and financial condition."
+  },
+  {
+   "id": 100,
+   "desc": "The company may be subject to different rules under different standards in relation to compliance with payment method."
+  },
+  {
+   "id": 101,
+   "desc": "Competition from smaller and larger players given the fragmented nature of the tourism industry may impact visitors to the company platform which could adversely affect its business and results of operations."
+  },
+  {
+   "id": 102,
+   "desc": "New age travel distribution platforms such as the Company is subject to various risks and challenges in the travel and tourism industry."
+  },
+  {
+   "id": 103,
+   "desc": "The company has not made any alternate arrangements for meeting its capital requirements for the Objects of the Offer. Further, the company has not identified any alternate source of financing the \"Objects of the Offer\". Any shortfall in raising / meeting the same could adversely affect its growth plans, operations and financial performance."
+  },
+  {
+   "id": 104,
+   "desc": "Defaults or delays in payments by the company agents may expose its to credit risk and could adversely affect the company cash flows, results of operations and financial condition."
+  },
+  {
+   "id": 105,
+   "desc": "The company inability to obtain, renew or maintain its statutory and regulatory permits and approvals required to operates its business may has a material adverse effect on the company business, financial condition and results of operations."
+  },
+  {
+   "id": 106,
+   "desc": "The average cost of acquisition of Equity Shares held by the company Promoters could be lower than the Offer Price."
+  },
+  {
+   "id": 107,
+   "desc": "The company ability to pay dividends in the future will depends on its earnings, financial condition and capital requirements."
+  },
+  {
+   "id": 108,
+   "desc": "The company Promoters may enter into ventures that may lead to real or potential conflicts of interest with its business."
+  },
+  {
+   "id": 109,
+   "desc": "The company has in the past entered into related party transactions and may continue to does so in the future, which may potentially involve conflicts of interest with its Shareholders."
+  },
+  {
+   "id": 110,
+   "desc": "The company will continue to be controlled by its Promoters and Promoter Group after the completion of the Offer, which will allow them to influence the outcome of matters submitted for approval of the company shareholders."
+  },
+  {
+   "id": 111,
+   "desc": "Investors will not be able to sell immediately on an Indian stock exchange any of the Equity Shares they purchase in the Offer."
+  },
+  {
+   "id": 112,
+   "desc": "The Company will not receive any proceeds from the Offer for Sale portion, and the Promoter Selling Shareholder shall be entitled to the Offer Proceeds to the extent of the Equity Shares offered by them in the Offer for Sale. Its Promoters is therefore interested in the Offer in connection with the Equity Shares offered by them in the Offer for Sale."
+  },
+  {
+   "id": 113,
+   "desc": "The company may incur indebtedness during the course of business. Its cannot assure that the company would be able to service its existing and/ or additional indebtedness."
+  },
+  {
+   "id": 114,
+   "desc": "The company may requires additional equity or debt in the future in order to continue to grow its business, which may not be available on favourable terms or at all."
+  },
+  {
+   "id": 115,
+   "desc": "The company Equity Shares has never been publicly traded, and, after the offer, the equity shares may experience price and volume fluctuations, and an active trading market for the equity shares may not develop. Further, the price of the equity shares may be volatile, and you may be unable to resell the equity shares at or above the offer price, or at all."
+  },
+  {
+   "id": 116,
+   "desc": "There is restrictions on daily weekly monthly movement in the price of the equity shares, which may adversely affect the shareholder's ability to sell for the price at which it can sell, equity shares at a particular point in time."
+  },
+  {
+   "id": 117,
+   "desc": "QIB and Non-Institutional Investors is not permitted to withdraw or lower their Bids (in terms of quantity of Equity Shares or the Bid Amount) at any stage after submitting a Bid."
+  },
+  {
+   "id": 118,
+   "desc": "Any future issuance of Equity Shares may dilute the shareholding of the Investor, or any sale of Equity Shares by the company Promoter or other significant shareholder(s) may adversely affect the trading price of the Equity Shares."
+  }
+ ],
+ "about": "We are engaged in the business of travel and tourism aggregator services, offering comprehensive range of travel and tourism solutions under one platform, we are catering to the Business-to-Business segment. We source and aggregate services from airlines operators, accommodation service providers, cruise lines, car rental companies, visa facilitators, and other travel service providers with direct connectivity or through third party aggregators and offer them to our clients as per their needs. This enables us to offer customers a wide range of travel services and curated options to meet their specific requirements through a single platform.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 1600,
+   "amt": 265600
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 1600,
+   "amt": 265600
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 2400,
+   "amt": 398400
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 5600,
+   "amt": 929600
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 6400,
+   "amt": 1062400
+  }
+ ],
+ "slug": "uhm-vacation-ltd"
+}

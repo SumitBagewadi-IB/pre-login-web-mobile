@@ -1,0 +1,326 @@
+{
+ "compDetails": {
+  "ipoId": 97524,
+  "compName": "Johnsoncab Electricals Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1ZSR01011",
+  "slug": "johnsoncab-electricals-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-10-30",
+  "endDt": "2026-11-03",
+  "listedDt": "2026-11-06",
+  "allotDt": "2026-11-04",
+  "creditOfShares": "2026-11-05",
+  "initiationOfRefunds": "2026-11-05",
+  "compCategory": "SME",
+  "lowLt": 190,
+  "uppLt": 200,
+  "lotSize": 600,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 56.02
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 126.64,
+    "totalProfit": 13.42,
+    "totalRevenue": 210.47
+   },
+   {
+    "year": 2025,
+    "totalAssets": 64.3,
+    "totalProfit": 5.46,
+    "totalRevenue": 139.79
+   },
+   {
+    "year": 2024,
+    "totalAssets": 48.48,
+    "totalProfit": 2.52,
+    "totalRevenue": 88.34
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-10-30",
+   "qib": 20.1864406779661,
+   "nii": 31.4756097560976,
+   "employee": 0,
+   "retail": 17.9781491002571,
+   "total": 22.2
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Consistent growth in revenue from operations demonstrating business scalability."
+  },
+  {
+   "id": 2,
+   "desc": "Continued investment in manufacturing infrastructure to support future growth."
+  },
+  {
+   "id": 3,
+   "desc": "Ability to serve both government and private sector customers."
+  },
+  {
+   "id": 4,
+   "desc": "Product Innovation Supported by Intellectual Property (Patent)."
+  },
+  {
+   "id": 5,
+   "desc": "Established Vendor Approvals and Eligibility to Participate in Government Tenders."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company has not entered into long-term agreements with most of its raw material suppliers. If the company is unable to procure adequate quantities of raw materials or at competitive prices, its business, results of operations and financial condition may be adversely affected. Any increase or fluctuation in prices of the company's raw materials, may have a material adverse effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 2,
+   "desc": "The company's business is dependent on a few customers and the loss of, or a significant reduction in award of contracts by such customers could adversely affect its business."
+  },
+  {
+   "id": 3,
+   "desc": "The Company's manufacturing activities are employee intensive and are subject to labour laws and any strike, work stoppage or increased wage demand by its employees or any other kind of disputes with the company's employees or high attrition could adversely affect its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 4,
+   "desc": "The Company does not own the land on which premises of its registered office and manufacturing units are situated and both the land are on long term lease arrangement. The company's depot is also operated from lease premised. Any termination of such lease/license thereof and attachment by land owner could adversely affect its operations."
+  },
+  {
+   "id": 5,
+   "desc": "The company generates its major portion of sales from the company operations in certain geographical regions especially Gujarat, Rajasthan, West Bengal and Uttar Pradesh. Any adverse developments affecting its operations in these regions could have an adverse impact on the company's revenue and results of operations."
+  },
+  {
+   "id": 6,
+   "desc": "As of August 31, 2026, its debt-to-equity ratio is high at 1.94. The company has availed a substantial debt amounting to Rs. 7756.89 Lakhs as of August 31, 2026. Any inability to service this debt or adhere to the covenants stipulated in its financing agreements could materially and adversely impact the company's business operations, financial condition, and overall performance."
+  },
+  {
+   "id": 7,
+   "desc": "The company's business is subject to seasonality in the industries in which its customers operates, which may contribute to fluctuations in the company's results of operations and financial condition."
+  },
+  {
+   "id": 8,
+   "desc": "The company may incur penalties or liabilities for non-compliance or delay in compliance with certain provisions of GST Act, Income tax and other applicable laws in the last three years."
+  },
+  {
+   "id": 9,
+   "desc": "The Company has, in the past, experienced delays in the filing of certain forms with the Registrar of Companies (ROC) as required under the Companies Act, 2013."
+  },
+  {
+   "id": 10,
+   "desc": "While the company supply to varied end-user industries, over 25 % of its revenues are from Railway and Renewable Energy industry during the preceding three Fiscals. Any downturn in this industries and the other industries in which the company's customers operates, may create an adverse impact on its revenue from operations, cash flows and financial condition"
+  },
+  {
+   "id": 11,
+   "desc": "The company has significant working capital requirements. If its experience insufficient cash flows to meet the company's working capital requirements, its business, results of operations and cashflows could be adversely affected."
+  },
+  {
+   "id": 12,
+   "desc": "The company has had negative cash flows from Operating activities in the past and a consequent net decrease in cash and cash equivalents in some of the recent years."
+  },
+  {
+   "id": 13,
+   "desc": "The company relies on third-party transportation providers for all of its input materials and product distribution. Failures by any of the company's transportation providers to deliver its input materials and products on time or at all, could result in loss in sales."
+  },
+  {
+   "id": 14,
+   "desc": "The company's Manufacturing Units are subject to operating risks. The loss, shutdown or slowdown of operations at any of its facilities or the under-utilization of any such facilities may have a material effect on the company's results of operations and financial condition."
+  },
+  {
+   "id": 15,
+   "desc": "While, the company operations are spread across two Units, the company is significantly dependent upon its Unit-I, which exposes the company operations to potential risks arising from local and regional factors."
+  },
+  {
+   "id": 16,
+   "desc": "The company is dependent on the performance of the cables market and any adverse changes in the conditions affecting the cables market can adversely impact its business, financial condition, results of operations, cash flows and prospects."
+  },
+  {
+   "id": 17,
+   "desc": "There are no outstanding legal proceedings on the date of this Red Herring Prospectus involving the Company. However, there may be possible litigation which may adversely affect its business, financial condition and result of operations."
+  },
+  {
+   "id": 18,
+   "desc": "The Company has entered into related party transactions in the past and may continue to enters into related party transactions in the future, which may potentially involve conflicts of interest with the equity shareholders."
+  },
+  {
+   "id": 19,
+   "desc": "Some of the statutory approvals are required to be transferred in the name of \"Johnsoncab Electricals Ltd.\" from \"Johnsoncab Electricals Pvt. Ltd.\", pursuant to conversion from private limited to public limited company. Any failures to obtain and renew them or failures to transfer them in name of \"Johnsoncab Electricals Ltd.\" in a timely manner may affect the company's business operations."
+  },
+  {
+   "id": 20,
+   "desc": "Certain unsecured loans availed by the company from its Promoter Directors, and relative of Director may be recalled at any time. This may affect the company's business and financial conditions adversely."
+  },
+  {
+   "id": 21,
+   "desc": "The company has been investing in its fixed assets to expand the company operations, which requires significant capital expenditure. The company's business requires significant capital expenditure, and if the company is unable to have access to capital, it may adversely affect the company's business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 22,
+   "desc": "The company's individual Promoters plays key role in its functioning and the company heavily relies on their knowledge and experience in operating its business and therefore, it is critical for the company's business that its Promoter and Executive Directors remain associated with the company. Its success also depends upon the services of the company's key managerial personnel, Senior Management personnel and its inability to attract them may affect the company operations."
+  },
+  {
+   "id": 23,
+   "desc": "The company is subject to strict quality requirements and any product defect issues or failures by the company or its raw material suppliers to comply with quality standards may lead to the cancellation of existing and future orders, recalls or exposure to potential product liability claims."
+  },
+  {
+   "id": 24,
+   "desc": "The company's lenders have charge over its movable and immovable properties in respect of finance availed by the company."
+  },
+  {
+   "id": 25,
+   "desc": "The average cost of acquisition of Equity Shares held by the company's Promoters could be lower than the Issue Price."
+  },
+  {
+   "id": 26,
+   "desc": "The company's Promoters have extended personal guarantees with respect to various loan facilities availed by the Company and have provided collateral security for loan facilities availed by the Company. Revocation of any or all of these personal guarantees may adversely affect its business operations and financial condition."
+  },
+  {
+   "id": 27,
+   "desc": "The company operates in the wires and cables industry which is a highly technical and regulated sector and if its fails to comply with the regulations prescribed or standards set by the company's customers, its business results of operations, cash flows and financial condition could be adversely affected."
+  },
+  {
+   "id": 28,
+   "desc": "The company is exposed to foreign currency fluctuation risks, particularly in relation to its import of raw materials, which may adversely affect the company's results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 29,
+   "desc": "The company requires certain approvals and licenses in the ordinary course of business and are required to comply with certain rules and regulations to operates its business, any failures to obtain, retain and renew such approvals and licences or comply with such rules and regulations may adversely affect the company operations."
+  },
+  {
+   "id": 30,
+   "desc": "Inventories and trade receivables constitute a major part of the company's current assets, and any failures to manage effectively could adversely affect its business and financial performance."
+  },
+  {
+   "id": 31,
+   "desc": "Improper storage, processing and handling of the company's raw materials, work products and products could damage its inventories and, as a result, have an adverse effect on the company's business, results of operations and cash flows."
+  },
+  {
+   "id": 32,
+   "desc": "Activities involving the company's manufacturing operations and the handling of heated materials expose it to operational and workplace risks, which may adversely affect the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 33,
+   "desc": "The company's trademark is registered in the name of its Promoter and any challenge to the assignment, ownership or registration of such trademarks may adversely affect the company's business and brand recognition."
+  },
+  {
+   "id": 34,
+   "desc": "Any increase in interest rates would have an adverse effect on its results of operations and will expose the Company to interest rate risks."
+  },
+  {
+   "id": 35,
+   "desc": "The company's Promoters, Directors, Key Managerial Personnel may have interests in the Company other than reimbursement of expenses incurred or normal remuneration or benefits."
+  },
+  {
+   "id": 36,
+   "desc": "Change in technology, evolving customer requirements and emerging industry trends may affect the company's business, may render its current technologies obsolete and may requires the company to make substantial capital investments."
+  },
+  {
+   "id": 37,
+   "desc": "Employee misconduct, errors or fraud could expose it to business risks or losses that could adversely affect the company's business prospects, results of operations and financial condition."
+  },
+  {
+   "id": 38,
+   "desc": "Any Penalty or demand raised by statutory authorities in future will affect its financial position of the Company."
+  },
+  {
+   "id": 39,
+   "desc": "The company's insurance coverage may not be adequate to protect it against all potential losses to which the company may be subject and this may have a material effect on its business and financial condition."
+  },
+  {
+   "id": 40,
+   "desc": "Information relating to the installed manufacturing capacity of the company's existing manufacturing units included in this Red Herring Prospectus is based on various assumptions and estimates, and future production and capacity utilization may vary."
+  },
+  {
+   "id": 41,
+   "desc": "The company has significant power requirements and any disruption to power sources could increase its production costs and adversely affect the company's results of operations and cash flows."
+  },
+  {
+   "id": 42,
+   "desc": "If the company fails to maintain an effective system of internal controls, its may not be able to successfully manage or accurately report the company's financial risk."
+  },
+  {
+   "id": 43,
+   "desc": "The Company's performance in the past may not be an indicative factor for the Company's future growth or performance."
+  },
+  {
+   "id": 44,
+   "desc": "Majority of member of the company's Board have prior experience serving on boards of listed companies."
+  },
+  {
+   "id": 45,
+   "desc": "Delay in raising funds from the IPO could adversely impact the growth rate."
+  },
+  {
+   "id": 46,
+   "desc": "The company funding requirements and the proposed deployment of Net Proceeds have not been appraised by any bank or financial institution or any other independent agency and its management will have broad discretion over the use of the Net Proceeds."
+  },
+  {
+   "id": 47,
+   "desc": "The company's Promoters and Promoter Group will continue to retain majority shareholding after the Issue, which will allow them to exercise significant influence and potentially create conflicts of interest."
+  },
+  {
+   "id": 48,
+   "desc": "The company proposed expansion plans are subject to the risk of unanticipated delays in implementation and cost overruns."
+  },
+  {
+   "id": 49,
+   "desc": "The company is yet to place orders for some of the plant and machinery proposed to be funded through this Issue. In the event of any delay in placing the orders, or in the event the vendors are not able to provide the equipment in a timely manner, or at all, it may result in time and cost over-runs and the company's business, results of operations, financial condition and cash flows may be adversely affected."
+  },
+  {
+   "id": 50,
+   "desc": "The company has not arranged any alternative funding for the Objects of the Issue. Any shortfall in raising / meeting the same could adversely affect its growth plans, operations and financial performance."
+  },
+  {
+   "id": 51,
+   "desc": "The company may not achieve the expected benefits from the proposed manufacturing of new product under the Objects of the Issue. Commercialization of these products may take more time than expected and may involve various business, operational, and market risks."
+  },
+  {
+   "id": 52,
+   "desc": "Any variation in the utilisation of the Net Proceeds would be subject to certain compliance requirements, including prior shareholders approval."
+  }
+ ],
+ "about": "Johnsoncab Electricals Limited (JEL) is engaged in the business of manufacturing of low voltage (up to 1.1 kV) wires and cables deployed across power infrastructure including transmission and distribution, renewable energy integration, railways and allied industrial application. Our product portfolio includes Control Cables, Power cables, Industrial Single and Multicore Control Cables, Housing/ Building Wires and Special-purpose Power Cables including Welding Cable, Solar  Photovoltaic Cables, Submersible Flat Cables. We manufacture and sell our products under the name \"JOHNSON CABLES\". Our company holds ISO and BIS certifications, ensuring the quality standards of our products.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 1200,
+   "amt": 240000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 1200,
+   "amt": 240000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 1800,
+   "amt": 360000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 8,
+   "shares": 4800,
+   "amt": 960000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 9,
+   "shares": 5400,
+   "amt": 1080000
+  }
+ ],
+ "slug": "johnsoncab-electricals-ltd"
+}

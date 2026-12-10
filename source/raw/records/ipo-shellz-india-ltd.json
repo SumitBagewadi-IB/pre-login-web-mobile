@@ -1,0 +1,411 @@
+{
+ "compDetails": {
+  "ipoId": 80132,
+  "compName": "Shellz India Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0Z7301016",
+  "slug": "shellz-india-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-10-15",
+  "endDt": "2026-10-19",
+  "listedDt": "2026-10-23",
+  "allotDt": "2026-10-21",
+  "creditOfShares": "2026-10-22",
+  "initiationOfRefunds": "2026-10-22",
+  "compCategory": "SME",
+  "lowLt": 170,
+  "uppLt": 179,
+  "lotSize": 800,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 59.97
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 213.73,
+    "totalProfit": 13.37,
+    "totalRevenue": 192.62
+   },
+   {
+    "year": 2025,
+    "totalAssets": 167.36,
+    "totalProfit": 8.3,
+    "totalRevenue": 186.97
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 211.25,
+    "totalProfit": 13.11,
+    "totalRevenue": 192.7
+   },
+   {
+    "year": 2025,
+    "totalAssets": 167.53,
+    "totalProfit": 8.88,
+    "totalRevenue": 186.97
+   },
+   {
+    "year": 2024,
+    "totalAssets": 147.03,
+    "totalProfit": 5.25,
+    "totalRevenue": 162.41
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-10-15",
+   "qib": 41.9179894179894,
+   "nii": 50.4688457609806,
+   "employee": 0,
+   "retail": 56.0922844175492,
+   "total": 50.79
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Ability to develop differentiated products across formats and price points."
+  },
+  {
+   "id": 2,
+   "desc": "Our presence at mass-market price-points supported by a diversified product portfolio."
+  },
+  {
+   "id": 3,
+   "desc": "Super stockist-led distribution model enabling scalable market reach."
+  },
+  {
+   "id": 4,
+   "desc": "Integrated in-house manufacturing capabilities with focus on scalability and process control."
+  },
+  {
+   "id": 5,
+   "desc": "In-house product development capabilities supported by technical expertise."
+  },
+  {
+   "id": 6,
+   "desc": "Experienced Promoters and Management Team."
+  }
+ ],
+ "risks": [
+  {
+   "id": 68,
+   "desc": "The company's inability to anticipate, respond to and meet the tastes, preferences or consistent quality requirements of its\r\nconsumers or the company's inability to accurately predict and successfully adapt to changes in market demand or consumer\r\npreference could reduce demand for its products, affect the company's brand loyalty and impact its sales."
+  },
+  {
+   "id": 69,
+   "desc": "The company has incurred significant indebtedness which exposes it to various risks which may have an adverse effect on the company's\r\nbusiness, results of operations and financial conditions. Conditions and restrictions imposed on it by the agreements\r\ngoverning the company's indebtedness could adversely affect its ability to operates the company's business. Further, there have been certain\r\ninstances of delay in repayment of borrowings which have been reported in the company's credit history records, including in\r\nreports issued by credit information companies."
+  },
+  {
+   "id": 70,
+   "desc": "There are outstanding legal proceedings involving the Company, Subsidiaries, Group Companies, Promoters, Directors,\r\nKey Managerial Personnel and Senior Managerial Personnel. Any adverse decision in such proceedings may have a\r\nmaterial adverse effect on the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 71,
+   "desc": "The company had been in past subject to legal proceedings under Insolvency and Bankruptcy Code, 2016 and Section 138 of the\r\nNegotiable Instruments Act, 1881. Any such legal proceedings against the Company would lead to an adverse impact\r\non the results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 72,
+   "desc": "The company proposed shifting of manufacturing operations from Delhi to Sonipat, Haryana may involve operational risks and\r\nuncertainties which could adversely affect the company's business, operations and financial condition."
+  },
+  {
+   "id": 73,
+   "desc": "The company's Delhi Manufacturing Unit did not hold a valid factory licence for a certain period, which may expose it and the company's\r\nofficers to regulatory action."
+  },
+  {
+   "id": 74,
+   "desc": "The company has been involved in disputes and litigation with certain vendors and suppliers in the past and may continue to faces\r\nsuch disputes in the future. Further, the company does not have long-term agreements with most of its suppliers for the supply of\r\nraw materials. Any disruption in procurement of raw materials or deterioration of supplier relationships could adversely\r\naffect the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 75,
+   "desc": "The company has experienced negative cash flows in previous Fiscals and may continue to have negative cash flows in the future."
+  },
+  {
+   "id": 76,
+   "desc": "The company does not have long-term agreements with majority of its customers. Any changes or cancellations to the company's orders or\r\nits inability to forecast demand for the company's products may adversely affect its business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 77,
+   "desc": "The company has received complaints in relation to certain aspects on its Draft Red Herring Prospectus post the filing of the company's\r\nDraft Red Herring Prospectus which have been responded to."
+  },
+  {
+   "id": 78,
+   "desc": "During the three months period ended June 30, 2026 and the Fiscals 2026, 2025 and 2024, the company derived 79.66%, 75.34%,\r\n72.66% and 71.47% of its revenue from operations from the company's customers in North India, which exposes it to risks\r\nspecific to these Indian geographies and market."
+  },
+  {
+   "id": 79,
+   "desc": "The company's inability to manage its inventory and foresee accurate demand for the company's products for a future period may adversely\r\naffect its reputation, business, results of operation and the company's financial performance."
+  },
+  {
+   "id": 80,
+   "desc": "The company requires certain approvals, licenses, registrations and permits for conducting its business and the company's inability to obtain,\r\nretain or renew them in a timely manner, or at all, may adversely affect its business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 81,
+   "desc": "Any future penalties or demands raised by statutory authorities may adversely impact the financial position of the\r\nCompany."
+  },
+  {
+   "id": 82,
+   "desc": "There has been delay in filing of forms with the Registrar of Companies as per the stipulated timelines prescribed under\r\nthe Companies Act, 2013. Any penalty or action taken by any regulatory authorities in future, for delay in such\r\ncompliances could impact the reputation and financial position of the Company to that extent."
+  },
+  {
+   "id": 83,
+   "desc": "The company's relationship with its super stockists is critical to the company's business. During the three months period ended June 30, 2026\r\nand the Fiscals 2026, 2025 and 2024, 94.38%, 95.91%, 96.32% and 94.39% respectively, of its total revenue from\r\noperations was attributable to the company's super stockists. If the company is unable to maintain successful relationships with its super\r\nstockists, the company's business, results of operations and financial condition may be adversely affected."
+  },
+  {
+   "id": 84,
+   "desc": "The company's business prospects on the strength and market acceptance of its brands, and any inability to sustain or increase\r\nproduct sales could negatively impact the company's business performance."
+  },
+  {
+   "id": 85,
+   "desc": "Any non-compliance including contamination or deterioration of the company's products could result in legal liability, damage\r\nits reputation and adversely affect the company's business prospects and consequently its financial performance."
+  },
+  {
+   "id": 86,
+   "desc": "Incorrect Reporting of Transactions with Struck-Off Entities by the auditors in Financial Statements."
+  },
+  {
+   "id": 87,
+   "desc": "Concerns over nutritional values of the company's products may reduce demand for its products or increase the cost of the company's\r\nproducts."
+  },
+  {
+   "id": 88,
+   "desc": "Its group companies and the company's wholly owned subsidiary may have conflict of interest that may arise out of common\r\nbusiness pursuits in the ordinary course of business."
+  },
+  {
+   "id": 89,
+   "desc": "The company's inability to comply with food safety laws, environmental laws and other applicable regulations in relation to its\r\nmanufacturing facilities may adversely affect the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 90,
+   "desc": "If any new products that the company launch are not as successful as its anticipate, the company's business, cash flows, results of operations\r\nand financial condition may be adversely affected."
+  },
+  {
+   "id": 91,
+   "desc": "The company could be adversely affected due to restrictions on the use of its brand names or any negative publicity associated\r\nwith the company's products."
+  },
+  {
+   "id": 92,
+   "desc": "The company operates in a competitive business environment. Pricing pressure from its competitors may affect the company's ability to\r\nmaintain or increase its product prices and, in turn, the company's revenue from product sales, gross margin and profitability,\r\nwhich may materially and adversely affect the company's business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 93,
+   "desc": "If the company is unable to successfully expand its manufacturing operations, improve capacity utilisation or supply the company's\r\nproducts across various regions of India, its business, financial condition and results of operations may be adversely\r\naffected."
+  },
+  {
+   "id": 94,
+   "desc": "The industry in which the company operates poses various risks and challenges as provided in the Industry Report titled \"India's\r\nConfectionery Market\" dated March 25, 2026, which is exclusively prepared for the purposes of the Issue and issued by\r\nKen Research and is commissioned and paid for by the Company (\"Ken Report\")."
+  },
+  {
+   "id": 95,
+   "desc": "The company's previous Statutory Auditors, M/s Kumar V & Associates, Chartered Accountants, and its current Statutory\r\nAuditors, M/s RSAV & Company, Chartered Accountants, have included certain observations for Fiscals 2024, 2025\r\nand 2026 in their reporting under the Companies (Auditors Report) Order, 2020."
+  },
+  {
+   "id": 96,
+   "desc": "The company's business requires significant amount of working capital. Its may not be able to obtain future financing on\r\nfavourable terms or at all. If the company's experience insufficient cash flows from its operations or are unable to borrow funds\r\nto meet the company's working capital requirements, it may materially and adversely affect the company's business and results of operations."
+  },
+  {
+   "id": 97,
+   "desc": "The company's historical growth in revenue and profitability may not be indicative of its future performance, and the company may not be\r\nable to sustain such growth levels in the future."
+  },
+  {
+   "id": 98,
+   "desc": "Any delays and/or defaults in customer payments could result in increase of working capital investment and/or reduction\r\nof the Company's profits, thereby affecting its operation and financial condition."
+  },
+  {
+   "id": 99,
+   "desc": "Its group companies have incurred losses in the Fiscal 2024 and may incur losses in the future."
+  },
+  {
+   "id": 100,
+   "desc": "The company has contingent liabilities and its financial condition could be adversely affected if any of these contingent liabilities\r\nmaterialize."
+  },
+  {
+   "id": 101,
+   "desc": "The company has unsecured loans outstanding from its related parties, which may be recalled at any time and could adversely\r\naffect the company's financial condition."
+  },
+  {
+   "id": 102,
+   "desc": "The company is exposed to foreign currency fluctuation risks, particularly in relation to export of its products, which may\r\nadversely affect the company's results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 103,
+   "desc": "The logo used by the Company is not registered under the Trade Marks Act, 1999. Failures to protect its intellectual\r\nproperty rights may adversely affect the company's competitive business position, financial condition and profitability."
+  },
+  {
+   "id": 104,
+   "desc": "Certain of the trademarks, logos and copyrights used in the company's business are either unregistered or registered in the name\r\nof its subsidiary, and any inability to protect or continue using such intellectual property may adversely affect the company's\r\nbusiness, brand recognition and prospects."
+  },
+  {
+   "id": 105,
+   "desc": "India has stringent labour legislations that protect the interests of workers, and if the company's employees unionize, its may be\r\nsubject to industrial unrest, slowdowns and increased wage costs."
+  },
+  {
+   "id": 106,
+   "desc": "The Objects of the Issue for which the funds are being raised have not been appraised by any bank or financial\r\ninstitutions. Any variation in the utilization of the company's Net Proceeds as disclosed in this Red Herring Prospectus would be\r\nsubject to certain compliance requirements, including prior Shareholders approval."
+  },
+  {
+   "id": 107,
+   "desc": "The Objects of the Issue include funding incremental working capital requirements, which is based on certain\r\nassumptions and estimates. Any failures in arranging adequate working capital for the company operations may adversely affect\r\nits business, results of operations, cash flows and financial conditions."
+  },
+  {
+   "id": 108,
+   "desc": "The company has recently backward integrated production of packaging materials for its products as part of the company's ongoing\r\nintegrated operations, which exposes it to operational and execution risks, which could further adversely affect the company's\r\nbusiness, financial condition and results of operations."
+  },
+  {
+   "id": 109,
+   "desc": "Any disruption, shutdown or under-utilisation of the company's current manufacturing facility in Delhi, delay in commissioning\r\nits new facility in Sonipat, Haryana could adversely affect the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 110,
+   "desc": "The company's manufacturing operations involve cooking and heat-based processes, and any disruption, inefficiency, or failures in\r\nsuch processes may adversely affect the company's production, product quality and results of operations."
+  },
+  {
+   "id": 111,
+   "desc": "The company has a large work force, and its employee benefit expense and labour charges are one of the larger components of\r\nthe company's fixed operating costs. An increase in employee benefit expenses and/ or labour charges could reduce its\r\nprofitability. Further, the company operations could be adversely affected by work stoppages or increased wage demands by its\r\nemployees or any other kind of dispute with the company's employees."
+  },
+  {
+   "id": 112,
+   "desc": "The company has incurred significant capital expenditure in the past and will continue to incur significant capital expenditure\r\nin the future, and such expenditure may not yield the benefits its anticipate."
+  },
+  {
+   "id": 113,
+   "desc": "The company is dependent on third party logistic and support service providers for the delivery of raw materials and finished\r\nproducts and any disruptions in their services including transportation services or a decrease in the quality of their\r\nservices may adversely affect the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 114,
+   "desc": "The company's business, results of operations and financial condition may be adversely affected if operations at the facilities of\r\nits raw material suppliers are disrupted. The company's business, results of operations and financial condition may also be affected\r\nif the operations of its customers are disrupted."
+  },
+  {
+   "id": 115,
+   "desc": "The company's inability to expand or effectively manage its super stockist and distribution network, or any disruption in the company's\r\nsupply or distribution infrastructure, could adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 116,
+   "desc": "The company is dependent on several key personnel, including its senior management, and the loss of, or the company's inability to attract\r\nor retain such persons could adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 117,
+   "desc": "Any inadequacy in packaging, storage, handling, or transportation of the company's products, or any failures or delay in delivery\r\nto distributors, retailers, or customers, could adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 118,
+   "desc": "The company is subject to labour laws and other industry standards, and its operations could be adversely affected by strikes,\r\nwork stoppages or increase in wage demands."
+  },
+  {
+   "id": 119,
+   "desc": "Interruption or failures of the company's information technology systems or data backup processes could adversely affect its\r\nmanufacturing, logistics and business operations, and may result in loss of operational or business data."
+  },
+  {
+   "id": 120,
+   "desc": "The company failures to protect confidential information like its product recipes, pricing or launch information could adversely\r\naffect the company's competitive position."
+  },
+  {
+   "id": 121,
+   "desc": "The company may be unable to grow its business in semi-urban and rural markets, which may adversely affect the company's business\r\nprospects and results of operations."
+  },
+  {
+   "id": 122,
+   "desc": "The company may be subject to claims of infringement of third-party intellectual property rights that are costly to defend,\r\nresult in the diversion of management's time and efforts, requires the payment of damages and limit its ability to use\r\nparticular technologies in the future."
+  },
+  {
+   "id": 123,
+   "desc": "The company's registered and corporate office, manufacturing and warehousing facilities are operated on lease basis and its\r\ninability to renew such lease agreements may adversely affect the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 124,
+   "desc": "If the company fails to maintain an effective system of internal controls, its may not be able to successfully manage, or accurately\r\nreport, the company's financial risks. Despite its internal control systems, the company may be exposed to operational risks, including fraud,\r\npetty theft and embezzlement, which may adversely affect its reputation, business, financial condition, results of\r\noperations and cash flows."
+  },
+  {
+   "id": 125,
+   "desc": "The company's manufacturing operations depends on the availability of groundwater, and any restrictions on extraction, depletion\r\nof groundwater levels, or regulatory actions relating to groundwater usage may adversely affect its operations."
+  },
+  {
+   "id": 126,
+   "desc": "The company's manufacturing operations are dependent on the adequate and uninterrupted supply of electrical power at a\r\nreasonable cost. Unavailability of such adequate and uninterrupted supply of electrical power may significantly impact\r\nits business and results of operations."
+  },
+  {
+   "id": 127,
+   "desc": "The company's insurance coverage may not be adequate to protect it against all potential losses, which may have a material adverse\r\neffect on the company's business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 128,
+   "desc": "The company has commissioned an industry report from Ken Research Private Limited, which has been used for industry related\r\ndata in this Red Herring Prospectus."
+  },
+  {
+   "id": 129,
+   "desc": "The company's success depends largely upon the knowledge and experience of one of its Promoter, Kapil Garg."
+  },
+  {
+   "id": 130,
+   "desc": "The company's Promoters and Promoter Group will continue to retain a majority shareholding in the Company after the Issue,\r\nwhich will allow them to exercise significant influence over the company."
+  },
+  {
+   "id": 131,
+   "desc": "The company's Directors and Promoters may enters into ventures which are in businesses similar to the company."
+  },
+  {
+   "id": 132,
+   "desc": "The company has entered, and will continue to enters, into related party transactions which may involve conflicts of interest.\r\nFurther, its Promoters, Directors and Key Managerial Personnel may have interests in the company other than reimbursement\r\nof expenses incurred and normal remuneration or benefits."
+  },
+  {
+   "id": 133,
+   "desc": "The determination of the Price Band is based on various factors and assumptions, and the Issue Price of the Equity\r\nShares may not be indicative of the market price of the Equity Shares upon listing on the Stock Exchange."
+  },
+  {
+   "id": 134,
+   "desc": "The company has presented certain supplemental information of its performance and liquidity which is not prepared under or\r\nrequired under AS."
+  },
+  {
+   "id": 135,
+   "desc": "Significant differences exist between Indian GAAP and other accounting principles, such as U.S. GAAP and IFRS,\r\nwhich investors may be more familiar with and may consider material to their assessment of the company's financial condition."
+  },
+  {
+   "id": 136,
+   "desc": "Pursuant to listing of the Equity Shares, the company may be subject to pre-emptive surveillance measures like Additional\r\nSurveillance Measure (ASM) and Graded Surveillance Measures (GSM) by the Stock Exchange in order to enhance\r\nmarket integrity and safeguard the interest of investors."
+  }
+ ],
+ "about": "The comapny engaged in the manufacturing and marketing of confectionery products in India, with a diversified product portfolio comprising over 250+ SKUs across multiple categories, including choco delights, jellies, baked treats and other confectionery formats. Its also manufacture and supply food and bakery ingredients. The company focus on developing confectionery products at accessible price points and distributing them across a wide geographic footprint, including urban and semi-urban markets, as well as smaller towns and rural areas.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 1600,
+   "amt": 286400
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 1600,
+   "amt": 286400
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 2400,
+   "amt": 429600
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 6,
+   "shares": 4800,
+   "amt": 859200
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 7,
+   "shares": 5600,
+   "amt": 1002400
+  }
+ ],
+ "slug": "shellz-india-ltd"
+}

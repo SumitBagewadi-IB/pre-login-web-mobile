@@ -1,0 +1,430 @@
+{
+ "compDetails": {
+  "ipoId": 85600,
+  "compName": "LCC Projects Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1FPN01026",
+  "slug": "lcc-projects-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-09-09",
+  "endDt": "2026-09-11",
+  "listedDt": "2026-09-17",
+  "allotDt": "2026-09-15",
+  "creditOfShares": "2026-09-16",
+  "initiationOfRefunds": "2026-09-16",
+  "compCategory": "Mainboard",
+  "lowLt": 139,
+  "uppLt": 146,
+  "lotSize": 102,
+  "exchange": [
+   "NSE",
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 427.14
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 2457.76,
+    "totalProfit": 283.39,
+    "totalRevenue": 3600.25
+   },
+   {
+    "year": 2025,
+    "totalAssets": 1729.99,
+    "totalProfit": 222.41,
+    "totalRevenue": 2918.29
+   },
+   {
+    "year": 2024,
+    "totalAssets": 1131.25,
+    "totalProfit": 121.79,
+    "totalRevenue": 2438.91
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2025,
+    "totalAssets": 1654.11,
+    "totalProfit": 219.72,
+    "totalRevenue": 2862.15
+   },
+   {
+    "year": 2024,
+    "totalAssets": 1112.92,
+    "totalProfit": 119.16,
+    "totalRevenue": 2402.65
+   },
+   {
+    "year": 2023,
+    "totalAssets": 782.9,
+    "totalProfit": 68.31,
+    "totalRevenue": 1226.52
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-09-09",
+   "qib": 78.6883626384795,
+   "nii": 62.9945764224645,
+   "employee": 0,
+   "retail": 25.5629116552475,
+   "total": 48.51
+  }
+ ],
+ "strength": [
+  {
+   "id": 7,
+   "desc": "Multidisciplinary EPC company in India for irrigation and water supply projects."
+  },
+  {
+   "id": 8,
+   "desc": "Strong Order Book and diversified project portfolio."
+  },
+  {
+   "id": 9,
+   "desc": "In-house project designing capabilities with robust technical knowledge."
+  },
+  {
+   "id": 10,
+   "desc": "Strong risk management, project selection and dispute resolution processes."
+  },
+  {
+   "id": 11,
+   "desc": "Efficient business model."
+  },
+  {
+   "id": 12,
+   "desc": "Experienced management team and qualified personnel with significant industry experience."
+  }
+ ],
+ "risks": [
+  {
+   "id": 58,
+   "desc": "The company's inability to collect receivables outstanding and due to be paid by its customers, in a timely manner, or at all, may adversely affect the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 59,
+   "desc": "The company has certain contingent liabilities which have been disclosed in its Restated Consolidated Financial Information, which if they materialize, may adversely affect the company's results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 60,
+   "desc": "The company's business operations are being conducted on premises leased from third parties. Its inability to continue operating from such premises, or to seek renewal or extension of such leases may have an adverse effect on the company's business, operations and financial condition."
+  },
+  {
+   "id": 61,
+   "desc": "The Company has a significantly higher level of indebtedness and leverage compared to its listed industry peers, which could increase the company's financial risk and adversely affect its operational flexibility and competitive position."
+  },
+  {
+   "id": 62,
+   "desc": "Revenue from the company's top ten customers comprise a significant portion of its revenue from operations i.e. 72.30% for Fiscal 2026, 84.10% for the Fiscal 2025, and 82.76% for the Fiscal 2024. Any failures to maintain the company's relationship with these customers, any adverse changes affecting their financial condition or the loss of any of its customers will have an adverse effect on the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 63,
+   "desc": "There are outstanding legal proceedings involving the Company, Subsidiaries, Promoters and Directors. Any adverse decision in such proceedings may adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 64,
+   "desc": "The company is an infrastructure company operating primarily in the irrigation and water supply projects segment and its business significantly (79.07% for the Fiscal 2026, 85.19% for the Fiscal 2025, and 87.72% for the Fiscal 2024) depends on projects awarded by state and central government departments, which may impact the company's results of operations and financial conditions."
+  },
+  {
+   "id": 65,
+   "desc": "The company operations are geographically concentrated in the states of Gujarat and Madhya Pradesh. Any localized social unrest, natural calamities, etc., could have material adverse effect on business and financial operations."
+  },
+  {
+   "id": 66,
+   "desc": "The company's employee attrition rate for Fiscal 2026 was 23.94%. If the company is unable to manage attrition and attract and retain skilled professionals, it may adversely affect the company's business prospects, reputation and future financial performance."
+  },
+  {
+   "id": 67,
+   "desc": "The Company is subject to anti-bribery, anti-corruption and sanctions laws and regulations any violation of which could adversely affect its reputation, business, financial condition, results of operations."
+  },
+  {
+   "id": 68,
+   "desc": "The company's business significantly depends on its ability to successfully bid for and acquire projects in the irrigation and water supply projects segment. In the Fiscals 2026, 2025, and 2024, the company's bid success rate was 13.53%, 21.35%, and 22.89%, respectively. Its inability to successfully bid for and acquire new projects in the irrigation and water supply projects segment could have an adverse effect on the growth of the company's business."
+  },
+  {
+   "id": 69,
+   "desc": "The actual cost incurred by the company during the course of executing a particular project may vary significantly from the assumptions underlying its bid. The company may be unable to recover all or part of the incremental expenses incurred, which could adversely affect its financial condition, results of operation and cash flows."
+  },
+  {
+   "id": 70,
+   "desc": "A significant portion of the company Order Book is derived from Jal Jeevan Mission projects, and any change in related Government policy may adversely affect its business."
+  },
+  {
+   "id": 71,
+   "desc": "The company relies on sub-contractors, to complete certain aspects of project execution and any failures arising from non-performance, delayed performance or inadequate quality in the performance of work by such third parties, or a failures by third-party subcontractors to comply with applicable laws, to obtain the necessary approvals, or provide services on agreed terms, could adversely affect the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 72,
+   "desc": "The Offer Price is at a significant premium to the listed peer group P/E ratio."
+  },
+  {
+   "id": 73,
+   "desc": "As a part of its business, for projects with certain customers, the company is required to furnish bank guarantees and performance guarantees. Its inability or failures to arrange for such guarantees or the invocation of such guarantees may adversely affect the company's cash flows and financial condition."
+  },
+  {
+   "id": 74,
+   "desc": "Delays in the completion of construction of ongoing projects could lead to termination of the company's contracts or cost overruns or claims for damages, which could have an adverse effect on its cash flows, business, results of operations and financial condition."
+  },
+  {
+   "id": 75,
+   "desc": "The company has recently established manufacturing units to enters the precast concrete business, a sector in which the company has no prior operating experience. Any failures to successfully manage this new business vertical could materially and adversely affect its business, financial condition, and results of operations."
+  },
+  {
+   "id": 76,
+   "desc": "The company's business is working capital intensive. If its experience insufficient cash flows or are unable to obtain suitable financing to meet working capital requirements, the company's business, financial condition and results of operations could be adversely affected."
+  },
+  {
+   "id": 77,
+   "desc": "The Order Book of the Company may not be indicative of its future results, and the company's actual income may be significantly less than the estimates reflected in its order book, which could adversely affect the company's business and results of operations."
+  },
+  {
+   "id": 78,
+   "desc": "The execution of the company's projects is subject to fluctuations due to seasonal, climatic and other factors and any such fluctuations may adversely affect its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 79,
+   "desc": "Delays in project execution due to resistance from local communities and other external factors could adversely affect the company's business and financial condition."
+  },
+  {
+   "id": 80,
+   "desc": "The projects that the company execute are exposed to various risks and other uncertainties, and its risk management and project selection framework may be inadequate, which may adversely affect the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 81,
+   "desc": "The company's business is dependent on procurement of construction material from its suppliers. The company does not have long-term agreements with its suppliers for the supply of construction material and any increase in the cost of, or a shortfall in the availability of, such construction materials could have an adverse effect on the company's business and results of operations."
+  },
+  {
+   "id": 82,
+   "desc": "Its listed peers outperform the company in terms of certain of its key performance indicators. The company cannot assure you that similar differences in performance for these or any other indicators will not continue in the future."
+  },
+  {
+   "id": 83,
+   "desc": "Delays in the acquisition of private land or rights of way, eviction of encroachments, environmental clearances for the projects or resolution of associated land issues, which are though attributable to the company's customers, may adversely affect its timely performance of the company's contracts and lead to disputes and losses thereby having an adverse effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 84,
+   "desc": "The company's inability to manage employees could result in shortages or underutilization, which could adversely affect its profitability."
+  },
+  {
+   "id": 85,
+   "desc": "Its business has grown rapidly in recent periods, and if the company is not successful in managing its growth, the company's business, financial condition and results of operations may be adversely affected."
+  },
+  {
+   "id": 86,
+   "desc": "The objects of the Offer include orders for equipment and machinery which have not yet been placed. In the event of any delay in placement of such orders, the proposed schedule of implementation and deployment of the Net Proceeds may be extended or may vary."
+  },
+  {
+   "id": 87,
+   "desc": "Projects undertaken through a joint venture may be delayed on account of non-performance of the joint venture partner, resulting in delayed payments or invocation of performance guarantee issued by the company, could lead to material adverse effect on its business, prospects, financial condition and results of operations."
+  },
+  {
+   "id": 88,
+   "desc": "While the company continue to focus on water management projects as part of its growth strategy, the company intends to diversify into and will continue to bid for projects related to renewable energy including solar and wind power projects and other projects including mining, waste-water management, desalination, railways, metro rail and sewerage network and treatment. The company's diversification beyond projects in the irrigation and water supply sector may not be successful, which could adversely affect its business, financial condition, results of operations and prospects."
+  },
+  {
+   "id": 89,
+   "desc": "A significant and increasing portion of the company's recognized revenue is unbilled, which exposes it to risks related to estimation, delays in billing and collection, and could adversely affect the company's cash flows and financial condition."
+  },
+  {
+   "id": 90,
+   "desc": "The company faces competition from other companies operating irrigation and water supply projects segment as well as other segment where the company has forayed. If its unable to compete for and win contract awards, the company's business, prospects and financial condition could be adversely affected."
+  },
+  {
+   "id": 91,
+   "desc": "The company failures to successfully implement its expansion plan to other parts of India could adversely affect the company's business and results of operations."
+  },
+  {
+   "id": 92,
+   "desc": "The company has in the past entered into related party transactions and may continue to do so in the future, which may potentially involve conflicts of interest with the equity shareholders."
+  },
+  {
+   "id": 93,
+   "desc": "The company owns and rent equipment and mobilize such equipment at the beginning of each project resulting in increased fixed costs to the company. In the event its not able to generates adequate cash flows it may have a material adverse impact on the company operations."
+  },
+  {
+   "id": 94,
+   "desc": "Our operations and profitability could be affected if we fail to keep pace with technical and technological developments in the construction industry."
+  },
+  {
+   "id": 95,
+   "desc": "Our operations are subject to environmental, health and safety laws. Adherence with, and changes in, such environmental, health and safety laws and regulations or stringent enforcement of existing environmental, health and safety laws and regulations may result in increased liabilities which may adversely affect our cash flows, business results of operations and financial condition."
+  },
+  {
+   "id": 96,
+   "desc": "There have been certain instances of delays in payment of statutory dues by our Company in the past. Any delay in payment of statutory dues by our Company in future may result in the imposition of penalties and in turn may have a material adverse effect on our business, results of operations and financial condition."
+  },
+  {
+   "id": 97,
+   "desc": "Our inability to meet our obligations, including financial and other covenants under our debt financing arrangements and any delay in obtaining consent for our lenders may limit our ability to pursue our business and could adversely affect our business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 98,
+   "desc": "A substantial and growing portion of our total liabilities is current in nature, which could expose us to significant liquidity and refinancing risks."
+  },
+  {
+   "id": 99,
+   "desc": "Our substantial reliance on non-fund-based facilities, particularly bank guarantees, which constitute a significant portion of our total financial obligations, exposes us to considerable liquidity, credit, and operational risks"
+  },
+  {
+   "id": 100,
+   "desc": "Our Company has availed certain unsecured borrowings which are repayable on demand. Any such demand may adversely affect our business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 101,
+   "desc": "We have significant outstanding dues to our creditors, and any delay or default in settling these dues could adversely affect our business operations, cash flows, and reputation."
+  },
+  {
+   "id": 102,
+   "desc": "There can be no assurance that we will be able to successfully execute our growth strategies, which could affect our business, prospects, results of operations and financial condition."
+  },
+  {
+   "id": 103,
+   "desc": "Prepayment of our borrowings from the Net Proceeds may attract significant prepayment charges, which will be funded from our internal accruals and could adversely affect our financial condition."
+  },
+  {
+   "id": 104,
+   "desc": "We are heavily dependent on our Promoters for our business operations and our prospective growth, and the loss of, any of the Promoters could adversely affect our business, results of operations and financial condition."
+  },
+  {
+   "id": 105,
+   "desc": "We may not be able to adequately protect our intellectual property or may unintentionally infringe upon the intellectual property rights of others which could substantially harm our business."
+  },
+  {
+   "id": 106,
+   "desc": "Majority of our Directors do not have prior experience of holding a directorship in a company listed on the Stock Exchanges, which could adversely affect our compliance with regulations post-listing."
+  },
+  {
+   "id": 107,
+   "desc": "We propose to procure certain equipments, namely SANY Model: SKT105S Wide Body Dump Truck - 36 Cub m body and SANY Model: SY870LC-10HD HYDRAULIC EXCAVATOR from SANY Heavy Industry India Private Limited (SANY), which is a wholly owned subsidiary/ whose ultimate holding company is of Sany Heavy Industry Co., Ltd, a Chinese-headquartered group. Any restrictions on imports of equipments, regulatory actions, or policy changes affecting entities with ultimate beneficial ownership in China could adversely impact the procurement and our deployment schedule for the Offer."
+  },
+  {
+   "id": 109,
+   "desc": "Our Company is subject to risks arising from interest rate fluctuations, which could reduce the profitability of our projects and adversely affect our business, financial condition and results of operation."
+  },
+  {
+   "id": 110,
+   "desc": "Any downgrade in our credit rating could adversely affect our ability to raise capital in the future."
+  },
+  {
+   "id": 111,
+   "desc": "We have converted from a partnership company to a private company, and then further from a private company to a public company. Some of our properties may still be in the name of the partnership or the private company. This may adversely affect our ability to demonstrate title to our properties."
+  },
+  {
+   "id": 112,
+   "desc": "Our listed peers have historically reported better profitability and return ratios than us, and we may not be able to achieve comparable performance in the future."
+  },
+  {
+   "id": 113,
+   "desc": "We require certain statutory and regulatory permits and approvals in the ordinary course of our business, and our failure to obtain, renew or maintain them in a timely manner may adversely affect our operations"
+  },
+  {
+   "id": 114,
+   "desc": "The business development efforts of our Company involve considerable time and expense, and our revenues may not justify expenses incurred towards business development efforts."
+  },
+  {
+   "id": 115,
+   "desc": "Our increasing inventory levels expose us to significant working capital, liquidity, and financial risks."
+  },
+  {
+   "id": 116,
+   "desc": "Any breakdowns of our equipment or failures to repair or maintain equipment may adversely affect our business, cash flows, financial condition and results of operations"
+  },
+  {
+   "id": 117,
+   "desc": "Our insurance coverage may not be sufficient or may not adequately protect us against all material hazards, which could have an adverse effect on our business, results of operations, cash flow and financial condition."
+  },
+  {
+   "id": 118,
+   "desc": "Our Promoters and Directors may have an interest in our Company other than reimbursement of expenses incurred or normal remuneration or benefits."
+  },
+  {
+   "id": 119,
+   "desc": "If we are unable to establish and maintain an effective internal controls and compliance system, over financial reporting, our reputation could be adversely affected."
+  },
+  {
+   "id": 120,
+   "desc": "Our ability to pay dividends in the future will depend on our earnings, financial condition, working capital requirements, capital expenditures and restrictive covenants of our financing arrangements."
+  },
+  {
+   "id": 121,
+   "desc": "We incur significant employee benefits expense. An increase in employee costs, including on account of changes in regulations, may prevent us from maintaining our competitive advantage and may reduce our profitability."
+  },
+  {
+   "id": 122,
+   "desc": "Our Promoters and certain members of the Promoter Group shall continue to retain significant control in our Company after the Offer, which shall allow them to influence the outcome of matters submitted to shareholders for approval. Such a concentration of ownership may also have the effect of delaying, preventing or deterring a change in control."
+  },
+  {
+   "id": 123,
+   "desc": "Any failure or disruption of our information technology systems could adversely impact our business and operations."
+  },
+  {
+   "id": 124,
+   "desc": "Certain sections of this Red Herring Prospectus disclose information from the ICRA Report which has been prepared exclusively for the Offer and commissioned and paid for by our Company in connection with the Offer, and any reliance on such information for making an investment decision in the Offer is subject to inherent risks."
+  },
+  {
+   "id": 125,
+   "desc": "We may become subject to various operational, reputational, legal claims, regulatory actions or other liabilities which could have an adverse effect on our business, results of operations and financial condition."
+  },
+  {
+   "id": 126,
+   "desc": "Our Company's management will have flexibility in utilizing the Net Proceeds, subject to certain approvals. There is no assurance that the deployment of the Net Proceeds in the manner intended by us will result in any increase in the value of your investment. Further, the funding plan has not been appraised by any bank or financial institution."
+  },
+  {
+   "id": 127,
+   "desc": "Any variations in our funding requirements and the proposed deployment of Net Proceeds may affect our business and results of operations."
+  },
+  {
+   "id": 128,
+   "desc": "The market value at Offer Price to total turnover and the Price/Earnings (P/E) Ratio at Offer Price of our Equity Shares may not be indicative of the future market price or our Company's actual performance."
+  },
+  {
+   "id": 129,
+   "desc": "Our Company will not receive any proceeds from the Offer for Sale portion. The Selling Shareholders will receive the Net Proceeds from such Offer for Sale."
+  },
+  {
+   "id": 130,
+   "desc": "We have included certain Non-GAAP Measures, industry metrics and key performance indicators related to our operations and financial performance in this Red Herring Prospectus that are subject to inherent measurement challenges. These Non-GAAP Measures, industry metrics and key performance indicators may not be comparable with financial, or industry-related statistical information of similar nomenclature computed and presented by other companies. Such supplemental financial and operational information is therefore of limited utility as an analytical tool for investors and there can be no assurance that there will not be any issues or such tools will be accurate going forward."
+  }
+ ],
+ "about": "We are a multidisciplinary engineering, procurement and construction (\"EPC\") company in the irrigation and water supply projects segment from Gujarat. We are a multidisciplinary large corporate EPC company from Gujarat, poised to undertake infrastructure projects across 12 states in India. Over a period of two decades (including projects undertaken through the partnership firm prior to conversion to our Company), we have executed a wide range of projects in the irrigation and water supply segment such as construction of dams, barrages, weirs, hydraulic structures, canals, pipe distribution networks, lift irrigation works, water supply schemes, and other EPC projects.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 102,
+   "amt": 14892
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 1326,
+   "amt": 193596
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 1428,
+   "amt": 208488
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 67,
+   "shares": 6834,
+   "amt": 997764
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 68,
+   "shares": 6936,
+   "amt": 1012656
+  }
+ ],
+ "slug": "lcc-projects-ltd"
+}

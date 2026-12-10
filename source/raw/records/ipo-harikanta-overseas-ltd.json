@@ -1,0 +1,355 @@
+{
+ "compDetails": {
+  "ipoId": 96153,
+  "compName": "Harikanta Overseas Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1UYW01010",
+  "slug": "harikanta-overseas-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-05-20",
+  "endDt": "2026-05-27",
+  "listedDt": "2026-06-02",
+  "allotDt": "2026-05-29",
+  "creditOfShares": "2026-06-01",
+  "initiationOfRefunds": "2026-06-01",
+  "compCategory": "SME",
+  "lowLt": 86,
+  "uppLt": 91,
+  "lotSize": 1200,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 24.3
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 34.6,
+    "totalProfit": 7.14,
+    "totalRevenue": 46.08
+   },
+   {
+    "year": 2025,
+    "totalAssets": 24.08,
+    "totalProfit": 4.42,
+    "totalRevenue": 35.17
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 30.17,
+    "totalProfit": 6.45,
+    "totalRevenue": 46.08
+   },
+   {
+    "year": 2025,
+    "totalAssets": 19.76,
+    "totalProfit": 4.51,
+    "totalRevenue": 35.17
+   },
+   {
+    "year": 2024,
+    "totalAssets": 6.61,
+    "totalProfit": 0.82,
+    "totalRevenue": 11.11
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-05-20",
+   "qib": 21.3333333333333,
+   "nii": 0.725130890052356,
+   "employee": 0,
+   "retail": 0.657640232108317,
+   "total": 1.11
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Quality Products."
+  },
+  {
+   "id": 2,
+   "desc": "Efficient Production Process."
+  },
+  {
+   "id": 3,
+   "desc": "Customization and Flexibility."
+  },
+  {
+   "id": 4,
+   "desc": "Global Reach and Export Capability."
+  },
+  {
+   "id": 5,
+   "desc": "Range of Products."
+  },
+  {
+   "id": 7,
+   "desc": "Location of Facility."
+  },
+  {
+   "id": 8,
+   "desc": "Promoter and Management Involvement."
+  }
+ ],
+ "risks": [
+  {
+   "id": 54,
+   "desc": "The company has not yet placed orders in relation to the capital expenditure to be incurred for the proposed, purchase of\r\nequipment / machineries. In the event of any delay in placing the orders for Machineries or in the event the\r\nvendors is not able to provide the equipment / machineries in a timely manner, or at all, the same may result in\r\ntime and cost over-runs."
+  },
+  {
+   "id": 55,
+   "desc": "The company business is significantly dependent on yarn and other related raw materials, and fluctuations in their prices\r\nor availability, as well as concentration of its supplier base, may adversely affect the company operations, margins, and\r\nprofitability."
+  },
+  {
+   "id": 56,
+   "desc": "The company operations is energy-intensive and any disruption in power supply or increase in energy costs may adversely\r\naffect its business and financial performance."
+  },
+  {
+   "id": 57,
+   "desc": "Potential Exposure to Competition Despite Non-Compete Agreements with Promoter Group Entities"
+  },
+  {
+   "id": 58,
+   "desc": "Potential Conflicts of Interest Arising from Promoters' Proprietary Businesses and Their Operational Overlap\r\nwith the Company."
+  },
+  {
+   "id": 59,
+   "desc": "The company business is working capital intensive and any inability to secure adequate financing may adversely impact\r\noperations."
+  },
+  {
+   "id": 60,
+   "desc": "Dependence on third-party and subsidiary job work arrangements."
+  },
+  {
+   "id": 61,
+   "desc": "The company has experienced negative cash flows in previous years / periods. Any operating losses or negative cash flow\r\nin the future could adversely affect its results of operations and financial condition."
+  },
+  {
+   "id": 62,
+   "desc": "There may has been certain instances of non-compliances with respect to certain corporate actions taken by\r\nthe Company in the past. Consequently, its may be subject to regulatory actions and penalties."
+  },
+  {
+   "id": 63,
+   "desc": "The company business is seasonal in nature, which could adversely affect its business operations and financial\r\nperformance."
+  },
+  {
+   "id": 64,
+   "desc": "The Company is subject to inspections and approvals from the Gujarat Pollution Control Board (GPCB), and\r\nany non-compliance may adversely affect its operations and reputation."
+  },
+  {
+   "id": 65,
+   "desc": "The Company failed to modify charges with the Registrar of Companies after repayment of certain\r\nborrowings, and while the company has filed a compounding application, any adverse outcome may has an impact\r\non its business and compliance status."
+  },
+  {
+   "id": 66,
+   "desc": "There has been instances of delay in filing of Provident Fund (PF) returns, Goods and Service Tax returns\r\n(GST) and return of Tax Deducted at Source (TDS) dues."
+  },
+  {
+   "id": 67,
+   "desc": "The company has certain contingent liabilities, and if they materialize, its financial condition and results of\r\noperations may be adversely affected."
+  },
+  {
+   "id": 68,
+   "desc": "Any of new products are launched by the company may not be successful as per its expectations, the company \r\nbusiness, cash flows, results of operations and financial condition may be adversely affected."
+  },
+  {
+   "id": 69,
+   "desc": "The company has not entered into long-term contracts with its major customers and the company operates on the basis of\r\npurchase orders, which could adversely affect its revenues and profitability."
+  },
+  {
+   "id": 70,
+   "desc": "The company business is dependent on the continued operation of its manufacturing facility and any loss of or\r\nshutdown of the company manufacturing unit on any grounds could adversely affect its business or results of\r\noperations."
+  },
+  {
+   "id": 71,
+   "desc": "The company business growth has been fueled by continuous technological advancements, and it forms an integral\r\npart of its business. Any failure of the company information technology systems may paralysis its ability to compete\r\neffectively in the market, which may result in lower revenue, higher costs and would adversely affect the company \r\nbusiness and results of operations."
+  },
+  {
+   "id": 72,
+   "desc": "A shortage or non-availability of electricity may adversely affect its manufacturing operations and have an\r\nadverse effect on the company business, results of operations and financial condition."
+  },
+  {
+   "id": 73,
+   "desc": "The company is subject to any frauds, theft, or embezzlement by its employees, suppliers, contractors or distributors,\r\nit could adversely affect the company reputation, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 74,
+   "desc": "India has stringent labour legislations that protect the interests of workers, and if the company employees unionize, its \r\nmay be subject to industrial unrest, slowdowns and increased wage costs."
+  },
+  {
+   "id": 75,
+   "desc": "The company international operations is subject to many uncertainties, and the company is exposed to foreign currency\r\nexchange rate fluctuations."
+  },
+  {
+   "id": 76,
+   "desc": "Although the company is not directly exposed to foreign exchange fluctuations, its export business conducted\r\nthrough merchant exporters and direct exports may be indirectly impacted by currency volatility, which could\r\naffect the company volumes and profitability."
+  },
+  {
+   "id": 77,
+   "desc": "The company may be unable to attract and retain employees with the requisite skills, expertise and experience, which\r\nwould adversely affect its operations, business growth and financial results."
+  },
+  {
+   "id": 78,
+   "desc": "The company is dependent on third party transportation service providers for delivery of raw materials from suppliers\r\nto its and delivery of finished products to the company customers and business associates. Any failures on part of such\r\ntransport service providers to meet their obligations could have a material adverse effect on the company business,\r\nfinancial condition and results of operation."
+  },
+  {
+   "id": 79,
+   "desc": "The company revenue from operations is dependent upon a limited number of customers and the loss of any of these\r\ncustomers or loss of revenue from any of these customers could have a material adverse effect on its business,\r\nfinancial condition, results of operations and cash flows."
+  },
+  {
+   "id": 80,
+   "desc": "The company insurance coverage may not be sufficient or adequate to protect its against all material hazards, which\r\nmay adversely affect the company business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 81,
+   "desc": "The requirements of being a public listed company may strain the company resources and impose additional\r\nrequirements."
+  },
+  {
+   "id": 82,
+   "desc": "The company Registered office and factory premises are on lease basis."
+  },
+  {
+   "id": 83,
+   "desc": "The Company has availed credit facilities that are subject to restrictive covenants, which may limit its \r\nflexibility and adversely affect the company business operations."
+  },
+  {
+   "id": 84,
+   "desc": "The Company, its Promoters, its directors and its group Companies is involved in litigation proceedings that\r\nmay have a material adverse outcome."
+  },
+  {
+   "id": 85,
+   "desc": "The company Promoters/Directors have issued personal guarantees and/or mortgaged their property in relation to debt\r\nfacilities availed by its, which if revoked, may requires alternative guarantees, repayment of amounts due or\r\ntermination of the facilities."
+  },
+  {
+   "id": 86,
+   "desc": "Risk of Order Cancellations or Delayed Payments from Buyers."
+  },
+  {
+   "id": 87,
+   "desc": "The company Promoter and members of the Promoter Group will continue jointly to retain majority control over its \r\nCompany after the Issue, which will allow them to determine the outcome of matters submitted to shareholders\r\nfor approval."
+  },
+  {
+   "id": 88,
+   "desc": "The company is required to obtain, renew or maintain statutory and regulatory permits, licenses and approvals to\r\noperates its business and the company manufacturing facility, and any delay or inability in obtaining, renewing or\r\nmaintaining such permits, licenses and approvals could result in an adverse effect on its results of\r\noperations."
+  },
+  {
+   "id": 89,
+   "desc": "The Trademark of is registered in the name of Mr. Nilesh Gotawala i.e. Director of the Company. Form TMP\r\nfor request of Subsequent proprietor by way of assignment or transfer of Trademark in name of Harikanta\r\nOverseas Private Limited has been filed by the Company."
+  },
+  {
+   "id": 90,
+   "desc": "The company is dependent upon the experience and skill of its promoter, management team and key managerial\r\npersonnel and senior management personnel. Loss of its Promoter or the company inability to attract or retain such\r\nqualified personnel, could adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 91,
+   "desc": "The company may not be able to successfully manage the growth of its operations and execute the company growth strategies\r\nwhich may have an adverse effect on its business, financial condition, results of operations and future\r\nprospects."
+  },
+  {
+   "id": 92,
+   "desc": "The company operates in a competitive business environment. Competition from existing players and new entrants and\r\nconsequent pricing pressures may adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 93,
+   "desc": "The average cost of acquisition of Equity Shares held by the company Promoters is lower than the Issue Price, which\r\nmay result in perceived disparity for investors."
+  },
+  {
+   "id": 94,
+   "desc": "The company Promoters, Directors and Key Managerial Personnel may have interest in its Company, other than\r\nreimbursement of expenses incurred or remuneration."
+  },
+  {
+   "id": 95,
+   "desc": "The company has entered into certain transactions with related parties. These transactions or any future transactions\r\nwith its related parties could potentially involve conflicts of interest."
+  },
+  {
+   "id": 96,
+   "desc": "The company has not identified any alternate source of financing the `Objects of the Issue'. If its fail to mobilize\r\nresources as per the company plans, its growth plans may be affected."
+  },
+  {
+   "id": 97,
+   "desc": "The company ability to pay dividends in the future will depends upon future earnings, financial condition, cash flows,\r\nworking capital requirements and capital expenditures."
+  },
+  {
+   "id": 98,
+   "desc": "Delay in raising funds from the IPO could adversely impact the implementation schedule."
+  },
+  {
+   "id": 99,
+   "desc": "The company has not independently verified certain data in this Red Herring Prospectus."
+  },
+  {
+   "id": 100,
+   "desc": "The company funding requirements and proposed deployment of the Net Proceeds are based on management estimates\r\nand has not been independently appraised and may be subject to change based on various factors, some of\r\nwhich are beyond its control."
+  },
+  {
+   "id": 101,
+   "desc": "Any future issuance of Equity Shares may dilute the shareholding of the Investor or any sale of Equity Shares\r\nby the company Promoter or other significant shareholder(s) may adversely affect the trading price of the Equity\r\nShares."
+  },
+  {
+   "id": 102,
+   "desc": "The issue price of the Equity Shares may not be indicative of market price of the company equity shares after the issue\r\nand the market price of its Equity shares may decline below the issue price."
+  },
+  {
+   "id": 103,
+   "desc": "Sale of shares by the company promoters or other significant shareholder(s) may adversely affect the trading price of\r\nthe Equity Shares."
+  },
+  {
+   "id": 104,
+   "desc": "The company future funds requirements, in the form of fresh issue of capital or securities and/or loans taken by its,\r\nmay be prejudicial to the interest of the shareholders depending upon the terms on which they are eventually\r\nraised."
+  },
+  {
+   "id": 105,
+   "desc": "There is no guarantee that the Equity Shares issued pursuant to the Issue will be listed on the SME Platform\r\nof BSE in a timely manner or at all."
+  },
+  {
+   "id": 106,
+   "desc": "The Equity Shares have never been publicly traded, and, after the Issue, the Equity Shares may experience\r\nprice and volume fluctuations, and an active trading market for the Equity Shares may not develop. Further,\r\nthe price of the Equity Shares may be volatile, and you may be unable to resell the Equity Shares at or above\r\nthe Issue Price, or at all."
+  },
+  {
+   "id": 107,
+   "desc": "There are restrictions on daily weekly monthly movement in the price of the equity shares, which may\r\nadversely affect the shareholder's ability to sell for the price at which it can sell, equity shares at a particular\r\npoint in time."
+  }
+ ],
+ "about": "Our Company is engaged in the manufacturing of Synthetic textile fabrics. Our product portfolio includes Ikat fabrics, polyester garment fabrics, saree fabrics, dhupion fabrics, poly linen, and natural fiber. We primarily cater fabric to women's wear, producing fabrics for sarees, dress materials, and kurtas, while also offering fabrics for men's kurtas. Although our fabrics have multiple end uses, the majority of them are utilized in the manufacturing of different types of sarees.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 218400
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 218400
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3600,
+   "amt": 327600
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 9,
+   "shares": 10800,
+   "amt": 982800
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 10,
+   "shares": 12000,
+   "amt": 1092000
+  }
+ ],
+ "slug": "harikanta-overseas-ltd"
+}

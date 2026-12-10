@@ -1,0 +1,358 @@
+{
+ "compDetails": {
+  "ipoId": 95924,
+  "compName": "Fascinate Textiles Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1Q2D01019",
+  "slug": "fascinate-textiles-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-08-11",
+  "endDt": "2026-08-19",
+  "listedDt": "2026-08-24",
+  "allotDt": "2026-08-20",
+  "creditOfShares": "2026-08-21",
+  "initiationOfRefunds": "2026-08-21",
+  "compCategory": "SME",
+  "lowLt": 142,
+  "uppLt": 151,
+  "lotSize": 800,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 64.83
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 92.75,
+    "totalProfit": 15.1,
+    "totalRevenue": 117.09
+   },
+   {
+    "year": 2025,
+    "totalAssets": 42.26,
+    "totalProfit": 5.81,
+    "totalRevenue": 60.25
+   },
+   {
+    "year": 2024,
+    "totalAssets": 25.45,
+    "totalProfit": 0.48,
+    "totalRevenue": 28.88
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-08-11",
+   "qib": 22.7407407407407,
+   "nii": 1.05591961555264,
+   "employee": 0,
+   "retail": 1.37367724867725,
+   "total": 1.45313955654928
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Organizational stability along with management expertise."
+  },
+  {
+   "id": 2,
+   "desc": "Established reputation and customer relationships."
+  },
+  {
+   "id": 3,
+   "desc": "Focus on consistently meeting quality standards."
+  },
+  {
+   "id": 4,
+   "desc": "Well Established Manufacturing Facility designed for wide range of products."
+  },
+  {
+   "id": 5,
+   "desc": "Experienced Management Team and a motivated and efficient workforce."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company is dependent on its suppliers for uninterrupted supply of Raw-Materials. Any shortfall in\r\nthe supply of its raw materials, or an increase in the company's raw material costs and other input costs,\r\nmay adversely affect the pricing and supply of its products with subsequently having an adverse\r\neffect on the business, results of operations and financial conditions of the company."
+  },
+  {
+   "id": 2,
+   "desc": "The company's business is substantially dependent on certain key customers, from whom its derives a\r\nsignificant portion of the company's revenues. The loss of any significant customer may have a material and\r\nadverse effect on its business and results of operations."
+  },
+  {
+   "id": 3,
+   "desc": "The company's cost of production is exposed to fluctuations in the prices of its major raw material, especially\r\nof fabrics."
+  },
+  {
+   "id": 4,
+   "desc": "Significant portion of the company's revenue has been generated from Eastern & Southern part of India,\r\nany loss of business from these states may adversely affect its revenues and profitability."
+  },
+  {
+   "id": 5,
+   "desc": "The company's business is both manpower and machine intensive. Its business may be adversely affected by\r\nstrikes, work stoppages, increased wages demands by the company's employees, or any other kind of disputes\r\nwith its employees, and if the company is unable to engage new employees at commercially attractive\r\nterms."
+  },
+  {
+   "id": 7,
+   "desc": "The Company's operations requires significant amount of working capital for a continuing growth.\r\nIts inability to meet the company's working capital requirements may adversely affect its results of\r\noperations."
+  },
+  {
+   "id": 8,
+   "desc": "Fraud, theft, employee negligence or similar incidents may adversely affect the company's results of\r\noperations and financial condition."
+  },
+  {
+   "id": 9,
+   "desc": "The company is dependent on its Promoters, Directors and Key Managerial Personnel of the Company\r\nfor success whose loss could seriously impair the ability to continue to manage and expand business\r\nefficiently."
+  },
+  {
+   "id": 10,
+   "desc": "Trade Receivables forms a significant part of the company's current assets. Failures to manage its trade\r\nreceivables could have an adverse effect on the company's sales, profitability, cash flow and liquidity."
+  },
+  {
+   "id": 11,
+   "desc": "History of negative cash flows from operating activities may adversely affect the company's liquidity, financial\r\ncondition and results of operations."
+  },
+  {
+   "id": 12,
+   "desc": "There are certain delays in some of the company's corporate records relating to forms filed with the Registrar\r\nof Companies and other provision of Companies Act, 1956/2013. Any penalty or action taken by\r\nany regulatory authorities in future, for delay filing with provisions of corporate and other law\r\ncould impact the financial position of the Company to that extent."
+  },
+  {
+   "id": 13,
+   "desc": "The company is dependent on third party transport providers for the delivery of its raw material and\r\nFinished products. Accordingly, continuing increases in transportation costs or unavailability of\r\ntransportation services for them, as well the extent and reliability of Indian infrastructure may\r\nhave an adverse effect on the company's business, financial condition, results of operations and prospects."
+  },
+  {
+   "id": 14,
+   "desc": "The company's income and sales is subject to seasonal fluctuations and lower income in a peak season may\r\nhave a disproportionate effect on its results of operations."
+  },
+  {
+   "id": 15,
+   "desc": "The company's high debt-to-equity ratio may affect its liquidity, the company's ability to service debt, and affect its \r\noverall financial position."
+  },
+  {
+   "id": 16,
+   "desc": "The company has in the past entered into related party transactions and may continue to do so in the future."
+  },
+  {
+   "id": 17,
+   "desc": "The company has taken guarantees from Promoters in relation to debt facilities provided to it."
+  },
+  {
+   "id": 18,
+   "desc": "There have been several instances of delay in filing of GST, EPF and ESIC returns by the \r\nCompany in the past."
+  },
+  {
+   "id": 19,
+   "desc": "The company has filed application for the trademark registration but its may not be able to prevent\r\nunauthorized use of the company's intellectual property."
+  },
+  {
+   "id": 20,
+   "desc": "The company's Promoters, Directors, Key Managerial Personnel and members of Senior Management are\r\ninterested in the Company other than reimbursement of expenses or normal remuneration or\r\nbenefits which may result in a conflict of interest with it."
+  },
+  {
+   "id": 21,
+   "desc": "There are outstanding legal proceedings involving the Company. Any adverse decisions could\r\nimpact its cashflows and profit or loss to the extent of demand amount, interest and penalty, divert\r\nmanagement time and attention and have an adverse effect on the company's business, prospects, results of\r\noperations and financial condition."
+  },
+  {
+   "id": 22,
+   "desc": "The company's business is dependent on its manufacturing facilities and the company is subject to certain risks in\r\nthe company's manufacturing process. Obsolescence, destruction, theft, breakdowns of its machineries or\r\nfailures to repair affect the company's business, cash flows, financial condition and results of operations."
+  },
+  {
+   "id": 23,
+   "desc": "The company's business prospects and results of operations may be adversely affected if the company is unable to grow\r\nbusiness in additional geographic regions or international markets."
+  },
+  {
+   "id": 24,
+   "desc": "The Company is dependent on its Promoters and will continue to be controlled by the Promoters\r\nso long as they hold a majority of the Equity Shares."
+  },
+  {
+   "id": 25,
+   "desc": "The company's business requires it to obtain and renew certain licenses and permits from government,\r\nregulatory authorities and the failures to obtain or renew them in a timely manner may adversely\r\naffect its business operations."
+  },
+  {
+   "id": 26,
+   "desc": "Its contingent liabilities as stated in the company's Restated Financial Statements could adversely affect its \r\nfinancial condition."
+  },
+  {
+   "id": 27,
+   "desc": "The Company has, in the past, filed certain forms relating to directors under categories that were\r\nnot aligned with the applicable ROC classifications, and any regulatory observations in this regard\r\nmay have an impact on the company's business and operations."
+  },
+  {
+   "id": 28,
+   "desc": "There may be potential conflicts of interest between the Company and entities forming part of its \r\nPromoter Group or entities in which the company's Directors may be interested."
+  },
+  {
+   "id": 29,
+   "desc": "The company does not hold any copyright or other forms of intellectual property protection in\r\nrelation to the designs of its products."
+  },
+  {
+   "id": 30,
+   "desc": "The company does not hold any patents or other form of intellectual property protection in relation\r\nto the company's manufacturing processes."
+  },
+  {
+   "id": 31,
+   "desc": "The company has borrowed certain unsecured loans that may be payable on demand."
+  },
+  {
+   "id": 32,
+   "desc": "The company has incurred indebtedness and an inability to obtain further financing or to comply with\r\nrepayment and other covenants in the company's financing agreements could adversely affect its business,\r\nresults of operations, financial condition and cash flows."
+  },
+  {
+   "id": 33,
+   "desc": "The company's labor-intensive operations, along with its reliance on third-party contract labour particularly\r\nduring peak periods may expose the company to operational disruptions and compliance obligations arising\r\nfrom workforce-related issues such as strikes, wages demands, or service dependencies."
+  },
+  {
+   "id": 34,
+   "desc": "A portion of the Net Proceeds proposed to be utilized for repayment of certain loans will not result\r\nin the creation of any tangible assets."
+  },
+  {
+   "id": 35,
+   "desc": "The company also sells the products through network of retailers. Any inability to effectively\r\nmanage or expand retail network may have an adverse effect on business, results of operations\r\nand financial condition."
+  },
+  {
+   "id": 36,
+   "desc": "The company may requires additional equity or debt in the future in order to continue to grow\r\nbusiness, which may not be available on favourable terms or at all."
+  },
+  {
+   "id": 37,
+   "desc": "The Objects of the Offer for which funds are being raised have not been appraised by any bank or\r\nfinancial institution."
+  },
+  {
+   "id": 38,
+   "desc": "The Company may introduce new products that may not achieve commercial success, which could\r\nadversely affect the company's results of operations and financial condition."
+  },
+  {
+   "id": 39,
+   "desc": "The company's business may faces increasing competition from online retailers that may impact its pricing\r\nability and results of operations."
+  },
+  {
+   "id": 40,
+   "desc": "The company has not commissioned an industry report for the disclosures made in the chapter titled\r\n\"Industry Overview\" and made disclosures on the basis of the data available from the online source."
+  },
+  {
+   "id": 41,
+   "desc": "The price of securities issued by the company in the past 12 months may be lower than the offer price."
+  },
+  {
+   "id": 42,
+   "desc": "The Company will not receive any proceeds from the Offer for Sale, and may not receive proceeds\r\nfrom the Offer."
+  },
+  {
+   "id": 43,
+   "desc": "The average cost of acquisition of Equity Shares by the company's Promoters could also be lower than the\r\nOffer Price."
+  },
+  {
+   "id": 44,
+   "desc": "The company's insurance coverage may not adequately protect it against all material hazards, which may\r\nadversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 45,
+   "desc": "Delays or defaults in customer payments could adversely affect the company's financial condition."
+  },
+  {
+   "id": 46,
+   "desc": "Significant failures or disruption of the company's information technology systems could adversely impact its \r\nbusiness, results of operations and financial condition."
+  },
+  {
+   "id": 47,
+   "desc": "The company's existing manufacturing facilities are concentrated in a single region, i.e. Barasat, West Bengal.\r\nAny slowdown or disruption in the company's manufacturing operations in any of its manufacturing\r\nfacilities could have a material and adverse impact on the company's business and operations."
+  },
+  {
+   "id": 48,
+   "desc": "Inability to respond to evolving customer preferences may adversely impact the company's business."
+  },
+  {
+   "id": 49,
+   "desc": "Political, economic or other factors that are beyond the company's control may have an adverse effect on its \r\nbusiness and results of operations."
+  },
+  {
+   "id": 50,
+   "desc": "The company's operations may be impacted by industrial accidents, physical hazards, or similar risks at its \r\nmanufacturing premises, which could lead to operational disruption, financial loss, or\r\nreputational impact."
+  },
+  {
+   "id": 51,
+   "desc": "The company's estimates and forward-looking statements may prove to be inaccurate, which could adversely\r\naffect investors' perception and decision-making."
+  },
+  {
+   "id": 52,
+   "desc": "Underutilization of capacity of the company's manufacturing capacities and an ability to effectively utilize\r\nits expanded manufacturing capacities may adversely affect the company's business, future prospects and\r\nfuture financial performance."
+  },
+  {
+   "id": 53,
+   "desc": "The company's ability to pay dividends in the future will depends on its earnings, financial condition,\r\nworking capital requirements, capital expenditures and restrictive covenants of the company's financing\r\narrangements."
+  },
+  {
+   "id": 54,
+   "desc": "The company's manufacturing facility is subject to operating risks, and any disruption or shutdown may\r\nadversely impact its business, financial condition, and results of operations."
+  },
+  {
+   "id": 55,
+   "desc": "The company has not made any alternate arrangements for meeting its regular working capital\r\nrequirements. If the company is unable to manage/arrange funds (including at short notice) to meet its \r\nworking capital requirements, there may be an adverse effect on the company's results of operations and\r\nfinancial performance."
+  },
+  {
+   "id": 56,
+   "desc": "If the company is unable to source business opportunities effectively, its may not achieve the company's financial\r\nobjectives."
+  },
+  {
+   "id": 57,
+   "desc": "Hiring unskilled labour from third-party contract labour suppliers exposes it to the risk of operational inefficiencies, reduced product quality, and potential disruptions in business\r\noperations."
+  },
+  {
+   "id": 58,
+   "desc": "The company is subject to stringent quality and delivery requirements, and any failures to comply with\r\nsuch standards may lead to order cancellations, reputational harm, and adverse financial\r\nconsequences."
+  },
+  {
+   "id": 59,
+   "desc": "The company's future success depends on its ability to build and promote the company's brands and protect its \r\nreputation. Any failures in these areas may affect the company's growth prospects."
+  },
+  {
+   "id": 60,
+   "desc": "The highly competitive nature of the garment manufacturing industry, particularly due to the\r\npresence of numerous unorganized players, may result in pricing pressure, market share loss, and\r\nimpact the company's profitability."
+  },
+  {
+   "id": 61,
+   "desc": "NSE may not grant in-principle approval for listing of equity shares of the Company."
+  }
+ ],
+ "about": "We are engaged in the manufacturing of readymade garments, with operations based in West Bengal. Our product range spans menswear, womenswear, and childrenswear, with a significant portion of our output focused on garments for children. Our offerings include t-shirts, joggers, vests, leggings, shorts,\r\nand infant wear, among others, catering to a variety of end-use segments and age groups.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 1600,
+   "amt": 241600
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 1600,
+   "amt": 241600
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 2400,
+   "amt": 362400
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 8,
+   "shares": 6400,
+   "amt": 966400
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 9,
+   "shares": 7200,
+   "amt": 1087200
+  }
+ ],
+ "slug": "fascinate-textiles-ltd"
+}

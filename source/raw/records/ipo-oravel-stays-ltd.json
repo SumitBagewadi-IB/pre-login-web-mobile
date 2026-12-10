@@ -1,0 +1,767 @@
+{
+ "compDetails": {
+  "ipoId": 68101,
+  "compName": "Oravel Stays Ltd",
+  "ind": null,
+  "logoUrl": "http://complogosapi.cmots.com/complogodata/OravelStaysLtd_65784481_68101.png",
+  "isin": "INE561T01021",
+  "slug": "oravel-stays-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-12-11",
+  "endDt": "2026-12-15",
+  "listedDt": "2026-12-18",
+  "allotDt": "2026-12-16",
+  "creditOfShares": "2026-12-17",
+  "initiationOfRefunds": "2026-12-17",
+  "compCategory": "Mainboard",
+  "lowLt": 12,
+  "uppLt": 13,
+  "lotSize": 1153,
+  "exchange": [],
+  "discount": null,
+  "issueSize": 3350
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 20456.97,
+    "totalProfit": 993.37,
+    "totalRevenue": 9357.98
+   },
+   {
+    "year": 2025,
+    "totalAssets": 17287.75,
+    "totalProfit": 246.73,
+    "totalRevenue": 6252.83
+   },
+   {
+    "year": 2024,
+    "totalAssets": 6521.81,
+    "totalProfit": 219.53,
+    "totalRevenue": 5388.79
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 19687.9,
+    "totalProfit": 615.71,
+    "totalRevenue": 355.64
+   },
+   {
+    "year": 2025,
+    "totalAssets": 18641.19,
+    "totalProfit": 463.87,
+    "totalRevenue": 162.26
+   },
+   {
+    "year": 2024,
+    "totalAssets": 15526.53,
+    "totalProfit": -69.78,
+    "totalRevenue": 20.89
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-12-11",
+   "qib": null,
+   "nii": null,
+   "employee": null,
+   "retail": null,
+   "total": null
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Scaled platform providing full-stack, integrated technology, brand and operator solutions for hospitality."
+  },
+  {
+   "id": 2,
+   "desc": "Asset-light, scalable business model with low-cost, centralized systems built in \"India for the World\"."
+  },
+  {
+   "id": 3,
+   "desc": "Scaled global footprint with leadership across focused markets."
+  },
+  {
+   "id": 4,
+   "desc": "Multi-brand portfolio with a strong Customer distribution network generating significant share of direct\r\ndemand."
+  },
+  {
+   "id": 5,
+   "desc": "Flywheel driven by network effects and growth leverage."
+  },
+  {
+   "id": 6,
+   "desc": "Strong leadership team with deep experience."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "A significant portion of the company revenue from operations is derived from outside India. Revenue from\r\noperations from outside India were 83.77%, 79.92%, 77.66%, 74.70% of its revenue from operations\r\nfor the nine months ended December 31, 2025, and Fiscals 2025, 2024 and 2023, respectively, on an\r\naggregate basis with revenue from operations from India contributing 16.23%, 20.08%, 22.34% and\r\n25.30% of the company revenue from operations for the nine months ended December 31, 2025, and Fiscals\r\n2025, 2024 and 2023, respectively. Any adverse developments affecting these markets could have an\r\nadverse effect on its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 2,
+   "desc": "A significant portion of the company revenue from operations is derived from sale of accommodation services\r\n(which contributed 54.91%, 61.17%, 63.86% and 67.96% of its revenue from operations for the nine\r\nmonths ended December 31, 2025, and Fiscals 2025, 2024 and 2023, respectively) and commission\r\nfrom bookings and royalty income (which contributed 31.91%, 24.98%, 24.94% and 22.26% of the company\r\nrevenue from operations for the nine months ended December 31, 2025, and Fiscals 2025, 2024 and\r\n2023, respectively). Any decrease in the sale of accommodation services and/or commission from\r\nbookings could have an adverse effect on its business, results of operations, cash flows and financial\r\ncondition."
+  },
+  {
+   "id": 3,
+   "desc": "Its may not be able to successfully integrate the businesses of G6 Hospitality, LLC, K&J Consulting\r\n(CheckMyGuest), and Key Flickers (MadeComfy), and its may not be able to successfully integrate\r\nfuture acquisitions or successfully launch or scale new brands and offerings, which could materially\r\nand adversely affect the company business, financial condition, results of operations and prospects."
+  },
+  {
+   "id": 4,
+   "desc": "Negative feedback in the public sphere could harm the company brand or reputation, which could materially\r\nand adversely affect its business, results of operations, prospects and cash flows."
+  },
+  {
+   "id": 5,
+   "desc": "If the company fails to retain existing Patrons and Customers or acquire new Patrons and Customers in a costeffective\r\nmanner, its revenue may decrease and the company business, results of operations and financial\r\ncondition could be adversely affected."
+  },
+  {
+   "id": 6,
+   "desc": "Any adverse outcome in legal proceedings involving Zostel may materially and adversely affect the company\r\nbusiness, reputation, prospects, results of operation and financial condition, including potential\r\nissuance or transfer of up to 7% of its shareholding."
+  },
+  {
+   "id": 7,
+   "desc": "While the company were profitable in the nine months ended December 31, 2025, and Fiscals 2025 and 2024,\r\nits incurred a restated loss for the year of Rs 12,865.18 million in Fiscal 2023. The company  restated profit for\r\nthe year in Fiscal 2025 was primarily attributable to a tax credit consisting of deferred tax while its\r\nincurred restated loss before tax for the said fiscal year. If the company is unable to generate adequate revenue\r\nand manage the company expenses, its may incur losses in the future."
+  },
+  {
+   "id": 8,
+   "desc": "If the company does not adequately protect its intellectual property and the company data, its business, results of\r\noperations and financial condition could be materially and adversely affected. As on the date of this\r\nUpdated Draft Red Herring Prospectus-I, the Company has certain pending trademark applications,\r\nincluding for `PRISM'."
+  },
+  {
+   "id": 9,
+   "desc": "Pursuant to certain external financing arrangements availed for a tenure of three years by one of the company\r\nPromoter Group entities, being Preferred Hospitality Holdings (Cayman) (\"PHH\"), the shares of one\r\nof its Promoters, RA Co, constituting 100.00% of its total issued and paid-up share capital on a fully\r\ndiluted basis, are pledged to a lender. Any perceived risk of invocation of such pledge may create\r\nuncertainty in relation to the ownership and governance of entities in the company Promoter Group, and any\r\nenforcement of such pledge may cause a consequent change in ownership of RA Co, including a\r\nchange in the Promoter of the Company, which may have a material adverse effect on its business\r\noperations and share price."
+  },
+  {
+   "id": 10,
+   "desc": "There are pending litigations against the Company, Subsidiaries, Directors, Promoters, Key\r\nManagerial Personnel and Senior Management. Any adverse decision in such proceedings may\r\nrender its/them liable to liabilities/penalties and may adversely affect the company business, cash flows and\r\nreputation."
+  },
+  {
+   "id": 11,
+   "desc": "Capacity constraints, performance or other operational failures of the company technology platform or changes\r\nor outages at third-party technology providers, could materially adversely affect its business, results\r\nof operations and financial condition."
+  },
+  {
+   "id": 12,
+   "desc": "As of December 31, 2025 and March 31, 2025, the company  had total borrowings of Rs.74,848.83 million and\r\nRs.71,440.51 million, respectively. Its levels of indebtedness could adversely affect the company financial\r\nflexibility and its competitive position. Additionally, the company debt obligations contain restrictions that\r\nimpact its business and expose the company to risks that could materially and adversely affect its liquidity and\r\nfinancial condition. If the company requires additional funding to support its business, this additional funding\r\nmay not be available on reasonable terms, or at all. If the company default on its obligations, its may suffer\r\nadverse consequences, including enforcement of the security over the company assets and the shares of certain\r\nof the company subsidiaries."
+  },
+  {
+   "id": 13,
+   "desc": "The company  pricing methodologies and the revenue share its charge the company Patrons are subject to numerous\r\ninternal and external factors, may fluctuate over time and across markets, and may fail to attract,\r\nretain and appropriately monetize Patrons and Customers."
+  },
+  {
+   "id": 14,
+   "desc": "The company's business and activities may be regulated by evolving competition laws of various jurisdictions. The company is\r\n currently involved in a matter before the Competition Commission of India and could be subject\r\nto penalties, if any such penalties are awarded."
+  },
+  {
+   "id": 15,
+   "desc": "The company current Statutory Auditors have reported an emphasis of matter in the audit report for the nine\r\nmonths ended December 31, 2025. Its previous statutory auditors' audit reports for the past three\r\nFiscals have included certain modifications in its reports and annexures to its report on certain matters\r\nspecified in the Companies (Auditor's Report) Order, 2020. If similar modifications and comments\r\nare included in our Statutory Auditors' reports for the company financial statements in the future, the trading\r\nprice of its Equity Shares could be adversely affected."
+  },
+  {
+   "id": 16,
+   "desc": "The company  relies on its Patrons, including those operating the company storefronts and franchisees of its G6\r\nHospitality storefronts, and the company results are significantly dependent on their performance and stability."
+  },
+  {
+   "id": 17,
+   "desc": "Certain sections of this Updated Draft Red Herring Prospectus-I contain information from the\r\n1Lattice Report which have been commissioned, and paid for, by the company and any reliance on such\r\ninformation for making an investment decision in the Issue is subject to inherent risks."
+  },
+  {
+   "id": 18,
+   "desc": "We rely on customer traffic to our platform to grow revenue, and if we are unable to increase traffic\r\nin a cost-effective manner, it could materially and adversely affect our business, results of operations\r\nand financial condition."
+  },
+  {
+   "id": 19,
+   "desc": "There have been certain instances of delays in payment of statutory dues by our Company in the past.\r\nAny delay in payment of statutory dues by our Company in future, may result in the imposition of\r\npenalties and in turn may have an adverse effect on our Company's business, financial condition,\r\nresults of operation and cash flows."
+  },
+  {
+   "id": 39,
+   "desc": "We have entered into, and will continue to enter into, related party transactions which may potentially\r\ninvolve conflicts of interest."
+  },
+  {
+   "id": 40,
+   "desc": "We or our Patrons may not be able to obtain or renew requisite approvals, licenses or permits\r\napplicable to our business in a timely manner or at all, which may have a material and adverse impact\r\non our business, financial condition and results of operations."
+  },
+  {
+   "id": 41,
+   "desc": "Our properties, including the land on which our Registered Office and our Corporate Office are\r\nlocated, are leased. We may be unable to renew our existing office leases or secure new office leases."
+  },
+  {
+   "id": 42,
+   "desc": "Certain of our investments may be subject to market risk and we have not made any provisions for a\r\npotential decline in the value of such investments."
+  },
+  {
+   "id": 43,
+   "desc": "We had contingent liabilities as of December 31, 2025 and March 31, 2025 (comprising 8.28% and\r\n6.12% of our net worth, respectively). If our contingent liabilities materialize, it could adversely affect\r\nour financial condition if they materialize."
+  },
+  {
+   "id": 44,
+   "desc": "Patron, Customer or third-party actions that are criminal, violent, inappropriate or dangerous, or\r\nfraudulent activity, may undermine the safety or the perception of safety of our platform and our\r\nability to attract and retain Patrons and Customers and materially and adversely affect our reputation,\r\nbusiness, results of operations and financial condition."
+  },
+  {
+   "id": 45,
+   "desc": "Changes in the Goods and Services Tax (\"GST\") regime, including revisions to applicable GST rates,\r\nwithdrawal or restriction of input tax credit entitlements, and changes in the interpretation or\r\nenforcement of indirect tax laws, could adversely affect our pricing strategy, operating margins, cash\r\nflows, demand for our offerings, and results of operations."
+  },
+  {
+   "id": 46,
+   "desc": "An increase in or failure to deal effectively with fraud, forgery, fictitious transactions or illegal\r\ntransactions would materially and adversely affect our business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 47,
+   "desc": "If we are unable to successfully expand our platform or manage the risks presented by our business\r\nmodel internationally, our business, results of operations and financial condition could be materially\r\nand adversely affected."
+  },
+  {
+   "id": 48,
+   "desc": "Our TLB loan is secured by pledge over assets and shares of certain Subsidiaries. Enforcement of\r\nsuch security upon any default could materially and adversely affect our business, results of\r\noperations, financial position and cash flows."
+  },
+  {
+   "id": 49,
+   "desc": "Certain of our corporate records are not traceable and there was a delay in certain filings made with\r\nthe MCA. We cannot assure you that regulatory proceedings or actions will not be initiated against us\r\nin the future and we will not be subject to any penalty imposed by the competent regulatory authority\r\nin this regard."
+  },
+  {
+   "id": 50,
+   "desc": "The company currently relies on a number of third-party service providers to host and deliver a significant portion\r\nof the company platform and services, and any interruptions or delays in services from these third parties, such\r\nas those resulting from cybersecurity incidents, could impair the delivery of its platform and services,\r\nand the company  business, results of operations, and financial condition could be materially adversely affected."
+  },
+  {
+   "id": 51,
+   "desc": "The company is subject to risks frequently encountered in the travel industry. A decline in the travel and\r\naccommodation industries or economic downturn could materially and adversely affect its business,\r\nresults of operations and financial condition."
+  },
+  {
+   "id": 52,
+   "desc": "Measures that the company is taking to improve the trust and safety of its platform, as well as the safety and\r\nreliability of the company storefronts, may cause its to incur significant expenditure and may not be successful."
+  },
+  {
+   "id": 53,
+   "desc": "One of the objects of the Issue is repayment/prepayment, in part or full, of certain borrowings availed\r\nby certain of the company Subsidiaries which is subject to certain inherent risks."
+  },
+  {
+   "id": 54,
+   "desc": "The company relies on third-party distributors, including OTAs, travel management companies and global\r\ndistribution systems to market and distribute its storefronts, which may adversely affect the company margins\r\nand profitability."
+  },
+  {
+   "id": 55,
+   "desc": "The company is dependent on its Key Managerial Personnel, including the company Founder and Chairman, Ritesh\r\nAgarwal, members of its Senior Management and qualified employees, and the loss of or the company inability\r\nto attract or retain such persons could materially and adversely affect its business, results of\r\noperations and financial condition. The hospitality industry is facing significant labor shortages,\r\nwhich could affect service quality and operational efficiency."
+  },
+  {
+   "id": 56,
+   "desc": "The rapid adoption of artificial intelligence (\"AI\") agents, AI-enabled browsers, and advanced\r\nautomated travel planning tools could disrupt the company  direct customer acquisition channels. Such\r\ntechnological shifts may disintermediate its customer relationships, increase customer acquisition\r\ncosts, diminish the company share of direct demand, and consequently exert downward pressure on its\r\noperating margins and financial performance."
+  },
+  {
+   "id": 57,
+   "desc": "The Company serviced storefronts are located on leased or licensed land. If the company is unable to comply\r\nwith the terms of the lease agreements, renew such agreements or enter into new lease agreements on\r\nfavorable terms, or at all, its business, results of operations and financial condition and cash flows\r\nmay be adversely affected."
+  },
+  {
+   "id": 58,
+   "desc": "InCred Capital is one of the Book Running Lead Managers to the Issue and certain of its associate\r\nentities and officers hold securities of the Company and one of its Subsidiaries and Joint Ventures,\r\nand the company cannot assure that this will not be perceived as a current or potential conflict of interest."
+  },
+  {
+   "id": 59,
+   "desc": "Laws that affect the hospitality and short-term rental business have limited, and may continue to limit,\r\nthe ability or willingness of Patrons to list their storefronts on the company platform and expose its Patrons\r\nor the company to significant penalties, which have had and could continue to have a material adverse effect on\r\nits business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 60,
+   "desc": "The company's funding requirements and the proposed deployment of Net Proceeds are based on management\r\nestimates and have not been appraised by any bank or financial institution or any other independent\r\nagency, and its management will have broad discretion over the use of Net Proceeds. Further,\r\nvariations in the utilization of the Net Proceeds from the terms and conditions disclosed in this\r\nUpdated Draft Red Herring Prospectus-I would be subject to certain compliance requirements,\r\nincluding prior shareholders' approval."
+  },
+  {
+   "id": 61,
+   "desc": "The Issue size exceeds the company net worth, which presents a significant risk to investors."
+  },
+  {
+   "id": 62,
+   "desc": "The company's securities premium account constitutes a substantial portion of its net worth, and such balance\r\nmay not represent accumulated operational profits or freely distributable reserves."
+  },
+  {
+   "id": 63,
+   "desc": "Its may not continue to grow on pace with historical rates and may faces difficulties in executing the company\r\nexpansion plans and growth strategies."
+  },
+  {
+   "id": 64,
+   "desc": "Maintaining and enhancing the company brand and reputation is critical to its growth. The company dependence on\r\nthird parties for properties, property management, hospitality services and ancillary guest services\r\nexposes its to risks if such third parties fails to maintain service standards or are unable to continue\r\ntheir operations. Any adverse impact on the reputation and quality of the company storefronts, or the brands\r\nunder which they operates, could adversely affect its business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 65,
+   "desc": "Prepayment of the company TLB borrowings (which constitutes 94.44% of our total borrowings, as of\r\nDecember 31, 2025) may requires its to pay a make-whole premium or other prepayment penalties,\r\nwhich may increase the company finance costs and adversely affect its cash flows and financial condition."
+  },
+  {
+   "id": 66,
+   "desc": "Any changes to the company business model in the future could adversely impact its customer base, revenue,\r\nmarket share and profitability."
+  },
+  {
+   "id": 67,
+   "desc": "An inability to establish and maintain effective internal controls could lead to an adverse effect on the company\r\nbusiness, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 68,
+   "desc": "Its may not be able to successfully implement the company growth strategies and may be unable to obtain\r\nfuture financing on favorable terms, or at all, to fund the implementation of such strategies."
+  },
+  {
+   "id": 69,
+   "desc": "The company  had filed compounding applications with the RBI for delay in reporting of foreign inward\r\nremittance and in submission of form filings to the RBI under the foreign exchange regulations in the\r\npast. There can be no assurance that such lapses will not occur in the future, or that its  will be able\r\nto rectify or mitigate such lapses in a timely manner, or at all."
+  },
+  {
+   "id": 70,
+   "desc": "If the company  does not continue to innovate and develop its platform, the company platform developments does not perform\r\nor its does not keep pace with technological developments, its may not remain competitive, and the company\r\nbusiness and results of operations could suffer."
+  },
+  {
+   "id": 71,
+   "desc": "Following the acquisition of G6 Hospitality, LLC, the company exposure to U.S. legal, regulatory, and litigation\r\nrisks has increased significantly. Any non-compliance with U.S. laws or potential litigation which\r\nresults into adverse developments in such matters could materially and adversely affect the company business,\r\nreputation, financial condition and results of operations."
+  },
+  {
+   "id": 72,
+   "desc": "The company's failures to properly manage funds received from Customers, in particular, those who prepay for\r\ntheir bookings, could materially and adversely affect its business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 73,
+   "desc": "Any failures to maintain the company turnaround periods for payments to Patrons, refunds to Customers, or\r\nresolution of Customer complaints could harm its brand and reputation, expose the company  to regulatory\r\naction and adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 74,
+   "desc": "The company obtained corporate credit ratings which may be subject to downgrade, and any adverse change in\r\nsuch ratings could increase its borrowing costs and adversely affect the company business, financial condition,\r\nresults of operations and prospects."
+  },
+  {
+   "id": 75,
+   "desc": "If the company or its third-party providers fails to protect confidential information and/or experience security\r\nincidents, there may be damage to the company brand and reputation, material financial penalties, and legal\r\nliability, along with a decline in use of its platform, which would materially adversely affect its company\r\nbusiness, results of operations, and financial condition."
+  },
+  {
+   "id": 76,
+   "desc": "The business and industry in which the company participate are highly competitive, locally and globally, and its\r\nmay be unable to compete successfully."
+  },
+  {
+   "id": 77,
+   "desc": "The company relies on mobile operating systems and application marketplaces to make the company applications available\r\nto participants that utilize its platform, and if the company does not effectively operate with or receive favorable\r\nplacements within such application marketplaces and maintain favorable reviews, the company usage or brand\r\nrecognition could decline and its business, financial results, cash flows and results of operations\r\ncould be adversely affected."
+  },
+  {
+   "id": 78,
+   "desc": "The company use of artificial intelligence and machine learning gives rise to legal, business, and operational\r\nrisks, which may result in diminished performance, regulatory scrutiny, social impacts, reputational\r\nharm, and liability arising from the use of this technology."
+  },
+  {
+   "id": 79,
+   "desc": "A significant portion of the company bookings, revenue and indebtedness are denominated in foreign\r\ncurrencies, and its financial results are exposed to changes in foreign exchange rates."
+  },
+  {
+   "id": 80,
+   "desc": "The company is subject to government inquiries, investigations and proceedings which have materially and\r\nadversely affected and could materially and adversely affect its business, results of operations and\r\nfinancial condition."
+  },
+  {
+   "id": 81,
+   "desc": "If the company fails to comply with laws relating to privacy and data protection, its may be subject to significant\r\nliability, negative publicity, an erosion of trust and increased regulation, which could materially and\r\nadversely affect the company business, results of operations and financial condition."
+  },
+  {
+   "id": 82,
+   "desc": "The company  relies on third-party payment service providers to process payments made by Customers and\r\npayments made to Patrons on the company platform. If these third-party payment service providers become\r\nunavailable or the company is subject to increased fees, its business, results of operations and financial\r\ncondition could be materially and adversely affected."
+  },
+  {
+   "id": 83,
+   "desc": "Inadequate property management could reduce the attractiveness of the company storefronts and as a result,\r\nadversely affect its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 84,
+   "desc": "The company results of operations are subject to pronounced seasonality and booking-to-revenue timing\r\ndifferences, which may cause significant quarterly fluctuations and could adversely affect its\r\nbusiness, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 85,
+   "desc": "The company has lease liabilities arising from Company-serviced storefronts taken on lease. Any inability to\r\ngenerate expected returns from such leased arrangements or manage lease-related obligations may\r\nadversely affect its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 86,
+   "desc": "Uncertainty in the application of taxes to the company Patrons, Customers or platform could increase its tax\r\nliabilities and may discourage Patrons and Customers from using the company platform."
+  },
+  {
+   "id": 87,
+   "desc": "The company is subject to complex, evolving and sometimes inconsistent and ambiguous laws and regulations\r\nthat may adversely impact its operations and discourage Patrons and Customers from using the company\r\nplatform."
+  },
+  {
+   "id": 88,
+   "desc": "The company is susceptible to risks relating to compliance with various labor, workplace and related laws."
+  },
+  {
+   "id": 89,
+   "desc": "The company is subject to economic and trade sanctions laws that limit the scope of its offerings. Additionally,\r\nfailures to comply with applicable economic and trade sanctions laws could subject the company to liability and\r\nnegatively affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 90,
+   "desc": "The company has operations in countries that have strict anti-corruption laws, and any violation of such anticorruption\r\nlaws could subject its to penalties and other adverse consequences."
+  },
+  {
+   "id": 91,
+   "desc": "Listings of storefronts on the company online platform may constitute internet advertisement, which subjects\r\nits to laws, rules and regulations applicable to advertising."
+  },
+  {
+   "id": 92,
+   "desc": "The company has been, and may in the future be, subject to claims that its Patrons or the company have violated certain\r\nthird-party intellectual property rights, which, even where meritless, can be costly to defend and could\r\nmaterially and adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 93,
+   "desc": "The company's  Promoters will continue to retain certain significant equity stake in the Company after completion\r\nof the Issue, which will allow them to influence the outcome of certain matters submitted for approval\r\nof the company Shareholders and their interests may differ from those of other Shareholders. Further, any\r\ndisagreements between the Founder Promoter and the Investor Promoter in relation to their inter se\r\narrangements may affect its business and reputation."
+  },
+  {
+   "id": 94,
+   "desc": "The company's Promoters, Directors, Key Managerial Personnel and Senior Management have interests in the\r\nCompany in addition to their remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 95,
+   "desc": "The company's Investor Promoter may enter into ventures that may lead to real or potential conflicts of interest\r\nwith its business."
+  },
+  {
+   "id": 96,
+   "desc": "The company's Investor Promoter is a financial investor and is not involved in the day-to-day management,\r\nbusiness or affairs of the Company."
+  },
+  {
+   "id": 97,
+   "desc": "The company has issued equity shares (other than bonus issues) during the last one year from the date of\r\nthis Updated Draft Red Herring Prospectus-I at a price which may not be indicative of the Issue\r\nPrice."
+  },
+  {
+   "id": 98,
+   "desc": "The company use of \"open source\" software could adversely affect its ability to offer the company platform and\r\nservices and subject us to costly litigation and other disputes."
+  },
+  {
+   "id": 99,
+   "desc": "The company  relies primarily on third-party policies to insure the company operations-related risks. The coverage\r\nunder its insurance policies may be inadequate, which could materially and adversely affect the company\r\nbusiness, results of operations and financial condition."
+  },
+  {
+   "id": 100,
+   "desc": "The company faces possible risks associated with natural disasters and the physical effects of climate change,\r\nwhich may include more frequent or severe storms, hurricanes, flooding, rising sea levels, shortages\r\nof water, droughts and wildfires, any of which could have a material adverse effect on the company business,\r\nresults of operations, cash flows and financial condition."
+  },
+  {
+   "id": 101,
+   "desc": "Certain non-GAAP financial measures and other metrics used in this Updated Draft Red Herring\r\nProspectus-I relating to the company financial and operating performance have been included in this Updated\r\nDraft Red Herring Prospectus-I. These Non-GAAP financial measures are not measures of operating\r\nperformance or liquidity defined by Ind AS and may not be comparable with those presented by other\r\ncompanies."
+  },
+  {
+   "id": 102,
+   "desc": "Grants of stock options under the company employee stock option plans may result in a charge to its profit\r\nand loss statement and, to that extent, reduce the company profitability."
+  },
+  {
+   "id": 111,
+   "desc": "Pursuant to certain external financing arrangements availed for a tenure of three years by one of\r\nour Promoter Group entities, being Preferred Hospitality Holdings (Cayman) (\"PHH\"), the shares\r\nof one of our Promoters, RA Co, constituting 100.00% of its total issued and paid-up share capital\r\non a fully diluted basis, are pledged to a lender. Any perceived risk of invocation of such pledge may\r\ncreate uncertainty in relation to the ownership and governance of entities in our Promoter Group,\r\nand any enforcement of such pledge may cause a consequent change in ownership of RA Co,\r\nincluding a change in the Promoter of our Company, which may have a material adverse effect on\r\nour business operations and share price."
+  },
+  {
+   "id": 112,
+   "desc": "There are pending litigations against our Company, Subsidiaries, Directors, Promoters, Key\r\nManagerial Personnel and Senior Management. Any adverse decision in such proceedings may\r\nrender us/them liable to liabilities/penalties and may adversely affect our business, cash flows and\r\nreputation."
+  },
+  {
+   "id": 113,
+   "desc": "Capacity constraints, performance or other operational failures of our technology platform or\r\nchanges or outages at third-party technology providers, could materially adversely affect our\r\nbusiness, results of operations and financial condition."
+  },
+  {
+   "id": 114,
+   "desc": "As of September 30, 2026, we had total borrowings of Rs.84,760.69 million. Our levels of indebtedness\r\ncould adversely affect our financial flexibility and our competitive position. Additionally, our debt\r\nobligations contain restrictions that impact our business and expose us to risks that could materially\r\nand adversely affect our liquidity and financial condition. If we require additional funding to\r\nsupport our business, this additional funding may not be available on reasonable terms, or at all. If\r\nwe default on our obligations, we may suffer adverse consequences, including enforcement of the\r\nsecurity over our assets and the shares of certain of our subsidiaries."
+  },
+  {
+   "id": 115,
+   "desc": "Our pricing methodologies and the revenue share we charge our Patrons are subject to numerous\r\ninternal and external factors, may fluctuate over time and across markets, and may fail to attract,\r\nretain and appropriately monetize Patrons and Customers."
+  },
+  {
+   "id": 116,
+   "desc": "Our business and activities may be regulated by evolving competition laws of various jurisdictions.\r\nWe are currently involved in a matter before the Competition Commission of India and could be\r\nsubject to penalties, if any such penalties are awarded."
+  },
+  {
+   "id": 117,
+   "desc": "Our current Statutory Auditors have included certain modifications in their audit report for Fiscal\r\n2026 and in the annexure thereto on certain matters specified in the Companies (Auditor's Report)\r\nOrder, 2020 (\"CARO 2020\"), and an emphasis of matter in their audit report on the special purpose\r\ninterim consolidated financial statements for the three months period ended June 30, 2025. Our\r\nprevious statutory auditors' audit reports for Fiscals 2025 and 2024 also included certain\r\nmodifications in the annexures to their reports on certain matters specified in CARO 2020. If\r\nsimilar modifications, emphasis of matter or comments are included in our Statutory Auditors'\r\nreports on our financial statements in the future, the trading price of our Equity Shares could be\r\nadversely affected."
+  },
+  {
+   "id": 118,
+   "desc": "We rely on our Patrons, including those operating our storefronts and franchisees of our G6\r\nHospitality storefronts, and our results are significantly dependent on their performance and\r\nstability."
+  },
+  {
+   "id": 119,
+   "desc": "Certain sections of this Red Herring Prospectus contain information from the 1Lattice Report\r\nwhich have been commissioned, and paid for, by us and any reliance on such information for\r\nmaking an investment decision in the Issue is subject to inherent risks."
+  },
+  {
+   "id": 120,
+   "desc": "We rely on customer traffic to our platform to grow revenue, and if we are unable to increase traffic\r\nin a cost-effective manner, it could materially and adversely affect our business, results of\r\noperations and financial condition."
+  },
+  {
+   "id": 121,
+   "desc": "There have been certain instances of delays in payment of statutory dues by our Company in the\r\npast. Any delay in payment of statutory dues by our Company in future, may result in the imposition\r\nof penalties and in turn may have an adverse effect on our Company's business, financial condition,\r\nresults of operation and cash flows."
+  },
+  {
+   "id": 122,
+   "desc": "We have entered into, and will continue to enter into, related party transactions which may\r\npotentially involve conflicts of interest."
+  },
+  {
+   "id": 123,
+   "desc": "We or our Patrons may not be able to obtain or renew requisite approvals, licenses or permits\r\napplicable to our business in a timely manner or at all, which may have a material and adverse\r\nimpact on our business, financial condition and results of operations."
+  },
+  {
+   "id": 124,
+   "desc": "Our properties, including the land on which our Registered Office and our Corporate Office are\r\nlocated, are leased. We may be unable to renew our existing office leases or secure new office leases."
+  },
+  {
+   "id": 125,
+   "desc": "Certain of our investments may be subject to market risk and we have not made any provisions for\r\na potential decline in the value of such investments."
+  },
+  {
+   "id": 126,
+   "desc": "We had contingent liabilities as of June 30, 2026 (comprising 10.28% of our net worth). If our\r\ncontingent liabilities materialize, it could adversely affect our financial condition if they materialize."
+  },
+  {
+   "id": 127,
+   "desc": "Patron, Customer or third-party actions that are criminal, violent, inappropriate or dangerous, or\r\nfraudulent activity, may undermine the safety or the perception of safety of our platform and our\r\nability to attract and retain Patrons and Customers and materially and adversely affect our\r\nreputation, business, results of operations and financial condition."
+  },
+  {
+   "id": 128,
+   "desc": "Changes in the Goods and Services Tax (\"GST\") regime, including revisions to applicable GST\r\nrates, withdrawal or restriction of input tax credit entitlements, and changes in the interpretation\r\nor enforcement of indirect tax laws, could adversely affect our pricing strategy, operating margins,\r\ncash flows, demand for our offerings, and results of operations."
+  },
+  {
+   "id": 129,
+   "desc": "An increase in or failure to deal effectively with fraud, forgery, fictitious transactions or illegal\r\ntransactions would materially and adversely affect our business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 130,
+   "desc": "If we are unable to successfully expand our platform or manage the risks presented by our business\r\nmodel internationally, our business, results of operations and financial condition could be\r\nmaterially and adversely affected."
+  },
+  {
+   "id": 131,
+   "desc": "Our TLB loan is secured by pledge over assets and shares of certain Subsidiaries. Enforcement of\r\nsuch security upon any default could materially and adversely affect our business, results of\r\noperations, financial position and cash flows."
+  },
+  {
+   "id": 132,
+   "desc": "Certain of our corporate records are not traceable and there was a delay in certain filings made\r\nwith the MCA. We cannot assure you that regulatory proceedings or actions will not be initiated\r\nagainst us in the future and we will not be subject to any penalty imposed by the competent\r\nregulatory authority in this regard."
+  },
+  {
+   "id": 133,
+   "desc": "We currently rely on a number of third-party service providers to host and deliver a significant\r\nportion of our platform and services, and any interruptions or delays in services from these third\r\nparties, such as those resulting from cybersecurity incidents, could impair the delivery of our\r\nplatform and services, and our business, results of operations, and financial condition could be\r\nmaterially adversely affected."
+  },
+  {
+   "id": 134,
+   "desc": "We are subject to risks frequently encountered in the travel industry. A decline in the travel and\r\naccommodation industries or economic downturn could materially and adversely affect our\r\nbusiness, results of operations and financial condition."
+  },
+  {
+   "id": 135,
+   "desc": "Measures that we are taking to improve the trust and safety of our platform, as well as the safety\r\nand reliability of our storefronts, may cause us to incur significant expenditure and may not be\r\nsuccessful."
+  },
+  {
+   "id": 136,
+   "desc": "One of the objects of the Issue is repayment/prepayment, in part or full, of certain borrowings\r\navailed by certain of our Subsidiaries which is subject to certain inherent risks."
+  },
+  {
+   "id": 137,
+   "desc": "We rely on third-party distributors, including OTAs, travel management companies and global\r\ndistribution systems to market and distribute our storefronts, which may adversely affect our\r\nmargins and profitability."
+  },
+  {
+   "id": 138,
+   "desc": "We are dependent on our Key Managerial Personnel, including our Founder and Chairman, Ritesh\r\nAgarwal, members of our Senior Management and qualified employees, and the loss of or our\r\ninability to attract or retain such persons could materially and adversely affect our business, results\r\nof operations and financial condition. The hospitality industry is facing significant labor shortages,\r\nwhich could affect service quality and operational efficiency."
+  },
+  {
+   "id": 139,
+   "desc": "The rapid adoption of artificial intelligence (\"AI\") agents, AI-enabled browsers, and advanced\r\nautomated travel planning tools could disrupt our direct customer acquisition channels. Such\r\ntechnological shifts may disintermediate our customer relationships, increase customer acquisition\r\ncosts, diminish our share of direct demand, and consequently exert downward pressure on our\r\noperating margins and financial performance."
+  },
+  {
+   "id": 140,
+   "desc": "Our Company-serviced storefronts are located on leased or licensed land. If we are unable to comply\r\nwith the terms of the lease agreements, renew such agreements or enter into new lease agreements\r\non favorable terms, or at all, our business, results of operations and financial condition and cash\r\nflows may be adversely affected."
+  },
+  {
+   "id": 141,
+   "desc": "InCred Capital is one of the Book Running Lead Managers to the Issue and certain of its associate\r\nentities and officers hold securities of our Company and one of our Subsidiaries and Joint Ventures,\r\nand we cannot assure that this will not be perceived as a current or potential conflict of interest."
+  },
+  {
+   "id": 142,
+   "desc": "Laws that affect the hospitality and short-term rental business have limited, and may continue to\r\nlimit, the ability or willingness of Patrons to list their storefronts on our platform and expose our\r\nPatrons or us to significant penalties, which have had and could continue to have a material adverse\r\neffect on our business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 143,
+   "desc": "Our funding requirements and the proposed deployment of Net Proceeds are based on management\r\nestimates and have not been appraised by any bank or financial institution or any other independent\r\nagency, and our management will have broad discretion over the use of Net Proceeds. Further,\r\nvariations in the utilization of the Net Proceeds from the terms and conditions disclosed in this Red\r\nHerring Prospectus would be subject to certain compliance requirements, including prior\r\nshareholders' approval."
+  },
+  {
+   "id": 144,
+   "desc": "Our securities premium account constitutes a substantial portion of our net worth, and such balance\r\nmay not represent accumulated operational profits or freely distributable reserves."
+  },
+  {
+   "id": 145,
+   "desc": "We may not continue to grow on pace with historical rates and may face difficulties in executing\r\nour expansion plans and growth strategies."
+  },
+  {
+   "id": 146,
+   "desc": "Maintaining and enhancing our brand and reputation is critical to our growth. Our dependence on\r\nthird parties for properties, property management, hospitality services and ancillary guest services\r\nexposes us to risks if such third parties fail to maintain service standards or are unable to continue\r\ntheir operations. Any adverse impact on the reputation and quality of our storefronts, or the brands\r\nunder which they operate, could adversely affect our business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 147,
+   "desc": "Prepayment of our TLB borrowings (which constitutes 29.65% of our total borrowings, as of\r\nSeptember 30, 2026) may require us to pay a make-whole premium or other prepayment penalties,\r\nwhich may increase our finance costs and adversely affect our cash flows and financial condition."
+  },
+  {
+   "id": 148,
+   "desc": "Any changes to our business model in the future could adversely impact our customer base, revenue,\r\nmarket share and profitability."
+  },
+  {
+   "id": 149,
+   "desc": "An inability to establish and maintain effective internal controls could lead to an adverse effect on\r\nour business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 150,
+   "desc": "We may not be able to successfully implement our growth strategies and may be unable to obtain\r\nfuture financing on favorable terms, or at all, to fund the implementation of such strategies."
+  },
+  {
+   "id": 151,
+   "desc": "We had filed compounding applications with the RBI for delay in reporting of foreign inward\r\nremittance and in submission of form filings to the RBI under the foreign exchange regulations in\r\nthe past. There can be no assurance that such lapses will not occur in the future, or that we will be\r\nable to rectify or mitigate such lapses in a timely manner, or at all."
+  },
+  {
+   "id": 152,
+   "desc": "If we do not continue to innovate and develop our platform, our platform developments do not\r\nperform or we do not keep pace with technological developments, we may not remain competitive,\r\nand our business and results of operations could suffer."
+  },
+  {
+   "id": 153,
+   "desc": "Following the acquisition of G6 Hospitality, our exposure to U.S. legal, regulatory, and litigation\r\nrisks has increased significantly. Any non-compliance with U.S. laws or potential litigation which\r\nresults into adverse developments in such matters could materially and adversely affect our\r\nbusiness, reputation, financial condition and results of operations."
+  },
+  {
+   "id": 154,
+   "desc": "Our failure to properly manage funds received from Customers, in particular, those who prepay for\r\ntheir bookings, could materially and adversely affect our business, results of operations and\r\nfinancial condition."
+  },
+  {
+   "id": 155,
+   "desc": "Any failure to maintain our turnaround periods for payments to Patrons, refunds to Customers, or\r\nresolution of Customer complaints could harm our brand and reputation, expose us to regulatory\r\naction and adversely affect our business, results of operations and financial condition."
+  },
+  {
+   "id": 156,
+   "desc": "We obtained corporate credit ratings which may be subject to downgrade, and any adverse change\r\nin such ratings could increase our borrowing costs and adversely affect our business, financial\r\ncondition, results of operations and prospects."
+  },
+  {
+   "id": 157,
+   "desc": "If we or our third-party providers fail to protect confidential information and/or experience security\r\nincidents, there may be damage to our brand and reputation, material financial penalties, and legal\r\nliability, along with a decline in use of our platform, which would materially adversely affect our\r\nbusiness, results of operations, and financial condition."
+  },
+  {
+   "id": 158,
+   "desc": "The business and industry in which we participate are highly competitive, locally and globally, and\r\nwe may be unable to compete successfully."
+  },
+  {
+   "id": 159,
+   "desc": "We rely on mobile operating systems and application marketplaces to make our applications\r\navailable to participants that utilize our platform, and if we do not effectively operate with or receive\r\nfavorable placements within such application marketplaces and maintain favorable reviews, our\r\nusage or brand recognition could decline and our business, financial results, cash flows and results\r\nof operations could be adversely affected."
+  },
+  {
+   "id": 160,
+   "desc": "Our use of artificial intelligence and machine learning gives rise to legal, business, and operational\r\nrisks, which may result in diminished performance, regulatory scrutiny, social impacts, reputational\r\nharm, and liability arising from the use of this technology."
+  },
+  {
+   "id": 161,
+   "desc": "A significant portion of our bookings, revenue and indebtedness are denominated in foreign\r\ncurrencies, and our financial results are exposed to changes in foreign exchange rates."
+  },
+  {
+   "id": 162,
+   "desc": "We are subject to government inquiries, investigations and proceedings which have materially and\r\nadversely affected and could materially and adversely affect our business, results of operations and\r\nfinancial condition."
+  },
+  {
+   "id": 163,
+   "desc": "If we fail to comply with laws relating to privacy and data protection, we may be subject to\r\nsignificant liability, negative publicity, an erosion of trust and increased regulation, which could\r\nmaterially and adversely affect our business, results of operations and financial condition."
+  },
+  {
+   "id": 164,
+   "desc": "We rely on third-party payment service providers to process payments made by Customers and\r\npayments made to Patrons on our platform. If these third-party payment service providers become\r\nunavailable or we are subject to increased fees, our business, results of operations and financial\r\ncondition could be materially and adversely affected."
+  },
+  {
+   "id": 165,
+   "desc": "Inadequate property management could reduce the attractiveness of our storefronts and as a result,\r\nadversely affect our business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 166,
+   "desc": "Our results of operations are subject to pronounced seasonality and booking-to-revenue timing\r\ndifferences, which may cause significant quarterly fluctuations and could adversely affect our\r\nbusiness, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 167,
+   "desc": "We have lease liabilities arising from Company-serviced storefronts taken on lease. Any inability to\r\ngenerate expected returns from such leased arrangements or manage lease-related obligations may\r\nadversely affect our business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 168,
+   "desc": "Uncertainty in the application of taxes to our Patrons, Customers or platform could increase our\r\ntax liabilities and may discourage Patrons and Customers from using our platform."
+  },
+  {
+   "id": 169,
+   "desc": "We are subject to complex, evolving and sometimes inconsistent and ambiguous laws and\r\nregulations that may adversely impact our operations and discourage Patrons and Customers from\r\nusing our platform."
+  },
+  {
+   "id": 170,
+   "desc": "We are susceptible to risks relating to compliance with various labor, workplace and related laws."
+  },
+  {
+   "id": 171,
+   "desc": "We are subject to economic and trade sanctions laws that limit the scope of our offerings.\r\nAdditionally, failure to comply with applicable economic and trade sanctions laws could subject us\r\nto liability and negatively affect our business, results of operations and financial condition."
+  },
+  {
+   "id": 172,
+   "desc": "We have operations in countries that have strict anti-corruption laws, and any violation of such\r\nanti-corruption laws could subject us to penalties and other adverse consequences."
+  },
+  {
+   "id": 173,
+   "desc": "Listings of storefronts on our online platform may constitute internet advertisement, which subjects\r\nus to laws, rules and regulations applicable to advertising."
+  },
+  {
+   "id": 174,
+   "desc": "We have been, and may in the future be, subject to claims that our Patrons or us have violated\r\ncertain third-party intellectual property rights, which, even where meritless, can be costly to defend\r\nand could materially and adversely affect our business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 175,
+   "desc": "Our Promoters will continue to retain certain significant equity stake in our Company after\r\ncompletion of the Issue, which will allow them to influence the outcome of certain matters submitted\r\nfor approval of our Shareholders and their interests may differ from those of other Shareholders.\r\nFurther, any disagreements between the Founder Promoter and the Investor Promoter in relation\r\nto their inter se arrangements may affect our business and reputation."
+  },
+  {
+   "id": 176,
+   "desc": "Our Promoters, Directors, Key Managerial Personnel and Senior Management have interests in\r\nour Company in addition to their remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 177,
+   "desc": "Our Investor Promoter may enter into ventures that may lead to real or potential conflicts of interest\r\nwith our business."
+  },
+  {
+   "id": 178,
+   "desc": "Our Investor Promoter is a financial investor and is not involved in the day-to-day management,\r\nbusiness or affairs of the Company."
+  },
+  {
+   "id": 179,
+   "desc": "We have issued equity shares (other than bonus issues) during the last one year from the date of\r\nthis Red Herring Prospectus at a price which may not be indicative of the Issue Price."
+  },
+  {
+   "id": 180,
+   "desc": "Our use of \"open source\" software could adversely affect our ability to offer our platform and\r\nservices and subject us to costly litigation and other disputes."
+  },
+  {
+   "id": 181,
+   "desc": "We rely primarily on third-party policies to insure our operations-related risks. The coverage under\r\nour insurance policies may be inadequate, which could materially and adversely affect our business,\r\nresults of operations and financial condition."
+  },
+  {
+   "id": 182,
+   "desc": "We face possible risks associated with natural disasters and the physical effects of climate change,\r\nwhich may include more frequent or severe storms, hurricanes, flooding, rising sea levels, shortages\r\nof water, droughts and wildfires, any of which could have a material adverse effect on our business,\r\nresults of operations, cash flows and financial condition."
+  },
+  {
+   "id": 183,
+   "desc": "Certain non-GAAP financial measures and other metrics used in this Red Herring Prospectus\r\nrelating to our financial and operating performance have been included in this Red Herring\r\nProspectus. These Non-GAAP financial measures are not measures of operating performance or\r\nliquidity defined by Ind AS and may not be comparable with those presented by other companies."
+  },
+  {
+   "id": 184,
+   "desc": "Grants of stock options under our employee stock option plans may result in a charge to our profit\r\nand loss statement and, to that extent, reduce our profitability."
+  }
+ ],
+ "about": "Our Company primarily operates a technology-driven hospitality platform that connects Patrons (being the owners, lessors and/or operators of storefronts available on our platform) with Customers (being leisure travelers, corporate customers and other guests who book accommodations at our Patrons' storefronts through our platform) seeking short-stay accommodation. We provide technology, branding and operational enablement services that allow Patrons to list and distribute their storefronts through our platform and access integrated tools for dynamic pricing, revenue management, content management, customer support and supply performance monitoring. For Customers, we offer choices across a broad range of quality storefronts at compelling price points, value for money through consistent, trustworthy experiences, and convenience through our seamless digital platform covering discovery, booking and end-to-end customer support.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 1153,
+   "amt": 14989
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 14989,
+   "amt": 194857
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 16142,
+   "amt": 209846
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 66,
+   "shares": 76098,
+   "amt": 989274
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 67,
+   "shares": 77251,
+   "amt": 1004263
+  }
+ ],
+ "slug": "oravel-stays-ltd"
+}

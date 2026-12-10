@@ -1,0 +1,386 @@
+{
+ "compDetails": {
+  "ipoId": 75650,
+  "compName": "Atomberg Technologies Ltd",
+  "ind": null,
+  "logoUrl": "http://complogosapi.cmots.com/complogodata/AtombergTechnologiesLtd_18747644_75650.png",
+  "isin": "INE0PF101013",
+  "slug": "atomberg-technologies-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-12-11",
+  "endDt": "2026-12-15",
+  "listedDt": "2026-12-18",
+  "allotDt": "2026-12-16",
+  "creditOfShares": "2026-12-17",
+  "initiationOfRefunds": "2026-12-17",
+  "compCategory": "Mainboard",
+  "lowLt": null,
+  "uppLt": null,
+  "lotSize": 0,
+  "exchange": [],
+  "discount": null,
+  "issueSize": null
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 1194.64,
+    "totalProfit": -126.21,
+    "totalRevenue": 1293.77
+   },
+   {
+    "year": 2025,
+    "totalAssets": 951.12,
+    "totalProfit": -103.83,
+    "totalRevenue": 959.51
+   },
+   {
+    "year": 2024,
+    "totalAssets": 844.97,
+    "totalProfit": -199.08,
+    "totalRevenue": 796.98
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 1171.76,
+    "totalProfit": -88.09,
+    "totalRevenue": 1282.01
+   },
+   {
+    "year": 2025,
+    "totalAssets": 892.01,
+    "totalProfit": -89.45,
+    "totalRevenue": 955.88
+   },
+   {
+    "year": 2024,
+    "totalAssets": 845.74,
+    "totalProfit": -198.6,
+    "totalRevenue": 796.98
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-12-11",
+   "qib": null,
+   "nii": null,
+   "employee": null,
+   "retail": null,
+   "total": null
+  }
+ ],
+ "strength": [],
+ "risks": [
+  {
+   "id": 71,
+   "desc": "Our revenue is substantially dependent on sales of appliances in our Home Appliances segment, and any decline in demand for such appliances or a shift in consumer preferences toward alternative technologies may adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 72,
+   "desc": "We have never been profitable since our incorporation and have incurred losses during each of the past three Financial Years and the six month period ended September 30, 2025, recorded a restated profit after tax for the period in the six month period ended September 30, 2026 solely on account of net exceptional income, and have negative retained earnings as of September 30, 2026, have recorded negative cash flows from operating activities during certain periods which have been funded in part through additional capital raises, and any increases in expenses, decline in revenues or negative cash flows in future periods could adversely affect our business, results of operations, financial condition, cash flows and the trading price of our Equity Shares."
+  },
+  {
+   "id": 73,
+   "desc": "Our products rely on proprietary technology and energy-efficient designs, and any failure to maintain technological differentiation or keep pace with competing technologies may adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 74,
+   "desc": "We are expanding our Kitchen Appliances segment with products such as motorized food preparation devices and water purifiers, and any inability to achieve meaningful consumer adoption or successfully manage these new product lines may adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 75,
+   "desc": "Our manufacturing and R&D operations are concentrated in a single set of facilities in and around Pune, Maharashtra, and any disruption due to equipment failure, labour issues, natural disasters or regulatory actions may adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 76,
+   "desc": "We rely on multiple third-party suppliers for key components and subassemblies used in our products, and any disruption in such supply chains or failure of suppliers to meet quality or delivery requirements may adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 77,
+   "desc": "We have breached certain financial covenants under our financing arrangements in the past, which have been waived by the relevant lenders. Our inability to meet our obligations, including financial and other restrictive covenants, under our debt financing arrangements could adversely affect our business, results of operations, financial condition, and cash flows."
+  },
+  {
+   "id": 78,
+   "desc": "We propose to utilize Rs.2,300.00 million, constituting 54.12% of the proposed Fresh Issue, for brand awareness and performance marketing activities and for investment in research and development. This expenditure will not create any tangible asset and may not generate any return. Up to 25% of the Gross Proceeds will be used for general corporate purposes. The Objects of the Offer have not been appraised by any bank, financial institution or independent agency and we have not entered into any definitive agreement for the deployment of the Net Proceeds."
+  },
+  {
+   "id": 79,
+   "desc": "Our Joint Statutory Auditors' audit reports for the past three Financial Years have included certain modifications and qualifications, including pursuant to the Companies (Auditor's Report) Order, 2020. If modifications or qualifications continue to be included in our Joint Statutory Auditors' reports for our financial statements in the future, the trading price of our Equity Shares could be adversely affected."
+  },
+  {
+   "id": 80,
+   "desc": "A portion of our pre-Offer share capital held by our Promoters, Manoj Kumar Meena and Sibabrata Das, has been pledged as a security for the borrowings availed by Manoj Kumar Meena and Sibabrata Das, respectively, from lenders by our Promoters, and any invocation of such pledge may adversely affect the trading price of the Equity Shares and our ability to raise financings."
+  },
+  {
+   "id": 81,
+   "desc": "Our restated financial information in respect of the Financial Year 2024 has been derived from special purpose Ind AS consolidated financial statements, in respect of which our Joint Statutory Auditors have included an emphasis of matter. If any qualified opinions or qualifications or disclaimers or emphasis of matter are included in future audit reports, the trading price of the Equity Shares may be adversely affected."
+  },
+  {
+   "id": 82,
+   "desc": "Our ability to register and protect our proprietary technologies, designs and trademarks may be limited, and any infringement, misappropriation or inability to enforce our intellectual property rights may adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 83,
+   "desc": "Our business depends on our consumers' trust in our brand and product quality, and any negative publicity, adverse media coverage, product failures or adverse consumer reviews may adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 84,
+   "desc": "Our products and internal tools also rely on cloud and mobile technologies and any breaches of cybersecurity, data loss or failure to comply with data protection laws may adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 85,
+   "desc": "There are outstanding legal proceedings and matters involving our Company, Subsidiaries and Promoters, including criminal litigation and statutory actions and any adverse outcome in such legal proceedings or matters may adversely affect our business, reputation, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 86,
+   "desc": "Our sales depend on a network of distributors and retailers, and any deterioration in these relationships or disruption in distribution channels may adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 87,
+   "desc": "Dependence on raw materials and globally integrated supply chains exposes us to price volatility, supply disruptions and geopolitical risks, which may adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 88,
+   "desc": "There have been delays for some of the RoC form filings of our Company in compliance with the Companies Act, 2013 and other regulatory filings involving the RBI and there may be inadvertent errors or inaccuracies in certain RoC form filings. We cannot assure you that regulatory proceedings or actions will not be initiated against us in the future, and we will not be subject to any penalty imposed by the competent authority in this regard."
+  },
+  {
+   "id": 89,
+   "desc": "Our growth depends on continuous innovation and development of new products, and any inability to successfully develop, commercialize or scale new products, categories or designs may adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 90,
+   "desc": "Slowdowns, breakdowns or shutdowns at any of our manufacturing facilities could have an adverse effect on our business, results of operations, financial condition and cash flows. If we are unable to improve or maintain the existing level of capacity utilization at our manufacturing facilities, our margins and profitability may be adversely affected."
+  },
+  {
+   "id": 91,
+   "desc": "Our business and products are subject to regulatory requirements, including energy efficiency standards, product safety certifications, environmental regulations and conditions attached to government incentives, and any failure to comply with such regulations or conditions may adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 92,
+   "desc": "Our use of channel financing facilities may expose us to liquidity, counterparty and financing risks, and any inability to continue such arrangements on commercially acceptable terms may adversely affect our business, financial condition and cash flows."
+  },
+  {
+   "id": 93,
+   "desc": "We are exposed to counterparty credit risk and any delay in receiving payments or non-receipt of payments may adversely affect our business, results of operations and cash flows."
+  },
+  {
+   "id": 94,
+   "desc": "We incur significant marketing, branding and promotional expenses, including through digital marketing, online discovery and performance marketing channels, to drive consumer awareness and growth, and any inability to generate adequate returns on such expenditures, or any increase in customer acquisition costs or reduction in the effectiveness of such channels, may adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 95,
+   "desc": "There have been certain instances of delays in payment of statutory dues by our Company and our Material Subsidiary in the past and any such delays in the future may result in the imposition of penalties."
+  },
+  {
+   "id": 96,
+   "desc": "Our ability to attract, retain and effectively utilize skilled personnel, particularly in engineering, R&D, manufacturing and sales, is critical to our business, and any failure to do so may adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 97,
+   "desc": "A portion of our consumer appliance sales is generated through third-party e-commerce marketplaces, and any adverse changes in platform policies, commission structures, search algorithms or seller policies may adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 98,
+   "desc": "Our cost structure may be exposed to fluctuations in foreign exchange rates due to imported components or international sourcing, and any adverse currency movements may adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 99,
+   "desc": "Atomberg Innovation Private Limited, our Material Subsidiary which operates our Proprietary Components segment as per Ind AS 108 (Operating Segments), has incurred losses during each of the last three Financial Years and the six month period ended September 30, 2026. We may enter into related party transactions with this subsidiary or be required to provide further financial or operational support, which may adversely affect our business, results of operations, financial condition and cash flows. Further, one of our Group Companies is engaged in a similar line of business as our Company and there are no non-compete arrangements with our Promoters, Promoter Group or Group Companies, which may result in conflicts of interest."
+  },
+  {
+   "id": 100,
+   "desc": "A portion of the Net Proceeds may be utilized for repayment or prepayment of loan facilities availed by our Company from ICICI Bank Limited, which is an affiliate of ICICI Securities Limited, one of the BRLMs."
+  },
+  {
+   "id": 101,
+   "desc": "Any defects, product failures, safety incidents or higher-than-expected warranty claims relating to our products may result in increased costs, product recalls, reputational damage and regulatory action, which may adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 102,
+   "desc": "Any excess or shortage in our inventory of finished goods and components, or our inability to accurately forecast demand across our product categories and distribution channels, may result in increased costs, inventory write-downs, production disruptions or loss of sales, and may adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 103,
+   "desc": "Our business depends on effective after-sales service and customer support, and any failure to provide timely service or resolve consumer complaints may adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 104,
+   "desc": "Our Proprietary Components segment depends on the successful qualification of our products by a limited number of enterprise customers, and any delay or failure in such qualification, or any loss of or reduction in business from such customers, may adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 105,
+   "desc": "Certain rights granted to our investors under the Shareholders' Agreement and the SHA Amendment Agreement will continue to survive the listing of the Equity Shares of our Company and the implementation of the Proposed Amendments may require shareholder approvals and could divert management resources."
+  },
+  {
+   "id": 106,
+   "desc": "Our enterprise customers exert significant pricing pressure and require continuous cost reductions, and any inability to meet such pricing expectations may adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 107,
+   "desc": "Our proprietary components manufacturing business depends on demand forecasts and order visibility from enterprise customers, and any inaccuracies or volatility in such forecasts may adversely affect our production planning, business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 108,
+   "desc": "Our proprietary components are integrated into enterprise customer systems and platforms, and any issues in integration, performance or compatibility may adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 109,
+   "desc": "We face competition in our Consumer Appliance Business from established incumbents and technology-driven brands, and in our Proprietary Components segment from manufacturers in China and other countries with cost advantages, and any inability to compete effectively may adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 110,
+   "desc": "We have entered into a joint venture agreement and an agreement with certain investors in relation to a primary investment in AIPL. We may enter into other joint ventures, strategic alliances and similar arrangements, and any failure to consummate such arrangements and realize the anticipated benefits of such arrangements may adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 111,
+   "desc": "Our operations are labour intensive and we are dependent on third-party contractual employees, who are primarily sourced through labour contractors. Any disruptions in the supply of labour could adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 112,
+   "desc": "Our manufacturing activities involve the usage of machinery and hazardous materials which can be dangerous and may cause injuries to people or property resulting in costs to rectify such damage, as well as payment of fines and other penalties, which could adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 113,
+   "desc": "We require certain approvals, licenses and permissions to conduct our business. Our inability to obtain such approvals, licenses or permissions, and any non-compliance with the conditions specified under our existing approvals, licenses or permissions, may adversely affect our operations."
+  },
+  {
+   "id": 114,
+   "desc": "Any disruptions in the availability of, or fluctuations in the price of, power and fuel at our manufacturing facilities may adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 115,
+   "desc": "We depend on third-party logistics providers, warehouse operators and transportation networks for distribution of our products, and any disruptions or inefficiencies in such operations may adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 116,
+   "desc": "A significant majority of our revenue from operations during the six month periods ended September 30, 2026 and September 30, 2025 and the Financial Years 2026, 2025 and 2024 was attributable to customers located in India, and any adverse developments affecting demand, consumption patterns or macroeconomic conditions in India may adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 117,
+   "desc": "Our business is capital intensive and we will likely require additional funding to finance our business and growth, which may not be available on terms acceptable to us, or at all. If we are unable to raise funds, our business, results of operations, financial condition and cash flows could be adversely affected."
+  },
+  {
+   "id": 118,
+   "desc": "Demand for our ceiling fans and certain consumer appliances is subject to seasonal and weather-related fluctuations, and any prolonged adverse weather patterns or weaker summer demand may adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 119,
+   "desc": "Our business is dependent on our Promoters, Key Managerial Personnel and Senior Management, and the loss of, or our inability to attract or retain such personnel, could adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 120,
+   "desc": "Our historical performance is not indicative of our future growth or financial results and if we fail to manage our growth or implement our growth strategies, our business, financial condition and results of operations may be adversely affected."
+  },
+  {
+   "id": 121,
+   "desc": "Our insurance coverage may not adequately protect us against losses and successful claims that exceed our insurance coverage could adversely affect our business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 122,
+   "desc": "Grants of stock options under our employee stock option plans may result in a charge to our profit and loss account and, to that extent, reduce our profitability and financial condition."
+  },
+  {
+   "id": 123,
+   "desc": "Use of artificial intelligence tools by our employees or service providers may expose us to confidentiality, data protection, intellectual property, operational and regulatory risks, which may adversely affect our business, reputation and results of operations."
+  },
+  {
+   "id": 124,
+   "desc": "Use of open source software may expose us to licensing, intellectual property, cybersecurity and operational risks, which may adversely affect our business, reputation and results of operations."
+  },
+  {
+   "id": 125,
+   "desc": "We do not own our Registered and Corporate Office, manufacturing facilities, R&D centre, central or other warehouses or any of our regional offices and are exposed to the risks associated with leasing such properties and any adverse developments could affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 126,
+   "desc": "A few of the loans proposed to be repaid from the Net Proceeds by our Company have been availed by our Company in the recent past."
+  },
+  {
+   "id": 127,
+   "desc": "We are subject to anti-bribery, anti-corruption and sanctions laws and regulations and a failure to comply with such laws and regulations could have an adverse effect on our business, reputation, financial condition, results of operations, investor confidence and the trading price of our Equity Shares."
+  },
+  {
+   "id": 128,
+   "desc": "We have entered into, and will continue to enter into, related party transactions which may potentially involve conflicts of interest."
+  },
+  {
+   "id": 129,
+   "desc": "If we are unable to establish and maintain effective internal controls and compliance systems, our business and reputation could be adversely affected."
+  },
+  {
+   "id": 130,
+   "desc": "We have certain contingent liabilities and our results of operations, financial condition and cash flows could be adversely affected if any of these contingent liabilities materialize."
+  },
+  {
+   "id": 131,
+   "desc": "This Red Herring Prospectus contains information from third parties, including an industry report prepared by an independent third-party research agency, which we have commissioned and paid for exclusively in connection with the Offer and reliance on such information for making an investment decision in the Offer is subject to inherent risks."
+  },
+  {
+   "id": 132,
+   "desc": "Information relating to our installed production capacity and capacity utilization rates included in this Red Herring Prospectus are based on assumptions and estimates and future production and capacity may vary."
+  },
+  {
+   "id": 133,
+   "desc": "We have included in this Red Herring Prospectus certain non-generally accepted accounting principle financial measures and certain other statistical information related to our operations and financial performance. These non-GAAP financial measures are not measures of operating performance or liquidity defined by Ind AS and may not be comparable with those presented by other companies."
+  },
+  {
+   "id": 134,
+   "desc": "We track certain operational metrics with internal systems and tools. Certain of our operational metrics are subject to inherent challenges in measurement which may adversely affect our business and reputation."
+  },
+  {
+   "id": 135,
+   "desc": "Our Promoters, Directors, Key Managerial Personnel and Senior Management may have interests in our Company other than normal remuneration or benefits and reimbursement of expenses incurred, which could result in conflicts of interest with us."
+  },
+  {
+   "id": 136,
+   "desc": "Our Promoters may be able to exert significant influence over our business after the completion of the Offer and any substantial change in our Promoters' shareholding may affect the trading price of our Equity Shares, which could have an adverse effect on our business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 137,
+   "desc": "We cannot assure payment of dividends on the Equity Shares in the future and our ability to pay dividends in the future will depend upon our future earnings, financial condition, cash flows, working capital requirements and capital expenditures."
+  },
+  {
+   "id": 138,
+   "desc": "Some of our Directors do not have prior experience as directors of listed companies, which may require additional management attention as we transition to operating as a listed company."
+  }
+ ],
+ "about": "We are a deep-tech, research and development (\"R&amp;D\")-led company that  (i) builds next-generation consumer appliances for Indian households under  our \"Atomberg\" brand (our \"Consumer Appliance Business\");  and (ii) designs, manufactures and supplies proprietary and critical components such  as motors and controllers to enterprise customers, with applications across different industries, through one of our Subsidiaries,  Atomberg Innovation Private Limited (being our \"Proprietary Components\" segment as  per Ind AS 108 (Operating Segments)).",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 0,
+   "amt": 0
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 0,
+   "shares": 0,
+   "amt": 0
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 1,
+   "shares": 0,
+   "amt": 0
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 0,
+   "shares": 0,
+   "amt": 0
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 1,
+   "shares": 0,
+   "amt": 0
+  }
+ ],
+ "slug": "atomberg-technologies-ltd"
+}

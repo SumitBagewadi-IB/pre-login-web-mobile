@@ -1,0 +1,374 @@
+{
+ "compDetails": {
+  "ipoId": 78774,
+  "compName": "Moneyview Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0PTN01011",
+  "slug": "moneyview-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-09-24",
+  "endDt": "2026-09-28",
+  "listedDt": "2026-10-01",
+  "allotDt": "2026-09-29",
+  "creditOfShares": "2026-09-30",
+  "initiationOfRefunds": "2026-09-30",
+  "compCategory": "Mainboard",
+  "lowLt": 32,
+  "uppLt": 34,
+  "lotSize": 441,
+  "exchange": [
+   "NSE",
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 1091.68
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 8155.22,
+    "totalProfit": 242.71,
+    "totalRevenue": 3351.16
+   },
+   {
+    "year": 2025,
+    "totalAssets": 5653.85,
+    "totalProfit": 240.28,
+    "totalRevenue": 2339.15
+   },
+   {
+    "year": 2024,
+    "totalAssets": 3519.51,
+    "totalProfit": 171.15,
+    "totalRevenue": 1342.37
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 2814.85,
+    "totalProfit": 115.69,
+    "totalRevenue": 1881.57
+   },
+   {
+    "year": 2025,
+    "totalAssets": 2274.94,
+    "totalProfit": 164.02,
+    "totalRevenue": 1487.42
+   },
+   {
+    "year": 2024,
+    "totalAssets": 1774.09,
+    "totalProfit": 153.77,
+    "totalRevenue": 1014.18
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-09-24",
+   "qib": 227.450924237868,
+   "nii": 115.41013506169,
+   "employee": 0,
+   "retail": 19.5674324781138,
+   "total": 98.46
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Large, growing and sticky user base with a flywheel effect for growth."
+  },
+  {
+   "id": 2,
+   "desc": "Data driven approach for user segmentation and risk assessment."
+  },
+  {
+   "id": 3,
+   "desc": "Strong technology and AI capabilities enabling scalable and efficient growth"
+  },
+  {
+   "id": 4,
+   "desc": "Capital-light model with a diversified network of capital partners"
+  },
+  {
+   "id": 5,
+   "desc": "Experienced management team with a track record of building and managing successful businesses."
+  },
+  {
+   "id": 6,
+   "desc": "Proven business model with sustained growth and improving profitability."
+  }
+ ],
+ "risks": [
+  {
+   "id": 54,
+   "desc": "The company's success depends on its ability to attract, engages and monetize new and existing users on the company\r\nplatform. Any failures to do so could have an adverse impact on its business, financial condition, cash\r\nflows and results of operations."
+  },
+  {
+   "id": 55,
+   "desc": "The company depends on cooperation with its Financial Partners. In the three month periods ended June 30, 2026\r\nand 2025, and Fiscals 2026, 2025 and 2024, the company's top ten Financial Partners contributed to 39.02%,\r\n38.69%, 37.36%, 46.82% and 56.78% of its revenue from operations, respectively. The company's business may\r\nbe negatively affected if its Financial Partners does not continue their relationship with the company, which could\r\nhave an adverse impact on its business, financial condition, cash flows, results of operations and\r\nprospects."
+  },
+  {
+   "id": 56,
+   "desc": "The sustained success of the Company is closely linked to the continued contributions of its Key\r\nManagerial Personnel, Senior Management Personnel and the company's employees, along with its ability to\r\nattract, retain, and motivate talented individuals. In Fiscal 2026, the company paid a one-time non-recurring\r\nperformance-based incentive to its Managing Director and Chief Executive Officer, Puneet Agarwal,\r\nand any inability to effectively manage costs, retention, motivation, or preserve the company organisational\r\nculture and core values during its growth journey, may have an adverse impact on the company's business,\r\nfinancial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 57,
+   "desc": "The company has witnessed rapid growth in the past three years and may not be able to sustain its historical\r\ngrowth levels. Further, the company has a limited operating history across some of its products and services.\r\nThe company may not be able to sustain its current growth levels in a cost-effective manner, which could adversely\r\naffect the company's business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 58,
+   "desc": "Borrower defaults on loans facilitated through the company's platform may increase its impairment expense and\r\nadversely affect the company's financial performance."
+  },
+  {
+   "id": 59,
+   "desc": "The company Gross Stage 3 Loans comprised 2.72%, 2.58%, 2.74%, 1.88% and 0.94% of its Total Gross Loans\r\nas at June 30, 2026, June 30, 2025, March 31, 2026, March 31, 2025 and March 31, 2024, respectively.\r\nIf borrowers default on their repayment obligations, it may lead to increased levels of Gross Stage 3\r\nLoans, and related provisions and write-offs, and if the company does not have sufficient provisioning coverage, the company\r\nmay faces an adverse impact on its business, financial condition, cash flows, results of operations and\r\nprospects."
+  },
+  {
+   "id": 60,
+   "desc": "The company's brand is critical to its success. If the company is unable to maintain its brand or reputation, user and\r\nfinancial partner acceptance of the company's platform could decline which could have an adverse impact on its\r\nbusiness, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 61,
+   "desc": "The company's technology-driven user assessment processes may not be able to effectively identify, monitor or\r\nmitigate lending risks, which could have an adverse impact on its business, financial condition, cash\r\nflows, results of operations and prospects."
+  },
+  {
+   "id": 62,
+   "desc": "The company is subject to a stringent regulatory framework that may affect the flexibility of its operations and\r\nincrease compliance costs and any regulatory action against the company and its employees may result in\r\npenalties and/or sanctions that could have an adverse effect on the company's business, prospects, financial\r\ncondition and results of operations."
+  },
+  {
+   "id": 63,
+   "desc": "The company incurred negative cash flows from operating activities in the three month period ended June 30,\r\n2025, and Fiscals 2026, 2025 and 2024."
+  },
+  {
+   "id": 64,
+   "desc": "The company's Material Subsidiary, WFPL, is regulated by the RBI and is subject to the liquidity risk management\r\nframework prescribed under the Master Direction - Reserve Bank of India (Non-Banking Financial\r\nCompanies - Asset, Liability Management) Directions, 2025 (the \"NBFC - ALM Directions\"). These\r\ndirections, inter alia, prescribe a comprehensive Liquidity Risk Management (\"LRM\") Framework for\r\nnon-banking financial companies."
+  },
+  {
+   "id": 65,
+   "desc": "One of the issuances of non-convertible debentures by WFPL, the company's Material Subsidiary has been down\r\nsold by successful applicants in the past, leading to the number of holders of such securities exceeding\r\nthe prescribed limits under the applicable laws. Accordingly, its may be subject to regulatory action,\r\nincluding penal action, which may adversely affect the company's business and reputation."
+  },
+  {
+   "id": 66,
+   "desc": "The company's Material Subsidiary, WFPL's failures to comply with the capital adequacy ratios prescribed by the\r\nReserve Bank of India could adversely affect its business, results of operations, cash flows and financial\r\ncondition."
+  },
+  {
+   "id": 67,
+   "desc": "Any actual or perceived cybersecurity, data or privacy breach, or regulatory, legislative and policy\r\ndevelopments in the area of data privacy and security, could interrupt the company operations and adversely affect\r\nits reputation, brand, business, financial condition, cash flows and results of operation. Further, the company\r\nintegrate its information technology systems with platforms of various third parties and if there is any\r\nunauthorised data revision or a failures to maintain data integrity on the part of third parties, or if such\r\nthird parties does not perform adequately or terminate their relationships with the company, it may severely and\r\nnegatively impact the company's ability to serve its users, and the company's business, financial condition, cash flows and\r\nresults of operations could be adversely affected."
+  },
+  {
+   "id": 68,
+   "desc": "The company's restated profit for the Fiscal 2026 was impacted due to a one-time performance-based incentive paid\r\nto its Managing Director and Chief Executive Officer, Puneet Agarwal, which may affect the\r\ncomparability of the company's financial performance and profitability trends across periods."
+  },
+  {
+   "id": 69,
+   "desc": "In the three month periods ended June 30, 2026 and 2025, and Fiscals 2026, 2025 and 2024, the company derived\r\n60.79%, 56.53%, 56.68%, 63.56% and 75.64%, respectively, of its total revenue from operations from\r\nfees and commission income, on the product offerings facilitated through the company's Financial Partners, and\r\nany decrease in the volume of such products or the fees and commission rates the company collect on such\r\ntransactions could have an adverse impact on its business, financial condition, cash flows, results of\r\noperations and prospects."
+  },
+  {
+   "id": 70,
+   "desc": "Uninterrupted access to the company's technology platform is essential to its business. System failures,\r\ninterruptions, or the company's inability to keep pace with technological developments could adversely affect the\r\navailability or performance of its website, mobile application or platform, and thereby adversely impact\r\nthe company's business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 71,
+   "desc": "The wide variety of payment methods that the company's partners accept subjects it to third-party payment\r\nprocessing-related risks. Any failures of these payment mechanisms could impact consumers ability to\r\npay, which in turn could impact the company's business."
+  },
+  {
+   "id": 72,
+   "desc": "The company's business is subject to intense competition, and its may fails to compete successfully against existing\r\nor new competitors, which may cause the company to lose market share and reduce demand for its products and\r\nadversely impact the company's business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 73,
+   "desc": "The company relies intensively on substantial capital and any disruption in its sources of capital could adversely\r\naffect the company's liquidity and financial condition."
+  },
+  {
+   "id": 74,
+   "desc": "The company's indebtedness and the conditions and restrictions imposed by its financing arrangements may limit\r\nthe company's ability to grow its business and adversely impact the company's business, results of operations, financial\r\ncondition, and cash flows."
+  },
+  {
+   "id": 75,
+   "desc": "Examination report issued by the company's Statutory Auditors discloses certain modifications included in their\r\nauditor's report issued on the consolidated financial statements for the years ended March 31, 2026,\r\n2025 and 2024."
+  },
+  {
+   "id": 76,
+   "desc": "The company has entered into certain related-party transactions in the past, and its may continue to do so in the\r\nfuture that may potentially involve conflicts of interest."
+  },
+  {
+   "id": 77,
+   "desc": "The company's lease the premises for its offices and the offices of the company's Material Subsidiary, or enters into service\r\nprovider agreements to uses co-working spaces, and failures to renew its lease agreements and service\r\nprovider agreements could adversely affect the company's business, financial condition, results of operations, cash\r\nflows and prospects. Certain lease arrangements may also not be duly registered or adequately stamped\r\nand may not be able to be enforced in the event of a dispute."
+  },
+  {
+   "id": 78,
+   "desc": "The company will not receive any proceeds from the Offer for Sale portion. Further, the objects of the Fresh Issue\r\nfor which the funds are being raised have not been appraised by any bank or financial institutions or\r\nother independent agency. There is no assurance that investments from the company's Net Proceeds will proceed\r\nas planned and nor can its guarantee the company will achieve results or outcomes as anticipated."
+  },
+  {
+   "id": 79,
+   "desc": "A downturn in general economic conditions or disruption in the financial markets in India including a\r\ncredit crisis, may materially and adversely affect the company's business, financial condition, cash flows, results of\r\noperations and prospects."
+  },
+  {
+   "id": 80,
+   "desc": "The company depends on the accuracy and completeness of information about users for its business. Any\r\nmisrepresentation, errors in or incompleteness of such information could adversely affect the company's business,\r\nfinancial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 81,
+   "desc": "The company's inability to uses software licensed from third parties, including open source software, could\r\nnegatively affect the company's ability to sell its solutions and subject the company to possible litigation."
+  },
+  {
+   "id": 82,
+   "desc": "Any non-compliance with mandatory anti-money laundering (\"AML\"), combating-terrorism financing\r\n(\"CFT\") and KYC laws and regulations could expose it to liability and harm the company's reputation."
+  },
+  {
+   "id": 83,
+   "desc": "Post the filing of the Draft Red Herring Prospectus, certain complaints have been made against the\r\nCompany by certain parties to, inter alia, SEBI, the BRLMs and the Registrar to the Offer, as applicable.\r\nSuch complaints may adversely affect the company's reputation, business and would requires it to incur\r\nexpenditure in defending such legal claims. There is no assurance that there will not be further\r\ncomplaints against the Company which may divert the time, attention and resources of its management."
+  },
+  {
+   "id": 84,
+   "desc": "There are outstanding legal proceedings involving certain of the company's Directors and its Subsidiaries. Failures\r\nto achieve favourable outcomes may adversely affect the company's business, financial condition, results of\r\noperations, cash flows and prospects."
+  },
+  {
+   "id": 85,
+   "desc": "The company's inability to protect or uses its intellectual property rights or comply with intellectual property rights\r\nof others may have a material adverse effect on the company's business and reputation."
+  },
+  {
+   "id": 86,
+   "desc": "The company's financial performance is vulnerable to interest rate risk, and an inability to manage its interest\r\nrate risk may have a material adverse effect on the company's business, financial condition, cash flows, results of\r\noperations and prospects."
+  },
+  {
+   "id": 87,
+   "desc": "As of June 30, 2026, June 30, 2025 and March 31, 2026, 2025 and 2024, 36.87%, 35.89%, 36.64%,\r\n35.30% and 34.43% of the company Managed AUM are concentrated in the south regions of India. Any adverse\r\ndevelopments in these regions could have an adverse effect on its business, financial condition, results\r\nof operations and cash flows."
+  },
+  {
+   "id": 88,
+   "desc": "The company requires certain licenses, permits and approvals in the ordinary course of business, and  failures to\r\nobtain or retain them in a timely manner may materially and adversely affect the company operations."
+  },
+  {
+   "id": 89,
+   "desc": "Data collection, data storage, and other data processing in India are subject to strict laws and\r\nregulations. Non-compliance with data protection regulations could lead to fines, license revocation, or\r\ncriminal liabilities, which may adversely affect the company's business, reputation, financial condition, results of\r\noperations and cash flows."
+  },
+  {
+   "id": 90,
+   "desc": "The company may faces asset-liability mismatches, which could affect its liquidity and, consequently, may\r\nadversely affect the company operations and profitability."
+  },
+  {
+   "id": 91,
+   "desc": "The company depends on digital application stores and third-party app marketplaces for the distribution and\r\naccessibility of its mobile applications."
+  },
+  {
+   "id": 92,
+   "desc": "The company may not be able to ensure the accuracy and completeness of product information and the\r\neffectiveness of its recommendation of financial products on the company's platform."
+  },
+  {
+   "id": 93,
+   "desc": "Failures to identify, monitor and manage risks and effectively implement the company's risk management policies\r\ncould expose it to legal and regulatory liability or cause the company to take inappropriate risks in its operations,\r\nthereby adversely affecting the company's business, financial condition and results of operations and cash flows."
+  },
+  {
+   "id": 94,
+   "desc": "The company's top 10 vendors accounted for 14.76%, 11.87%, 13.89%, 13.82% and 29.76% of its total expenses\r\nin the three month periods ended June 30, 2026 and 2025, and Fiscals 2026, 2025 and 2024, respectively.\r\nAny deterioration in the company's relationships with, or disruption of the services provided by, such vendors could\r\nadversely affect its business, financial condition and results of operations and cash flows."
+  },
+  {
+   "id": 95,
+   "desc": "Acquisitions, strategic alliances and investments could be difficult to integrate, disrupt the company's business and\r\nlower its results of operations and the value of your investment."
+  },
+  {
+   "id": 96,
+   "desc": "If the company is unable to establish and maintain effective internal financial and operational controls, its\r\nbusiness and reputation could be adversely affected."
+  },
+  {
+   "id": 97,
+   "desc": "The company operations could be adversely affected by disputes with or misconduct by its employees and third party\r\ncontractors, which in turn could have a material adverse impact on the company's business, financial\r\ncondition and results of operations and cash flows. Further, the company failures to provide high-quality support\r\nservices to its users could adversely impact the company operations."
+  },
+  {
+   "id": 98,
+   "desc": "The company's insurance coverage may not adequately protect it, and this may have an adverse effect on the company's\r\nbusiness, reputation, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 99,
+   "desc": "The company has been delayed in paying certain statutory dues in the past. Any failures or delay in payment of\r\nstatutory dues in the future may expose it to statutory and regulatory action, as well as significant\r\npenalties, and may adversely affect the company's business, financial condition, results of operations, cash flows\r\nand prospects."
+  },
+  {
+   "id": 100,
+   "desc": "Any variation in the utilization of the Net Proceeds would be subject to certain compliance requirements,\r\nincluding prior Shareholders approval."
+  },
+  {
+   "id": 101,
+   "desc": "The company's Promoters, Directors, Key Managerial Personnel and Senior Management Personnel have interests\r\nin the Company in addition to their remuneration and benefits and reimbursement of expenses."
+  },
+  {
+   "id": 102,
+   "desc": "Certain sections of this Red Herring Prospectus contain information from the Redseer Report which has\r\nbeen exclusively commissioned and paid for by the company in relation to the Offer and any reliance on such\r\ninformation for making an investment decision in this Offer is subject to inherent risks."
+  },
+  {
+   "id": 103,
+   "desc": "The company has in this Red Herring Prospectus included certain non-GAAP financial measures and certain\r\nother measures related to its operations and financial performance that may vary from any standard\r\nmethodology that is applicable across the industry the company operates."
+  },
+  {
+   "id": 104,
+   "desc": "The company's Statutory Auditor did not audit the financial information of (i) two Subsidiaries as of and for the\r\nthree-month periods ended June 30, 2026, (ii) two Subsidiaries as of and for the three-month periods\r\nended June 30, 2025, (iii) two Subsidiaries as of and for the year ended March 31, 2026, (iv) three\r\nSubsidiaries as of and for the year ended March 31, 2025, and (v) two Subsidiaries as of and for the year\r\nended March 31, 2024."
+  },
+  {
+   "id": 106,
+   "desc": "The company's ability to pay dividends in the future will depends on its earnings, financial condition, cash flows,\r\ncapital requirements, capital expenditures and restrictive covenants of the company's financing arrangements."
+  },
+  {
+   "id": 107,
+   "desc": "Any deficiencies in India's telecommunication and internet infrastructure could impair the functioning\r\nof the company's technology system and the operation of its business."
+  },
+  {
+   "id": 108,
+   "desc": "Due to the nature of the company's business, its may be classified as a passive foreign investment company\r\n(\"PFIC\") for U.S. federal income tax purposes. Assuming the company is so classified, U.S. investors in the\r\nEquity Shares may be subject to material adverse U.S. federal income tax consequences."
+  },
+  {
+   "id": 109,
+   "desc": "The company is, and after the Offer will remain, a \"foreign owned and controlled\" company in accordance with\r\nthe Consolidated FDI Policy and FEMA Rules and accordingly, the company shall be subject to Indian foreign\r\ninvestment laws."
+  },
+  {
+   "id": 110,
+   "desc": "The grant of options in future under any employee stock option schemes by the Company will result in\r\na charge to its profit and loss account and may adversely impact the company's results of operations."
+  },
+  {
+   "id": 111,
+   "desc": "Regulatory cautions on dealing with digital gold may affect the company's ability to distribute, market or retain its\r\ndigital gold product line, and could adversely affect the company's business, financial condition, results of\r\noperations and prospects."
+  },
+  {
+   "id": 112,
+   "desc": "Stringent regulatory instructions proposed on customer protection in respect of fraudulent electronic\r\nbanking transactions, may increase the company compliance burden and could adversely affect its business,\r\nfinancial condition, results of operations and prospects."
+  }
+ ],
+ "about": "We are a consumer-focused, digital only, credit-led financial services platform for Middle India (households with an average annual income of Rs.300,000- Rs.1,100,000) customers providing access to a full suite of financial products through a network of Financial Partners, including our NBFC subsidiary, on our Moneyview mobile application. As of December 31, 2025, we had 125.49 million Registered Users and 42 Financial Partners. Personal loans are our flagship offering, personalized through our in-house AI/ML segmentation and risk models.\r\nWe operate as a lending service provider, facilitating loan origination and servicing. Our expanded offerings include earned wage access, home loans, credit cards, insurance, digital gold and UPI.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 441,
+   "amt": 14994
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 5733,
+   "amt": 194922
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 6174,
+   "amt": 209916
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 66,
+   "shares": 29106,
+   "amt": 989604
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 67,
+   "shares": 29547,
+   "amt": 1004598
+  }
+ ],
+ "slug": "moneyview-ltd"
+}

@@ -1,0 +1,377 @@
+{
+ "compDetails": {
+  "ipoId": 96132,
+  "compName": "Black Opal Consultants Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0M3101012",
+  "slug": "black-opal-consultants-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-09-29",
+  "endDt": "2026-10-01",
+  "listedDt": "2026-10-07",
+  "allotDt": "2026-10-05",
+  "creditOfShares": "2026-10-06",
+  "initiationOfRefunds": "2026-10-06",
+  "compCategory": "SME",
+  "lowLt": 185,
+  "uppLt": 197,
+  "lotSize": 600,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 55.08
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 59.61,
+    "totalProfit": 12.22,
+    "totalRevenue": 41.97
+   },
+   {
+    "year": 2025,
+    "totalAssets": 22.44,
+    "totalProfit": 11.48,
+    "totalRevenue": 32.86
+   },
+   {
+    "year": 2024,
+    "totalAssets": 13.13,
+    "totalProfit": 4.32,
+    "totalRevenue": 19.75
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2025,
+    "totalAssets": 22.26,
+    "totalProfit": 11.51,
+    "totalRevenue": 38.78
+   },
+   {
+    "year": 2024,
+    "totalAssets": 12.88,
+    "totalProfit": 4.32,
+    "totalRevenue": 23.31
+   },
+   {
+    "year": 2023,
+    "totalAssets": 6.12,
+    "totalProfit": 1.47,
+    "totalRevenue": 7.72
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-09-29",
+   "qib": 59.7706214689266,
+   "nii": 92.2973273942093,
+   "employee": 0,
+   "retail": 60.1535483870968,
+   "total": 68.71
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Strong, experienced and dedicated senior management team and qualified workforce."
+  },
+  {
+   "id": 2,
+   "desc": "Acquisition in Aurika Developers LLP."
+  },
+  {
+   "id": 3,
+   "desc": "Ability to provide good services and customer satisfaction."
+  },
+  {
+   "id": 4,
+   "desc": "Ability to scout for new opportunities and capitalising the same."
+  },
+  {
+   "id": 5,
+   "desc": "Consistent track record of growth and financial performance."
+  },
+  {
+   "id": 6,
+   "desc": "Ability to serve diverse customer needs."
+  }
+ ],
+ "risks": [
+  {
+   "id": 56,
+   "desc": "The company generates a substantial portion of its revenue from a limited number of key customers, and the company does not maintain long-term contractual arrangements with them. Accordingly, any reduction in the volume of business from such customers, or the termination or non-renewal of existing project specific arrangements, could have a material adverse effect on the company's business, cash flows, financial condition, and results of operations."
+  },
+  {
+   "id": 57,
+   "desc": "The company operations are geographically concentrated in two states i.e. Uttar Pradesh and Haryana, and any adverse developments in these markets may materially and adversely affect its business, financial condition, and results of operations."
+  },
+  {
+   "id": 58,
+   "desc": "The company's revenue is significantly dependent on its brokerage and related activities, which exposes the company to certain business and operational risks."
+  },
+  {
+   "id": 59,
+   "desc": "The company's business is significantly concentrated in the residential real estate segment. A limited presence in commercial may expose it to segment-specific risks and limit the company's revenue diversification."
+  },
+  {
+   "id": 60,
+   "desc": "The Company does not own the premises where its registered office, correspondence office and corporate office is situated, and also shared amongst the group entities, the company has entered into a rent agreement for the same. Any termination or dispute in relation to this rental agreement may have an adverse effect on its business operations and results thereof."
+  },
+  {
+   "id": 61,
+   "desc": "The Company, its Directors and Promoters are involved in certain legal proceedings. Any adverse decision in such proceedings may have a material adverse effect on the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 62,
+   "desc": "The company's inability to obtain, renew or maintain the statutory and regulatory permits, licenses, registrations and approvals required for its business, including the renewal of the company's expired registration with the Uttar Pradesh Real Estate Regulatory Authority (\"UP RERA\"), may adversely affect its business, financial condition, results of operations and prospects."
+  },
+  {
+   "id": 63,
+   "desc": "The company faces competition from Indian companies and Local Brokers and its may be unsuccessful in competing against current and future competitors, which could have an adverse impact on the pricing of the company's services as well as increase the costs associated with growing its customer base."
+  },
+  {
+   "id": 64,
+   "desc": "The company has a limited operating history and may be subject to risks inherent in early stage companies, which may make it difficult for you to evaluate the company's business and prospect."
+  },
+  {
+   "id": 65,
+   "desc": "The company Proposed Inventory Underwriting Objective may faces execution risks due to non-identification of specific inventory."
+  },
+  {
+   "id": 66,
+   "desc": "The company has experienced negative cash flows in relation to its operating, investing and financing activities for the Financial Year ended March 31, 2026, March 31, 2025, and March 31, 2024 on consolidated basis. Any continued negative cash flows in the future may adversely affect the company's results of operations and financial condition."
+  },
+  {
+   "id": 67,
+   "desc": "There have been instances of delays of certain forms which were required to be filed as per the reporting requirements under the Companies Act, 2013 to the Registrar of Companies."
+  },
+  {
+   "id": 68,
+   "desc": "The Company has observed certain discrepancies and instances of non-compliance with the provisions of the Companies Act, 2013 and the Secretarial Standards issued by the Institute of Company Secretaries of India (ICSI)."
+  },
+  {
+   "id": 69,
+   "desc": "The Promoter of the Company,  Prasoon Chauhan, has provided a personal guarantee in connection with the Company and Group Entities obligations under its real estate development plans. In the event the Company and Group Entities are unable to meet such obligations, the personal guarantee may be invoked. Any invocation of this guarantee could result in personal liability for its Promoter and may adversely affect the Company's business, financial position, results of operations, and ability to raise further financing."
+  },
+  {
+   "id": 70,
+   "desc": "The company funding requirements and proposed deployment of the Net Proceeds of the Offer have not been appraised by a bank or a financial institution or any external agency and if there are any delays or cost overruns, the company's business, results of operations, financial condition and cash flows could be adversely affected."
+  },
+  {
+   "id": 71,
+   "desc": "The Company has experienced multiple instances of minor delays in filing of returns required under the CGST Act, 2017, the Employees Provident Fund and Miscellaneous Provisions Act, 1952 and Employee State Insurance."
+  },
+  {
+   "id": 72,
+   "desc": "The Company may be exposed to legal, regulatory, and operational risks as the land on which the real estate development project is being undertaken is not owned by the Company."
+  },
+  {
+   "id": 73,
+   "desc": "The Company's operations are exposed to financial, operational, and legal risks due to the lack of adequate insurance coverage."
+  },
+  {
+   "id": 74,
+   "desc": "The company is regulated by RERA and must comply with its guidelines, including those related to project completion timelines. Failures to meet these timelines or other regulatory obligations may lead to actions against the Company and RERA may impose penalties against it which could adversely affect the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 75,
+   "desc": "Changes in Floor Space Index and Transferable Development Rights Regulations may adversely affect the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 76,
+   "desc": "The company operates in a capital-intensive industry and there can be no assurance that its capital investments will result in commensurate returns or will be recoverable from the company's real estate operations."
+  },
+  {
+   "id": 77,
+   "desc": "The company derives considerable advantages from its relationships with the company's Promoters, and its business and growth prospects could be adversely affected if the company is unable to continue benefiting from these relationships in the future."
+  },
+  {
+   "id": 78,
+   "desc": "The company does not have complete documentary evidence to substantiate the period, designation and certain aspects of the past experience of one of its Promoter, the company's Directors and Senior Management Personnel. The absence of such documentation may present challenges in establishing their professional credentials in the event of regulatory scrutiny or statutory compliance, which could adversely affect the Company's reputation and corporate governance standing."
+  },
+  {
+   "id": 79,
+   "desc": "One of its Group Entities i.e. Grabhome Consulting Private Limited (\"GCPL\") operates in same line of business."
+  },
+  {
+   "id": 80,
+   "desc": "The Company is exposed to risks arising from fluctuations in the supply and prices of key building materials."
+  },
+  {
+   "id": 81,
+   "desc": "It is difficult to compare the company's performance between periods, as its revenue from operations and expenses fluctuate significantly from period to period."
+  },
+  {
+   "id": 82,
+   "desc": "The company's Subsidiary and Group Entities have incurred losses in the past. Sustained losses in the future by such Subsidiary or Group Entities could requires it to provide financial support, which could adversely affect the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 83,
+   "desc": "The Company faces risks arising from its entry into technology and digital platform development through the company's subsidiary."
+  },
+  {
+   "id": 84,
+   "desc": "The company's logo is shared by its Subsidiary and one of the company's Group Entities i.e. Black Opal Technologies Private Limited and Black Opal Ventures LLP respectively, which may cause brand confusion and associated risks."
+  },
+  {
+   "id": 85,
+   "desc": "The company maintain a workforce based upon current and anticipated workloads. If the company does not receive future contract awards or if these awards are delayed, additional employee cost may be incurred."
+  },
+  {
+   "id": 86,
+   "desc": "The company's Promoters, Directors and Chief Financial Officer hold Equity Shares in the Company and are therefore interested in its performance in addition to their remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 87,
+   "desc": "The company does not have stable, recurring income sources like rentals and mainly depends on one-time project revenues, which makes its cash flows uncertain and the company's financial position less stable."
+  },
+  {
+   "id": 88,
+   "desc": "The company's dependence on winning new contracts, which is influenced by competition, market conditions, and client policies beyond its control, may negatively affect the company's financial stability and growth."
+  },
+  {
+   "id": 89,
+   "desc": "Certain information in this Red Herring Prospectus includes reference and disclosures relating to certain organisation from whom the company has not obtained specific consents for the inclusion of their names or the information pertaining to them."
+  },
+  {
+   "id": 90,
+   "desc": "The company has experienced rapid growth in the past few years and if the company is unable to sustain or manage its growth, the company's cash flows, results of operations and financial condition may be adversely affected."
+  },
+  {
+   "id": 91,
+   "desc": "The company enters and may enters into arrangements with various third parties to acquire land and development rights, which entail risks that could adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 92,
+   "desc": "Any disruption in the availability of raw materials and construction inputs required for the proposed real estate business to be undertaken through the company's group entities, namely Aurika Developers LLP and Black Opal Ventures LLP, may adversely affect its operations and financial performance."
+  },
+  {
+   "id": 93,
+   "desc": "Sales of the company's projects depends on, and may be negatively impacted by, the ability of prospective customers to secure affordable financing and avail themselves of favourable tax benefits."
+  },
+  {
+   "id": 94,
+   "desc": "Employee attrition and challenges in attracting and retaining qualified personnel may affect the company operational efficiency and business performance."
+  },
+  {
+   "id": 95,
+   "desc": "Business and results of operations of some of its Group Entities could be materially and adversely affected by the incidence and rates of property taxes, registration fees, and stamp duties applicable to their operations."
+  },
+  {
+   "id": 96,
+   "desc": "None of the company's directors except for one, have any prior experience of being a director in any listed company in India and this may present certain potential challenges for the Company and in the event of any material non-compliance where its directors are held liable and responsible, the company may have to appoint new directors."
+  },
+  {
+   "id": 97,
+   "desc": "Corrupt practices, fraud or improper conduct by the company's employees, contractors or third-party agents may delay project execution and adversely affect its reputation, business, financial condition, and results of operations."
+  },
+  {
+   "id": 98,
+   "desc": "The company's continued success is heavily dependent upon its ability to attract, hire, train, retain, and effectively utilize highly qualified and skilled personnel across all levels of the organization, as well as the company's capability to foster a motivated, productive, and collaborative workforce that drives innovation, operational efficiency, and long-term growth."
+  },
+  {
+   "id": 99,
+   "desc": "The company's Business is exposed to the risk of forfeiture of advance payments in case of non-compliance with contractual obligations."
+  },
+  {
+   "id": 100,
+   "desc": "If the company fails to keep up with new technologies and industry developments, its business could be negatively affected."
+  },
+  {
+   "id": 101,
+   "desc": "If the company's underestimate project costs or overestimate revenues, actual expenses may exceed its expectations and the company might not recover the difference. This could affect its profits, cash flow, and financial stability."
+  },
+  {
+   "id": 102,
+   "desc": "The nature of the company's business exposes it to potential liability claims and contract disputes which may reduce the company's profits."
+  },
+  {
+   "id": 103,
+   "desc": "If the company is unable to recover payments from project owners or developers as claimed, it could harm the company's business and financial position."
+  },
+  {
+   "id": 104,
+   "desc": "The company has in the past entered into related party transactions and may continue to do so in the future."
+  },
+  {
+   "id": 105,
+   "desc": "The requirements of being a public listed company may strain its resources and impose additional requirements."
+  },
+  {
+   "id": 106,
+   "desc": "The company's projects take a long time to complete, and any delays or cost overruns in ongoing, upcoming, or planned projects could negatively affect its business, financial results, and overall financial condition."
+  },
+  {
+   "id": 107,
+   "desc": "Unsold inventory in the company's projects, if not sold in a timely manner, may adversely affect its business, results of operations, and financial condition."
+  },
+  {
+   "id": 108,
+   "desc": "The company's agreements with customers include penalty clauses for delays in project completion or defects in construction. If such delays or defects occur, the company could faces financial penalties."
+  },
+  {
+   "id": 109,
+   "desc": "The company may requires additional equity or debt in the future to continue growing its business, which may not be available on favourable terms or at all."
+  },
+  {
+   "id": 111,
+   "desc": "Any variation in the utilization of the Net Proceeds of Fresh Issue as disclosed in this Red Herring Prospectus shall be subject to certain compliance requirements, including prior approval of the shareholders of the Company."
+  },
+  {
+   "id": 112,
+   "desc": "The average cost of acquisition of Equity Shares held by the company's Promoters could be lower than the Offer Price."
+  },
+  {
+   "id": 113,
+   "desc": "The company has not paid any dividends in the past Financial Years. The company's ability to pay dividends in the future will depends upon future earnings, financial condition, cash flows, working capital requirements and capital expenditures."
+  },
+  {
+   "id": 114,
+   "desc": "The company will continue to be controlled by its Promoters and Promoter Group after the completion of the Offer, which will allow them to influence the outcome of matters submitted for approval of the company's shareholders."
+  },
+  {
+   "id": 115,
+   "desc": "This Red Herring Prospectus contains information from an industry report prepared by Ken Research, commissioned by the company for the purpose of the Offer for an agreed fee, and any reliance on such data is subject to inherent risks."
+  }
+ ],
+ "about": "Black Opal Consultants Limited facilitates the sale of residential and commercial properties developed by reputed builders in exchange for brokerage. Specializing in luxury properties, the Company has partnered with developers such as Gaurs Group, SKA, Galaxy, Shapoorji Pallonji, Max Estates, and M3M, successfully selling over 2,000 units through a network of 200+ brokers. Backed by 18 years of promoter experience, the Company also markets inventories of its Group Entities like Aurika Homes Private Limited, creating a synergistic ecosystem to capture opportunities in India's fast-growing Tier-II real estate markets.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 1200,
+   "amt": 236400
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 1200,
+   "amt": 236400
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 1800,
+   "amt": 354600
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 8,
+   "shares": 4800,
+   "amt": 945600
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 9,
+   "shares": 5400,
+   "amt": 1063800
+  }
+ ],
+ "slug": "black-opal-consultants-ltd"
+}

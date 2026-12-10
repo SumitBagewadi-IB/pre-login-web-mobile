@@ -1,0 +1,286 @@
+{
+ "compDetails": {
+  "ipoId": 95838,
+  "compName": "Mother Nutri Foods Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0UH001016",
+  "slug": "mother-nutri-foods-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2025-11-26",
+  "endDt": "2025-11-28",
+  "listedDt": "2025-12-03",
+  "allotDt": "2025-12-01",
+  "creditOfShares": "2025-12-02",
+  "initiationOfRefunds": "2025-12-02",
+  "compCategory": "SME",
+  "lowLt": 111,
+  "uppLt": 117,
+  "lotSize": 1200,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 39.59
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 119.38,
+    "totalProfit": 11.64,
+    "totalRevenue": 123.28
+   },
+   {
+    "year": 2025,
+    "totalAssets": 70.78,
+    "totalProfit": 6.63,
+    "totalRevenue": 90.24
+   },
+   {
+    "year": 2024,
+    "totalAssets": 47.78,
+    "totalProfit": 4.78,
+    "totalRevenue": 80.92
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2025-11-26",
+   "qib": 10.1,
+   "nii": 23.03,
+   "employee": 0,
+   "retail": 11.31,
+   "total": 14.43
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Quality of our products."
+  },
+  {
+   "id": 2,
+   "desc": "Strategically located manufacturing facility."
+  },
+  {
+   "id": 3,
+   "desc": "Long term relationship with clients and repeat business."
+  },
+  {
+   "id": 4,
+   "desc": "Experienced Promoters and Management Team."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The Company is dependent on external suppliers for its major raw material, Peanuts. Any fluctuations in the\r\nprice of our major raw materials could have an adverse effect on our business, results of operations and\r\nfinancial condition."
+  },
+  {
+   "id": 2,
+   "desc": "The company is yet to place orders for plant and machinery. Any delay in placing the orders, or procurement\r\nof such plant and machinery or in the event the vendors are not able to provide the plant and machinery in a\r\ntimely manner, or at all, the same may result in time and cost over-runs."
+  },
+  {
+   "id": 3,
+   "desc": "There can be no assurance that the Objects of the Issue will be achieved within the time frame anticipated or\r\nat all, or that the deployment of the Net Proceeds in the manner intended by us will result in any increase in\r\nthe value of your investment. Further, the plan for deployment of the Net Proceeds has not been appraised by\r\nany bank or financial institution."
+  },
+  {
+   "id": 4,
+   "desc": "The company's net cash flows from operating activities have been negative in some years in the past. Any negative cash\r\nflow in the future may affect its liquidity and financial condition."
+  },
+  {
+   "id": 5,
+   "desc": "The company's inability to anticipate, respond to and meet the tastes, preferences or consistent quality requirements of\r\nthe company customers or its inability to accurately predict and successfully adapt to changes in market demand or\r\nconsumer preference could reduce demand for its products and impact the company sales."
+  },
+  {
+   "id": 6,
+   "desc": "Any disruption in production at, or shutdown of, its sole manufacturing facility could adversely affect the company\r\nbusiness, results of operations and financial condition."
+  },
+  {
+   "id": 7,
+   "desc": "Any actual or alleged contamination or deterioration of its products could result in legal liability or damage\r\nthe company reputation. Further, food safety and food-borne illness incidents or other safety concerns may materially\r\nand adversely affect its business by exposing it to lawsuits, product recalls or regulatory enforcement actions,\r\nincreasing its operating costs and reducing demand for the company product offerings."
+  },
+  {
+   "id": 8,
+   "desc": "There have been several instances of delay/ default in payment of statutory dues and filing of statutory returns\r\nby the Company in the past."
+  },
+  {
+   "id": 9,
+   "desc": "If the company is unable to identify consumer demand accurately and maintain an optimal level of inventory, its\r\nbusiness, results of operations, cash flows and financial condition may be adversely affected."
+  },
+  {
+   "id": 10,
+   "desc": "The company's proposed plant is located on premises which are not owned by it and has been obtained on lease basis\r\nfrom the promoter of the company. Disruption of its rights as lessee or termination of the agreements with\r\nthe company lessor (promoter) may adversely impact its operations and, consequently, the company business, financial condition\r\nand results of operations."
+  },
+  {
+   "id": 11,
+   "desc": "The company generally do business with its customers on purchase order basis and does not enter into long term contracts\r\nwith most of them. Its inability to maintain relationships with the company customers could have an adverse effect on\r\nits business, prospects, results of operations and financial condition."
+  },
+  {
+   "id": 12,
+   "desc": "The company is subject to labour laws and other industry standards and its operations could be adversely affected by\r\nstrikes, work stoppages or increase in wage demands."
+  },
+  {
+   "id": 13,
+   "desc": "There are certain delayed filings noticed in some of its corporate records relating to forms filed with the\r\nRegistrar of Companies."
+  },
+  {
+   "id": 14,
+   "desc": "Concerns over nutritional values of the company products may reduce demand for some of its peanut butter products."
+  },
+  {
+   "id": 15,
+   "desc": "Its inability to comply with food safety laws, environmental laws and other applicable regulations in relation\r\nto the company manufacturing facilities may adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 16,
+   "desc": "The Company and company Promoters are party to certain tax proceeding. Any adverse decision in such proceedings\r\nmay have a material adverse effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 17,
+   "desc": "The company requires certain approvals and licenses in the ordinary course of business and are required to comply with\r\ncertain rules and regulations to operate its business, any failures to obtain, retain and renew such approvals\r\nand licences or comply with such rules and regulations may adversely affect its operations."
+  },
+  {
+   "id": 18,
+   "desc": "Its financing agreements contain covenants that limit the company flexibility in operating its business. The company inability\r\nto meet its obligations, including financial and other covenants under the company debt financing arrangements could\r\nadversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 19,
+   "desc": "Unsecured loans taken by the Company can be recalled by the lenders at any time."
+  },
+  {
+   "id": 20,
+   "desc": "The company largely relies on third-party transportation providers for both procurement of its raw material and\r\ndistribution of its products. Any failures by any of the company transportation providers to deliver its raw material or\r\nthe company products on time, or in good condition, or at all, may adversely affect its business, financial condition and\r\nresults of operations."
+  },
+  {
+   "id": 21,
+   "desc": "Its insurance coverage may not adequately protect it against all material hazards, which may adversely affect\r\nthe company business, results of operations and financial condition."
+  },
+  {
+   "id": 22,
+   "desc": "Its directors does not have any prior experience of directorship in any of the listed entities."
+  },
+  {
+   "id": 23,
+   "desc": "Changes in technology may render its current technologies obsolete or requires the company to make substantial capital\r\ninvestments."
+  },
+  {
+   "id": 24,
+   "desc": "Its may be unable to sufficiently obtain, maintain, protect, or enforce the company intellectual property and other\r\nproprietary rights."
+  },
+  {
+   "id": 25,
+   "desc": "Its may issue Equity Shares at prices that may be lower than the Issue Price in the last 12 months."
+  },
+  {
+   "id": 26,
+   "desc": "The average cost of acquisition of Equity Shares by its Promoters may be lower than the Floor Price."
+  },
+  {
+   "id": 27,
+   "desc": "There is no guarantee that the Equity Shares issued pursuant to the Issue will be listed on the SME Platform\r\nof BSE Limited in a timely manner or at all."
+  },
+  {
+   "id": 28,
+   "desc": "Any IT system failures or lapses on part of any of its employees may lead to operational interruption, liabilities\r\nor reputational harm."
+  },
+  {
+   "id": 29,
+   "desc": "The company's inability to effectively manage the company growth or to successfully implement its business plan and growth\r\nstrategies could have an adverse effect on its business, results of operations and financial condition. The\r\nsuccess of the company business will depends greatly on its ability to effectively implement the company business and growth\r\nstrategies."
+  },
+  {
+   "id": 30,
+   "desc": "If the company is subject to any fraud, theft, or embezzlement by its employees or job workers, it could adversely affect\r\nthe company reputation, results of operations and financial condition. The company could be harmed by employee misconduct or\r\nerrors that are difficult to detect and any such incidences could adversely affect its financial condition, results\r\nof operations and reputation."
+  },
+  {
+   "id": 31,
+   "desc": "Any failures or significant weakness of its internal controls system could cause operational errors or incidents\r\nof fraud, which would adversely affect the company profitability and reputation."
+  },
+  {
+   "id": 32,
+   "desc": "The determination of the Price Band is based on various factors and assumptions and the Issue Price of the\r\nEquity Shares may not be indicative of the market price of the Equity Shares after the Issue."
+  },
+  {
+   "id": 33,
+   "desc": "Any inability to address changing industry standards and consumer trends may adversely affect its business,\r\nresults of operations and financial condition."
+  },
+  {
+   "id": 34,
+   "desc": "The company has in the past entered into related party transactions and may continue to do so in the future."
+  },
+  {
+   "id": 35,
+   "desc": "Its funding requirements and the proposed deployment of Net Proceeds are not appraised by any independent\r\nagency, which may affect the company business and results of operations."
+  },
+  {
+   "id": 36,
+   "desc": "There may be potential conflicts of interest if the company Promoters or Directors get involved in any business activities\r\nthat compete with or are in the same line of activity as its business operations."
+  },
+  {
+   "id": 37,
+   "desc": "Its success largely depends upon the knowledge and experience of the company Promoters, Directors, its Key\r\nManagerial Personnel and Senior Management as well as the company ability to attract and retain personnel with\r\ntechnical expertise. Any loss of its Promoter, Directors, Key Managerial Personnel, Senior Management or\r\nits ability to attract and retain them and other personnel with technical expertise could adversely affect its\r\nbusiness, financial condition and results of operations."
+  },
+  {
+   "id": 39,
+   "desc": "In addition to normal remuneration or benefits and reimbursement of expenses, some of its directors and key\r\nmanagerial personnel are interested in the Company to the extent of their shareholding and dividend\r\nentitlement, if any in the Company."
+  },
+  {
+   "id": 40,
+   "desc": "The company has not commissioned an industry report for the disclosures made in the chapter titled \"Industry\r\nOverview\" and made disclosures on the basis of the data available on the internet."
+  },
+  {
+   "id": 41,
+   "desc": "The company has not made any alternate arrangements for meeting its capital requirements for the Objects of the\r\nIssue. Further the company has not identified any alternate source of financing the `Objects of the Issue'."
+  },
+  {
+   "id": 42,
+   "desc": "There is no monitoring agency appointed by the Company and the deployment of funds are at the discretion\r\nof its Management and the company Board of Directors, though it shall be monitored by the Audit Committee."
+  },
+  {
+   "id": 43,
+   "desc": "The requirements of being a public listed company may strain its resources and impose additional\r\nrequirements."
+  },
+  {
+   "id": 44,
+   "desc": "The company faces intense competition which may lead to a reduction in its market share and may cause it to increase\r\nthe company expenditure on marketing and promotion as well as cause it to offer discounts, which may result in an\r\nadverse effect on its business and a decline in the company profitability."
+  }
+ ],
+ "about": "$2c",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 280800
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 280800
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3600,
+   "amt": 421200
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 8400,
+   "amt": 982800
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 9600,
+   "amt": 1123200
+  }
+ ],
+ "slug": "mother-nutri-foods-ltd"
+}

@@ -1,0 +1,341 @@
+{
+ "compDetails": {
+  "ipoId": 96760,
+  "compName": "Credent Connect N Care Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1KPX01025",
+  "slug": "credent-connect-n-care-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-08-13",
+  "endDt": "2026-08-17",
+  "listedDt": "2026-08-20",
+  "allotDt": "2026-08-18",
+  "creditOfShares": "2026-08-19",
+  "initiationOfRefunds": "2026-08-19",
+  "compCategory": "SME",
+  "lowLt": 179,
+  "uppLt": 189,
+  "lotSize": 600,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 93.9
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 81.57,
+    "totalProfit": 18.45,
+    "totalRevenue": 214.16
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 69.06,
+    "totalProfit": 10.8,
+    "totalRevenue": 139.39
+   },
+   {
+    "year": 2025,
+    "totalAssets": 29.6,
+    "totalProfit": 5.53,
+    "totalRevenue": 81.82
+   },
+   {
+    "year": 2024,
+    "totalAssets": 26.42,
+    "totalProfit": 2.66,
+    "totalRevenue": 75.73
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-08-13",
+   "qib": 131.394132653061,
+   "nii": 160.278125,
+   "employee": 0,
+   "retail": 138.860144927536,
+   "total": 142.377946127946
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Comprehensive Healthcare Ecosystem and Logistics Platform."
+  },
+  {
+   "id": 2,
+   "desc": "Well established relationships with clients\r\n."
+  },
+  {
+   "id": 3,
+   "desc": "Leveraging the experience of our Promoters and Directors\r\n."
+  },
+  {
+   "id": 4,
+   "desc": "Widespread reach in domestic markets."
+  }
+ ],
+ "risks": [
+  {
+   "id": 54,
+   "desc": "The company derives a significant portion of its revenue from operations from the company's top 10 customers with which the company does not\r\nhas any firm commitments. The loss of any one or more of its major customers would have a material adverse\r\neffect on the company's business, cash flows, results of operations and financial condition."
+  },
+  {
+   "id": 55,
+   "desc": "The company's business is dependent on diagnostic and healthcare companies, and any reduction in their testing volumes,\r\noutsourcing requirements, or adverse sector developments could materially and adversely affect its business,\r\nfinancial condition, and results of operations."
+  },
+  {
+   "id": 56,
+   "desc": "The company is exposed to risks relating to loss, damage, contamination or delay in transportation of diagnostic samples,\r\nwhich could result in client claims, financial liabilities and reputational harm."
+  },
+  {
+   "id": 57,
+   "desc": "The company's business depends on service-level contracts with clients that are subject to renewal, renegotiation and\r\ntermination, and its inability to maintain or renew such contracts on favourable terms could materially and\r\nadversely affect the company's business."
+  },
+  {
+   "id": 58,
+   "desc": "The company's business is working capital intensive and trade receivables constitute a significant portion of its current assets.\r\nAny delay or failures in realisation of trade receivables could adversely affect its cash flows, liquidity and financial\r\ncondition."
+  },
+  {
+   "id": 59,
+   "desc": "The company's business is highly dependent on the availability and performance of a large, skilled and geographically\r\ndispersed workforce, and its inability to effectively manage, train and retain such personnel could adversely affect\r\nits operations."
+  },
+  {
+   "id": 60,
+   "desc": "The company's operations depends on the continuous availability of specialised packaging materials and consumables, and any\r\ndisruption in their supply or increase in their cost could adversely affect its service delivery and profitability."
+  },
+  {
+   "id": 61,
+   "desc": "Misconduct, fraud, negligence or theft by the company field personnel could adversely affect its business, reputation and\r\nfinancial condition."
+  },
+  {
+   "id": 62,
+   "desc": "The company's subsidiary companies has incurred losses and had a negative net worth in the past, and any future losses may\r\nadversely affect its financial condition and the company's consolidated results."
+  },
+  {
+   "id": 63,
+   "desc": "The company relies on financing from banks or financial institutions to carry on its business operations, and inability to\r\nobtain additional financing on terms favorable to it or at all could have an adverse impact on its financial\r\ncondition. If the company is unable to raise additional capital, its business and future financial performance could be\r\nadversely affected."
+  },
+  {
+   "id": 64,
+   "desc": "The company's business is subject to seasonal fluctuations, and a significant portion of its revenue is generated in the second\r\nhalf of the financial year, which may affect the company's operating results."
+  },
+  {
+   "id": 65,
+   "desc": "There are outstanding legal proceedings involving the Company, its Directors and the company's Promoters. Any adverse\r\ndecisions could impact its cash flows and profit or loss to the extent of demand amount, interest and penalty, divert\r\nmanagement time and attention and have an adverse effect on the company's business, prospects, results of operations and\r\nfinancial condition."
+  },
+  {
+   "id": 66,
+   "desc": "Its Contingent Liability and Commitments could affect the company's financial position."
+  },
+  {
+   "id": 67,
+   "desc": "There are no listed companies in India that are directly comparable to the company's line of business, which may make it\r\ndifficult for investors to evaluate its performance and prospectus."
+  },
+  {
+   "id": 68,
+   "desc": "There are certain discrepancies/errors noticed in some of the company's corporate records relating to forms filed with the\r\nRegistrar of Companies and other provisions of Companies Act, 2013. Any penalty or action taken by any regulatory\r\nauthorities in future, for non-compliance with provisions of corporate and other law could impact the reputation\r\nand financial position of the Company to that extent."
+  },
+  {
+   "id": 69,
+   "desc": "The company does not own admin office, warehouse and branch offices from where its carry out the company's business activities. Any\r\ndispute in relation to use of the premises could have a material adverse effect on the company's business and results of\r\noperations."
+  },
+  {
+   "id": 70,
+   "desc": "The company has experienced negative cash flows in the recent past, and its may have negative cash flows in the future."
+  },
+  {
+   "id": 71,
+   "desc": "The Company has not placed orders of machinery for its proposed object as specified in the Objects of the Issue.\r\nAny delay in placing orders, procurement of machinery may delay the company's implementation schedule and may also lead\r\nto increase in price of this machinery and equipment, further affecting its revenue and profitability."
+  },
+  {
+   "id": 72,
+   "desc": "The company requires certain approvals, licenses, registrations and permits to operates its business, and failures to obtain or\r\nrenew them in a timely manner or maintain the statutory and regulatory permits and approvals required to operates\r\nits business may adversely affect the company's operations and financial conditions."
+  },
+  {
+   "id": 73,
+   "desc": "The company's PAT margin has declined in the past and may fluctuate in the future, which could adversely affect its \r\nprofitability and results of operations."
+  },
+  {
+   "id": 74,
+   "desc": "The company's insurance coverage may not be adequate to protect it against certain operating hazards and this may have a\r\nmaterial adverse effect on the company's business."
+  },
+  {
+   "id": 75,
+   "desc": "The company's Promoters has provided personal guarantees for loans availed by the Company. Its business, financial\r\ncondition, results of operations and cash flows may be adversely affected by the invocation of all or any personal\r\nguarantees provided by the company's Promoters."
+  },
+  {
+   "id": 76,
+   "desc": "The names of the company's Promoter and Non-Executive Director Ashok Kumar Sharma was appearing in the list of\r\ndisqualified directors in the past."
+  },
+  {
+   "id": 77,
+   "desc": "The company's Statutory auditor has included emphasis of matter in the company's Audited Financial Report."
+  },
+  {
+   "id": 78,
+   "desc": "The company's business is subject to various labour and employment laws across multiple states, and any non-compliance\r\nwith such laws may result in penalties, legal proceedings or operational restrictions."
+  },
+  {
+   "id": 79,
+   "desc": "The company is exposed to the risk of delays or non-payment by its clients and other counterparties, which may also result\r\nin cash flow mismatches."
+  },
+  {
+   "id": 80,
+   "desc": "If the company is unable to manage its growth effectively or if the company's estimates or assumptions used in developing its \r\nstrategic plan are inaccurate or the company is unable to execute its strategic plan effectively, the company's business and prospects\r\nmay be materially and adversely affected."
+  },
+  {
+   "id": 81,
+   "desc": "The company's actual results could differ from the estimates and projections used to prepare its financial statements."
+  },
+  {
+   "id": 82,
+   "desc": "In addition to normal remuneration, other benefits and reimbursement of expenses some of the company's promoters, Key\r\nManagement Personnel and Senior Managerial Personnel are interested in the Company to the extent of their\r\nshareholding and dividend entitlement in the Company."
+  },
+  {
+   "id": 83,
+   "desc": "The company has in the past entered into related party transactions and may continue to do so in the future."
+  },
+  {
+   "id": 84,
+   "desc": "The company is heavily dependent on its Promoters and Key Managerial Personnel for the continued success of the company's\r\nbusiness through their continuing services and strategic guidance and support."
+  },
+  {
+   "id": 85,
+   "desc": "Unsecured loans taken by the company may be recalled at any time."
+  },
+  {
+   "id": 86,
+   "desc": "The company's lenders has charge over its movable assets in respect of finance availed by it."
+  },
+  {
+   "id": 87,
+   "desc": "Public health emergencies and widespread outbreaks of infectious diseases could disrupt the company's workforce and\r\nlogistics operations and adversely affect its business."
+  },
+  {
+   "id": 88,
+   "desc": "The Objects of the Issue for which funds are being raised have not been appraised by any bank or financial\r\ninstitution. Any variation between the estimation and actual expenditure as estimated by the management could\r\nresult in execution delays or influence the company's profitability adversely."
+  },
+  {
+   "id": 89,
+   "desc": "Any variation in the utilization of the Net Proceeds as disclosed in this Red Herring Prospectus shall be subject to\r\ncertain compliance requirements, including prior approval of the shareholders of the Company."
+  },
+  {
+   "id": 90,
+   "desc": "The company relies on financing from banks or financial institutions to carry on its business operations, and inability to\r\nobtain additional financing on terms favourable to it or at all could have an adverse impact on its financial\r\ncondition. If the company is unable to raise additional capital, its business and future financial performance could be\r\nadversely affected."
+  },
+  {
+   "id": 91,
+   "desc": "Any penalty, demand or adverse order passed by statutory authorities in future may adversely affect the company's financial\r\ncondition and results of operations."
+  },
+  {
+   "id": 92,
+   "desc": "The company has not identified any alternate source of funding and hence any failures or delay on its part to mobilize the\r\nrequired resources or any shortfall in the Issue proceeds may delay the implementation schedule."
+  },
+  {
+   "id": 93,
+   "desc": "None of the company's Directors have prior experience serving on the board of a listed company, which may affect its  ability\r\nto efficiently discharge certain responsibilities as a listed entity."
+  },
+  {
+   "id": 94,
+   "desc": "This Red Herring Prospectus contains information from an industry report which the company has paid for and\r\ncommissioned from D&B, appointed by the Company. There can be no assurance that such third-party statistical,\r\nfinancial and other industry information is either complete or accurate."
+  },
+  {
+   "id": 95,
+   "desc": "Liquidity Risk and Dependence on Market Maker Continuity on the NSE Emerge Platform."
+  },
+  {
+   "id": 96,
+   "desc": "The company is subject to the risk of failures of, or a material weakness in, its internal control systems. If the company is\r\nunable to establish and maintain an effective system of internal controls and compliances business and reputation\r\ncould be adversely affected."
+  },
+  {
+   "id": 97,
+   "desc": "Technology failures or Cyber-attacks or other security breaches could have a material adverse effect on the company's \r\nbusiness, results of operation or financial condition."
+  },
+  {
+   "id": 98,
+   "desc": "The company is subject to certain restrictive covenants in debt facilities provided to it by the company's lenders."
+  },
+  {
+   "id": 99,
+   "desc": "The average cost of acquisition of Equity Shares by some of the company's Promoters, is lower than the face value of Equity\r\nShare."
+  },
+  {
+   "id": 100,
+   "desc": "The company's ability to pay dividends in the future will depends upon its future earnings, financial condition, cash flows,\r\nworking capital requirements, capital expenditure and restrictive covenants in the company's financing arrangements."
+  },
+  {
+   "id": 101,
+   "desc": "Any future issuance of Equity Shares, or convertible securities or other equity linked securities by it and any sale\r\nof Equity Shares by the company's significant shareholders may dilute your shareholding and adversely affect the trading\r\nprice of the Equity Shares."
+  },
+  {
+   "id": 102,
+   "desc": "The company's Promoter and Promoter Group will jointly continue to retain majority shareholding in the Company after this\r\nIssue which will allow them to determine the outcome of the matters requiring the approval of shareholders."
+  },
+  {
+   "id": 103,
+   "desc": "There is no guarantee that the Equity Shares issued pursuant to the issue will be listed on the SME Platform of\r\nNSE in a timely manner or at all."
+  },
+  {
+   "id": 104,
+   "desc": "The Issue price of the company's Equity Shares may not be indicative of the market price of its Equity Shares after the Issue\r\nand the market price of the company's Equity Shares may decline below the issue price and you may not be able to sell your\r\nEquity Shares at or above the Issue Price."
+  },
+  {
+   "id": 105,
+   "desc": "Certain data mentioned in this Red Herring Prospectus has not been independently verified."
+  },
+  {
+   "id": 106,
+   "desc": "Significant differences exist between Ind AS and other accounting principles, such as Indian GAAP, IFRS and\r\nU.S. GAAP, which may be material to investors' assessments of the company's financial condition, result of operations and\r\ncash flows."
+  },
+  {
+   "id": 107,
+   "desc": "Any of the Bidders are not permitted to withdraw or lower their Bids (in terms of quantity of Equity Shares or the\r\nBid Amount) at any stage after submitting a Bid."
+  },
+  {
+   "id": 108,
+   "desc": "The company may be subject to surveillance measures, such as the Additional Surveillance Measures (ASM) and the Graded\r\nSurveillance Measures (GSM) by the Stock Exchanges which may adversely affect trading price of its Equity\r\nShares."
+  }
+ ],
+ "about": "Our company is a healthcare services provider engaged in delivering integrated logistics, workforce solutions, and technology-enabled support to healthcare institutions across India. We provide comprehensive operational and logistics services to diagnostic laboratories, In Vitro Diagnostics (IVD) companies, pharmaceutical companies, clinics, and other healthcare enterprises through end-to-end solutions.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 1200,
+   "amt": 226800
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 1200,
+   "amt": 226800
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 1800,
+   "amt": 340200
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 8,
+   "shares": 4800,
+   "amt": 907200
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 9,
+   "shares": 5400,
+   "amt": 1020600
+  }
+ ],
+ "slug": "credent-connect-n-care-ltd"
+}

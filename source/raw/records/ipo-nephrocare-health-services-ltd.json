@@ -1,0 +1,402 @@
+{
+ "compDetails": {
+  "ipoId": 95705,
+  "compName": "Nephrocare Health Services Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE428V01029",
+  "slug": "nephrocare-health-services-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2025-12-10",
+  "endDt": "2025-12-12",
+  "listedDt": "2025-12-17",
+  "allotDt": "2025-12-15",
+  "creditOfShares": "2025-12-16",
+  "initiationOfRefunds": "2025-12-16",
+  "compCategory": "Mainboard",
+  "lowLt": 438,
+  "uppLt": 460,
+  "lotSize": 32,
+  "exchange": [
+   "NSE",
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 871.05
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 1470.86,
+    "totalProfit": 76.84,
+    "totalRevenue": 998.85
+   },
+   {
+    "year": 2025,
+    "totalAssets": 996.46,
+    "totalProfit": 67.1,
+    "totalRevenue": 755.81
+   },
+   {
+    "year": 2024,
+    "totalAssets": 807.54,
+    "totalProfit": 35.13,
+    "totalRevenue": 566.16
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 1137.04,
+    "totalProfit": -8.06,
+    "totalRevenue": 629.74
+   },
+   {
+    "year": 2025,
+    "totalAssets": 758.93,
+    "totalProfit": 34.24,
+    "totalRevenue": 543.6
+   },
+   {
+    "year": 2024,
+    "totalAssets": 664.58,
+    "totalProfit": 3.88,
+    "totalRevenue": 436.23
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2025-12-10",
+   "qib": 27.473437075693,
+   "nii": 24.2704279225436,
+   "employee": 2.66712038202833,
+   "retail": 2.30722459882726,
+   "total": 13.96
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "India's and Asia's largest dialysis chain with leadership across our markets."
+  },
+  {
+   "id": 2,
+   "desc": "Scale coupled with asset-light model driving cost efficiencies and operational excellence."
+  },
+  {
+   "id": 3,
+   "desc": "Driving clinical excellence and quality through protocols and advanced technology."
+  },
+  {
+   "id": 4,
+   "desc": "Organic growth augmented by proven track record of acquisitions and integration in India and internationally."
+  },
+  {
+   "id": 5,
+   "desc": "Patient-centric leadership and seasoned management team backed by marquee investors."
+  },
+  {
+   "id": 6,
+   "desc": "Driving sustainable dialysis leadership with environmental, social and governance measures."
+  },
+  {
+   "id": 7,
+   "desc": "Track record of sustainable growth, profitability and return."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company derives a portion of its revenue from operations from the company captive clinics, which are defined as the company\r\ndialysis clinics operated within private hospital premises under contractual arrangement, and such captive clinics accounted for 36.51%, 43.30%, 51.96% and 62.23% of its revenue from operations in the six months period ended September 30, 2025 and Fiscals 2025, 2024 and 2023, respectively. If the company contracts for operating captive clinics are cancelled or if its unable to renew or retain similar revenue and operational arrangements, the company business may be materially and adversely affected."
+  },
+  {
+   "id": 2,
+   "desc": "The company operate a number of its dialysis clinics under public private partnership (\"PPP\") contracts awarded by government agencies through a competitive bidding process. Such contracts accounted for 30.96%, 32.62%, 29.24% and 22.39% of the company revenue from operations in the six months period ended September 30, 2025 and Fiscals 2025, 2024 and 2023, respectively. There can be no assurance that the company will qualify for, or that the company will successfully compete and win such tenders, which could have an adverse impact on the company business prospects, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 3,
+   "desc": "Its subject to various operational, reputational, medical and legal risks associated with the operations of the company dialysis services. Failures to establish and comply with appropriate quality standards when performing dialysis services could result in litigation and liability for it and could materially and adversely affect the company reputation and results of operations."
+  },
+  {
+   "id": 4,
+   "desc": "The company dependent on healthcare professionals and its business will be impacted significantly if the company unable to attract or retain such professionals."
+  },
+  {
+   "id": 5,
+   "desc": "Its may faces continuing challenges in further expanding the company operations in cities its currently operate in or in other cities internationally that the company strategically intend to commence operations, which could has an adverse effect on its business prospects and future financial performance."
+  },
+  {
+   "id": 6,
+   "desc": "Business interruption at the company dialysis clinics, either standalone, captive or PPP clinics, could result in significant losses and reputational damage to its business."
+  },
+  {
+   "id": 7,
+   "desc": "Its subject to operational, reputational, and legal risks associated with the company participation in public private partnership projects. Any failure to perform the company contractual obligations may result in contract termination, blacklisting by public authorities, and exclusion from future government tenders, which could materially and adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 8,
+   "desc": "Compliance with applicable safety, health and environmental regulations may be costly and adversely affect the company competitive position and results of operations. Regulatory reforms in the healthcare industry in general and associated uncertainty may adversely affect the company business, results of operations and financial condition."
+  },
+  {
+   "id": 9,
+   "desc": "The determination of the Price Band is based on various factors and assumptions and the Offer Price, enterprise value to EBITDA, price to earnings ratio and market capitalization to revenue multiple based on the Offer Price of the Company, may not be indicative of the market price of the Company on listing or thereafter."
+  },
+  {
+   "id": 10,
+   "desc": "Its subject to risks arising from interest rate and foreign currency exchange rate fluctuations, which could adversely affect the company business, financial condition and results of operations."
+  },
+  {
+   "id": 11,
+   "desc": "Its may experience delays in construction, development and completion in setting up the company new clinics in India, including obtaining the relevant certificates and approvals, as well as equipment and financing required for the company business operations. Additionally, its new clinics may not achieve the projected volumes and other benefits the company expect from such new clinics."
+  },
+  {
+   "id": 12,
+   "desc": "The company current and future international operations, including in the Philippines, Uzbekistan, and Nepal, exposes it to management, legal, tax, political, and economic risks that could adversely affect the company business, financial condition, results of operations, cash flows, and prospects."
+  },
+  {
+   "id": 13,
+   "desc": "The loss of accreditation held by one or more of its dialysis clinics could impact the company revenues and also damage its brand image, reputation and business prospects."
+  },
+  {
+   "id": 14,
+   "desc": "Its ability to remain competitive and deliver quality dialysis services depends significantly on its capacity to adapt to rapidly evolving medical technologies and secure sufficient financing to support these advancements. the company business requires significant amount of working capital. its rely on financing from banks or financial institutions to carry on its business operations, and inability to obtain additional financing on terms favorable to it or at all could has an adverse impact on its financial condition. A\r\ndowngrade in credit rating could also adversely impact interest costs or access to future borrowings."
+  },
+  {
+   "id": 15,
+   "desc": "Its name is similar to that of another listed company, Nephro Care India Limited, with which the company has no association. Any perceived similarity may lead to confusion among certain investors, including the possibility that investors may mistakenly invest in Nephro Care India Limited instead of the Company during the Offer or after its Equity Shares are listed and commence trading."
+  },
+  {
+   "id": 16,
+   "desc": "The company has in the past entered into related party transactions and may continue to does so in the future, which may potentially involve conflicts of interest with the equity shareholders."
+  },
+  {
+   "id": 17,
+   "desc": "The prices that its can charge for its dialysis services are dependent on recommended or mandatory fees fixed under the terms of the agreements entered into with public and private healthcare providers."
+  },
+  {
+   "id": 18,
+   "desc": "The company has in the past and may in future continue to engage in acquisitions for inorganic growth. its inability to successfully identify, acquire and integrate suitable opportunities on commercially reasonable terms in the future could adversely affect its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 19,
+   "desc": "Certain of its Subsidiaries has incurred losses in the six months period ended September 30, 2025 and the last three Fiscals. its cannot guarantee that these Subsidiaries will generate profits or avoid losses in the future."
+  },
+  {
+   "id": 20,
+   "desc": "The company inability to effectively execute its growth strategy could has an adverse effect on the company business, results of operations and financial condition."
+  },
+  {
+   "id": 21,
+   "desc": "Financial difficulties of third-party payers may result in payment delays or require it to write off debts."
+  },
+  {
+   "id": 22,
+   "desc": "If its fails to negotiate favorable terms with the company suppliers or vendors, or unable to pass on any cost increases to its patients, the company business, financial condition and profitability may be adversely impacted. Its may also be adversely affected if the company experience shortages of consumables or components or material price increases from the company suppliers."
+  },
+  {
+   "id": 23,
+   "desc": "The company has been delays in its filings with the RBI under FEMA Laws and consequently, its may further be subject to regulatory actions and penalty fees for such non-compliance which may adversely impact the company financial condition. Further, there are instances where compounding applications has been filed in relation to the acquisition of Equity Shares of the Company."
+  },
+  {
+   "id": 24,
+   "desc": "Its may be exposed to risks relating to the handling of personal information, including medical data."
+  },
+  {
+   "id": 25,
+   "desc": "An inability to obtain or renew approvals, licenses, registrations and permits to operate its business in a timely manner, or at all, may adversely affect the company business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 26,
+   "desc": "Failures or malfunction of the company medical or other equipment, could adversely affect its ability to conduct Its operations. its may also experience vehicle related risks which could adversely affect the company operations."
+  },
+  {
+   "id": 27,
+   "desc": "$2c"
+  },
+  {
+   "id": 28,
+   "desc": "The Company and Subsidiaries are involved in certain legal and regulatory proceedings. Any adverse decision in such proceedings may has an adverse effect on the company business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 29,
+   "desc": "The company business depends on the strength of its brand and reputation. Failure to maintain and enhance the company brand and reputation, and any negative publicity and allegations in the media against it, even if untrue, may adversely affect the brand, reputation and trust in, the company services, which could result in a material adverse impact on the company business, financial condition, results of operations and prospects."
+  },
+  {
+   "id": 30,
+   "desc": "Its relies on the company in-house and third-party information technology systems in providing its services and managing the company operations, and any disruption to such systems or networks could adversely affect its business operations, reputation and financial performance."
+  },
+  {
+   "id": 31,
+   "desc": "The company derives a substantial portion of its revenues from clinics located in southern region of India, and any loss of business in such regions could has an adverse effect on the company business, results of operations and financial condition."
+  },
+  {
+   "id": 32,
+   "desc": "The company faces competition from hospitals and other dialysis service providers. Any adverse effects on its competitive position could result in a decline in the company business, revenues, profitability and market share."
+  },
+  {
+   "id": 33,
+   "desc": "The dialysis services market is subject to certain threats and challenges, which if materialize, may adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 34,
+   "desc": "The company business depends on the demand for dialysis services, which is affected by patient preferences, economic condition, social factors, disposable income and increasing general health awareness of India's general population, which could decline due to a variety of factors."
+  },
+  {
+   "id": 35,
+   "desc": "The healthcare reimbursement framework in the Philippines is subject to periodic revisions, which may adversely affect the company business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 36,
+   "desc": "Annual indexation under its PPP dialysis contract in Uzbekistan may not fully mitigate inflationary and cost escalation risks, thereby adversely affecting the company business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 37,
+   "desc": "The company required to furnish bank guarantees and letters of credit as part of its business operations. the company inability to arrange such guarantees or the invocation of such guarantees may adversely affect the company cash flows and financial condition."
+  },
+  {
+   "id": 38,
+   "desc": "Restrictions in import of raw materials may adversely impact its business and results of operations."
+  },
+  {
+   "id": 39,
+   "desc": "Technological or pharmaceutical advancement may lead to more cost-effective technologies or noninvasive procedures that can be performed without the use of specialized dialysis service clinics or laboratories, which could adversely affect its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 40,
+   "desc": "Its inability to protect or use the company intellectual property rights or comply with intellectual property rights of others may has a material adverse effect on the company business and reputation."
+  },
+  {
+   "id": 41,
+   "desc": "The company required to comply with certain restrictive covenants under its financing agreements. Any noncompliance may lead to, amongst others, accelerated repayment schedule, enforcement of security and suspension of further draw downs, which may adversely affect the company business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 42,
+   "desc": "If its fails to manage the company growth or implement its growth strategies (which include expansion into new geographies), the company business, financial condition and results of operations may suffer."
+  },
+  {
+   "id": 43,
+   "desc": "Its ability to generate revenue from the company off-clinic services and premium value-added on-clinic service is subject to certain risks and uncertainties."
+  },
+  {
+   "id": 44,
+   "desc": "Any disruption to the steady and regular supply of workforce for the company operations, including due to strikes, work stoppages or increased wage demands by its workforce or any other kind of disputes with the company workforce or its inability to control the composition and cost of the company workforce could adversely affect its business, cash flows and results of operations."
+  },
+  {
+   "id": 45,
+   "desc": "Disruption to or failures of transportation services for medical consumables and other materials could materially and adversely affect its business and financial results."
+  },
+  {
+   "id": 46,
+   "desc": "The company offices, including its Registered and Corporate office, and the company clinics are located on leased premises. Any termination, inability to renew or inability to terminate its lease agreements, or breach of the company lease agreements by the counter party, for the company offices or clinics may lead to disruptions in the company operations and affect its business operations."
+  },
+  {
+   "id": 47,
+   "desc": "Certain of its Directors has interests in the Company other than their normal remuneration or benefits and reimbursement of expenses."
+  },
+  {
+   "id": 48,
+   "desc": "Conflicts of interest may arise its of business ventures in which one of the company Directors is interested."
+  },
+  {
+   "id": 49,
+   "desc": "The company Promoters and members of the company Promoter Group will continue to hold a significant equity stake in the Company after the Offer and their interests may differ from those of the other shareholders."
+  },
+  {
+   "id": 50,
+   "desc": "Grants of stock options under the company employee stock option plans may result in a charge to its profit and loss account and, to that extent, reduce the company profitability and financial condition."
+  },
+  {
+   "id": 51,
+   "desc": "The company Corporates Promoters does not has adequate experience in the company line of business and has not actively participated in the business activities its undertake."
+  },
+  {
+   "id": 52,
+   "desc": "Its dependent on a number of key personnel, including the company senior management, and the loss of or its inability to attract or retain such persons could adversely affect its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 53,
+   "desc": "Delay/ default in payment of statutory dues may attract penalties and in turn has an adverse impact on the company financial condition."
+  },
+  {
+   "id": 54,
+   "desc": "The company goals and disclosures related to ESG matters expose it to numerous risks, including without limitation risks to the company reputation and stock price."
+  },
+  {
+   "id": 55,
+   "desc": "Its may be required in future, to provide free or subsidized dialysis services to patients belonging to economically disadvantaged sections of the society and certain other patients."
+  },
+  {
+   "id": 56,
+   "desc": "The company has not entered into any definitive arrangements to utilize certain portions of the Net Proceeds of the Offer. the company funding requirements and the proposed deployment of Net Proceeds has not been appraised by any bank or financial institution or any other independent agency, and are based on management estimates and may be subject to change based on various factors, some of which are beyond its control."
+  },
+  {
+   "id": 57,
+   "desc": "The Company will not receive any proceeds from the Offer for Sale."
+  },
+  {
+   "id": 58,
+   "desc": "Certain sections of this Red Herring Prospectus disclose information from the F&S Report which is a paid report and commissioned and paid for by it exclusively in connection with the Offer and any reliance on such information for making an investment decision in the Offer is subject to inherent risks."
+  },
+  {
+   "id": 59,
+   "desc": "Certain non-GAAP financial measures and certain other statistical information relating to the company operations and financial performance like EBITDA (excluding other income), EBITDA (excluding other income) Margin (%), PAT Margin (%), Net Debt, Net Debt / EBITDA (excluding other income), Net cash flow generated from operating activities / EBITDA (excluding other income), Return on Adjusted Capital Employed (%), Return on Equity (%), Net Worth, Return on Net Worth (%) and Net Asset Value per Equity Share has been included in this Red Herring Prospectus. These non-GAAP financial measures are not measures of operating performance or liquidity defined by Ind AS and may not be comparable."
+  },
+  {
+   "id": 60,
+   "desc": "The average cost of acquisition of Equity Shares for the company Selling Shareholders may be lower than the Offer Price."
+  },
+  {
+   "id": 61,
+   "desc": "The company insurances coverage may not be adequate or its may incur uninsured losses or losses in excess of the company insurance coverage which may impact on the company financial condition, cash flows and results in operations."
+  },
+  {
+   "id": 62,
+   "desc": "The Company may not be able to pay dividends in the future. Its ability to pay dividends in the future will depend upon the company future earnings, financial condition, profit after tax available for distribution, cash flows, working capital requirements and capital expenditure and the terms of the company financing arrangements."
+  },
+  {
+   "id": 63,
+   "desc": "Employee theft, fraud, misconduct or failures of the company internal processes or procedures could harm it by impairing its ability to attract and retain patients and subject it to significant legal liability and reputational harm."
+  },
+  {
+   "id": 64,
+   "desc": "If its unable to establish and maintain effective internal controls measures and compliance system, the company business and reputation could be adversely affected."
+  }
+ ],
+ "about": "$2d",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 32,
+   "amt": 14720
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 416,
+   "amt": 191360
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 448,
+   "amt": 206080
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 67,
+   "shares": 2144,
+   "amt": 986240
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 68,
+   "shares": 2176,
+   "amt": 1000960
+  }
+ ],
+ "slug": "nephrocare-health-services-ltd"
+}

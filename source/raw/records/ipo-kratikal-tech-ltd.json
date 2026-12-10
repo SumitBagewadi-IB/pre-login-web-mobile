@@ -1,0 +1,361 @@
+{
+ "compDetails": {
+  "ipoId": 89102,
+  "compName": "Kratikal Tech Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1L0M01019",
+  "slug": "kratikal-tech-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-06-30",
+  "endDt": "2026-07-02",
+  "listedDt": "2026-07-07",
+  "allotDt": "2026-07-03",
+  "creditOfShares": "2026-07-06",
+  "initiationOfRefunds": "2026-07-06",
+  "compCategory": "SME",
+  "lowLt": 128,
+  "uppLt": 135,
+  "lotSize": 1000,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 39.69
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 30.13,
+    "totalProfit": 5.96,
+    "totalRevenue": 36.72
+   },
+   {
+    "year": 2025,
+    "totalAssets": 15.47,
+    "totalProfit": 3.94,
+    "totalRevenue": 20.85
+   },
+   {
+    "year": 2024,
+    "totalAssets": 9.05,
+    "totalProfit": 3.2,
+    "totalRevenue": 13.02
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 28.36,
+    "totalProfit": 4.26,
+    "totalRevenue": 33.56
+   },
+   {
+    "year": 2025,
+    "totalAssets": 15.48,
+    "totalProfit": 3.94,
+    "totalRevenue": 20.85
+   },
+   {
+    "year": 2024,
+    "totalAssets": 9.01,
+    "totalProfit": 3.56,
+    "totalRevenue": 13.02
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-06-30",
+   "qib": 145.822580645161,
+   "nii": 239.91797556719,
+   "employee": 0,
+   "retail": 218.482617586912,
+   "total": 205.08
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Complete People security management platform"
+  },
+  {
+   "id": 2,
+   "desc": "Real-time DMARC with Sender ID Visibility."
+  },
+  {
+   "id": 3,
+   "desc": "Comprehensive Coverage Across Security Domains."
+  },
+  {
+   "id": 4,
+   "desc": "AI-Driven Technology Platform."
+  },
+  {
+   "id": 5,
+   "desc": "CERT-In Empanelment and Regulatory Authority."
+  },
+  {
+   "id": 6,
+   "desc": "Experienced Management and Technical Teams."
+  }
+ ],
+ "risks": [
+  {
+   "id": 58,
+   "desc": "The company Industry is highly employee intensive industry. Thus, Employees Benefit expenses constitute a major portion of its \r\nexpenses. Such significant increase in this cost could lead to lower profitability."
+  },
+  {
+   "id": 59,
+   "desc": "The company business is subject to evolving laws regarding privacy, data protection and other related matters. Many of these laws\r\nare subject to change and could result in claims, changes to its business practices, monetary penalties, increased cost of\r\noperations, or declines in customer growth or engagement, which may harm the company business."
+  },
+  {
+   "id": 60,
+   "desc": "The company revenues is geographically concentrated with top six states contributing majority of the total revenue, and any\r\nadverse developments in these regions could adversely affect its business and financial performance."
+  },
+  {
+   "id": 61,
+   "desc": "The company has experienced negative cash flows in the past. Any such negative cash flows in the future could affect its business,\r\nresults of operations and prospects."
+  },
+  {
+   "id": 62,
+   "desc": "If the company does not successfully anticipate market needs or develop and introduce new solutions that meet users' needs on a\r\ntimely basis, its may not be able to compete effectively and the company revenue, reputation, financial conditions, results of\r\noperations and cash flows may be adversely affected."
+  },
+  {
+   "id": 63,
+   "desc": "The company pricing structures does not accurately anticipate the cost and complexity of performing its work and if the company is unable\r\nto manage costs successfully, then certain of its projects could be or become unprofitable."
+  },
+  {
+   "id": 64,
+   "desc": "Intense competition in the market for technology services could affect the company pricing, which could reduce its share of\r\nbusiness from clients and decrease the company revenues and profitability."
+  },
+  {
+   "id": 65,
+   "desc": "A significant portion of the company revenues is generated during the last quarter of the financial year, and any delay or reduction\r\nin customer spending during this period may materially affect its annual financial performance."
+  },
+  {
+   "id": 66,
+   "desc": "There has been certain instances of regulatory non-compliances or delays or errors in the past. The company may be subject to\r\nregulatory actions and penalties for any such past or future non-compliance or delays or errors and its business, financial\r\ncondition and reputation may be adversely affected."
+  },
+  {
+   "id": 67,
+   "desc": "The company investments in overseas subsidiaries may not yield the expected benefits, and any failures of such subsidiaries to\r\noperates effectively could adversely affect its growth strategy and financial performance."
+  },
+  {
+   "id": 68,
+   "desc": "The company revenues is derived from both government and non-government customers, and any adverse changes in\r\nprocurement processes, budgets or policies affecting either segment may impact its business and financial performance."
+  },
+  {
+   "id": 69,
+   "desc": "The company has not entered into any binding marketing, sales or human resource development agreements for initiatives\r\nproposed to be funded from the Issue proceeds, which may delay or adversely affect execution of its growth plans."
+  },
+  {
+   "id": 70,
+   "desc": "Failures to offer customer support in a timely and effective manner may adversely affect the company relationships with its \r\ncustomers."
+  },
+  {
+   "id": 71,
+   "desc": "Any failures to adequately test, upgrade, or maintain its Threatcop products and AutoSecT platforms may result in service\r\ndeficiencies and client dissatisfaction."
+  },
+  {
+   "id": 72,
+   "desc": "The company revenues is derived from customers across various industries, and any adverse developments in key industries served\r\nby its may reduce demand for the company services and adversely affect its results of operations."
+  },
+  {
+   "id": 73,
+   "desc": "The company may be liable to its clients for damages caused by system failures, disclosure of confidential information or data\r\nsecurity breaches, which could harm the company reputation and cause its to lose clients."
+  },
+  {
+   "id": 74,
+   "desc": "The company business is dependent on a limited Number of key product and service revenue streams and any adverse impact on\r\nthese could materially affect its results of operations and financial condition."
+  },
+  {
+   "id": 75,
+   "desc": "The company has certain outstanding litigation against its, an adverse outcome of which may adversely affect the company business,\r\nreputation and results of operations."
+  },
+  {
+   "id": 76,
+   "desc": "The company has received unsecured loans from its Director, and any requirement to repay such loans may adversely affect the company \r\nliquidity and financial position."
+  },
+  {
+   "id": 77,
+   "desc": "The company may be exposed to risks arising from inadequate internal data backup, disaster recovery, or business continuity\r\nplanning."
+  },
+  {
+   "id": 78,
+   "desc": "The Company is dependent on few numbers of customers for sales. Loss of any of this large customer may affect its \r\nrevenues and profitability."
+  },
+  {
+   "id": 79,
+   "desc": "Any Penalty or demand raise by statutory authorities in future will affect its financial position of the Company."
+  },
+  {
+   "id": 80,
+   "desc": "Information Technology (IT) Audit requirements from Government organizations, Statutory Bodies, PSUs, Municipalities\r\netc. are typically awarded to the company on satisfaction of prescribed pre-qualification criteria, on being empanelled and/or after\r\nfollowing a competitive bidding process. Its business and financial condition may be adversely affected if the orders is\r\nnot awarded to the company."
+  },
+  {
+   "id": 81,
+   "desc": "The company business is dependent on the reliability and scalability of its internal IT infrastructure, and any system failures may\r\ndisrupt operations."
+  },
+  {
+   "id": 82,
+   "desc": "The company success is dependent on its Promoters, management team and skilled manpower. The company inability to attract and retain\r\nkey personnel or the loss of services of its Promoter or Managing Director, Whole time Directors and Executive Directors\r\nmay has an adverse effect on the company business prospects."
+  },
+  {
+   "id": 83,
+   "desc": "Significant security breaches in the company software, data and network infrastructure and fraud could adversely impact its \r\nbusiness."
+  },
+  {
+   "id": 84,
+   "desc": "The properties used by the Company for the purpose of its operations is not owned by the company. Any termination of the relevant\r\nlease agreements or rent agreements in connection with such properties or the company failures to renew the same could adversely\r\naffect its operations."
+  },
+  {
+   "id": 85,
+   "desc": "The company derives a significant portion of its revenues from India and from other countries through exports and are exposed to\r\nforeign exchange fluctuation risks."
+  },
+  {
+   "id": 86,
+   "desc": "The company requires certain approvals and licenses in the ordinary course of business and the failures to successfully obtain such\r\nregistrations would adversely affect its operations, results of operations and financial condition."
+  },
+  {
+   "id": 87,
+   "desc": "Any non-compliance with regulatory standards or loss of empanelment, approvals or certifications could adversely affect\r\nthe company business, financial condition and results of operations."
+  },
+  {
+   "id": 88,
+   "desc": "There may be potential conflict of interests between the Company, subsidiary companies and Group Company."
+  },
+  {
+   "id": 89,
+   "desc": "If the company cannot attract and retain highly-skilled IT professionals, its ability to obtain, manage and staff new projects and to\r\ncontinue to expand existing projects may result in loss of revenue and an inability to expand its business."
+  },
+  {
+   "id": 90,
+   "desc": "The company contingent liabilities as stated in its Restated Financial Statements could affect the company financial condition."
+  },
+  {
+   "id": 91,
+   "desc": "The company may not be able to prevent unauthorised use of trademarks obtained/ applied for by third parties, which may lead to\r\nthe dilution of its goodwill."
+  },
+  {
+   "id": 92,
+   "desc": "The company inability to effectively manage its growth or to successfully implement the company business plan and growth strategy could\r\nhas an effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 93,
+   "desc": "The company has entered into and may enter into related party transactions in the future also."
+  },
+  {
+   "id": 94,
+   "desc": "If there is a change in policies related to tax, duties or other such levies applicable to the company, it may affect its results of\r\noperations."
+  },
+  {
+   "id": 95,
+   "desc": "The company ability to pay dividends in the future may be affected by any material adverse effect on its future earnings, financial\r\ncondition or cash flows."
+  },
+  {
+   "id": 96,
+   "desc": "The company Promoters and Directors hold Equity Shares in its Company and are therefore interested in the Company's\r\nperformance in addition to their remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 97,
+   "desc": "The company insurance coverage may not be adequate to protect its against all potential losses to which the company may be subject and this\r\nmay has a material effect on its business and financial condition."
+  },
+  {
+   "id": 98,
+   "desc": "The company is subject to the risk of failures of, or a material weakness in, its internal control systems and major fraud, lapses of\r\ninternal control or system failures could adversely impact the company's business."
+  },
+  {
+   "id": 99,
+   "desc": "Industry Overview section of this Red Herring Prospectus contains information from the Dun & Bradstreet Report which\r\nthe company commissioned and purchased and any reliance on such information for making an investment decision in the Issue is\r\nsubject to inherent risks."
+  },
+  {
+   "id": 100,
+   "desc": "The company business is highly dependent on electricity, and any disruption or failures in the power supply may affect its \r\noperations."
+  },
+  {
+   "id": 101,
+   "desc": "The company has not identified any alternate source of raising the fund for investments in subsidiaries for sales & marketing\r\nactivities and product development as well as investment in product development, mentioned as its `Objects of the Issue'.\r\nAny shortfall in raising / meeting the same could adversely affect its growth plans, operations and financial performance."
+  },
+  {
+   "id": 102,
+   "desc": "Any variation in the utilization of the Net Proceeds as disclosed in this Red Herring Prospectus shall be subject to certain\r\ncompliance requirements, including prior approval of the shareholders of the Company."
+  },
+  {
+   "id": 103,
+   "desc": "Portion of the company Issue Proceeds are proposed to be utilized for general corporate purposes which constitute [?] % of the\r\nIssue Proceeds. As on date the company has not identified the use of such funds."
+  },
+  {
+   "id": 104,
+   "desc": "The company has in the last 12 months issued Equity Shares at a price that may be at lower than the Issue Price."
+  },
+  {
+   "id": 105,
+   "desc": "The average cost of acquisition of Equity Shares by the company Promoters could be lower than the Issue Price."
+  },
+  {
+   "id": 106,
+   "desc": "The company will continue to be controlled by its Promoters and Promoter Group after the completion of the Issue, which will\r\nallow them to influence the outcome of matters submitted for approval of its shareholders."
+  },
+  {
+   "id": 107,
+   "desc": "The company Equity Shares has never been publicly traded and may experience price and volume fluctuations following the\r\ncompletion of the Issue, an active trading market for the Equity Shares may not develop, the price of its Equity Shares\r\nmay be volatile and you may be unable to resell your Equity Shares at or above the Issue Price or at all."
+  },
+  {
+   "id": 108,
+   "desc": "Rights of shareholders under Indian laws may be more limited than under the laws of other jurisdictions."
+  },
+  {
+   "id": 109,
+   "desc": "The Issue Price of the company Equity Shares may not be indicative of the market price of its Equity Shares after the Issue and\r\nthe market price of the company Equity Shares may decline below the Issue Price and you may not be able to sell your Equity\r\nShares at or above the Issue Price."
+  },
+  {
+   "id": 110,
+   "desc": "A third party could be prevented from acquiring control of the Company because of anti-takeover provisions under Indian\r\nlaw."
+  },
+  {
+   "id": 111,
+   "desc": "None of the Promoters of the Company has experience of being a promoter of a public listed company."
+  },
+  {
+   "id": 112,
+   "desc": "The company may requires further equity issuance, which will lead to dilution of equity and may affect the market price of its Equity\r\nShares or additional funds through incurring debt to satisfy the company capital needs, which its may not be able to procure and\r\nany future equity offerings by the company."
+  }
+ ],
+ "about": "Our Company is engaged in providing AI-driven, Software-as-a-Service-based cybersecurity solutions through its proprietary security software platform, supported by cybersecurity and regulatory compliance services, enabling enterprises to achieve measurable cyber risk reduction and enhanced resilience. Our People Security Management (PSM) capabilities are delivered through the proprietary Threatcop platform, which focuses on reducing human-related cyber risks, and are enhanced by technology and process security offerings delivered under the Kratikal brand. Together, these offerings provide integrated protection across the People Process-Technology stack, supporting organizations in proactively identifying, prioritizing, and mitigating cyber risks\r\nwhile strengthening their overall security posture in an increasingly threat environment.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 270000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 270000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3000,
+   "amt": 405000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 7000,
+   "amt": 945000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 8000,
+   "amt": 1080000
+  }
+ ],
+ "slug": "kratikal-tech-ltd"
+}

@@ -1,0 +1,382 @@
+{
+ "compDetails": {
+  "ipoId": 95921,
+  "compName": "Behari Lal Engineering Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1EEM01017",
+  "slug": "behari-lal-engineering-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-08-12",
+  "endDt": "2026-08-14",
+  "listedDt": "2026-08-19",
+  "allotDt": "2026-08-17",
+  "creditOfShares": "2026-08-18",
+  "initiationOfRefunds": "2026-08-18",
+  "compCategory": "Mainboard",
+  "lowLt": 271,
+  "uppLt": 285,
+  "lotSize": 52,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 301.62
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 368.44,
+    "totalProfit": 64.64,
+    "totalRevenue": 534.03
+   },
+   {
+    "year": 2025,
+    "totalAssets": 296.45,
+    "totalProfit": 52.95,
+    "totalRevenue": 507.91
+   },
+   {
+    "year": 2024,
+    "totalAssets": 262.08,
+    "totalProfit": 35.79,
+    "totalRevenue": 446.08
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-08-12",
+   "qib": 165.325816682213,
+   "nii": 165.315344307061,
+   "employee": 0,
+   "retail": 53.2707921218312,
+   "total": 108.44
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Long standing relationships with a large number of customers spread across a wide array of end-user\r\nindustries with stringent qualification processes."
+  },
+  {
+   "id": 2,
+   "desc": "Diversified product portfolio catering to varied application industries."
+  },
+  {
+   "id": 3,
+   "desc": "Strategically located Manufacturing Facilities with advanced equipment and robust overlapping processes\r\nwhich enables high capacity utilisation."
+  },
+  {
+   "id": 4,
+   "desc": "Robust presence in the steel manufacturing industry leveraging on the legacy and experience of our Promoters\r\nand strong domain expertise of our management team."
+  },
+  {
+   "id": 5,
+   "desc": "Track record of financial performance and consistent growth."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company generates significant revenues from its top 10 customers, and in Fiscals 2026, 2025 and 2024,\r\nrevenue from the company's top 10 customers was Rs. 2,029.21 million, Rs. 2,027.16 million and Rs. 1,686.51 million\r\nconstituting 38.00%, 39.91% and 37.81%, respectively, of its revenue from operations. The company does not\r\nenter into long term contracts with its customers and the loss of such customers or a significant\r\nreduction in the company's revenue from such customers will have a material adverse impact on its business\r\nand financial condition."
+  },
+  {
+   "id": 2,
+   "desc": "The company's success depends on its continuing relationship with the company's customers and its derives a significant\r\nmajority of the company's revenue from repeat customers. In Fiscals 2026, 2025 and 2024, revenue from repeat\r\ncustomers was Rs. 4,522.77 million, Rs. 4,372.98 million and Rs. 3,570.50 million constituting 84.69%,\r\n86.10% and 80.04%, respectively, of the company's revenue from operations. Loss of one or more of its repeat\r\ncustomers or reduction in their demand for the company's offerings could adversely affect its business, results\r\nof operation and financial conditions."
+  },
+  {
+   "id": 3,
+   "desc": "The company caters to diverse end use industries and customers in the automobile, infrastructure, Aggregate\r\nCrusher Manufacturer (ACM) and engineering (industrial equipment) which contributed an\r\naggregate of Rs. 2,063.85 million, Rs. 1,104.50 million, Rs. 980.15 million and Rs. 899.96 million to the company's\r\nrevenue from operations constituting 38.65%, 20.68%, 18.35% and 16.85% of its total revenue from\r\noperations during Fiscal 2026, respectively. Any adverse impact on these industries or result in the\r\nloss of customers in these end use industries could have an adverse effect on the company's business, revenue\r\nfrom operations and financial condition."
+  },
+  {
+   "id": 4,
+   "desc": "A substantial proportion of the company's sales is concentrated in India and sales to customers in India and its \r\nrevenues from sales to customers in India was Rs. 4,860.47 million, Rs. 4,859.33 million, and Rs. 4,245.17\r\nmillion constituting 91.02%, 95.67% and 95.17% of the company's revenue from operations in Fiscals 2026, 2025\r\nand 2024. Any inability to maintain and grow its revenues from the company's sales in India may have an\r\nadverse effect on the company's business, financial condition, result of operation, cash flows and future business\r\nprospects."
+  },
+  {
+   "id": 5,
+   "desc": "The cost of raw materials, including through imports, constitutes the largest component of its\r\nexpenses and cost of material consumed was Rs. 2,806.58 million, Rs. 2,716.46 million, and Rs. 2,745.21\r\nmillion constituting 61.02%, 60.78% and 68.62%, of the company's total expenses during Fiscal 2026, Fiscal\r\n2025 and Fiscal 2024, respectively. Substantial delay or failures to procure necessary raw materials\r\ncould have an adverse impact on its operations and the company's ability to meet its customer obligations\r\nwhich could adversely impact on the company's business and its revenue."
+  },
+  {
+   "id": 6,
+   "desc": "The company has dues which is outstanding to its creditors. Any failures in payment of these dues may have\r\na material adverse effect on the company's reputation, business and financial condition."
+  },
+  {
+   "id": 7,
+   "desc": "The company has incurred indebtedness which exposes it to various risks which may have an adverse effect\r\non the company's business, results of operations and financial conditions. Conditions and restrictions imposed\r\non the company by the agreements governing its indebtedness could adversely affect the company's ability to operates its\r\nbusiness."
+  },
+  {
+   "id": 8,
+   "desc": "The company's Restated Financial Statements contain contingent liabilities aggregating Rs. 35.58 million for\r\nFiscal 2026 and capital commitments aggregating Rs. 19.29 million for Fiscal 2026. If these contingent\r\nliabilities and capital commitments materialise, it may adversely affect its cash flows and results of\r\noperations."
+  },
+  {
+   "id": 9,
+   "desc": "The company is reliant on raw materials that are procured from third party suppliers with whom the company does not\r\nhave long term contracts. Its procurement cost towards the company's top 10 suppliers during Fiscal 2026,\r\n2025, and 2024 was Rs. 1,766.96 million, Rs. 1,385.04 million, and Rs. 1,583.14 million constituting 38.39%,\r\n30.99%, and 39.57% of its total expenses, respectively. Failures to ensure a consistent supply of raw\r\nmaterials at commercially acceptable prices will adversely affect the company's business and financial condition."
+  },
+  {
+   "id": 10,
+   "desc": "The pricing in the steel industry is subject to market demand, volatility and economic conditions.\r\nReduction in steel prices may have a material adverse impact on the company's business, results of operations,\r\nand financial conditions."
+  },
+  {
+   "id": 11,
+   "desc": "Purchase of raw materials, stock in trade and consumables such as scrap, ferro alloy, rolls, ingots and\r\nbillets from the company's top 10 vendors was Rs. 1,766.96 million, Rs. 1,385.04 million and Rs. 1,583.14 million\r\nconstituted 49.00%, 38.05% and 47.65%, of its total purchases in Fiscals 2026, 2025 and 2024,\r\nrespectively. Any loss of such vendors/suppliers or any increase in the price could have adverse impact\r\non the company's business and its revenue."
+  },
+  {
+   "id": 12,
+   "desc": "Any failures on the company's part to effectively manage its inventory may result in an adverse effect on the company's\r\nbusiness, revenue from manufacturing operations and financial condition."
+  },
+  {
+   "id": 13,
+   "desc": "The company is heavily reliant on its alloy steel products, metal rolls and engineering castings business\r\nsegment which cumulatively contributed more than 90.00% to the company's revenue from operations in each\r\nof Fiscal 2026, Fiscal 2025 and Fiscal 2024."
+  },
+  {
+   "id": 14,
+   "desc": "Delays or defaults in customer payments and receivables may adversely impact the company's profits and cash\r\nflows."
+  },
+  {
+   "id": 15,
+   "desc": "The company's business is dependent on its ability to provide products in accordance with agreed specifications\r\nwithin contracted timelines. Failures to adhere to such requirements could result in the loss of business\r\nand reputation."
+  },
+  {
+   "id": 16,
+   "desc": "Exchange rate fluctuations could adversely affect the company's operations and increase its cost of\r\nmanufacturing operations."
+  },
+  {
+   "id": 17,
+   "desc": "The company is heavily dependent on machinery and its operating processes for the company's operations. Any breakdown\r\nof its machinery or the company's operating systems will have a significant impact on its business,\r\nfinancial results and growth prospects. The company's success and financial condition will depends on its ability\r\nto maximise the company's manufacturing capacities."
+  },
+  {
+   "id": 18,
+   "desc": "Under-utilization of the company's currently operational production lines at its Manufacturing Facilities and\r\nan inability to effectively utilize the company's expanded manufacturing capacities could have an adverse effect\r\non its business, future prospects, and future financial performance."
+  },
+  {
+   "id": 19,
+   "desc": "The company's current order book value is not necessarily indicative of future growth. Further, some of the\r\norders that constitute its current order book could be cancelled, put in abeyance, delayed, or not paid\r\nfor by the company's customers, which could adversely affect its financial condition."
+  },
+  {
+   "id": 20,
+   "desc": "There are certain outstanding legal proceedings involving the Company, and Promoter, which, if\r\ndetermined against it, could have a material adverse effect on its business, cash flows, financial\r\ncondition and results of operations."
+  },
+  {
+   "id": 21,
+   "desc": "The company's operations is subject to manufacturing risk and causing fatal injury to personnel including\r\ndeath and destruction of property and consequent imposition of civil and criminal penalties."
+  },
+  {
+   "id": 22,
+   "desc": "The company's future success will depends on its ability to effectively implement the company's business and growth\r\nstrategies. Its failures in effectively implementing the company's business and growth strategies may adversely\r\naffect its results of operations."
+  },
+  {
+   "id": 23,
+   "desc": "The company's operations is dependent on its product development capabilities and if the company is unable to\r\ncontinually develop new products and grades, its ability to grow, and, or, compete effectively, might\r\nbe compromised, which would have an adverse impact on the company's business and financial condition."
+  },
+  {
+   "id": 24,
+   "desc": "There have been certain delays in payment of statutory dues in the past. Any delay in payment of\r\nstatutory dues in future, may result in the imposition of penalties and in turn may have an adverse\r\neffect on the company's business, financial condition, results of operation and cash flows."
+  },
+  {
+   "id": 25,
+   "desc": "The Company has filed statutory forms with incorrect information in the past and there has been\r\nvariation in the corporate records of the Company. Its cannot assure you that the company will not be subject\r\nto penalties or that no other action will be initiated against the company in this regard."
+  },
+  {
+   "id": 26,
+   "desc": "The company's business operations requires significant working capital. If its experience insufficient cash flows\r\nto meet required payments on the company's working capital requirements, there may be an adverse effect on the\r\nresults of its operations."
+  },
+  {
+   "id": 27,
+   "desc": "The company's contracts with its customers could include warranty provisions and penalty/damages which if\r\ninvoked, could have an adverse effect on the company's business, result of operations and financial condition."
+  },
+  {
+   "id": 28,
+   "desc": "The company is dependent on its Promoters, Key Managerial Personnel, and members of Senior\r\nManagement. Failures to retain or replace them will adversely affect the company's business."
+  },
+  {
+   "id": 29,
+   "desc": "The company does not has documentary evidence for the educational qualifications of 2 of its Promoters who\r\nare also the Directors of the Company, included in the `Its Management' in this Red Herring\r\nProspectus."
+  },
+  {
+   "id": 30,
+   "desc": "The Company has recently commenced construction for its third manufacturing facility. Any\r\nunanticipated delays in construction or the company's failure to build the new manufacturing facility may result\r\nin cost overruns and could have an adverse impact on its business, reputation, financial condition,\r\nand results of operations."
+  },
+  {
+   "id": 31,
+   "desc": "The Company has in the past entered into related party transactions and may continue to do so in the\r\nfuture and its cannot assure you that the company could not have achieved more favourable terms if such\r\ntransactions has not been entered into with related parties and that such transactions will not have an\r\nadverse effect on the company's financial conditions and result of operations."
+  },
+  {
+   "id": 32,
+   "desc": "The company has not yet placed orders in relation to the capital expenditure for the purchase of equipment and\r\nmachinery which are proposed to be funded out of the Net Proceeds. If there is any delay in placing\r\nthe orders, or in the event the vendor is not able to provide the equipment in a timely manner, or at\r\nall, it may result in time and cost overruns and the company's business, prospects and results of operations may\r\nbe adversely affected."
+  },
+  {
+   "id": 33,
+   "desc": "The company operates in a competitive environment. Competition from existing players and new entrants and\r\nconsequent pricing pressures and its inability to compete effectively could have a material adverse\r\neffect on the company's operating margins, business growth and prospects, financial condition and results of\r\noperations and may lead to a lower market share."
+  },
+  {
+   "id": 34,
+   "desc": "The company faces certain risks and challenges that are specific to the industry in which its operates. If any or a\r\ncombination of these risks and challenges materialise it could have a material adverse effect on the company's \r\nbusiness, results of operations and financial condition."
+  },
+  {
+   "id": 35,
+   "desc": "The company is completely reliant on third-party logistics service providers for transport of raw materials and\r\nfinished products. In Fiscal 2026, Fiscal 2025 and Fiscal 2024, its freight and forwarding charges\r\nwere Rs. 84.25 million, Rs. 90.28 million and Rs. 52.92 million constituting 1.83%, 2.02% and 1.32%,\r\nrespectively, of the company's total expenses."
+  },
+  {
+   "id": 36,
+   "desc": "The company has availed unsecured loans including from related parties which are unsecured and may be\r\nrecalled at any time. If such loans are recalled, its may need to find adequate funding to replace such\r\nloans which may not be available on commercially acceptable terms or at all."
+  },
+  {
+   "id": 37,
+   "desc": "Inability to obtain or protect the company's intellectual property rights may adversely affect its reputation and\r\nthe company's business."
+  },
+  {
+   "id": 38,
+   "desc": "Failures to meet quality standards required by the company's customers may lead to cancellation of existing and\r\nfuture orders and have an adverse impact on its business operations."
+  },
+  {
+   "id": 39,
+   "desc": "Any failures to obtain, renew and maintain requisite statutory and regulatory permits, licenses and\r\napprovals for the company's operations from time to time may adversely affect its business."
+  },
+  {
+   "id": 40,
+   "desc": "The company's manufacturing operations is power and fuel intensive. In Fiscal 2026, Fiscal 2025 and Fiscal\r\n2024, the company's power and fuel expenses was Rs. 351.46 million, Rs. 326.98 million and Rs. 236.82 million\r\nconstituting 7.64, 7.32% and 5.92%, respectively of its total expenses. Significant increase in power\r\ncould adversely affect the company's results of operation and profitability."
+  },
+  {
+   "id": 41,
+   "desc": "The company's employee benefits expense is one of the larger components of its fixed operating costs. An\r\nincrease in employee benefits expense could reduce the company's profitability."
+  },
+  {
+   "id": 42,
+   "desc": "If the company is unable to attract new customers or sell additional products to its existing customers, the company's  \r\nrevenue growth will be adversely affected."
+  },
+  {
+   "id": 43,
+   "desc": "The company is dependent on its Manufacturing Facilities, which are situated in Mandi Gobindgarh,\r\nPunjab. Further, the company has recently commenced construction for its third manufacturing facility in\r\nMandi Gobindgarh, Punjab, as well. The company is subject to the risks associated with a single location\r\nmanufacturing facilities."
+  },
+  {
+   "id": 44,
+   "desc": "The company's business benefits from certain subsidies towards electricity dues, GST refund etc. Withdrawal of\r\nor reduction in these subsidies could have an adverse impact on its financials."
+  },
+  {
+   "id": 45,
+   "desc": "Any downgrade of the company's credit rating facilities could have an impact on its ability to obtain externing\r\ndebt funding and cost of debt funds which could have an adverse impact on the company's financial condition."
+  },
+  {
+   "id": 46,
+   "desc": "The company may need to seek additional financing in the future to support its growth strategies. Any failures\r\nto raise additional financing could have an adverse effect on the company's business, results of operations,\r\nfinancial condition and cash flows."
+  },
+  {
+   "id": 47,
+   "desc": "Conflicts of interest may arise out of common pursuit between the Company, Group Company and\r\nentities forming part of its Promoter Group."
+  },
+  {
+   "id": 48,
+   "desc": "The majority of the company's directors including its independent directors does not has any experience of being\r\na director in a listed company. This may requires them to divert their attention from its business\r\nconcerns to understand the detailed operations of a listed company."
+  },
+  {
+   "id": 49,
+   "desc": "The industry report prepared by CRISIL, which the company has commissioned and paid for, identifies certain\r\nrisks and challenges associated with the industry in which its operates. If these risks and challenges\r\nmaterialise, it could adversely affect the company's business, financial condition and prospects."
+  },
+  {
+   "id": 50,
+   "desc": "The company's Promoters, who is also the Selling Shareholders, have subscribed to, and purchased, Equity\r\nShares, at a price which could be below the Offer Price. The average cost of acquisition of Equity\r\nShares by the company's Promoters could also be lower than the Offer Price."
+  },
+  {
+   "id": 51,
+   "desc": "The company's operations is reliant on human resources. Any disruption in steady and regular supply of\r\nworkforce for its operations could have an adverse impact on the company's business operations and financial\r\nconditions."
+  },
+  {
+   "id": 52,
+   "desc": "The company's Promoters and Promoter Group will, even after the completion of the Offer, continue to be its \r\nlargest Shareholders and can influence the outcome of resolutions, which may potentially involve\r\nconflict of interest with the other Shareholders."
+  },
+  {
+   "id": 53,
+   "desc": "Health, safety and environmental matters, including compliance with environmental laws and\r\nremediation of contamination, could result in substantially increased capital requirements and\r\noperating costs."
+  },
+  {
+   "id": 54,
+   "desc": "Inability to maintain adequate internal controls may affect the company's ability to effectively manage its \r\noperations which may adversely affect the company's business operations."
+  },
+  {
+   "id": 55,
+   "desc": "The company's Promoters, some of its Directors, Key Managerial Personnel and Senior Management have\r\ninterests in the Company other than reimbursement of expenses incurred and normal remuneration\r\nor benefits."
+  },
+  {
+   "id": 56,
+   "desc": "The company has availed on lease, the use of certain properties from which its operates some of the company's business\r\noperations, from certain members of its Promoter Group. There can be no assurance that the lease\r\nagreements will be renewed upon termination or that the company will be able to obtain other premises on lease\r\non the same or similar commercial terms."
+  },
+  {
+   "id": 57,
+   "desc": "An inability to maintain adequate insurance cover in connection with the company's business may adversely\r\naffect its operations and profitability."
+  },
+  {
+   "id": 58,
+   "desc": "If the company is subject to any frauds, theft, or embezzlement by its employees, vendors, suppliers, it could\r\nadversely affect the company's reputation, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 59,
+   "desc": "The company will not receive any proceeds from the Offer for Sale. The Selling Shareholders will receive the\r\nnet proceeds from the Offer for Sale."
+  },
+  {
+   "id": 60,
+   "desc": "Any variation in the utilisation of proceeds from the Fresh Issue shall be subject to applicable law."
+  },
+  {
+   "id": 61,
+   "desc": "The Company has not paid any dividends on Equity Shares in the last 3 Fiscals and during the current\r\nFiscal. There can be no assurance that the Company will be in a position to pay dividends in the\r\nfuture."
+  },
+  {
+   "id": 62,
+   "desc": "Failures to keep the company's technical knowledge confidential could erode its competitive advantage."
+  },
+  {
+   "id": 63,
+   "desc": "The Objects of the Offer for which funds are being raised have not been appraised by any bank or\r\nfinancial institution and are based on management estimates."
+  },
+  {
+   "id": 64,
+   "desc": "This Red Herring Prospectus contains information from an industry report prepared by CRISIL which\r\nthe company has commissioned and paid for in connection with the Offer and any reliance on such information\r\nfor making an investment decision in the Offer is subject to inherent risks."
+  },
+  {
+   "id": 65,
+   "desc": "The requirements of being a publicly listed company may strain the Company's resources."
+  },
+  {
+   "id": 66,
+   "desc": "Certain non-GAAP financial measures and certain other statistical information relating to the company's \r\noperations and financial performance like Earnings before interest, tax, depreciation and\r\namortization expenses (EBITDA), EBITDA margin, return on capital employed (ROCE), return on\r\nequity (ROE), inventory turnover ratio and debt to equity, have been included in this Red Herring\r\nProspectus. These non-GAAP financial measures are not measures of operating performance or\r\nliquidity defined by Ind AS and may not be comparable."
+  }
+ ],
+ "about": "We are an integrated iron and steel manufacturing company specializing in customized engineering solutions. According to CRISIL, we are one of India's largest metal rolls producers and a leading player in the metal rolls meeting 10.00-11.5% of the country's demand in Fiscal 2026. Our precision engineered components for critical industrial applications comprise.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 52,
+   "amt": 14820
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 676,
+   "amt": 192660
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 728,
+   "amt": 207480
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 67,
+   "shares": 3484,
+   "amt": 992940
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 68,
+   "shares": 3536,
+   "amt": 1007760
+  }
+ ],
+ "slug": "behari-lal-engineering-ltd"
+}

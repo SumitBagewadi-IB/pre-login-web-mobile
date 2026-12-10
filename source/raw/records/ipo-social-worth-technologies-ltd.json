@@ -1,0 +1,381 @@
+{
+ "compDetails": {
+  "ipoId": 78271,
+  "compName": "Social Worth Technologies Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": null,
+  "slug": "social-worth-technologies-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-12-10",
+  "endDt": "2026-12-14",
+  "listedDt": "2026-12-17",
+  "allotDt": "2026-12-15",
+  "creditOfShares": "2026-12-16",
+  "initiationOfRefunds": "2026-12-16",
+  "compCategory": "Mainboard",
+  "lowLt": 170,
+  "uppLt": 179,
+  "lotSize": 83,
+  "exchange": [],
+  "discount": null,
+  "issueSize": 1418.39
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2024,
+    "totalAssets": 2627.3,
+    "totalProfit": 101.25,
+    "totalRevenue": 812.07
+   },
+   {
+    "year": 2023,
+    "totalAssets": 1595.26,
+    "totalProfit": 5.48,
+    "totalRevenue": 391.91
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2024,
+    "totalAssets": 1130.69,
+    "totalProfit": 44.76,
+    "totalRevenue": 250.86
+   },
+   {
+    "year": 2023,
+    "totalAssets": 1030.16,
+    "totalProfit": 15.56,
+    "totalRevenue": 207.2
+   },
+   {
+    "year": 2022,
+    "totalAssets": 230.81,
+    "totalProfit": 1.12,
+    "totalRevenue": 95.67
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-12-10",
+   "qib": null,
+   "nii": null,
+   "employee": null,
+   "retail": null,
+   "total": null
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Diversified portfolio supported by a differentiated distribution model."
+  },
+  {
+   "id": 2,
+   "desc": "High customer retention and existing customer-led monetization."
+  },
+  {
+   "id": 3,
+   "desc": "Operating model with a core technology-led foundation supporting scalable operations."
+  },
+  {
+   "id": 4,
+   "desc": "Underwriting and risk management and collections frameworks focused on asset quality"
+  },
+  {
+   "id": 5,
+   "desc": "Access to diversified and cost-effective sources of funding and improved credit profile."
+  },
+  {
+   "id": 6,
+   "desc": "Strong management team with specialized industry experience and stakeholder relationship."
+  },
+  {
+   "id": 7,
+   "desc": "Track record of robust financial performance with sustainable and profitable growth."
+  }
+ ],
+ "risks": [
+  {
+   "id": 53,
+   "desc": "Our business is dependent on the performance of our portfolio, and any deterioration in asset quality may adversely affect our business, results of operations, financial condition and cash flows. Unsecured loans constituted 98.73%, 99.68%, 99.39%, 99.83% and 100.00% of our Total AUM as of September 30, 2026, September 30, 2025, March 31, 2026, March 31, 2025 and March 31, 2024 respectively. Unsecured loans do not benefit from collateral security and any deterioration in asset quality may adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 54,
+   "desc": "Our business and revenue from operations are significantly dependent on the lending activities of our Material Subsidiary and its continued access to funding, and any inability to raise or refinance funds on acceptable terms could adversely affect our liquidity, revenue and growth."
+  },
+  {
+   "id": 55,
+   "desc": "Our ability to acquire customers in a cost-effective manner depends, in part, on the continued availability and performance of third-party digital channels, affiliate marketing platforms, service providers, merchant platforms and distribution partners, and any adverse changes in such relationships or reduction in the visibility of our Company's platform across digital channels could affect our business and growth."
+  },
+  {
+   "id": 56,
+   "desc": "We operate across multiple unsecured lending products and credit solutions, and any inability to effectively manage, integrate and scale such diversified offerings could adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 57,
+   "desc": "Our lending business is dependent on the non-banking financial company registration of our Material Subsidiary. As a non-banking financial company, our Material Subsidiary is subject to periodic inspections by the RBI, and any non-compliance with regulations and observations made by the RBI during these inspections could subject us to penalties, restrictions, suspension and cancellation of the relevant license and could adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 58,
+   "desc": "Our business relies significantly on the continued availability, performance, security and scalability of our technology systems and digital platforms, and any disruption, failure or limitation of these systems could adversely affect our operations."
+  },
+  {
+   "id": 59,
+   "desc": "39.36%, 36.41%, 38.53%, 33.45% and 29.23% of our personal loan disbursements for the six months period ended September 30, 2026 and September 30, 2025 and Fiscals 2026, 2025 and 2024, respectively, were made to new customers, which involves exposure to higher credit risk. Any adverse developments affecting such customers could lead to increased defaults, which could adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 60,
+   "desc": "We generated repeat loans from 83.34%, 83.92% and 90.70% of our existing eligible customers during the six months period ended September 30, 2025 and Fiscals 2025 and 2024, respectively, and any reduction in existing borrowing behaviour could adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 61,
+   "desc": "Certain qualifications under the Companies (Auditor's Report) Order, 2020 and modifications in the \"Other Legal and Regulatory Requirements\" section have been included in our Statutory Auditors' reports on our consolidated financial statements for Fiscals 2026, 2025 and 2024. Any failure to remediate the underlying matters or any future adverse findings may adversely affect our business, reputation, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 62,
+   "desc": "We are vulnerable to volatility in interest rates and may face interest rate and maturity mismatches between our assets and liabilities, which could adversely affect our liquidity, profitability and financial condition."
+  },
+  {
+   "id": 63,
+   "desc": "Non-payment or defaults by our customers may lead to increased levels of Gross Stage 3 Loans, which aggregated to Rs.974.82 million, Rs.703.56 million, Rs.631.32 million, Rs.931.74 million and Rs.446.18 million as of September 30, 2026, September 30, 2025, March 31, 2026, March 31, 2025 and March 31, 2024 respectively, and related provisioning and write-offs on our balance sheet, which could adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 64,
+   "desc": "An inability to meet our obligations, including financial and other covenants under the financing arrangements of our Material Subsidiary, could adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 65,
+   "desc": "We have contingent liabilities and commitments, and our financial condition could be adversely affected if these contingent liabilities or commitments materialize."
+  },
+  {
+   "id": 66,
+   "desc": "Our co-lending arrangements with financial institutions involve operational and regulatory risks, and any disruption, modification or termination of such arrangements could adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 67,
+   "desc": "Any deterioration in the performance of receivables that we securitize could adversely affect our business and the fund-raising capability of our Material Subsidiary."
+  },
+  {
+   "id": 68,
+   "desc": "An inability of our Material Subsidiary to maintain required capital adequacy ratios or other mandatory regulatory criteria prescribed by the Reserve Bank of India could adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 69,
+   "desc": "The success of our business depends substantially on our management team and operational workforce. Our inability to attract or retain such manpower could adversely affect our business, results of operations, financial condition and cash flows. Further, our Company has paid the perquisite tax liability arising from the exercise of vested stock options on behalf of our founders, and such benefit has not been extended to all our employees, which could adversely affect our ability to attract and retain employees and consequently our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 70,
+   "desc": "There have been certain delays in filings with the Reserve Bank of India under the Foreign Exchange Management Act, 1999 and with RoC under the Companies Act by our Company and certain instances of non-compliance under Companies Act, 2013 in relation to certain statutory filings and corporate records of our Company, and we may be subject to regulatory action, including compounding fees or penalties. We cannot assure you that regulatory proceedings or actions will not be initiated against us in the future."
+  },
+  {
+   "id": 71,
+   "desc": "There have been certain instances of delays in payment of statutory dues by our Company and our Material Subsidiary in the past. Any failure or delay in payment of such statutory dues may expose us to statutory and regulatory action, as well as penalties, and may adversely impact our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 72,
+   "desc": "Our provision coverage ratio may not be sufficient to absorb future credit losses, and any shortfall in provisioning could materially and adversely affect our business, financial condition, results of operations, and cash flows."
+  },
+  {
+   "id": 73,
+   "desc": "We rely extensively on data-driven credit assessment, underwriting and fraud detection models, and any limitations, inaccuracies or failures in such models could adversely affect our business and asset quality."
+  },
+  {
+   "id": 74,
+   "desc": "We primarily serve aspirational, middle-income customers, and any adverse developments affecting this customer group could negatively impact our credit performance and growth."
+  },
+  {
+   "id": 75,
+   "desc": "Our collections and recovery activities involve the use of third-party collection agencies, and any misconduct, non-compliance or reputational issues arising from such activities could adversely affect our reputation and business."
+  },
+  {
+   "id": 76,
+   "desc": "We are exposed to risks relating to fraud, including identity fraud, cyber fraud, misuse of digital channels and data protection and cybersecurity incidents, and our inability to effectively mitigate such risks or comply with applicable data protection and cybersecurity laws could result in financial losses, regulatory action and reputational harm."
+  },
+  {
+   "id": 77,
+   "desc": "We have entered into, and may continue to enter into, related party transactions, including transactions with our Material Subsidiary and other related parties, which may potentially involve conflicts of interest and could adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 78,
+   "desc": "We intend to expand our product offerings and services, including by scaling existing verticals and introducing adjacent financial products, and such initiatives may not be successful and may expose us to additional risks."
+  },
+  {
+   "id": 79,
+   "desc": "We have incurred negative cash flows from operating activities in the past and may continue to experience negative cash flows in the future."
+  },
+  {
+   "id": 80,
+   "desc": "Our business is subject to extensive regulation by regulatory authorities in India, including evolving digital lending frameworks. In addition, the fintech and digital lending industry is subject to a number of risks and challenges. Any changes in applicable laws, regulations or regulatory interpretations, any non-compliance, or any inability to effectively manage such industry risks and challenges could adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 81,
+   "desc": "Our reliance on third-party cloud infrastructure and software for our technology platform exposes us to operational risks, and any disruption in the availability or performance of such services could adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 82,
+   "desc": "Our business is dependent on our technology infrastructure, including certain open-source software components, and any failure, vulnerability, disruption or non-compliance relating to such systems or software could adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 83,
+   "desc": "Negative publicity or failure to maintain our brand and reputation could adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 84,
+   "desc": "We are subject to consumer protection, fair practices and grievance redressal requirements, and any failure to comply with such requirements could result in penalties, litigation or reputational harm."
+  },
+  {
+   "id": 85,
+   "desc": "There are outstanding legal proceedings and matters involving our Company and our Material Subsidiary, and any adverse outcome in such legal proceedings or matters may adversely affect our business, reputation, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 86,
+   "desc": "Our Material Subsidiary has issued non-convertible debentures which are listed on the BSE. Any failure to comply with applicable rules and regulations may have an adverse effect on our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 87,
+   "desc": "Any downgrade or adverse change in our Material Subsidiary's credit ratings could increase our borrowing costs and restrict our access to capital."
+  },
+  {
+   "id": 88,
+   "desc": "We are subject to anti-money laundering, counter-terrorism financing and anti-bribery and corruption laws and regulations, and any failure to comply with such requirements could expose us to regulatory action and adversely affect our business."
+  },
+  {
+   "id": 89,
+   "desc": "We operate in a highly competitive industry, and our inability to compete effectively may adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 90,
+   "desc": "Our failure to identify and respond to evolving industry trends, customer preferences and regulatory developments, and to adopt new technologies or develop new and enhanced products and services, may adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 91,
+   "desc": "Any slowdown in retail credit growth, disruption in funding and credit market conditions in India or adverse changes in consumer borrowing behaviour in India could negatively impact our business."
+  },
+  {
+   "id": 92,
+   "desc": "Our acquisition of the business assets of CashCare Technology Private Limited was undertaken without obtaining an independent valuation report."
+  },
+  {
+   "id": 93,
+   "desc": "Certain of our regulatory records including form filings to RoC and challans in relation to RoC forms are not traceable. We cannot assure you that no regulatory proceedings or actions will be initiated against us in the future in relation to the untraceable filings and corporate records, which may impact our financial condition and reputation."
+  },
+  {
+   "id": 94,
+   "desc": "An inability to protect or use our intellectual property rights may adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 95,
+   "desc": "We do not own our Registered and Corporate Office or other office premises and are exposed to risks associated with licensing such properties, which could adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 96,
+   "desc": "Any variation in the utilization of the Net Proceeds would be subject to certain compliance requirements, including prior shareholders' approval, which may limit our flexibility in deploying the Net Proceeds."
+  },
+  {
+   "id": 97,
+   "desc": "Losses arising from fraud, employee misconduct, negligence or improper conduct by third-party service providers could adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 98,
+   "desc": "Our insurance coverage may not adequately protect us against losses and claims that may arise in connection with our operations, which could adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 99,
+   "desc": "Our ability to pay dividends in the future will depend on our earnings, financial condition, cash flows, working capital requirements, capital expenditures, investments for growth and restrictive covenants of our financing arrangements and we cannot assure payment of dividends on the Equity Shares in the future."
+  },
+  {
+   "id": 100,
+   "desc": "We have issued Equity Shares in the last 12 months at a price that may be lower than the Offer Price."
+  },
+  {
+   "id": 101,
+   "desc": "This Red Herring Prospectus contains information from third parties, including an industry report prepared by an independent third-party research agency, 1Lattice, which we have commissioned and paid for purposes of confirming our understanding of the industry exclusively in connection with the Offer."
+  },
+  {
+   "id": 102,
+   "desc": "We have included certain non-GAAP financial measures and other selected statistical information related to our operations in this Red Herring Prospectus . Such non-GAAP measures and statistical information may vary from any standard methodology that is applicable across the financial services industry and may not be comparable with financial or statistical information of similar nomenclature computed and presented by other companies."
+  },
+  {
+   "id": 103,
+   "desc": "We may be subject to liquidated damages, contractual penalties or other claims under our commercial agreements, which could adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 104,
+   "desc": "Our default loss guarantee arrangements expose us to credit losses in respect of our Managed AUM (off-book), and any increase in defaults under such arrangements may adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 105,
+   "desc": "Borrowers located in Southern and Western India accounted for 70.54%, 71.10%, 70.25%, 71.73% and 73.35% of our Total AUM as of September 30, 2026, September 30, 2025, March 31, 2026, March 31, 2025 and March 31, 2024, respectively, and adverse developments affecting these regions could adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 106,
+   "desc": "Our Material Subsidiary's 10 largest lenders accounted for 60.71%, 67.03%, 58.91%, 68.48% and 68.90% of the total term loans availed by our Material Subsidiary for the six months period ended September 30, 2026, the six months period ended September 30, 2025, Fiscals 2026, 2025 and 2024, respectively, and any reduction or withdrawal of funding from such lenders could adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 107,
+   "desc": "Our business requires significant working capital, primarily to support the lending operations of our Material Subsidiary, fund the growth of our Total Gross Loans (on-book), support day-to-day operations and meet obligations under financing arrangements, including obligations arising under default loss guarantee arrangements."
+  },
+  {
+   "id": 108,
+   "desc": "Our Material Subsidiary's two largest co-lenders accounted for 66.29%, 63.38%, 60.88%, 63.17% and 60.54% of our Managed AUM (off-book) as of September 30, 2026, September 30, 2025, March 31, 2026, March 31, 2025 and March 31, 2024, respectively, and any reduction, suspension or termination of our arrangements with such co-lenders could adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 109,
+   "desc": "Our Material Subsidiary may face asset-liability mismatches, which could affect our liquidity and consequently may adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 110,
+   "desc": "Our business has grown rapidly in recent years, and we may not be able to successfully implement our growth strategies or sustain our historical growth rates in the future, which could adversely affect our business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 111,
+   "desc": "A significant portion of our trade receivables is unbilled, and any inability to realise such receivables in a timely manner, or at all, could adversely affect our results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 112,
+   "desc": "A significant portion of our fixed deposits are encumbered by way of lien in favour of our co-lenders and lenders and is not freely available to us, and any invocation or enforcement of such liens could adversely affect our liquidity, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 113,
+   "desc": "Impairment of financial instruments constituted 31.65%, 37.18%, 34.56%, 43.64% and 39.13% of our total expenses in the six months period ended September 30, 2026 and September 30, 2025 and Fiscals 2026, 2025 and 2024, respectively. Any increase in impairment of financial instruments would reduce our profitability and could adversely affect our business, results of operations, financial condition and cash flows."
+  }
+ ],
+ "about": "Fibe is a digital, consumer financing platform focused on serving aspirational customers in India. We fulfil the diverse financing needs of our customers such as consumption, education, insurance and healthcare with affordable credit products that are delivered with speed. Technology is at the core of our organization, where artificial intelligence (\"AI\"), machine learning (\"ML\") and data science are leveraged to drive efficiencies across our key functions, including customer onboarding, risk management, underwriting, operations, fraud management and collections.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 83,
+   "amt": 14857
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 1079,
+   "amt": 193141
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 1162,
+   "amt": 207998
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 67,
+   "shares": 5561,
+   "amt": 995419
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 68,
+   "shares": 5644,
+   "amt": 1010276
+  }
+ ],
+ "slug": "social-worth-technologies-ltd"
+}

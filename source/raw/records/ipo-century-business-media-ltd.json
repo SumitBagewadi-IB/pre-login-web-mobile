@@ -1,0 +1,379 @@
+{
+ "compDetails": {
+  "ipoId": 95833,
+  "compName": "Century Business Media Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE16VF01010",
+  "slug": "century-business-media-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-09-11",
+  "endDt": "2026-09-16",
+  "listedDt": "2026-09-21",
+  "allotDt": "2026-09-17",
+  "creditOfShares": "2026-09-18",
+  "initiationOfRefunds": "2026-09-18",
+  "compCategory": "SME",
+  "lowLt": 70,
+  "uppLt": 74,
+  "lotSize": 1600,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 17.11
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2025,
+    "totalAssets": 22.38,
+    "totalProfit": 4.71,
+    "totalRevenue": 36.65
+   },
+   {
+    "year": 2024,
+    "totalAssets": 21.26,
+    "totalProfit": 3.69,
+    "totalRevenue": 32.03
+   },
+   {
+    "year": 2023,
+    "totalAssets": 14.99,
+    "totalProfit": 1.08,
+    "totalRevenue": 22.57
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 31.28,
+    "totalProfit": 5.56,
+    "totalRevenue": 46.43
+   },
+   {
+    "year": 2025,
+    "totalAssets": 22.38,
+    "totalProfit": 4.7,
+    "totalRevenue": 36.65
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-09-11",
+   "qib": 47.5255474452555,
+   "nii": 84.4535714285714,
+   "employee": 0,
+   "retail": 39.8091286307054,
+   "total": 53.92
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Diversified revenue from clients at multiple locations and geographies in India."
+  },
+  {
+   "id": 2,
+   "desc": "Access to Strategic Advertising Rights Across Multiple Media Assets."
+  },
+  {
+   "id": 3,
+   "desc": "Experience of our Promoters and senior management team."
+  },
+  {
+   "id": 4,
+   "desc": "Focus on Customer Satisfaction and Execution Capabilities."
+  },
+  {
+   "id": 5,
+   "desc": "Strong Client Retention and Repeat Business."
+  }
+ ],
+ "risks": [
+  {
+   "id": 61,
+   "desc": "The Company and Promoters is involved in certain legal proceeding(s) and potential litigations. Any adverse decision in such proceeding(s) may render them liable to liabilities/ penalties."
+  },
+  {
+   "id": 62,
+   "desc": "The company's business is significantly dependent on concession, licensing, and marketing agreements granted by government and quasi-government authorities, and failures to renew or retain such rights could materially and adversely affect its revenues and market position."
+  },
+  {
+   "id": 63,
+   "desc": "The company is required to provide substantial security deposits under its concession agreements, the forfeiture or invocation of which could materially affect the company liquidity."
+  },
+  {
+   "id": 64,
+   "desc": "Certain concession agreements requires the company to pay Minimum Monthly Guarantees (MMG) irrespective of revenue, and any inability to meet these obligations could materially affect its business and financial condition."
+  },
+  {
+   "id": 65,
+   "desc": "The company is yet to place orders for certain static and digital media assets for its Out-of-Home (\"OOH\") advertising business, and any delays could postpone implementation and increase costs."
+  },
+  {
+   "id": 66,
+   "desc": "The company operations are geographically concentrated in a few Indian states, exposing it to region-specific economic, political, and regulatory risks."
+  },
+  {
+   "id": 67,
+   "desc": "The company's ability to execute city-based Out-of-Home (OOH) advertising campaigns depends on the availability and cost of suitable media sites, including hoardings, and any shortage or price escalation in such inventory may adversely affect the company's business, financial condition, and results of operations."
+  },
+  {
+   "id": 68,
+   "desc": "The company Trade Payables Holding Period for Fiscal 2024 and Fiscal 2025 was inadvertently miscalculated in the DRHP and the revised holding periods may differ from the previously disclosed figures."
+  },
+  {
+   "id": 69,
+   "desc": "The company is dependent on a limited number of high-revenue advertising rights and concession contracts at select airports and railway zones, and any failures to retain or renew these contracts could materially affect its revenue and profitability."
+  },
+  {
+   "id": 70,
+   "desc": "The Company's logo is not registered as on date of this Red Herring Prospectus. Its may be unable to adequately protect the company's intellectual property. Furthermore, its may be subject to claims alleging breach of third-party intellectual property rights which could have a material adverse effect on the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 71,
+   "desc": "The company's inability to respond to changes in consumer demands and market trends in a timely manner may adversely affect its business, financial condition, and results of operations."
+  },
+  {
+   "id": 73,
+   "desc": "The company's business requires significant working capital, and delays in receivables or inability to secure adequate financing could adversely affect its liquidity and operations."
+  },
+  {
+   "id": 74,
+   "desc": "The company is bound by obligations and restrictive covenants under its concession agreements with government authorities, and any breach or non-compliance may result in termination, penalties, or other adverse consequences."
+  },
+  {
+   "id": 75,
+   "desc": "The company is exposed to the risk of delayed payments, defaults, or disputes with clients, which may adversely affect its cash flows, working capital, and financial performance."
+  },
+  {
+   "id": 76,
+   "desc": "The company does not own the registered office including corporate office and other offices from which its carry out the company's business activities. If there are issues such as non-renewal of rent agreements, disputes regarding the use of these premises, or disruptions in business operations due to actions by its business associates, the company's business and operational results could be adversely affected."
+  },
+  {
+   "id": 77,
+   "desc": "The Company had negative cash flows in the past, details of which are given below. Sustained negative cash flow could impact its growth and business. The company has experienced negative cash flows in the past which have been set out below."
+  },
+  {
+   "id": 78,
+   "desc": "Some of its Group Companies are engaged in businesses similar to the company, which may lead to potential conflicts of interest."
+  },
+  {
+   "id": 79,
+   "desc": "The company Out-of-Home (\"OOH\") media installations are exposed to environmental and physical risks, and any structural failures, accident, or weather-related deterioration could result in legal liability, higher maintenance costs, reduced advertising effectiveness, and financial losses."
+  },
+  {
+   "id": 80,
+   "desc": "The company requires certain approvals or licenses in the ordinary course of business and the failures to renew, obtain or retain them in a timely manner, or at all, may adversely affect its operations."
+  },
+  {
+   "id": 81,
+   "desc": "There are certain discrepancies/errors noticed in some of the company's corporate records relating to forms filed with the Registrar of Companies and other provisions of Companies Act, 2013. Any penalty or action taken by any regulatory authorities in future, for non-compliance with provisions of corporate and other law could impact the reputation and financial position of the Company to that extent."
+  },
+  {
+   "id": 82,
+   "desc": "Non-availability of secretarial records of the company filed with ROC."
+  },
+  {
+   "id": 83,
+   "desc": "The company depends on third-party vendors for critical services such as site fabrication, printing, transport, installation, and maintenance. Any operational or financial instability at vendor-end may delay campaign execution or degrade service quality."
+  },
+  {
+   "id": 84,
+   "desc": "The company relies on skilled manpower for installation, maintenance, and operations, and any attrition, labor unrest, or shortage of skilled workers may disrupt its business operations and affect financial performance."
+  },
+  {
+   "id": 85,
+   "desc": "If the company is unable to attract new clients or its existing clients does not renew their contract or default in payments, the growth of the company's business and cash flows will be adversely affected."
+  },
+  {
+   "id": 86,
+   "desc": "The company is dependent on certain site owners, authorities and vendors for securing advertising sites and related services, and any disruption in their availability may adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 87,
+   "desc": "Any Penalty or demand raised by statutory authorities in future will affect financial position of the Company."
+  },
+  {
+   "id": 88,
+   "desc": "The company's business operations at airports and railway stations may be adversely affected in the event of privatization or transfer of management rights of such facilities, which could impact the renewal or continuation of its advertising rights."
+  },
+  {
+   "id": 89,
+   "desc": "Passenger footfall at the airports, railway stations, and metro stations where the company operates is a key driver of advertiser demand. Any reduction in such footfall may adversely affect its business and results of operations."
+  },
+  {
+   "id": 90,
+   "desc": "The company's contingent liabilities and commitments as stated in its Restated Financial Statements could affect the company's financial condition."
+  },
+  {
+   "id": 91,
+   "desc": "The company could be harmed by employee misconduct or errors that are difficult to detect and any such incidences could adversely affect its financial condition, results of operations and reputation."
+  },
+  {
+   "id": 92,
+   "desc": "The company's promoters were directors in the companies which has been struck off now."
+  },
+  {
+   "id": 93,
+   "desc": "The company has in the past entered into related party transactions and may continue to do so in the future. There can be no assurance that such transactions, individually or in the aggregate, will not have an adverse effect on the Company's financial condition and results of operations."
+  },
+  {
+   "id": 94,
+   "desc": "The company is dependent on its Promoters and Directors for the continued success of the company's business through their continuing services and strategic guidance and support."
+  },
+  {
+   "id": 95,
+   "desc": "The commercial success of the company's services depends to a large extent on the success of its end use customers. If there is any downturn in the industries in which the company's customers operates, it could have a material adverse effect on the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 96,
+   "desc": "Orders placed by customers may be delayed, modified or cancelled, which may have an adverse effect on the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 97,
+   "desc": "The company faces competition in the outdoor media advertising industry, particularly in airport, railway, metro and city-based advertising, which may adversely affect its business, financial condition, and results of operations."
+  },
+  {
+   "id": 98,
+   "desc": "If the company is unable to manage its growth effectively and further expand into new markets, the company's business, future financial performance and results of operations could be materially and adversely affected."
+  },
+  {
+   "id": 99,
+   "desc": "The company generally do business with its customers on purchase order basis and does not enters into long term contracts with most of them."
+  },
+  {
+   "id": 100,
+   "desc": "The company's historical performance is not indicative of its future growth or financial results and the company may not be able to sustain its historical growth rates."
+  },
+  {
+   "id": 101,
+   "desc": "Unsecured loans taken by the Company can be recalled by the lenders at any time."
+  },
+  {
+   "id": 102,
+   "desc": "The Company has not made any allotment of Equity Shares during the preceding one year from the date of this Red Herring Prospectus at a price which is lower than the Issue Price."
+  },
+  {
+   "id": 103,
+   "desc": "The company's insurance coverage may not be adequate to protect it against certain operating hazards and this may have a material adverse effect on the company's business."
+  },
+  {
+   "id": 104,
+   "desc": "The company's actual results could differ from the estimates and projections used to prepare its financial statements."
+  },
+  {
+   "id": 105,
+   "desc": "The company is subject to the risk of failures of, or a material weakness in, its internal control systems."
+  },
+  {
+   "id": 106,
+   "desc": "The company may not be successful in implementing its business strategies."
+  },
+  {
+   "id": 107,
+   "desc": "The average cost of acquisition of Equity Shares by the company's Promoters, could be lower than the issue price."
+  },
+  {
+   "id": 108,
+   "desc": "Excessive dependence on UCO Bank in respect of Loan facilities obtained by the Company."
+  },
+  {
+   "id": 109,
+   "desc": "The company is subject to restrictive covenants under its credit facilities that limit the company operational flexibility."
+  },
+  {
+   "id": 110,
+   "desc": "The company's Promoter and the Promoter Group will jointly continue to retain majority shareholding in the Company after the issue, which will allow them to determine the outcome of the matters requiring the approval of shareholders."
+  },
+  {
+   "id": 111,
+   "desc": "Loans availed by the Company has been secured on personal guarantees of its Promoters and Directors. The company's business, financial condition, results of operations, cash flows and prospects may be adversely affected in case of invocation of any personal guarantees provided by its directors."
+  },
+  {
+   "id": 112,
+   "desc": "The company cannot assure you that its will be able to secure adequate financing in the future on acceptable terms. The company failures to obtain sufficient financing could result in delay or abandonment of its business plans and this may have an adverse effect on the company's growth and operations."
+  },
+  {
+   "id": 113,
+   "desc": "Any variation in the utilization of the Net Proceeds as disclosed in this Red Herring Prospectus shall be subject to certain compliance requirements, including prior approval of the shareholders of the Company."
+  },
+  {
+   "id": 114,
+   "desc": "The deployment of funds raised through this Issue shall not be subject to any Monitoring Agency and shall be purely dependent on the discretion of the management of the Company."
+  },
+  {
+   "id": 115,
+   "desc": "The company may requires further equity issuance, which will lead to dilution of equity and may affect the market price of its Equity Shares or additional funds through incurring debt to satisfy the company's capital needs, which its may not be able to procure and any future equity offerings by the company."
+  },
+  {
+   "id": 116,
+   "desc": "There is no guarantee that the Equity Shares issued pursuant to the Issue will be listed on the SME Platform of BSE limited (BSE SME) in a timely manner or at all."
+  },
+  {
+   "id": 117,
+   "desc": "The Equity Shares have never been publicly traded, and, after the Issue, the Equity Shares may experience price and volume fluctuations, and an active trading market for the Equity Shares may not develop. Further, the price of the Equity Shares may be volatile, and you may be unable to resell the Equity Shares at or above the Issue Price, or at all."
+  },
+  {
+   "id": 118,
+   "desc": "The Objects of the Issue for which funds are being raised have not been appraised by any bank or financial institution. Any variation between the estimation and actual expenditure as estimated by the management could result in execution delays or influence its profitability adversely."
+  },
+  {
+   "id": 119,
+   "desc": "Any of the Bidders are not permitted to withdraw or lower their Bids (in terms of quantity of Equity Shares or the Bid Amount) at any stage after submitting a Bid."
+  },
+  {
+   "id": 120,
+   "desc": "The company is not able to guarantee the accuracy of third party information included in this Red Herring Prospectus."
+  },
+  {
+   "id": 121,
+   "desc": "Certain key performance indicators for certain listed industry peers included in this Red Herring Prospectus have been sourced from public sources and there is no assurance that such financial and other industry information is complete."
+  },
+  {
+   "id": 122,
+   "desc": "The company's ability to pay dividends in the future will depends upon its future earnings, financial condition, cash flows, working capital requirements, capital expenditure and restrictive covenants in the company's financing arrangements."
+  },
+  {
+   "id": 123,
+   "desc": "The company may be subject to surveillance measures, such as the Additional Surveillance Measures (ASM) and the Graded Surveillance Measures (GSM) by the Stock Exchanges which may adversely affect trading price of its Equity Shares."
+  }
+ ],
+ "about": "Established in 1999, our Company provides advertising services with a primary focus on Out-of-Home (\"OOH\") media formats, including both digital and non-digital solutions. We operate primarily in the Airport Out-of-Home (\"AOOH\") and Railway Out-of-Home (\"ROOH\") segments by offering advertising spaces within and outside airport terminal buildings and through digital and static hoardings across railway stations and railway land. We have recently commenced Metro Out-of-Home (\"MOOH\") advertising, including advertisements on Platform Screen Doors (\"PSDs\"), and have also started offering in-shop branding services. Additionally, we provide a variety of traditional city media formats, including hoardings, billboards, unipole, multipoles, pole kiosks, wall wraps, wall paintings, lollipops, gantries, in-shop branding, and other related media assets.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 3200,
+   "amt": 236800
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 3200,
+   "amt": 236800
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 4800,
+   "amt": 355200
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 8,
+   "shares": 12800,
+   "amt": 947200
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 9,
+   "shares": 14400,
+   "amt": 1065600
+  }
+ ],
+ "slug": "century-business-media-ltd"
+}

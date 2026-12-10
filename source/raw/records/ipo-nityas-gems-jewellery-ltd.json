@@ -1,0 +1,594 @@
+{
+ "compDetails": {
+  "ipoId": 96753,
+  "compName": "Nityas Gems & Jewellery Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE211501023",
+  "slug": "nityas-gems-jewellery-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-09-30",
+  "endDt": "2026-10-05",
+  "listedDt": "2026-10-08",
+  "allotDt": "2026-10-06",
+  "creditOfShares": "2026-10-07",
+  "initiationOfRefunds": "2026-10-07",
+  "compCategory": "Mainboard",
+  "lowLt": 70,
+  "uppLt": 75,
+  "lotSize": 200,
+  "exchange": [
+   "NSE",
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 108.35
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 116.42,
+    "totalProfit": 22.77,
+    "totalRevenue": 202.89
+   },
+   {
+    "year": 2025,
+    "totalAssets": 39.88,
+    "totalProfit": 9.79,
+    "totalRevenue": 96.85
+   },
+   {
+    "year": 2024,
+    "totalAssets": 11.75,
+    "totalProfit": 4.03,
+    "totalRevenue": 53.66
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 88.03,
+    "totalProfit": 24.2,
+    "totalRevenue": 207.05
+   },
+   {
+    "year": 2025,
+    "totalAssets": 38.1,
+    "totalProfit": 9.91,
+    "totalRevenue": 97.35
+   },
+   {
+    "year": 2024,
+    "totalAssets": 11.14,
+    "totalProfit": 4.11,
+    "totalRevenue": 53.95
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-09-30",
+   "qib": 1.05539147394817,
+   "nii": 2.04876010030649,
+   "employee": 2.818,
+   "retail": 4.04306810492378,
+   "total": 2.25
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Integrated and scalable business model."
+  },
+  {
+   "id": 2,
+   "desc": "Expanding customer base and market reach."
+  },
+  {
+   "id": 3,
+   "desc": "Design-Led manufacturing with strong product portfolio and supported by in-house karigars."
+  },
+  {
+   "id": 4,
+   "desc": "Presence in a high-growth lab-grown diamond jewellery segment."
+  },
+  {
+   "id": 5,
+   "desc": "Strong Financial Performance with Improving Margins."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company's revenue from operations is significantly concentrated among a limited number of B2B customers.\r\nDuring the six-month period ended September 30, 2025 and Fiscal 2025, Fiscal 2024 and Fiscal 2023,\r\nour top 10 customers contributed 61.08%, 76.68%, 84.24% and 97.17% of its revenue from\r\noperations, respectively. Any reduction in business from such customers or inability to diversify the company's\r\ncustomer base may materially and adversely affect the company's business, financial condition, results of\r\noperations, cash flows and prospects."
+  },
+  {
+   "id": 2,
+   "desc": "A substantial portion of the company's revenue from operations is derived from a limited number of states in\r\nIndia, particularly Gujarat, Karnataka, Telangana, Tamil Nadu and Maharashtra, which together\r\ncontributed Rs.728.39 million, Rs.897.85 million, Rs.506.63 million and Rs.115.46 million, aggregating to\r\n82.27%, 92.72%, 94.44% and 98.96% of its revenue from operations during the six-month period\r\nended September 30, 2025 and Fiscal 2025, Fiscal 2024 and Fiscal 2023, respectively. Any adverse\r\ndevelopments in these regions could materially and adversely affect the company's business, financial condition,\r\nresults of operations, cash flows and prospects.\r\n\r\n"
+  },
+  {
+   "id": 3,
+   "desc": "The company's business is dependent on the availability and price of lab-grown diamonds and gold bullion, which\r\ntogether constituted 88.82%, 88.38%, 95.14% and 99.26% of its total raw material purchases during\r\nthe six-month period ended September 30, 2025 and Fiscal 2025, Fiscal 2024 and Fiscal 2023,\r\nrespectively. Any volatility in the prices or disruption in the supply of such materials could materially\r\nand adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 4,
+   "desc": "The company's purchases are significantly concentrated among a limited number of suppliers, with its top 10\r\nsuppliers contributing 90.66%, 94.31%, 87.05% and 82.19% of our total purchases during the sixmonth\r\nperiod ended September 30, 2025 and Fiscal 2025, Fiscal 2024 and Fiscal 2023, respectively.\r\nAny disruption in supply or adverse changes in terms from such suppliers could materially and\r\nadversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 5,
+   "desc": "The company's manufacturing operations are concentrated at a single facility in Surat, Gujarat, and any\r\ndisruption in operations, failures of machinery, or inability to maintain quality standards could\r\nmaterially and adversely affect its business, financial condition, results of operations and prospects."
+  },
+  {
+   "id": 6,
+   "desc": "The company's business is working capital intensive, and the company's working capital requirements have increased from\r\nRs.12.42 million in Fiscal 2023 to Rs.461.77 million as of September 30, 2025. The company intend to utilise a\r\nportion of the Net Proceeds towards funding our working capital requirements. Any inability to fund\r\nor efficiently manage its working capital could materially and adversely affect its business, financial\r\ncondition, results of operations and cash flows."
+  },
+  {
+   "id": 7,
+   "desc": "The company is exposed to counterparty credit risk due to the extension of credit to the company's customers, and the company's\r\ntrade receivables have increased from Rs.40.64 million in Fiscal 2024 to Rs.263.73 million as of September\r\n30, 2025, with receivable days increasing to 36 days. Any delay in, or non-receipt of, payments could\r\nmaterially and adversely affect its cash flows, working capital position and results of operations."
+  },
+  {
+   "id": 8,
+   "desc": "Demand for lab-grown diamond studded gold jewellery is discretionary in nature, and any sustained\r\ndecline in discretionary consumer spending, adverse macroeconomic conditions or shifts in consumer\r\npreferences could materially and adversely affect its business, results of operations, cash flows and\r\nfinancial condition."
+  },
+  {
+   "id": 9,
+   "desc": "The company's business is subject to seasonal fluctuations, and lower-than-expected sales during peak periods\r\nmay have a disproportionate effect on its results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 10,
+   "desc": "preferences, including acceptance of the company's designs. Any decline in such demand, failures to anticipate\r\ndesign trends or inability to achieve market acceptance for its designs could materially and adversely\r\naffect the company's business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 11,
+   "desc": "The company's business is dependent on its manufacturing capabilities at  Surat facility, and any disruption\r\nin operations or inability to effectively utilise the company's production capacity could materially and adversely\r\naffect its business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 12,
+   "desc": "The company may not be able to effectively hedge against fluctuations in gold prices, and any volatility in gold\r\nprices could materially and adversely affect its margins, cash flows and financial condition."
+  },
+  {
+   "id": 13,
+   "desc": "The company has experienced negative cash flows from operating and investing activities in previous periods\r\nand cannot assure that the company will not experience negative cash flows in future periods. Negative cash\r\nflows may adversely affect its financial condition, results of operations and prospects."
+  },
+  {
+   "id": 14,
+   "desc": "The company's registered office, manufacturing facilities and key operational premises, including those of its\r\nsubsidiaries, are located on leased properties, including from related parties, and any inability to\r\nrenew or retain such premises could materially and adversely affect the company's business, financial condition,\r\nresults of operations and cash flows."
+  },
+  {
+   "id": 15,
+   "desc": "The company has contingent liabilities in respect of tax matters under dispute amounting to Rs.26.83 million.\r\nAny adverse outcome in such matters could materially and adversely affect its financial condition,\r\nresults of operations and cash flows."
+  },
+  {
+   "id": 16,
+   "desc": "The company's ability to protect and maintain our intellectual property, including its trademarks and designs,\r\nis important to the company's business. Any failure to adequately protect its intellectual property rights,\r\nincluding the fact that the company's designs are not registered, could adversely affect its brand, competitive\r\nposition and business."
+  },
+  {
+   "id": 17,
+   "desc": "There are outstanding legal proceedings involving the Company, its Subsidiaries and our Promoters.\r\nAny adverse outcome in such proceedings may adversely affect our reputation, business, results of\r\noperations, cash flows and financial condition."
+  },
+  {
+   "id": 18,
+   "desc": "There have been certain instances of delays in payment of statutory dues by the Company. Any further\r\ndelays in payment of statutory dues may attract financial penalties and may adversely affect its\r\nbusiness, financial condition and results of operations."
+  },
+  {
+   "id": 19,
+   "desc": "There have been certain instances of delays and non-compliances with respect to statutory corporate\r\nfilings in the past, which could expose the company to regulatory actions and penalties."
+  },
+  {
+   "id": 20,
+   "desc": "The company operates in a high-value commodity sector and are exposed to risks associated with the storage,\r\nhandling, transit and delivery of gold and lab-grown diamond jewellery. Any loss, theft or damage\r\ncould materially and adversely affect its business, financial condition, results of operations and cash\r\nflows."
+  },
+  {
+   "id": 21,
+   "desc": "We have experienced significant growth in our revenue from operations, EBITDA and profitability in\r\nrecent periods, with revenue from operations increasing from Rs.116.68 million in Fiscal 2023 to\r\nRs.968.45 million in Fiscal 2025 and ?885.45 million in the six-month period ended September 30, 2025,\r\nand EBITDA increasing from Rs.4.88 million in Fiscal 2023 to Rs.129.01 million in Fiscal 2025 and\r\nRs.114.56 million in the six-month period ended September 30, 2025, from Restated Consolidated\r\nFinancial Information. However, such growth may not be indicative of its future performance, and\r\nany inability to sustain such growth could materially and adversely affect the company's business, financial\r\ncondition, results of operations and cash flows."
+  },
+  {
+   "id": 22,
+   "desc": "The company relies on third-party logistics providers for the transportation of gold, lab-grown diamonds and\r\nfinished jewellery, and any loss, theft, damage, delay or failure in such logistics arrangements,\r\nnotwithstanding insurance coverage, could materially and adversely affect its business, results of\r\noperations, financial condition and cash flows."
+  },
+  {
+   "id": 23,
+   "desc": "The Company has in the six-month period ended September 30, 2025 and Fiscals 2025, 2024 and\r\n2023, entered into certain related party transactions with related parties, in the ordinary course of its\r\nbusiness and the company cannots assure you that such transactions will not adversely affect its financial\r\ncondition and results of operations."
+  },
+  {
+   "id": 24,
+   "desc": "The company's D2C operations under Ayaani are subject to risks associated with omnichannel retail operations,\r\nincluding store performance, franchise management, customer experience and buyback obligations.\r\nAny inability to effectively manage or scale such operations could materially and adversely affect its\r\nbusiness, financial condition, results of operations and prospects."
+  },
+  {
+   "id": 25,
+   "desc": "The company's revenues are predominantly derived from domestic markets, and the company's limited presence in export\r\nmarkets may restrict our ability to diversify geographic risks. Any adverse developments in the\r\ndomestic market or inability to scale export operations could materially and adversely affect its\r\nbusiness, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 26,
+   "desc": "The company has incurred indebtedness of Rs.60.08 million as of February 28, 2026 under the company's secured financing\r\narrangements, which are subject to repayment obligations and restrictive covenants. Any inability to\r\ncomply with such obligations or covenants could materially and adversely affect its business,\r\nfinancial condition, results of operations and cash flows."
+  },
+  {
+   "id": 27,
+   "desc": "The company's Promoters have provided personal guarantees and created security over immovable properties for\r\ncertain loan facilities availed by the Company, and any default by the company could result in enforcement\r\nactions against such Promoters and properties, which may adversely affect its business, financial\r\ncondition and operations."
+  },
+  {
+   "id": 28,
+   "desc": "The company's business is capital intensive, and its ability to raise additional financing on acceptable terms, or\r\nat all, is critical to sustaining the company's operations and growth. Any inability to do so could materially and\r\nadversely affect its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 29,
+   "desc": "The company's business is dependent on demand for its customers' products and end-consumer preferences for\r\nlab-grown diamond studded gold jewellery, and any decline in such demand could materially and\r\nadversely affect the company's business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 30,
+   "desc": "The company operates in a highly competitive and fragmented jewellery market, and the company's inability to effectively\r\ncompete on pricing, design, quality, delivery timelines and customer relationships could result in loss\r\nof market share and materially and adversely affect its business, financial condition, results of\r\noperations and prospects."
+  },
+  {
+   "id": 31,
+   "desc": "The company is subject to stringent quality requirements, and any failures to maintain quality standards,\r\nincluding instances of product returns by customers, could materially and adversely affect the company's\r\nbusiness, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 32,
+   "desc": "The company's business, growth, operational execution and strategic direction are significantly dependent on the\r\ncontinued services of its Promoters, Directors, Key Managerial Personnel, senior management and\r\nthe company's ability to attract, retain and effectively manage skilled personnel, including designers and\r\nkarigars, and any inability to do so could materially and adversely affect its business, financial\r\ncondition, results of operations, cash flows and prospects."
+  },
+  {
+   "id": 33,
+   "desc": "The company's insurance coverage may not be adequate to cover all losses, and any uninsured or underinsured\r\nlosses could materially and adversely affect its business, financial condition, results of operations\r\nand cash flows."
+  },
+  {
+   "id": 34,
+   "desc": "The company's business is dependent on the efficient functioning of its information technology systems,\r\nincluding third-party software, and any disruption, failures or inadequacy of such systems could\r\nmaterially and adversely affect the company's business, operations, financial condition and results of operations."
+  },
+  {
+   "id": 35,
+   "desc": "The company's ability to effectively market oproducts and maintain customer relationships is critical to the company's\r\nbusiness, and any inability to do so, including limited marketing expenditure, could materially and\r\nadversely affect its business, financial condition, results of operations and prospects."
+  },
+  {
+   "id": 36,
+   "desc": "The company's business is dependent on effective inventory management, and any inability to accurately plan,\r\nmonitor and control inventory across its B2B and D2C operations could materially and adversely\r\naffect the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 37,
+   "desc": "The company's pricing is influenced by fluctuations in the prices of gold and lab-grown diamonds, and any\r\ninability to effectively pass on such cost variations or maintain competitive pricing could materially\r\nand adversely affect its margins, business, financial condition and results of operations."
+  },
+  {
+   "id": 38,
+   "desc": "The company's manufacturing operations are dependent on adequate and uninterrupted supply of electricity and\r\nany disruption or shortage may adversely affect its operations, increase costs and impact the company's margins\r\nand profitability."
+  },
+  {
+   "id": 39,
+   "desc": "The company's installed manufacturing capacity and capacity utilisation are based on certain assumptions and\r\nestimates, and any variation in actual production levels or utilisation may adversely affect its\r\noperational efficiency, margins and financial performance."
+  },
+  {
+   "id": 40,
+   "desc": "The company may not be able to successfully manage the growth of its business or effectively implement the company's\r\nstrategies, which could materially and adversely affect its business, financial condition, results of\r\noperations and cash flows."
+  },
+  {
+   "id": 41,
+   "desc": "Any failures to obtain, renew or maintain requisite statutory and regulatory licences, permits and\r\napprovals required for the company's operations could materially and adversely affect its business, financial\r\ncondition, results of operations and cash flows."
+  },
+  {
+   "id": 42,
+   "desc": "The company's Promoters will continue to retain majority shareholding in the Company subsequent to the Issue,\r\nwhich will enable them to exercise significant influence over the Company, and any substantial\r\nchange in their shareholding may adversely affect the trading price of its Equity Shares."
+  },
+  {
+   "id": 43,
+   "desc": "Except for one of the company's Independent Directors, none of its Directors have prior experience serving on\r\nthe board of a listed company, which may require additional time for them to fully adapt to the\r\nregulatory and governance requirements applicable to listed entities."
+  },
+  {
+   "id": 44,
+   "desc": "The company's Promoters and Directors have interests in the Company in addition to their remuneration and\r\nreimbursement of expenses, which may give rise to potential conflicts of interest."
+  },
+  {
+   "id": 45,
+   "desc": "Conflicts of interest may arise between the Company and certain of the company's Promoters, Directors and\r\nPromoter Group entities, which could adversely affect its business, results of operations, cash flows\r\nand financial condition."
+  },
+  {
+   "id": 46,
+   "desc": "The company's ability to pay dividends in the future will depends on its future earnings, financial condition, cash\r\nflows, working capital requirements, capital expenditure plans and the terms of the company's financing\r\narrangements, and there can be no assurance that dividends will be declared or paid."
+  },
+  {
+   "id": 47,
+   "desc": "The Company has not obtained any credit ratings, which may adversely affect its ability to access\r\ndebt on favourable terms or at all."
+  },
+  {
+   "id": 48,
+   "desc": "Certain sections of this Draft Red Herring Prospectus disclose information from the CarEdge Report\r\nwhich have been commissioned and paid for by the company exclusively in connection with the Issue and any\r\nreliance on such information for making an investment decision in the Issue is subject to inherent\r\nrisks."
+  },
+  {
+   "id": 49,
+   "desc": "The objects of the Issue for which the funds are raised have not been appraised by any bank or\r\nfinancial institutions and are based on management estimates. Any revision in the estimates may\r\nrequire the company to reschedule the company's expenditure and may have a bearing on the company's expected revenues and\r\nearnings. Further, if there are any delays or cost overruns, the company's business, financial condition and\r\nresults of operations may be adversely affected."
+  },
+  {
+   "id": 50,
+   "desc": "Any variation in the utilisation of proceeds from the Issue shall be subject to applicable law."
+  },
+  {
+   "id": 51,
+   "desc": "This Draft Red Herring Prospectus includes certain Non-GAAP Measures, financial and operational\r\nperformance indicators and other industry measures related to the company's operations and financial\r\nperformance. The Non-GAAP Measures and industry measures may vary from any standard\r\nmethodology that is applicable across the industry and, therefore, may not be comparable with\r\nfinancial or industry related statistical information of similar nomenclature computed and presented\r\nby other companies."
+  },
+  {
+   "id": 52,
+   "desc": "If the company is unable to establish and maintain an effective internal controls and compliance system, the company's\r\nbusiness and reputation could be adversely affected."
+  },
+  {
+   "id": 53,
+   "desc": "Fraud, employee negligence or similar incidents may adversely affect its results of operations and\r\ncash flows."
+  },
+  {
+   "id": 54,
+   "desc": "Any future bonus issuances of Equity Shares are dependent upon adequate availability of reserves.\r\nLack of adequate reserves may restrict the company's ability to enhance liquidity of Equity Shares."
+  },
+  {
+   "id": 55,
+   "desc": "The requirements of being a publicly listed company may strain its resources."
+  },
+  {
+   "id": 56,
+   "desc": "The average cost of acquisition of Equity Shares acquired by the company's Promoters may be less than the Issue\r\nPrice."
+  },
+  {
+   "id": 57,
+   "desc": "The company's revenue from operations is significantly concentrated among a limited number of B2B\r\ncustomers. During Fiscal 2026 Fiscal 2025 and Fiscal 2024, the company's top 10 customers contributed Rs.1,125\r\nmillion, Rs.742.62 million and Rs.451.99 million, representing 55.49%, 76.68% and 84.24% of its\r\nrevenue from operations, respectively. Any reduction in business from such customers or inability to\r\ndiversify the company's customer base may materially and adversely affect its business, financial condition,\r\nresults of operations, cash flows and prospects."
+  },
+  {
+   "id": 58,
+   "desc": "A substantial portion of the company's revenue from operations is derived from a limited number of states in\r\nIndia, particularly Gujarat, Karnataka, Telangana, Tamil Nadu and Maharashtra, which together\r\ncontributed Rs.1725.20 million, Rs.897.85 million and Rs.506.63 million, aggregating to 85.03%, 92.71%,\r\nand 94.44% of its revenue from operations during the Fiscal 2026, Fiscal 2025 and Fiscal 2024,\r\nrespectively. Any adverse developments in these regions could materially and adversely affect the company's\r\nbusiness, financial condition, results of operations, cash flows and prospects."
+  },
+  {
+   "id": 59,
+   "desc": "The company's business is working capital intensive, and its working capital requirements have increased from\r\nRs.67.65 million in Fiscal 2024 to Rs.449.46 million as of fiscal 2026. The company intends to utilise a portion of\r\nthe Net Proceeds towards funding its working capital requirements. Any inability to fund or efficiently manage the company's working capital could materially and adversely affect its business, financial\r\ncondition, results of operations and cash flows."
+  },
+  {
+   "id": 60,
+   "desc": "The company's purchases are significantly concentrated among a limited number of suppliers, with its top 10\r\nsuppliers contributing 86.16%, 94.31% and 87.05% of the company's total purchases during the Fiscal 2026,\r\nFiscal 2025 and Fiscal 2024, respectively. Any disruption in supply or adverse changes in terms from\r\nsuch suppliers could materially and adversely affect its business, results of operations, financial\r\ncondition and cash flows."
+  },
+  {
+   "id": 61,
+   "desc": "The company's manufacturing operations are concentrated at a single facility in Surat, Gujarat, and any\r\ndisruption in operations, failures of machinery, inability to maintain quality standards or\r\nunderutilisation of capacity could materially and adversely affect the company's business, financial condition,\r\nresults of operations and cash flows."
+  },
+  {
+   "id": 62,
+   "desc": "The company is subject to stringent quality requirements, and any failures to maintain quality standards,\r\nincluding instances of product returns by customers, could materially and adversely affect the company's\r\nbusiness, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 63,
+   "desc": "The company has experienced negative cash flows from operating and investing activities in previous periods\r\nand cannot assure that its will not experience negative cash flows in future periods. Negative cash\r\nflows may adversely affect the company's financial condition, results of operations and prospects."
+  },
+  {
+   "id": 64,
+   "desc": "The Company has in the Fiscals 2026, 2025 and 2024, entered into certain related party transactions\r\nwith related parties, in the ordinary course of its business. The absolute sum of all related party\r\ntransactions as a percentage of revenue from operations for the respective periods was 33.37%,\r\n38.88%, 17.59%, respectively and cannot assure you that such transactions will not adversely affect\r\nthe company's financial condition and results of operations."
+  },
+  {
+   "id": 65,
+   "desc": "The P/E ratio of the Company at the higher and lower ends of the Price Band may be at a premium\r\nto the average P/E ratio of the company's listed industry peers, and the Issue Price may not be indicative of the\r\nmarket price of its Equity Shares after listing."
+  },
+  {
+   "id": 66,
+   "desc": "At the time of filing the DRHP, the company's net tangible assets for Fiscal 2023 and its average operating\r\nprofit for Fiscals 2025, 2024 and 2023 were below the thresholds prescribed under Regulations\r\n6(1)(a) and 6(1)(b), respectively, of the SEBI ICDR Regulations. Although, following the inclusion\r\nof Fiscal 2026, the company currently satisfy these eligibility requirements and the Issue is now proposed to be\r\nundertaken pursuant to Regulation 6(1) of the SEBI ICDR Regulations, its average operating profit\r\nmarginally exceeds the prescribed threshold, and the company cannot assure you that its will maintain or\r\nimprove the company operating profit or other financial parameters in the future."
+  },
+  {
+   "id": 67,
+   "desc": "Demand for lab-grown diamond studded gold jewellery is discretionary in nature, and any sustained\r\ndecline in discretionary consumer spending, adverse macroeconomic conditions or shifts in\r\nconsumer preferences could materially and adversely affect the company's business, results of operations, cash\r\nflows and financial condition."
+  },
+  {
+   "id": 68,
+   "desc": "The company's business is subject to seasonal fluctuations, and lower-than-expected sales during peak periods\r\nmay have a disproportionate effect on its results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 69,
+   "desc": "The company D2C operations under Ayaani are subject to risks associated with omnichannel retail operations,\r\nincluding store performance, franchise management, customer experience and buyback obligations.\r\nAny inability to effectively manage or scale such operations could materially and adversely affect\r\nthe company's business, financial condition, results of operations and prospects."
+  },
+  {
+   "id": 70,
+   "desc": "An FIR has been filed in relation to alleged misappropriation of inventory, and any fraud, employee\r\nnegligence, alleged misappropriation of inventory or similar incidents may adversely affect the company's\r\nresults of operations and cash flows."
+  },
+  {
+   "id": 71,
+   "desc": "One of the company's Independent Directors was previously associated with a company which was subsequently\r\nstruck off by the Registrar of Companies. Any adverse regulatory observation in relation to such\r\nassociation may affect its reputation."
+  },
+  {
+   "id": 72,
+   "desc": "The company's business is dependent on the availability and price of lab-grown diamonds and gold bullion,\r\nwhich together constituted 90.77%, 88.38% and 95.14% of its total raw material purchases during\r\nthe Fiscal 2026, Fiscal 2025 and Fiscal 2024, respectively. Any volatility in the prices or disruption\r\nin the supply of such materials could materially and adversely affect the company's business, results of\r\noperations, financial condition and cash flows."
+  },
+  {
+   "id": 73,
+   "desc": "The company's pricing is influenced by fluctuations in the prices of gold and lab-grown diamonds, and any\r\ninability to effectively pass on such cost variations or maintain competitive pricing could materially\r\nand adversely affect its margins, business, financial condition and results of operations."
+  },
+  {
+   "id": 74,
+   "desc": "The company's business is dependent on demand for its customers products and evolving end-consumer\r\npreferences, including acceptance of the company's designs. Any decline in such demand, failures to anticipate\r\ndesign trends or inability to achieve market acceptance for its designs could materially and\r\nadversely affect the company's business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 75,
+   "desc": "The Company has not obtained any credit ratings, which may adversely affect its ability to access\r\ndebt on favourable terms or at all."
+  },
+  {
+   "id": 76,
+   "desc": "Except for one of the company's Independent Directors, none of its Directors have prior experience serving\r\non the board of a listed company, which may requires additional time for them to fully adapt to the\r\nregulatory and governance requirements applicable to listed entities."
+  },
+  {
+   "id": 77,
+   "desc": "The company's ability to protect and maintain its intellectual property, including the company's trademarks and designs,\r\nis important to its business. Any failures to adequately protect the company's intellectual property rights, including the fact that its designs are not registered, could adversely affect the company's brand, competitive\r\nposition and business."
+  },
+  {
+   "id": 78,
+   "desc": "The company may not be able to effectively hedge against fluctuations in gold prices, and any volatility in gold\r\nprices could materially and adversely affect its margins, cash flows and financial condition."
+  },
+  {
+   "id": 79,
+   "desc": "The company's registered office, manufacturing facilities and key operational premises, including those of its\r\nsubsidiaries, are located on leased properties, including from related parties, and any inability to\r\nrenew or retain such premises could materially and adversely affect the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 80,
+   "desc": "The company's insurance coverage may not be adequate to cover all losses, and any uninsured or underinsured\r\nlosses could materially and adversely affect its business, financial condition, results of operations\r\nand cash flows."
+  },
+  {
+   "id": 81,
+   "desc": "There have been certain instances of delays in payment of statutory dues by the Company. Any\r\nfurther delays in payment of statutory dues may attract financial penalties and may adversely affect\r\nits business, financial condition and results of operations."
+  },
+  {
+   "id": 82,
+   "desc": "The company's ability to pay dividends in the future will depends on its future earnings, financial condition,\r\ncash flows, working capital requirements, capital expenditure plans and the terms of the company's financing\r\narrangements, and there can be no assurance that dividends will be declared or paid."
+  },
+  {
+   "id": 83,
+   "desc": "The company is exposed to counterparty credit risk due to the extension of credit to its customers, and the company\r\ntrade receivables have increased from Rs.40.64 million in Fiscal 2024 to Rs.160.64 million as of fiscal\r\n2026, with receivable days increasing to 22 days. Any delay in, or non-receipt of, payments could\r\nmaterially and adversely affect its cash flows, working capital position and results of operations."
+  },
+  {
+   "id": 84,
+   "desc": "The company has contingent liabilities in respect of tax matters under dispute amounting to Rs.28.84 million as\r\nof Fiscal 2026. Any adverse outcome in such matters could materially and adversely affect the company's\r\nfinancial condition, results of operations and cash flows."
+  },
+  {
+   "id": 85,
+   "desc": "There are outstanding legal proceedings involving the Company, its Subsidaries and the company's Promoters.\r\nAny adverse outcome in such proceedings may adversely affect its reputation, business, results of\r\noperations, cash flows and financial condition."
+  },
+  {
+   "id": 86,
+   "desc": "The company's business, growth, operational execution and strategic direction are significantly dependent on\r\nthe continued services of its Promoters, Directors, Key Managerial Personnel, senior management\r\nand the company's ability to attract, retain and effectively manage skilled personnel, including designers and\r\nkarigars, and any inability to do so could materially and adversely affect its business, financial\r\ncondition, results of operations, cash flows and prospects."
+  },
+  {
+   "id": 87,
+   "desc": "There have been certain instances of delays and non-compliances with respect to statutory corporate\r\nfilings in the past, which could expose it to regulatory actions and penalties."
+  },
+  {
+   "id": 88,
+   "desc": "The company operates in a high-value commodity sector and is exposed to risks associated with the storage,\r\nhandling, transit and delivery of gold and lab-grown diamond jewellery. Any loss, theft or damage\r\ncould materially and adversely affect the company's business, financial condition, results of operations and\r\ncash flows."
+  },
+  {
+   "id": 89,
+   "desc": "The company has experienced significant growth in its revenue from operations, which increased from\r\nRs.536.55 million in Fiscal 2024 to Rs.968.45 million in Fiscal 2025 and Rs.2,028.94 million in Fiscal\r\n2026, and in its EBITDA, which increased from Rs.54.76 million to Rs.129.01 million and Rs.309.74\r\nmillion, respectively, during the same periods. Further, the company's profit after tax increased from Rs.40.24\r\nmillion in Fiscal 2024 to Rs.97.88 million in Fiscal 2025 and Rs.223.15 million in Fiscal 2026. However,\r\nits business has scaled significantly over a relatively short period, and such historical growth may\r\nnot be sustained or may not be indicative of the company's future performance. Any inability to sustain its\r\ngrowth, margins or profitability or to effectively manage the scaling of the company operations could\r\nmaterially and adversely affect its business, financial condition, results of operations and cash\r\nflows."
+  },
+  {
+   "id": 90,
+   "desc": "The company relies on third-party logistics providers for the transportation of gold, lab-grown diamonds and\r\nfinished jewellery, and any loss, theft, damage, delay or failures in such logistics arrangements,\r\nnotwithstanding insurance coverage, could materially and adversely affect its business, results of\r\noperations, financial condition and cash flows."
+  },
+  {
+   "id": 91,
+   "desc": "Based on the comparison of the company's key performance indicators with listed industry peers for the periods\r\nincluded in the Restated Consolidated Financial Information, its scale of operations is lower than\r\nsuch listed industry peers and certain of the company operational metrics, including inventory days, net\r\nworking capital days and creditor days, may not be comparable with, or may compare unfavourably\r\nto, certain listed industry peers. Any inability to improve the company scale of operations and manage its\r\nworking capital cycle may adversely affect the company's liquidity, business operations, financial condition and\r\ncash flows."
+  },
+  {
+   "id": 92,
+   "desc": "The company's revenue is predominantly derived from domestic markets which contributed Rs.1,977.09\r\nmillion, Rs.967.77 million, and Rs.531.97 million, representing 97.44%, 99.93% and 99.15% of the company's total\r\nrevenue from operations for Fiscal 2026, Fiscal 2025 and Fiscal 2024, respectively. Its limited\r\npresence in export markets may restrict the company's ability to diversify geographic risks. Any adverse\r\ndevelopments in the domestic market or inability to scale export operations could materially and\r\nadversely affect the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 93,
+   "desc": "The company has incurred indebtedness of Rs.133.12 million as of August 31, 2026 under its secured financing\r\narrangements, which are subject to repayment obligations and restrictive covenants. Any inability to\r\ncomply with such obligations or covenants could materially and adversely affect the company's business,\r\nfinancial condition, results of operations and cash flows."
+  },
+  {
+   "id": 94,
+   "desc": "Certain of the company's Promoters and a member of its senior management personnel (who is a former\r\ndirector) have provided personal guarantees and created security over immovable properties for\r\ncertain loan facilities availed by the Company, and any default by it could result in enforcement\r\nactions against such Promoters and properties, which may adversely affect the company's business, financial\r\ncondition and operations."
+  },
+  {
+   "id": 95,
+   "desc": "The company's business is capital intensive, and its ability to raise additional financing on acceptable terms, or at all, is critical to sustaining the company operations and growth. Any inability to do so could materially\r\nand adversely affect its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 96,
+   "desc": "The company's business is dependent on demand for its customers products and end-consumer preferences\r\nfor lab-grown diamond studded gold jewellery, and any decline in such demand could materially and\r\nadversely affect the company's business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 97,
+   "desc": "The company operates in a highly competitive and fragmented jewellery market, and its inability to effectively\r\ncompete on pricing, design, quality, delivery timelines and customer relationships could result in loss\r\nof market share and materially and adversely affect the company's business, financial condition, results of\r\noperations and prospects."
+  },
+  {
+   "id": 98,
+   "desc": "The company's business is dependent on the efficient functioning of its information technology systems,\r\nincluding third-party software, and any disruption, failures or inadequacy of such systems could\r\nmaterially and adversely affect the company's business, operations, financial condition and results of\r\noperations."
+  },
+  {
+   "id": 99,
+   "desc": "The company's ability to effectively market its products and maintain customer relationships is critical to the company's\r\nbusiness, and any inability to do so, including limited marketing expenditure, could materially and\r\nadversely affect the company's business, financial condition, results of operations and prospects."
+  },
+  {
+   "id": 100,
+   "desc": "The company's business is dependent on effective inventory management, and any inability to accurately plan,\r\nmonitor and control inventory across its B2B and D2C operations could materially and adversely\r\naffect the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 101,
+   "desc": "The company's manufacturing operations are dependent on adequate and uninterrupted supply of electricity\r\nand any disruption or shortage may adversely affect its operations, increase costs and impact the company's\r\nmargins and profitability."
+  },
+  {
+   "id": 102,
+   "desc": "The company may not be able to successfully manage the growth of its business or effectively implement the company's\r\nstrategies, which could materially and adversely affect its business, financial condition, results of\r\noperations and cash flows."
+  },
+  {
+   "id": 103,
+   "desc": "Any failures to obtain, renew or maintain requisite statutory and regulatory licences, permits and\r\napprovals required for the company operations could materially and adversely affect its business, financial\r\ncondition, results of operations and cash flows."
+  },
+  {
+   "id": 104,
+   "desc": "The company's Promoters will continue to retain majority shareholding in the Company subsequent to the\r\nIssue, which will enable them to exercise significant influence over the Company, and any\r\nsubstantial change in their shareholding may adversely affect the trading price of its Equity Shares."
+  },
+  {
+   "id": 105,
+   "desc": "The company's Promoters and Directors have interests in the Company in addition to their remuneration and\r\nreimbursement of expenses, which may give rise to potential conflicts of interest."
+  },
+  {
+   "id": 106,
+   "desc": "Conflicts of interest may arise between the Company and certain of its Promoters, Directors and\r\nPromoter Group entities, which could adversely affect the company's business, results of operations, cash flows\r\nand financial condition."
+  },
+  {
+   "id": 107,
+   "desc": "Certain sections of this Red Herring Prospectus disclose information from the CarEdge Report\r\nwhich have been commissioned and paid for by the company exclusively in connection with the Issue and any\r\nreliance on such information for making an investment decision in the Issue is subject to inherent\r\nrisks."
+  },
+  {
+   "id": 108,
+   "desc": "The objects of the Issue for which the funds are raised have not been appraised by any bank or\r\nfinancial institutions and are based on management estimates. Any revision in the estimates may\r\nrequire it to reschedule the company's expenditure and may have a bearing on its expected revenues and\r\nearnings. Further, if there are any delays or cost overruns, the company's business, financial condition and\r\nresults of operations may be adversely affected."
+  },
+  {
+   "id": 109,
+   "desc": "Any variation in the utilisation of proceeds from the Issue shall be subject to applicable law."
+  },
+  {
+   "id": 110,
+   "desc": "This Red Herring Prospectus includes certain Non-GAAP Measures, financial and operational\r\nperformance indicators and other industry measures related to the company operations and financial\r\nperformance. The Non-GAAP Measures and industry measures may vary from any standard\r\nmethodology that is applicable across the industry and, therefore, may not be comparable with\r\nfinancial or industry related statistical information of similar nomenclature computed and presented\r\nby other companies."
+  },
+  {
+   "id": 111,
+   "desc": "If the company is unable to establish and maintain an effective internal controls and compliance system, its\r\nbusiness and reputation could be adversely affected."
+  },
+  {
+   "id": 112,
+   "desc": "Any future bonus issuances of Equity Shares are dependent upon adequate availability of reserves.\r\nLack of adequate reserves may restrict the company's ability to enhance liquidity of Equity Shares."
+  },
+  {
+   "id": 113,
+   "desc": "The requirements of being a publicly listed company may strain its resources."
+  },
+  {
+   "id": 114,
+   "desc": "The average cost of acquisition of Equity Shares acquired by the company's Promoters may be less than the\r\nIssue Price."
+  }
+ ],
+ "about": "We are engaged in the design, manufacturing and sale of lab-grown diamond studded gold jewellery in India, operating through an integrated business model comprising (i) business-to-business (\"B2B\") manufacturing and distribution to organized retailers, standalone retailers and wholesalers, to support their inventory and design requirements; and (ii) direct-to-consumer (\"D2C\") omnichannel retail operations through our subsidiary, Ayaani Diamonds and Jewellery Private Limited (\"Ayaani\"). Our operations span multiple stages of the jewellery value chain, including procurement and management of raw materials, product design, manufacturing, quality control, distribution, branded retail and direct-to-consumer sales.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 200,
+   "amt": 15000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 2600,
+   "amt": 195000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 2800,
+   "amt": 210000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 66,
+   "shares": 13200,
+   "amt": 990000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 67,
+   "shares": 13400,
+   "amt": 1005000
+  }
+ ],
+ "slug": "nityas-gems-jewellery-ltd"
+}

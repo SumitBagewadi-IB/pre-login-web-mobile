@@ -43,7 +43,7 @@ def stock():
         ('pie', 'Portfolio analytics', 'Monitor, analyse and optimise your investments with real-time performance insights.', ONBOARD, None),
         ('doc', 'Financials and fundamentals', 'Detailed reports, key ratios and company insights to make informed decisions.', ONBOARD, None)], 3),
         sub='Maximise growth with tools, insights and smart investing')
-    body += section('Stocks in focus today', f'<div class="ds-split2"><div><p class="ds-p">IT and pharma names lead the gainers list. Open an account to trade them at ₹11 flat.</p><div class="ds-actions"><a class="ds-btn ds-btn-p" href="{ONBOARD}" data-cta="focus">Open account</a></div><p class="ds-note">Snapshot, {SNAP}. NSE prices, delayed.</p></div>{gain}</div>')
+    body += section('Stocks in focus today', f'<div class="ds-split2"><div><p class="ds-p">IT and pharma names lead the gainers list. Open an account to trade them at ₹11 flat.</p><div class="ds-actions"><a class="ds-btn ds-btn-p" href="{ONBOARD}" data-cta="focus">Open account</a></div><p class="ds-note">Snapshot, {SNAP}.</p></div>{gain}</div>')
     body += section('Know your costs', f'<div class="ds-split2"><div><p class="ds-p">One flat fee, whatever the size of your trade. The charges here are the same ones you will see on your contract note.</p></div>{cost}</div>')
     body += section('Trade on any device', feat_grid([
         ('phone', 'Mobile app', 'Trade, track and invest on the go with the Indiabulls Securities app.', APP, 'Download app'),
@@ -271,14 +271,14 @@ def dlabel(iso):
 def movers():
     faqs = [
         ('What are market movers?', 'Market movers are the stocks with the biggest price changes or trading activity in the day. This page lists the top gainers, top losers, stocks at 52-week highs and lows, and the most traded stocks by volume.'),
-        ('How is the change calculated?', 'Change is the difference between the latest price and the previous close, shown as a percentage. Prices are delayed.'),
+        ('How is the change calculated?', 'Change is the difference between the latest price and the previous close, shown as a percentage. Market prices are market data.'),
         ('Why does volume matter?', 'Volume is the number of shares traded. A big move on high volume shows broad participation, while the same move on low volume can reverse more easily.'),
         ('Can I trade these stocks with Indiabulls?', 'Yes. Open a free Demat account and trade any NSE or BSE stock at ₹11 flat per executed order*.'),
     ]
     head = ['Stock', ('Price (₹)', False), ('Change', False), ('Volume', False)]
     g = table('Top NSE gainers', head, mover_rows(GAINERS), 'ds-sticky1')
     tabsl = ['Gainers', 'Losers', '52-week high', '52-week low', 'Volume']
-    panels = [g + f'<p class="ds-note">Snapshot of the live list, {SNAP}. NSE prices, delayed.</p>']
+    panels = [g + f'<p class="ds-note">Snapshot of the live list, {SNAP}. NSE prices.</p>']
     for k in ['Losers', '52W high', '52W low', 'Volume']:
         panels.append(table(f'{k} (sample)', head, mover_rows(SAMPLE_TABS[k]), 'ds-sticky1') + f'<p class="ds-note">{tag()} Illustrative values until the market data feed is connected.</p>')
     it = sum(1 for x in GAINERS if x[1] in ('TECHM', 'HCLTECH', 'TCS', 'INFY'))
@@ -321,7 +321,7 @@ def indices():
     up = sum(1 for i in INDICES if i[5] > 0)
     best = max(INDICES, key=lambda i: i[5])
     summ = (f'<div class="ds-card"><h2 class="ds-h3" style="margin-top:0">Today’s read</h2><ul class="ds-list"><li><strong>{up} of {len(INDICES)}</strong> listed indices are up.</li>'
-            f'<li><strong>{best[0]}</strong> leads at +{best[5]:.2f}% ({inr(best[3], 2)}).</li><li><strong>Nifty 50</strong> is at {inr(25921.2, 2)}, up 0.87%.</li></ul><p class="ds-note">Snapshot, {SNAP}. NSE, delayed.</p></div>')
+            f'<li><strong>{best[0]}</strong> leads at +{best[5]:.2f}% ({inr(best[3], 2)}).</li><li><strong>Nifty 50</strong> is at {inr(25921.2, 2)}, up 0.87%.</li></ul><p class="ds-note">Snapshot, {SNAP}.</p></div>')
     body = hero('indices', 'Indices', 'Track Nifty 50, sectoral and thematic indices on NSE: last price, day change, open, high, low and where each trades in its day range.', None, lead=False, actions=False, extra=summ,
                 crumbs=[('Home', '/'), ('Markets', None), ('Indices', None)])
     body += section('Key indices', idx_strip(('Nifty 50', 'Nifty 100', 'Nifty IT', 'Nifty Pharma', 'Nifty FMCG', 'Nifty PSU Bank')))

@@ -1,0 +1,341 @@
+{
+ "compDetails": {
+  "ipoId": 64966,
+  "compName": "Value 360 Communications Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1E7Y01018",
+  "slug": "value-360-communications-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-05-04",
+  "endDt": "2026-05-06",
+  "listedDt": "2026-05-11",
+  "allotDt": "2026-05-07",
+  "creditOfShares": "2026-05-08",
+  "initiationOfRefunds": "2026-05-07",
+  "compCategory": "SME",
+  "lowLt": 95,
+  "uppLt": 98,
+  "lotSize": 1200,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 41.69
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 77.13,
+    "totalProfit": 9.9,
+    "totalRevenue": 68.96
+   },
+   {
+    "year": 2025,
+    "totalAssets": 52.92,
+    "totalProfit": 5.73,
+    "totalRevenue": 54.57
+   },
+   {
+    "year": 2024,
+    "totalAssets": 39.97,
+    "totalProfit": 4.06,
+    "totalRevenue": 50.59
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 71.68,
+    "totalProfit": 9,
+    "totalRevenue": 62.46
+   },
+   {
+    "year": 2025,
+    "totalAssets": 49.18,
+    "totalProfit": 5.28,
+    "totalRevenue": 48.64
+   },
+   {
+    "year": 2024,
+    "totalAssets": 37.37,
+    "totalProfit": 3.51,
+    "totalRevenue": 44.45
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-05-04",
+   "qib": 17,
+   "nii": 1.20707506471096,
+   "employee": 0,
+   "retail": 0.769561478933792,
+   "total": 1.18730606488011
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Established Industry Reputation and Client Credibility."
+  },
+  {
+   "id": 2,
+   "desc": "Highly Skilled and Diverse Workforce, led by recognized Industry Experts."
+  },
+  {
+   "id": 3,
+   "desc": "Scalable Business Model with Synergistic Service Offerings."
+  },
+  {
+   "id": 4,
+   "desc": "International Partnerships for Global Growth."
+  },
+  {
+   "id": 5,
+   "desc": "Pioneers in Capitalizing on Industry-Leading Growth Trends"
+  }
+ ],
+ "risks": [
+  {
+   "id": 42,
+   "desc": "The Company, Promoters, Subsidiaries, and Directors are currently involved in ongoing legal proceedings. Any unfavourable outcome in these proceedings could result in liabilities or penalties, which may negatively impact its business, financial performance, cash flows, and reputation."
+  },
+  {
+   "id": 43,
+   "desc": "High Dependency on Public Relations Service Segment for Revenue."
+  },
+  {
+   "id": 44,
+   "desc": "Expansion into AI-led creative content production and media buying introduces significant operational, financial, and execution risks, including capital strain, integration challenges, potentially disrupting profitability and operational efficiency."
+  },
+  {
+   "id": 45,
+   "desc": "The Valuation of proposed investment in Irida Interactive Pvt Ltd is based on future projections and assumptions under DCF method which if not realised may materially affect the accuracy of valuation and investment outcomes."
+  },
+  {
+   "id": 46,
+   "desc": "The company may not be able to effectively integrate the businesses the company acquires, which may adversely affect its ability to achieve the company's growth and business objectives. In addition, acquisitions, including its recent acquisitions, involve numerous risks, any of which could harm its business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 47,
+   "desc": "The company works with multiple clients from various locations, and delays or defaults in their payments could disrupt its cash flows. This may impact the company's working capital and profitability"
+  },
+  {
+   "id": 48,
+   "desc": "The rapidly evolving digital marketing landscape exposes the Company to technological, regulatory, and consumer behaviour risks, requiring constant adaptation and investment to remain competitive while managing rising compliance and operational costs"
+  },
+  {
+   "id": 49,
+   "desc": "The company does not own any of the properties from which the company operates. If the company is unable to renew its current leases or if the company renews them on terms which are detrimental to the Company, the company may suffer a disruption in the company's operations or increased relocating costs, or both, which could adversely affect its business, results of operations, cash flows and financial condition"
+  },
+  {
+   "id": 50,
+   "desc": "Failures in IT systems and infrastructure supporting the company's system and operations could significantly disrupt its operations and have a material adverse effect on the company's business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 51,
+   "desc": "Though the company's tech-driven integrated business model provides the opportunity for clients to engage its synergistic services across verticals through integrating AI and automation, the company may not be able to effectively cross-leverage its diverse offerings to clients due to a variety of reasons outside of the company's control. This may adversely affect its growth prospects."
+  },
+  {
+   "id": 52,
+   "desc": "The company has in past entered into related party transactions and the company may continue to do so in the future."
+  },
+  {
+   "id": 53,
+   "desc": "The Company had negative cash flow in the ten months ended January 31, 2026 and financial year ending on March 31, 2025, March 31, 2024 and March 31, 2023 details of which are given below. Sustained negative cash flow could impact its growth and business."
+  },
+  {
+   "id": 54,
+   "desc": "The company may face negative impacts if existing customers do not renew their contracts or if the company is unable to attract new ones."
+  },
+  {
+   "id": 55,
+   "desc": "Following the listing of the Equity Shares, the company may be subject to surveillance measures, including the Additional Surveillance Measures and Graded Surveillance Measures, imposed by the Stock Exchanges to improve market integrity and protect investor interests."
+  },
+  {
+   "id": 56,
+   "desc": "The company's business revenue is dependent on Top 5 customers."
+  },
+  {
+   "id": 57,
+   "desc": "The company's efforts to diversify its product and service portfolio through growth initiatives may adversely affect the company's business operations, expenses and customer satisfaction."
+  },
+  {
+   "id": 58,
+   "desc": "Attrition of Key Managerial Personnel (KMPs) and Employees."
+  },
+  {
+   "id": 59,
+   "desc": "Delays in filing of certain statutory returns."
+  },
+  {
+   "id": 60,
+   "desc": "The company has certain contingent liabilities and its financial condition and profitability may be adversely affected if any of these contingent liabilities materialize."
+  },
+  {
+   "id": 61,
+   "desc": "The company has a subsidiary namely, Smartube Entertainment Private Limited, who has remained non-operational in recent years even after extending a business loan to it in its initial years."
+  },
+  {
+   "id": 62,
+   "desc": "The company derives a significant portion of its revenues from the sale of the company's services in the states of Maharashtra (23.58%, 25.71%, 23.09% and 21.70%) in the ten months ended January 31, 2026 and Fiscal 2025, Fiscal 2024 and 2023 respectively), Karnataka (17.34%, 16.03%, 15.20%, and 14.76%) in the ten months ended January 31, 2026 and Fiscal 2025, Fiscal 2024 and 2023 respectively), Haryana (28.40%, 17.44%, 17.74%, and 13.83%) in the ten months ended January 31, 2026 and Fiscal 2024 and 2023, respectively), Delhi (10.40%, 16.45%, 13.42%, and 15.40%) in the ten months ended January 31, 2026 and Fiscal 2025, Fiscal 2024 and 2023 respectively) and Uttar Pradesh (6.72%, 9.10%, 10.96%, and 10.37%) in the ten months ended January 31, 2026 and Fiscal 2025, Fiscal 2024 and 2023 respectively). Consequently, any adverse developments affecting its operations in such regions, could have an adverse impact on the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 63,
+   "desc": "There have been certain instances of non-compliances in respect of ROC related filing or payments. (Till stub period)"
+  },
+  {
+   "id": 64,
+   "desc": "The company's efforts to diversify its product and service portfolio through growth initiatives may adversely affect the company's business operations, expenses and customer satisfaction."
+  },
+  {
+   "id": 65,
+   "desc": "The company may faces negative impacts if existing customers do not renew their contracts or if the company is unable to attract new ones."
+  },
+  {
+   "id": 66,
+   "desc": "If the company is unable to attract new customers or the company's existing customers do not allocate a greater portion of their marketing spend to the company, its revenue growth will be adversely affected."
+  },
+  {
+   "id": 67,
+   "desc": "The company's financing agreements include covenants that limit its flexibility in operating the company's business. Failures to meet its obligations, including financial and other covenants under these debt financing arrangements, could negatively impact the company's business, cash flows, results of operations, and financial condition."
+  },
+  {
+   "id": 68,
+   "desc": "The company operates in a competitive industry encompassing multiple competitors. Therefore, its revenues, profits or market share could be affected if the company is unable to compete effectively."
+  },
+  {
+   "id": 69,
+   "desc": "The company's efforts to diversify its product and service portfolio through growth initiatives may adversely affect the company's business operations, expenses and customer satisfaction."
+  },
+  {
+   "id": 70,
+   "desc": "The company may not be able to effectively integrate the businesses the company acquires, which may adversely affect its ability to achieve the company's growth and business objectives. In addition, acquisitions, including its recent acquisitions, involve numerous risks, any of which could harm the company's business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 71,
+   "desc": "The company's international expansion plans to MENA expose the company to several risks, including regulatory complexities, foreign exchange fluctuations, and geopolitical uncertainties. Entering new markets may require significant investments, with no assurance of immediate returns."
+  },
+  {
+   "id": 72,
+   "desc": "The Company engages with consultants and professional advisors from time to time and undertakes actions on the basis of their views from time to time. Any deficiency in their views, and a consequent action of the Company pursuant thereto, may have adverse impact on its business, financial condition and results of operations."
+  },
+  {
+   "id": 73,
+   "desc": "The company has a subsidiary namely, Smartube Entertainment Private Limited, who has remained non-operational in recent years even after extending a business loan to it in its initial years."
+  },
+  {
+   "id": 74,
+   "desc": "If the company is unable to maintain and enhance its brand name and reputation, it may have a material adverse effect on the company's revenue and cost of operations."
+  },
+  {
+   "id": 75,
+   "desc": "Though our tech-driven integrated business model provides the opportunity for clients to engage the company's synergistic services across verticals through integrating AI and automation,the company may not be able to effectively cross-leverage its diverse offerings to clients due to a variety of reasons outside of the company's control. This may adversely affect its growth prospects."
+  },
+  {
+   "id": 76,
+   "desc": "The company's funding requirements and the proposed deployment of Net Proceeds are based on management estimates and the company has not entered into any definitive arrangements to utilize certain portions of the Net Proceeds of the Offer."
+  },
+  {
+   "id": 77,
+   "desc": "Deepening of the company's current operations in West and South India may be subject to competitive pressures, market entry barriers, challenges related to talent acquisition, and infrastructure development, notwithstanding its existing offices in Bangalore and Mumbai, India."
+  },
+  {
+   "id": 78,
+   "desc": "If the company fails to maintain an effective system of internal controls, the company may struggle to manage its financial risks effectively or report the company's financial position accurately, which could have a negative impact on its business and financial results."
+  },
+  {
+   "id": 79,
+   "desc": "The rapidly evolving digital marketing landscape exposes the Company to technological, regulatory, and consumer behaviour risks, requiring constant adaptation and investment to remain competitive while managing rising compliance and operational costs."
+  },
+  {
+   "id": 80,
+   "desc": "The Company's reliance on influencers exposes it to reputational risks, as controversies or negative publicity could directly affect brand perception, client confidence, and market position, despite rigorous due diligence protocols."
+  },
+  {
+   "id": 81,
+   "desc": "Expansion into AI-led creative content production and media buying introduces significant operational, financial, and execution risks, including capital strain, integration challenges, potentially disrupting profitability and operational efficiency."
+  },
+  {
+   "id": 82,
+   "desc": "The Company has issued Equity Shares in the last one year at a price which may be lower than the Issue Price."
+  },
+  {
+   "id": 83,
+   "desc": "The Company's dependence on third-party vendors for key services exposes it to risks related to service quality, vendor performance, technological alignment, and contractual disputes."
+  },
+  {
+   "id": 84,
+   "desc": "The Company's exploration of SaaS-based business models introduces substantial risks related to customer retention, competition, cybersecurity, regulatory compliance, technology infrastructure, and software integration, which could impact long-term profitability and operational stability."
+  },
+  {
+   "id": 85,
+   "desc": "The average cost of acquisition of Equity Shares held by its Promoters could be lower than the Issue Price."
+  },
+  {
+   "id": 86,
+   "desc": "The company faces risks from health crises like epidemics and pandemics, including COVID-19, which could harm its business."
+  },
+  {
+   "id": 87,
+   "desc": "The company's recent conversion from a private limited company to a public limited company may lead to administrative complexities and a failures to update all its agreements, including leave and license agreements for the company's branches, with its new company name, which could adversely affect the company's operations and financial performance."
+  },
+  {
+   "id": 88,
+   "desc": "The company has not paid any dividends in the past, and its ability to pay dividends in the future will depends on factors such as its earnings, financial condition, working capital needs, the performance of the company's acquired businesses, capital expenditures, and the restrictive covenants of its financing arrangements."
+  },
+  {
+   "id": 89,
+   "desc": "The Company has not obtained any insurance coverage to protect itself against certain operating hazards and this may have a material adverse effect on its business."
+  },
+  {
+   "id": 90,
+   "desc": "The company may need to adjust its pricing models to remain competitive. Failing to do so could negatively impact the company's business, cash flows, financial condition, and results of operations."
+  },
+  {
+   "id": 91,
+   "desc": "The company's Promoters, together will continue to retain majority shareholding in the Company after the proposed Initial Public Issue, which will allow them to exercise significant control over the company. The company cannot assure you that its Promoters and Promoter Group members will always act in the best interests of the Company."
+  },
+  {
+   "id": 92,
+   "desc": "The company's Statutory Auditors have not provided any observations in their reports for ten months ended January 31, 2026 and FYs 2025, 2024 and 2023 under the Companies (Auditors Report) Order, 2020."
+  }
+ ],
+ "about": "The Company was founded by Kunal Kishore and Gaurav Patra as an unregistered partnership firm in 2007. Subsequently, a new company was incorporated under the Companies Act, 1956 on April 17, 2009, under the name and style of `Value 360 Communications Private Limited'. Value 360 Communications' PR Communications vertical offers a comprehensive suite of strategic communication services, including Investor Relations, Crisis Communication, Reputation Management, Digital PR Solutions, and End-to-End Campaign Management. The vertical helps brands build credibility, manage stakeholder perception, and maintain a strong media presence.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 235200
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 235200
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3600,
+   "amt": 352800
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 8,
+   "shares": 9600,
+   "amt": 940800
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 9,
+   "shares": 10800,
+   "amt": 1058400
+  }
+ ],
+ "slug": "value-360-communications-ltd"
+}

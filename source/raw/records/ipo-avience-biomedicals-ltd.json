@@ -1,0 +1,473 @@
+{
+ "compDetails": {
+  "ipoId": 94324,
+  "compName": "Avience Biomedicals Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0V9I01017",
+  "slug": "avience-biomedicals-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-06-18",
+  "endDt": "2026-06-22",
+  "listedDt": "2026-06-25",
+  "allotDt": "2026-06-23",
+  "creditOfShares": "2026-06-24",
+  "initiationOfRefunds": "2026-06-24",
+  "compCategory": "SME",
+  "lowLt": 196,
+  "uppLt": 208,
+  "lotSize": 600,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 30.24
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 74.68,
+    "totalProfit": 8.75,
+    "totalRevenue": 52.51
+   },
+   {
+    "year": 2025,
+    "totalAssets": 56.55,
+    "totalProfit": 7.1,
+    "totalRevenue": 45.24
+   },
+   {
+    "year": 2024,
+    "totalAssets": 34.65,
+    "totalProfit": 2.16,
+    "totalRevenue": 23.96
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 58.12,
+    "totalProfit": 6.73,
+    "totalRevenue": 35.31
+   },
+   {
+    "year": 2025,
+    "totalAssets": 43.63,
+    "totalProfit": 5,
+    "totalRevenue": 28.89
+   },
+   {
+    "year": 2024,
+    "totalAssets": 25.63,
+    "totalProfit": 2,
+    "totalRevenue": 16.26
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-06-18",
+   "qib": 196.774122807018,
+   "nii": 427.765560165975,
+   "employee": 0,
+   "retail": 401.356608478803,
+   "total": 355.057471264368
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Experienced Management Team and trained Employees."
+  },
+  {
+   "id": 2,
+   "desc": "Optimal Utilization of Resources."
+  },
+  {
+   "id": 3,
+   "desc": "Quality assurance and control."
+  },
+  {
+   "id": 4,
+   "desc": "Cordial relationships with our clients."
+  }
+ ],
+ "risks": [
+  {
+   "id": 73,
+   "desc": "The pharmaceutical market is subject to extensive regulation and failures to comply with the existing and future regulatory\r\nrequirements in any pharmaceutical market could expose its to litigation or other liabilities, which could adversely affect\r\nthe company reputation, business, financial condition and results of operations."
+  },
+  {
+   "id": 74,
+   "desc": "The company is dependent on certain customers for a portion of its revenues. The loss of any of its major customers dues to any adverse development or significant reduction in business from its major customers may adversely affect the company business, financial condition, results of operations and future prospects."
+  },
+  {
+   "id": 75,
+   "desc": "The company relies on suppliers for medical devices and equipment manufacturers for its trading goods, and also faces risks in sourcing raw materials and components from third parties for the manufacturing and assembly of its medical equipment. Any disruption in the supply of these goods or materials could adversely impact the company business, operations, and financial condition."
+  },
+  {
+   "id": 76,
+   "desc": "The company Financial Statement as Restated are prepared and signed by the Peer Review Auditor who is not Statutory Auditors of its Company as required under the provisions of ICDR."
+  },
+  {
+   "id": 77,
+   "desc": "The company business derives a significant portion of its revenue from the trading sector, and any potential instability in this area could pose a risk to the company overall performance."
+  },
+  {
+   "id": 78,
+   "desc": "The purchase and sale of medical devices and equipment for the company trading activities is significantly dependent on related parties."
+  },
+  {
+   "id": 79,
+   "desc": "Customer orders may experience delays, modifications, cancellations, or may not be fully paid, which could negatively\r\nimpact the company business, financial condition, and operational results."
+  },
+  {
+   "id": 80,
+   "desc": "The company requires sizeable amounts of working capital for its continued operation and growth. The company inability to meet its working capital requirements could has a material adverse effect on the company business, results of operations and financial condition."
+  },
+  {
+   "id": 81,
+   "desc": "The company business depends on the efficient functioning of its manufacturing facilities and assembly units. Although the company has  not received any product-related complaints, occasional machinery breakdowns in the past highlight the importance of regular maintenance and operational enhancements. Any unforeseen obsolescence, damage, theft, or delays in repair could has an adverse impact on the company operations, cash flows, financial condition, and results."
+  },
+  {
+   "id": 82,
+   "desc": "The company import a portion of its raw material supply from China. Restrictions on or import duties relating to materials and\r\nequipment imported for the company manufacturing operations as well as restrictions on or import duties levied on its products in the company export markets may adversely affect its business prospects, financial performance and cash flows."
+  },
+  {
+   "id": 83,
+   "desc": "Quality problems and product liability claims could lead to recalls or safety alerts, reputational harm, adverse verdicts or\r\ncostly settlements, and could has an adverse effect on the company business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 84,
+   "desc": "Restrictions on import and an increase in shipment cost may adversely impact the company business, cash flows and results of\r\noperations."
+  },
+  {
+   "id": 85,
+   "desc": "The company relies on limited suppliers for its products, loss of these suppliers may has an adverse effect on the company business, results of\r\noperations and financial conditions."
+  },
+  {
+   "id": 86,
+   "desc": "The Company has reported negative cash flows in the recent period. Negative cash flows in the future could adversely affect\r\nits results of the company operations and financial condition."
+  },
+  {
+   "id": 87,
+   "desc": "The company has in the past entered into related party transactions and its may continue to does so in the future."
+  },
+  {
+   "id": 88,
+   "desc": "The company revenue is significantly concentrated in its top five states, contributing a major portion of its total revenue. Any\r\nadverse economic, regulatory, or operational developments in these key regions could materially impact the company business\r\nperformance, revenue generation, and overall financial results."
+  },
+  {
+   "id": 89,
+   "desc": "The company has undertaken material acquisitions in the past, and there is no assurance that these acquisitions will yield the intended\r\nbenefits."
+  },
+  {
+   "id": 90,
+   "desc": "Any change in Government policies or reduction in tender-based opportunities may affect the company business operations and\r\nfinancial performance."
+  },
+  {
+   "id": 91,
+   "desc": "The company business has experienced employee attrition over the past three financial years and the stub period, which may impact\r\noperational continuity and increase recruitment and training costs. High turnover could also affect the retention of key\r\ntalent and expertise critical to its growth and performance."
+  },
+  {
+   "id": 92,
+   "desc": "Under-utilization of the company manufacturing facilities could adversely affect its business operations and financial performance."
+  },
+  {
+   "id": 93,
+   "desc": "Delay in registration of Products in multiple geographical locations across the world may affect the company revenue generation and\r\noverall financial performance."
+  },
+  {
+   "id": 94,
+   "desc": "The company products has Shelf-Life, any inability on its part to deliver the company products at the right time in the markets could has a material adverse effect on its business and financial condition."
+  },
+  {
+   "id": 95,
+   "desc": "The Objects of the Issue for which funds are being raised, are based on the company management estimates and any bank or financial institution or any independent agency has not appraised the same. The deployment of funds in the project is entirely at its discretion, based on the parameters as mentioned in the chapter titles \"Objects of the Issue\"."
+  },
+  {
+   "id": 96,
+   "desc": "The company does not own the premises of its Registered, Industrial Premises and Godowns."
+  },
+  {
+   "id": 97,
+   "desc": "Certain of the company Promoter group are in businesses similar to its and has interests in certain companies, which are in similar businesses to the company, and this may result in potential conflict of interest with its."
+  },
+  {
+   "id": 98,
+   "desc": "The Company has availed unsecured loans which is repayable on demand. Any demand from lenders for repayment of such\r\nunsecured loans may adversely affect its cash flows."
+  },
+  {
+   "id": 99,
+   "desc": "Product liability claims and product recalls could harm the company reputation, business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 100,
+   "desc": "The company has certain outstanding litigation involving its company, promoters, directors. Any adverse outcome of which may adversely affect the company business, reputation and results of operations."
+  },
+  {
+   "id": 101,
+   "desc": "The company faces foreign exchange risk, which may negatively affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 102,
+   "desc": "The company is subject to stringent domestic and foreign regulations, and any failures to obtain, renew, or maintain requisite\r\napprovals, or any adverse regulatory action, may materially and adversely affect its business, results of operations, and\r\nfinancial condition."
+  },
+  {
+   "id": 103,
+   "desc": "The company revenue is dependent on the maintenance of existing product lines and service relationships, as well as the market acceptance of new products, services, and innovations."
+  },
+  {
+   "id": 104,
+   "desc": "The company success depends on stable and reliable logistics and transportation infrastructure. Disruption of logistics and\r\ntransportation services could impair the ability of its suppliers to deliver raw materials or the company ability to deliver products to its customers and/ or increase the company transportation costs, which may adversely affect its operations."
+  },
+  {
+   "id": 105,
+   "desc": "None of the company Directors has any prior experience of being a director in any other listed company in India."
+  },
+  {
+   "id": 106,
+   "desc": "The issuer company does not has any comparable Indian listed peers & the peers which has been disclosed in the red\r\nherring prospectus may has a different business model as compared to the company."
+  },
+  {
+   "id": 107,
+   "desc": "While the company has not received product-related complaints, past machinery breakdowns highlight the need for continuous\r\noperational improvements."
+  },
+  {
+   "id": 108,
+   "desc": "There are certain instances of delays in payment of statutory dues by the company. Any further delays in payment of statutory dues\r\nmay attract financial penalties from the respective government authorities and in turn may has a material adverse impact\r\non its financial condition and cash flows."
+  },
+  {
+   "id": 109,
+   "desc": "Certain delays and discrepancies has been detected in its statutory records, as well as in records related to the submission\r\nof returns and statutory expenses to the concerned Registrar of Companies."
+  },
+  {
+   "id": 110,
+   "desc": "The company expansion plan relating to installation of additional plant and machinery and construction of building is subject to the risk of unanticipated delays in implementation and cost overruns."
+  },
+  {
+   "id": 111,
+   "desc": "The products that the company commercialize may not perform as expected which could adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 112,
+   "desc": "Any variation in the utilization of the Net Proceeds as disclosed in this Red Herring Prospectus shall be subject to certain\r\ncompliance requirements, including prior approval of the shareholders of the Company."
+  },
+  {
+   "id": 113,
+   "desc": "Significant challenges or delays in the Company's innovation and development of new products, technologies, and\r\nindications could adversely impact its long-term success."
+  },
+  {
+   "id": 114,
+   "desc": "The company international operations expose its to complex management, legal, tax and economic risks, which could adversely affect the company business, financial condition and results of operations. Further, its is required to comply with the applicable regulations of the markets where the company export its products as well as obtain registrations to enable export of the company products to other jurisdictions."
+  },
+  {
+   "id": 115,
+   "desc": "The company inability to maintain an optimal level of Stock for its business may impact the company operations adversely."
+  },
+  {
+   "id": 116,
+   "desc": "Non-compliance with and changes in, safety, health, environmental and labour laws and other applicable regulations, may\r\nadversely affect the company business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 117,
+   "desc": "Its relies on professional staff to be appointed by the company for the Research and Development Activities."
+  },
+  {
+   "id": 118,
+   "desc": "The company is required to obtain, renew or maintain certain statutory and regulatory permits and approvals required to operates the company business and if its fail to does so in a timely manner or at all and the company business, financial conditions, results of operations, and cash flows may be adversely affected."
+  },
+  {
+   "id": 119,
+   "desc": "The company operations is concentrated in a geographic area, primarily in Uttar Pradesh, Delhi and Haryana. As a result, any\r\nlocalized social unrest, natural disasters, or similar events could has a significant adverse impact on its business and\r\nfinancial performance."
+  },
+  {
+   "id": 120,
+   "desc": "The company also sell its products through network of distributors and dealers and any inability to expand or effectively manage its \r\ngrowing distribution and sales network may has an adverse effect on the company business, results of operations and financial condition."
+  },
+  {
+   "id": 121,
+   "desc": "Brand recognition is important to the success of the company business, and its inability to build and maintain the company brand names will harm its business, financial condition, and results of operation."
+  },
+  {
+   "id": 122,
+   "desc": "After conversion of Company into public limited the company is required to update the name of its company in some of the statutory approvals, certificates, licenses and registrations dues to the change of Status of the Company."
+  },
+  {
+   "id": 123,
+   "desc": "The company also engage contract labour for carrying out certain functions of the business operations."
+  },
+  {
+   "id": 124,
+   "desc": "If the Company is unable to protect its intellectual property, or if the Company infringes on the intellectual property rights\r\nof others, its business may be adversely affected."
+  },
+  {
+   "id": 125,
+   "desc": "The company does not has long term contracts or exclusive arrangements with any of its suppliers, and a significant increase in the cost of, or a shortfall in the availability, or deterioration in the quality, of such input materials could has an adverse effect on the company business and results of operations."
+  },
+  {
+   "id": 126,
+   "desc": "The company Promoters play key role in its functioning and the company heavily relies on their knowledge and experience in operating its business and therefore, it is critical for the company business that its promoters remain associated with the company."
+  },
+  {
+   "id": 127,
+   "desc": "The company success depends significantly on its Promoters, and Key Management Personnel. The loss of their services may has  a material adverse effect on its business, financial condition and results of operations."
+  },
+  {
+   "id": 128,
+   "desc": "The company faces competition from organized and unorganized competitors and its inability to compete effectively may has a material adverse impact on the company business, financial condition and results of operations."
+  },
+  {
+   "id": 129,
+   "desc": "The company faces competition and may not be able to keep pace with the rapid technological changes in the industry."
+  },
+  {
+   "id": 130,
+   "desc": "The company has been recently converted into public limited company and any non-compliance with the provisions of Companies Act, 2013 may attract penalties against its Company which could impact the company financial and operational performance and reputation."
+  },
+  {
+   "id": 131,
+   "desc": "The company insurance coverage may not adequately protect its against all losses or the insurance cover may not be available for all the losses depending on the insurance policy, which could adversely affect business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 132,
+   "desc": "Any failures to comply with financial and other restrictive covenants imposed on its under the company financing agreements may affect its operational flexibility, business, results of operations and prospects."
+  },
+  {
+   "id": 133,
+   "desc": "The company ability to maintain its competitive position and to implement the company business strategy is dependent to significant extent on its senior management team and other key personnel, in particular, the company Promoters."
+  },
+  {
+   "id": 134,
+   "desc": "The company Promoters and Directors has interest in its Company, other than reimbursement of expenses incurred or\r\nremuneration."
+  },
+  {
+   "id": 135,
+   "desc": "The company Promoters and members of the Promoter Group has significant control over the Company and has the ability to\r\ndirect its business and affairs; their interests may conflict with your interests as a shareholder."
+  },
+  {
+   "id": 136,
+   "desc": "The average cost of acquisition of Equity Shares held by the company Promoters may be less than the Issue Price."
+  },
+  {
+   "id": 137,
+   "desc": "The company has not made any alternate arrangements for meeting its capital requirements for the Objects of the issue. Further the company has not identified any alternate source of financing the `Objects of the Issue'. Any shortfall in raising / meeting the same could adversely affect its growth plans, operations and financial performance."
+  },
+  {
+   "id": 138,
+   "desc": "Misconduct by the company employees or failures of its internal processes could harm the company by impairing its ability to attract and retain customers."
+  },
+  {
+   "id": 139,
+   "desc": "The company failures to manage growth effectively may adversely impact its business, results of operations and financial condition."
+  },
+  {
+   "id": 140,
+   "desc": "The company is dependent on third parties for the supply of utilities, such as water and electricity, at its manufacturing facilities and any disruption in the supply of such utilities could adversely affect the company operations."
+  },
+  {
+   "id": 141,
+   "desc": "Improper handling of the company products, or spoilage of and damage to its products, could damage the company reputation and has an adverse effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 142,
+   "desc": "The Company has not entered any long-term contracts with any of its customers and the company typically operates based on\r\nContracts/ orders. Inability to maintain regular order flow would adversely impact its revenues and profitability."
+  },
+  {
+   "id": 143,
+   "desc": "The Company's failures to maintain the quality standards of the Service could adversely impact its business, results of\r\noperations and financial condition."
+  },
+  {
+   "id": 144,
+   "desc": "The company is exposed to the risk of delays or non-payment by its clients and other counter parties, which may also result in cash\r\nflow mismatches."
+  },
+  {
+   "id": 145,
+   "desc": "The company ability to grow its business depends on the company relationships with its customers and any adverse changes in these relationships, or the company inability to enter new relationships and thereby expand its customer network, could negatively affect the company business and results of operations."
+  },
+  {
+   "id": 146,
+   "desc": "The company may not be successful in implementing its business strategies."
+  },
+  {
+   "id": 147,
+   "desc": "The company future funds requirements, in the form of issue of capital or securities and/or loans taken by its, may be prejudicial to the interest of the shareholders depending upon the terms on which they are eventually raised."
+  },
+  {
+   "id": 148,
+   "desc": "There is no monitoring agency appointed by the Company and the deployment of funds are at the discretion of its \r\nManagement and the company Board of Directors, though it shall be monitored by its Audit Committee."
+  },
+  {
+   "id": 149,
+   "desc": "If the company is unable to source business opportunities effectively, its may not achieve the company financial objectives."
+  },
+  {
+   "id": 150,
+   "desc": "The company ability to pay dividends in the future will depends upon its future earnings, financial condition, cash flows, working capital requirements, capital expenditure and restrictive covenants in the company financing arrangements."
+  },
+  {
+   "id": 151,
+   "desc": "Industry information included in this Red Herring Prospectus has not been derived from any industry report, the industry\r\nrelated information has been used from third party reports and websites. There can be no assurance that such third-party\r\nstatistical, financial, and other industry information is either complete or accurate."
+  },
+  {
+   "id": 152,
+   "desc": "The Equity Shares has never been publicly traded, and, after the Issue, the Equity Shares may experience price and volume\r\nfluctuations, and an active trading market for the Equity Shares may not develop. Further, the price of the Equity Shares\r\nmay be volatile, and you may be unable to resell the Equity Shares at or above the Issue Price, or at all."
+  },
+  {
+   "id": 153,
+   "desc": "The sale of Equity Shares by the company Promoters or other significant shareholder(s) may adversely affect the trading price of the Equity Shares."
+  },
+  {
+   "id": 154,
+   "desc": "There is restrictions on daily movements in the price of the Equity Shares, which may adversely affect a shareholder's\r\nability to sell, or the price at which it can sell, Equity Shares at a particular point in time."
+  },
+  {
+   "id": 155,
+   "desc": "The company may need additional capital and its may not be able to obtain it, which could adversely affect the company liquidity and financial position."
+  },
+  {
+   "id": 156,
+   "desc": "Failures to maintain confidential information of the company customers could adversely affect its results of operations or damage the company reputation."
+  },
+  {
+   "id": 157,
+   "desc": "If the company is unable to establish and maintain an effective system of internal controls and compliances, its business and\r\nreputation could be adversely affected."
+  }
+ ],
+ "about": "Recognized under the Make in India Mission initiated by Prime Minister Narendra Modi, The Company commenced its journey by producing essential diagnostic kits like Viral Transport Media (VTM), Covid, HIV, HBs AG, Malaria, Dengue and others aimed at aiding medical institutions with affordable and good quality solutions.\r\n\r\nAvience Biomedicals has expanded its product range from IVD rapid test kits to include a comprehensive line of medical devices such as Serology products, Biochemistry Analyser and Biochemistry Reagents, showcasing a dedication to addressing various healthcare needs.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 1200,
+   "amt": 249600
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 1200,
+   "amt": 249600
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 1800,
+   "amt": 374400
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 8,
+   "shares": 4800,
+   "amt": 998400
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 9,
+   "shares": 5400,
+   "amt": 1123200
+  }
+ ],
+ "slug": "avience-biomedicals-ltd"
+}

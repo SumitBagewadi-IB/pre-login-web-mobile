@@ -1,0 +1,410 @@
+{
+ "compDetails": {
+  "ipoId": 35975,
+  "compName": "SFC Environmental Technologies Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0PKN01028",
+  "slug": "sfc-environmental-technologies-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-10-27",
+  "endDt": "2026-10-29",
+  "listedDt": "2026-11-03",
+  "allotDt": "2026-10-30",
+  "creditOfShares": "2026-11-02",
+  "initiationOfRefunds": "2026-11-02",
+  "compCategory": "Mainboard",
+  "lowLt": 313,
+  "uppLt": 330,
+  "lotSize": 45,
+  "exchange": [
+   "NSE",
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 667.53
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 1323.43,
+    "totalProfit": 154.36,
+    "totalRevenue": 803.63
+   },
+   {
+    "year": 2025,
+    "totalAssets": 999.47,
+    "totalProfit": 144.06,
+    "totalRevenue": 697.86
+   },
+   {
+    "year": 2024,
+    "totalAssets": 905.82,
+    "totalProfit": 141.61,
+    "totalRevenue": 658.39
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 1082.63,
+    "totalProfit": 134.14,
+    "totalRevenue": 558.85
+   },
+   {
+    "year": 2025,
+    "totalAssets": 817.22,
+    "totalProfit": 129.57,
+    "totalRevenue": 474.4
+   },
+   {
+    "year": 2024,
+    "totalAssets": 741.91,
+    "totalProfit": 134.68,
+    "totalRevenue": 521.92
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-10-27",
+   "qib": 18.81,
+   "nii": 12.81,
+   "employee": 0,
+   "retail": 2.71,
+   "total": 9.47
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Technology driven market leadership as a key player in the wastewater treatment market."
+  },
+  {
+   "id": 2,
+   "desc": "Vertical integration through constant innovation and use of technology."
+  },
+  {
+   "id": 3,
+   "desc": "Well-positioned to capture market opportunities in the solid waste treatment segment."
+  },
+  {
+   "id": 4,
+   "desc": "High proportion of repeat business with strong order book."
+  },
+  {
+   "id": 5,
+   "desc": "Track record of consistent performance and strong financial profile."
+  },
+  {
+   "id": 6,
+   "desc": "Proven management experience and leadership."
+  }
+ ],
+ "risks": [
+  {
+   "id": 64,
+   "desc": "The company's revenues and operations are dependent upon technology. Failures of these technologies, failures to\r\nupgrade or innovate these technologies or failures to identify and develop new technologies could have an\r\nadverse impact on the company's results of operations. The company's products may be displaced by newer technology and any\r\ninability or failures to adapt to technological developments, the evolving competitive landscape or industry\r\ntrends could harm the company's business and competitiveness."
+  },
+  {
+   "id": 65,
+   "desc": "$2c"
+  },
+  {
+   "id": 66,
+   "desc": "The company derives a significant part of its revenue from the company's top 10 customers and the company does not have long term\r\ncontracts with most of these customers. If one or more of such customers choose not to source their\r\nrequirements from the company or to terminate its long-term contracts, the company's business, results of operations and\r\nfinancial condition may be adversely affected."
+  },
+  {
+   "id": 67,
+   "desc": "Any failures to comply with trade restrictions such as economic sanctions and export controls or with antibribery\r\nand anti-corruption frameworks instituted by government authorities or international\r\norganizations, such as multilateral development banks, may restrict the company's ability to participate in projects,\r\nand could negatively impact its reputation and results of operations."
+  },
+  {
+   "id": 68,
+   "desc": "The company has had negative cash flows from operating activities in the certain past periods / fiscals and may\r\ncontinue to have negative cash flows in the future."
+  },
+  {
+   "id": 69,
+   "desc": "The company's business has grown, including its revenue from operations that has grown at a CAGR of 10.56%\r\nfrom Rs.6,574.95 million in Fiscal 2024 to Rs.8,036.29 million in Fiscal 2026, and the company may fails to manage its\r\ngrowth effectively."
+  },
+  {
+   "id": 70,
+   "desc": "Certain of the company's corporate records and filings are not traceable or have certain discrepancies. Its cannot\r\nassure you that regulatory proceedings or actions will not be initiated against the company in the future and its will\r\nnot be subject to any penalty imposed by the competent regulatory authority in this regard."
+  },
+  {
+   "id": 71,
+   "desc": "The Company is involved in certain legal proceedings. Any adverse decision in such proceedings may\r\nrender the company liable to liabilities / penalties and may adversely affect its business, financial condition, results\r\nof operations and cash flows."
+  },
+  {
+   "id": 72,
+   "desc": "The company's Subsidiaries, Hindustan Waste Treatment Private Limited, Vasudha Waste Treatment Private Limited,\r\nFine Aeration Systems Private Limited and Pentagen Biofuels Private Limited, Sustainyx Smart Solution\r\nPrivate Limited (formerly Navitas Waste Treatment Private Limited) and SFC Umwelttechnik GmbH have\r\navailed unsecured loans from the Company that may be recalled at any time and the Subsidiaries may not\r\nhave adequate funds to make timely payments or at all."
+  },
+  {
+   "id": 73,
+   "desc": "The company has high working capital requirements, and may requires additional financing to meet those\r\nrequirements, which could have a material adverse effect on its results of operations, cash flows and\r\nfinancial condition. The working capital as a percentage of total revenue from operations was 561.06%,\r\n65.19%, 63.51% and 39.94% for the three months period ended June 30, 2026 and Fiscals 2026, 2025\r\nand 2024, respectively."
+  },
+  {
+   "id": 74,
+   "desc": "The Company has experienced an increase in its cash conversion cycle and may experience longer cash\r\nconversion cycles in the future."
+  },
+  {
+   "id": 75,
+   "desc": "The company requires substantial capital expenditure / investment and working capital requirements in relation to\r\nits SWT business operations and may requires additional financing including working capital to meet\r\nthose requirements, which could have a material adverse effect on the company's results of operations, cash flows\r\nand financial condition."
+  },
+  {
+   "id": 76,
+   "desc": "The company's Subsidiaries, SFC Umwelttechnik GmbH, Hindustan Waste Treatment Private Limited (\"HWTPL\")\r\nand Vasudha Waste Treatment Private Limited (\"VWTPL\") have been, and continue to be, involved in\r\nmaterial legal proceedings or have received show cause notices from statutory or regulatory authorities,\r\nand an adverse outcome in any such matters may expose them to financial liabilities."
+  },
+  {
+   "id": 77,
+   "desc": "Delays in receiving payment of outstanding dues from third parties may affect the company's financial condition\r\nand results of operations. The Company experienced an increase in trade receivable days from 197 days\r\nas on March 31, 2024, to 262 days as on March 31, 2025, to 282 days as on March 31, 2026 and to 443\r\ndays as on June 30, 2026."
+  },
+  {
+   "id": 78,
+   "desc": "The company has certain contingent liabilities which, if materialized, may adversely affect its financial condition."
+  },
+  {
+   "id": 79,
+   "desc": "The company depends on a few suppliers for the supply of majority of its raw materials and the company does not have continuing\r\nand exclusive supply agreements with all of them. Any interruptions in the supply of raw materials,\r\nfluctuations in raw material prices or any failures by the company's suppliers to make timely delivery of raw materials\r\ncould adversely affect its business, results of operations and financial conditions."
+  },
+  {
+   "id": 80,
+   "desc": "The assets the company operates, and the handling and treatment of waste expose it to safety, operational and other risks, including the risk of personal injury to the company's employees or third parties. Failures to limit its exposure\r\nto such risks may subject the company to significant disruptions in its business, legal and regulatory actions, costs,\r\nand liabilities and could have an adverse impact on the company's results of operations."
+  },
+  {
+   "id": 81,
+   "desc": "Failures by third parties to supply, manufacture or deliver materials and components according to schedules, prices, quality, and volumes that are acceptable to the company, or its inability to manage these materials\r\nand parts effectively may lead to delays in delivery of technology solutions to the company's customers, resulting in\r\nan adverse effect on its business, sales, and the company's ability to retain and expand its base of customers."
+  },
+  {
+   "id": 82,
+   "desc": "The SWT projects the company operates have been awarded primarily through competitive bidding process and its\r\nbids may not always be accepted. The company may not be able to qualify for, compete and win projects, which\r\ncould adversely affect its business and results of operations. Further, the company's ability to negotiate the standard\r\nform of contracts for its projects may be limited and certain unusual or onerous provisions may be\r\nimposed on the company, which may restrict its flexibility in undertaking the company's business and thereby affect the\r\nefficient execution and profitability of its projects."
+  },
+  {
+   "id": 83,
+   "desc": "Under-utilization of the company's manufacturing and installed waste treatment capacities, and an inability to\r\neffectively utilize its current capacities could have an adverse effect on the company's business, prospects and future\r\nfinancial performance."
+  },
+  {
+   "id": 84,
+   "desc": "Orders in the company order book may be delayed, modified or cancelled, which may have an adverse impact on\r\nits business, results of operations and cash flows."
+  },
+  {
+   "id": 85,
+   "desc": "The company has incurred indebtedness and are required to comply with certain restrictive covenants under its\r\nfinancing agreements. Any non-compliance may lead to, amongst others, accelerated repayment schedule, enforcement of security and suspension of further drawdowns, which may adversely affect the company's business,\r\nresults of operations, financial condition and cash flows."
+  },
+  {
+   "id": 86,
+   "desc": "The company has experienced delays in payment of certain statutory dues including employee state insurance\r\ncorporation contributions, provident fund contributions and income tax payments in the past."
+  },
+  {
+   "id": 87,
+   "desc": "The company's Directors and Promoters may enters into ventures which are in businesses similar to the company."
+  },
+  {
+   "id": 88,
+   "desc": "The company has entered, and will continue to enters, into related party transactions which may involve conflicts of\r\ninterest. Further, the company's Promoters, Directors and Key Managerial Personnel have interests in it other than\r\nreimbursement of expenses incurred and normal remuneration or benefits."
+  },
+  {
+   "id": 89,
+   "desc": "In addition to the existing indebtedness availed by the company's Subsidiary, Vasudha Waste Treatment Private\r\nLimited (\"VWTPL\"), it may incur further indebtedness during its business operations and there can be\r\nno assurance that it will be able to service the existing and/or additional indebtedness."
+  },
+  {
+   "id": 90,
+   "desc": "The success of the company's business operations is dependent on its key managerial personnel, including the company's\r\nsenior management as well as its ability to attract, train and retain such employees. If the company lose key members of its management team or are unable to attract and retain executives, key personnel and\r\nemployees the company need to support its operations and growth, the company's business and future growth prospects may\r\nbe harmed."
+  },
+  {
+   "id": 91,
+   "desc": "Failures to effectively treat emerging contaminants or failures of the company's treatment systems or spills causing\r\ndischarge of untreated or partially treated wastes can lead to various damages including environmental\r\ndamage and thereby adversely affect its business, financial condition, results of operations or prospects."
+  },
+  {
+   "id": 92,
+   "desc": "The company's facilities are dependent on adequate and uninterrupted supplies of electricity, water and fuel; shortage\r\nor disruption in electricity, water or fuel supplies may lead to disruption in operations, higher operating\r\ncost and consequent decline in operating margins."
+  },
+  {
+   "id": 93,
+   "desc": "The company has undertaken, and may continue to undertake, strategic acquisitions, joint ventures and\r\ninvestments, which may not perform in line with its expectations or may be prone to other contingencies."
+  },
+  {
+   "id": 94,
+   "desc": "The launch of the company's new business segment i.e. wastewater recycling & reuse (\"WRR\"), if proven to be\r\nunsuccessful could affect its growth plans which could adversely affect the company's business, results of\r\noperations, financial condition and cash flows."
+  },
+  {
+   "id": 95,
+   "desc": "The company's SWT business largely depends on governmental agencies (including oil marketing companies) and\r\nthe loss of such business or a termination / non-renewal of contracts by such government agencies\r\n(including oil marketing companies) will have a significantly adverse impact on its business. The changes\r\nin government priorities, budget constraints, or changes in policy related to Wastewater treatment and\r\nSolid Waste Treatment could adversely affect the company's overall business and results of operations."
+  },
+  {
+   "id": 96,
+   "desc": "The objects of the Fresh Issue include funding working capital requirements, which is based on certain\r\nassumptions and estimates. Any failures in arranging adequate working capital for the company operations may\r\nadversely affect its business, results of operations, cash flows and financial conditions."
+  },
+  {
+   "id": 97,
+   "desc": "The company is subject to certain obligations under its agreements with the company's customers, and a failures to comply\r\nwith the specifications prescribed under such agreements may lead to loss of business from such\r\ncustomers, invocation of its warranty claims and indemnity obligations, and could negatively impact the company's\r\nreputation, business prospects, cash flows and results of operations."
+  },
+  {
+   "id": 98,
+   "desc": "The company may be liable for the non-performance of its consortium or joint venture partners."
+  },
+  {
+   "id": 99,
+   "desc": "Certain of the company's immovable properties, where some of its manufacturing units are located, are leased. If\r\nthe company is unable to renew existing leases or relocate its operations on commercially reasonable terms, there\r\nmay be an adverse effect on the company's business, financial condition and operations."
+  },
+  {
+   "id": 100,
+   "desc": "The company's Statutory Auditors have included certain remarks (not in the nature of qualifications) in their\r\nIndependent Auditors Report on the Consolidated Financial Statement and Standalone Financial\r\nStatement for financial years ended March 31, 2026, March 31, 2025 and March 31, 2024. There can be\r\nno assurance that any similar remarks will not form part of the company's financial statements for the future fiscal\r\nperiods."
+  },
+  {
+   "id": 101,
+   "desc": "The company failures to raise additional capital or generates cash flows necessary to expand its operations and\r\ninvest in new technologies in the future could reduce the company's ability to compete successfully and harm its\r\nresults of operations or cause the company to curtail or cease its operations."
+  },
+  {
+   "id": 102,
+   "desc": "The company's actual cost in executing an SWT contract may vary substantially from the assumptions underlying\r\nits bid. The company may be unable to recover all or some of the additional expenses, which may have an adverse\r\neffect on its business, financial condition, results of operations, and prospects."
+  },
+  {
+   "id": 103,
+   "desc": "The company's employ a significant number of personnel in its business operations which are a substantial part of\r\nthe company's total expenses and are susceptible to risks relating to compliance with labour laws and its operations\r\ncould be adversely affected by labour shortages, strikes, work stoppages or increased wage demands by\r\nthe company's employees or any other kind of disputes with its employees."
+  },
+  {
+   "id": 104,
+   "desc": "The company is exposed to significant cost variations on fixed-rate contracts."
+  },
+  {
+   "id": 105,
+   "desc": "The company is dependent on R&D for its future success. While the company does not have any formal R&D programme in\r\nplace currently, if the company does not successfully develop new products or continue its product portfolio\r\nexpansion in a timely and cost-effective manner, the company's business, financial condition, cash flows and results\r\nof operations may be adversely affected."
+  },
+  {
+   "id": 106,
+   "desc": "Information relating to capacity utilization of the company's manufacturing facilities and operational plants\r\nincluded in this Red Herring Prospectus are based on various assumptions and estimates. Underutilization\r\nof the company's capacities and an inability to effectively utilize such capacities may have an adverse\r\neffect on its business and future financial performance."
+  },
+  {
+   "id": 107,
+   "desc": "The company's WWT operations in India experience seasonality, and any disruptions or underperformance during\r\nseasonal periods could negatively affect its results of operations and financial condition."
+  },
+  {
+   "id": 108,
+   "desc": "The company's growth may be negatively impacted by macroeconomic factors."
+  },
+  {
+   "id": 109,
+   "desc": "The company's business and prospects may be adversely affected by negative publicity or damage to its reputation."
+  },
+  {
+   "id": 110,
+   "desc": "In the event the company fails to obtain, maintain or renew its statutory and regulatory licenses, permits and\r\napprovals required to operates the company's business, including due to any default on the part of the owners of the\r\nproperties its lease, the company's business, cash flows and results of operations may be adversely affected."
+  },
+  {
+   "id": 111,
+   "desc": "The company's inability to protect or use its intellectual property rights may adversely affect the company's business. Its may\r\nalso unintentionally infringe upon the intellectual property rights of others, any misappropriation of\r\nwhich could harm the company's competitive position."
+  },
+  {
+   "id": 112,
+   "desc": "The company operates in a competitive business environment. Competition from existing players and new entrants\r\nand consequent pricing pressures could have a material adverse effect on its business growth and\r\nprospects, financial condition and results of operations. Further, if the company's competitors are able to improve\r\nthe efficiency of their manufacturing processes and thereby offer their products at lower prices, its\r\nrevenues and profitability may decline."
+  },
+  {
+   "id": 113,
+   "desc": "Industry information included in this Red Herring Prospectus has been derived from an industry report\r\nprepared by Frost & Sullivan (India) Private Limited (\"F&S\"), exclusively commissioned and paid for by\r\nthe Company for the purpose of this Offer."
+  },
+  {
+   "id": 114,
+   "desc": "The information included in this Red Herring Prospectus in relation to the company's listed peers may not be\r\ncomparable and it may be difficult to benchmark and evaluate its financial performance against other\r\noperators who operates in the same industry as the company."
+  },
+  {
+   "id": 115,
+   "desc": "The company's Promoters, Sandeep Sudhakar Asolkar and Priya Sandeep Asolkar have provided personal\r\nguarantees for the lending facilities availed by the Company, its Subsidiaries, Hindustan Waste\r\nTreatment Limited (\"HWTPL\") & Pentagen Biofuels Private Limited (\"PBPL\") and the company's Promoter Group\r\nentity, Asolkar Tradecraft Private Limited (\"ATPL\"). The Promoters may provide additional guarantees\r\nin the future and any failures or default in repaying such loans could trigger repayment obligations on the company's\r\nPromoters, which may also impact its Promoters ability to effectively service their obligations as the company's\r\nPromoters and thereby, adversely impact its business and operations."
+  },
+  {
+   "id": 116,
+   "desc": "The company's insurance coverage may not be adequate to protect it against all potential losses, which may have a\r\nmaterial adverse effect on the company's business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 117,
+   "desc": "Failures or disruption of the company's IT systems, or cybersecurity breaches or similar disruptions, may adversely\r\naffect its business, financial condition, results of operations and prospects."
+  },
+  {
+   "id": 118,
+   "desc": "The company failures to keep its technical knowledge confidential could erode the company's competitive advantage."
+  },
+  {
+   "id": 119,
+   "desc": "The company conduct transactions in foreign currencies and are exposed to risks associated with foreign exchange\r\nrate fluctuations."
+  },
+  {
+   "id": 120,
+   "desc": "The company's ability to access capital at attractive costs depends on its credit ratings. Non-availability of credit ratings\r\nor a downgrade of the company's rating may restrict its access to capital and thereby adversely affect the company's business and\r\nresults of operations."
+  },
+  {
+   "id": 121,
+   "desc": "The company relies on contract labour for carrying out certain of its operations and the company may be held responsible for\r\npaying the wages of such workers, if the independent contractors through whom such workers are hired\r\ndefault on their obligations, and such obligations could have an adverse effect on the company's results of operations,\r\ncash flows and financial condition."
+  },
+  {
+   "id": 122,
+   "desc": "The company has presented certain supplemental information of its performance and liquidity which is not prepared\r\nunder or required under Ind AS."
+  },
+  {
+   "id": 123,
+   "desc": "The company cannot assure payment of dividends on the Equity Shares in the future."
+  },
+  {
+   "id": 124,
+   "desc": "The company is exposed to a variety of risks associated with safety, security and crisis management."
+  },
+  {
+   "id": 125,
+   "desc": "The company will not receive any proceeds from the Offer for Sale portion."
+  },
+  {
+   "id": 126,
+   "desc": "The objects of the Fresh Issue for which the funds are being raised have not been appraised by any bank\r\nor financial institutions. Any variation in the utilization of the company's Net Proceeds as disclosed in this Red\r\nHerring Prospectus would be subject to certain compliance requirements, including prior Shareholders\r\napproval."
+  },
+  {
+   "id": 127,
+   "desc": "The company may not be able to derives the expected benefits of the deployment of the Net Proceeds, in a timely\r\nmanner, or at all."
+  },
+  {
+   "id": 128,
+   "desc": "Any variation in the utilisation of the Net Proceeds would be subject to certain compliance requirements,\r\nincluding prior shareholders approval."
+  },
+  {
+   "id": 129,
+   "desc": "The company's Promoters will continue to retain significant shareholding in the Company after the Offer, which will\r\nallow them to exercise influence over the company."
+  },
+  {
+   "id": 130,
+   "desc": "This Red Herring Prospectus also contains forward-looking statements that involve risks and uncertainties\r\nwhere actual results could materially differ from those anticipated in these forward-looking statements."
+  }
+ ],
+ "about": "$2d",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 45,
+   "amt": 14850
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 585,
+   "amt": 193050
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 630,
+   "amt": 207900
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 67,
+   "shares": 3015,
+   "amt": 994950
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 68,
+   "shares": 3060,
+   "amt": 1009800
+  }
+ ],
+ "slug": "sfc-environmental-technologies-ltd"
+}

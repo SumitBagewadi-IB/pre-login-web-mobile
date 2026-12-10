@@ -1,0 +1,354 @@
+{
+ "compDetails": {
+  "ipoId": 96381,
+  "compName": "Sotefin Bharat Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE12Z301012",
+  "slug": "sotefin-bharat-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-07-16",
+  "endDt": "2026-07-20",
+  "listedDt": "2026-07-23",
+  "allotDt": "2026-07-21",
+  "creditOfShares": "2026-07-22",
+  "initiationOfRefunds": "2026-07-22",
+  "compCategory": "SME",
+  "lowLt": 178,
+  "uppLt": 187,
+  "lotSize": 600,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 89.76
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 129.06,
+    "totalProfit": 17.37,
+    "totalRevenue": 116.75
+   },
+   {
+    "year": 2025,
+    "totalAssets": 98.69,
+    "totalProfit": 11.31,
+    "totalRevenue": 93.78
+   },
+   {
+    "year": 2024,
+    "totalAssets": 60.75,
+    "totalProfit": 6.25,
+    "totalRevenue": 56.28
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-07-16",
+   "qib": 2.82105263157895,
+   "nii": 4.74025974025974,
+   "employee": 0,
+   "retail": 3.78045112781955,
+   "total": 3.78
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Swiss Engineering Excellence Adapted for India."
+  },
+  {
+   "id": 2,
+   "desc": "International Quality and Safety Certifications."
+  },
+  {
+   "id": 3,
+   "desc": "Integrated, Customized, and Scalable Execution Capabilities."
+  },
+  {
+   "id": 4,
+   "desc": "Established Execution Track Record and Diversified Client Base."
+  },
+  {
+   "id": 5,
+   "desc": "Domain Expertise in Automated and Smart Parking Solutions."
+  },
+  {
+   "id": 6,
+   "desc": "Comprehensive Post-Sale Service and Long-Term Support."
+  }
+ ],
+ "risks": [
+  {
+   "id": 57,
+   "desc": "The company leverages technology and source critical patented parking robot from Sotefin SA, Switzerland and\r\nhas limited proprietary intellectual property. Any disruption in this supply arrangement could\r\nmaterially adversely affect its business, financial condition, results of operations, and prospects."
+  },
+  {
+   "id": 58,
+   "desc": "The company's revenue from operations is highly concentrated, with its top ten customers contributing\r\n91.77%, 84.85% and 87.30% for the financial years ended March 31, 2026, March 31, 2025, and\r\nMarch 31, 2024, respectively. Accordingly, the company's business is significantly dependent on a limited\r\nnumber of key customers, and any loss of, or reduction in orders from, such customers may\r\nadversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 59,
+   "desc": "The company's revenue is generated from projects undertaken with Government agencies. Such project /\r\ncontracts is awarded on the basis of certain pre-qualification criteria and competitive selection\r\nprocess and are usually in a standard form, restricting its ability to negotiate the terms and\r\nconditions. Any change in the Government policies or focus and/or the company is unable to recover\r\npayments in a timely manner, would adversely affect its business and result of operations."
+  },
+  {
+   "id": 60,
+   "desc": "The company depends on third-party suppliers for raw materials and components, and any disruption in supply,\r\nprice volatility, or quality issues could adversely affect its operations. Additionally, any latent\r\ndefects in the company's products may increase its after-sales costs or result in losses due to product\r\nreplacements or recalls."
+  },
+  {
+   "id": 61,
+   "desc": "The company faces risks related to project execution delays, and its contracts generally incorporate liquidated\r\ndamages and penalty clauses which could result in significant liabilities if the company fails to meet\r\ncontractual timelines."
+  },
+  {
+   "id": 62,
+   "desc": "The successful installation and operation of the company's parking systems depends on clients fulfilling specific\r\npreparatory works and infrastructure requirements, and any delays or inadequacies in client-side\r\nresponsibilities could adversely affect its project execution and revenue recognition."
+  },
+  {
+   "id": 63,
+   "desc": "The company operates in a highly competitive and fragmented industry with low barriers to entry, and intense\r\ncompetition could result in pricing pressures, loss of market share, and reduced profitability."
+  },
+  {
+   "id": 64,
+   "desc": "The Company experienced negative cash flows from operating activities during and the financial\r\nyear ended March 31, 2026. Sustained negative cash flow could adversely impact its business,\r\nfinancial condition and results of operations."
+  },
+  {
+   "id": 65,
+   "desc": "The company's execution track record and scale is limited compared to global players, which could affect its\r\nability to compete for large, complex projects and expand internationally."
+  },
+  {
+   "id": 66,
+   "desc": "The company has obtained ISO 9001:2015 certification; however, failures to maintain such certification may\r\nadversely affect its business."
+  },
+  {
+   "id": 67,
+   "desc": "The company's business requires its to obtain and renew certain licenses and permits from government and\r\nregulatory authorities, and any failures or delay in obtaining or renewing them may adversely affect\r\nits operations."
+  },
+  {
+   "id": 68,
+   "desc": "There has been instances of non-compliances and pending adjudication proceedings with the\r\nRegistrar of Companies in respect of certain corporate actions taken by the Company in the last\r\nthree years, which may subject its to regulatory actions and penalties."
+  },
+  {
+   "id": 69,
+   "desc": "The company depends on a small team of key technical and management personnel, and the loss of key\r\npersonnel or its inability to attract and retain qualified employees could adversely affect the company's\r\noperations."
+  },
+  {
+   "id": 70,
+   "desc": "The Company has entered into certain related party transactions and may continue to does so in the\r\nfuture."
+  },
+  {
+   "id": 71,
+   "desc": "There are certain instances of delays in payment of statutory dues. Any delay in payment of statutory\r\ndues or non-payment of statutory dues in dispute may attract financial penalties from the respective\r\ngovernment authorities, which may have an adverse impact on the company's financial condition and cash\r\nflows."
+  },
+  {
+   "id": 72,
+   "desc": "There are outstanding legal proceedings involving the Company, Promoters, Directors, Key\r\nManagerial Personnel and Senior Management Personnel. Any adverse outcome in such legal\r\nproceedings may adversely affect its business, reputation, results of operations, financial condition\r\nand cash flows."
+  },
+  {
+   "id": 73,
+   "desc": "The Company is yet to place orders for the machineries and equipment for its proposed object, as\r\nspecified in the Objects of the Issue. Any delay in placing orders, procurement of machineries and\r\nequipment may delay the company's implementation schedule and may also lead to increase in price of these\r\nmachineries and equipment, further affecting its revenue and profitability."
+  },
+  {
+   "id": 74,
+   "desc": "The company's business model requires significant working capital, and its may faces liquidity challenges in\r\nfunding ongoing operations and executing on the company's order book."
+  },
+  {
+   "id": 75,
+   "desc": "The company is required to furnish financial and performance bank guarantees and letter of credits as part\r\nof its business. The company's inability to arrange such guarantees and/or letters of credit may adversely\r\naffect its cash flows and financial condition."
+  },
+  {
+   "id": 76,
+   "desc": "The company is dependent on its sub-contractors to perform various portions of the contracts awarded to the company.\r\nSuch dependency exposes its to certain risks such as availability and performance of the company's subcontractors."
+  },
+  {
+   "id": 77,
+   "desc": "Disclosures made in the chapter \"Promoter and Promoter Group\" are limited to the information\r\navailable in public domain."
+  },
+  {
+   "id": 78,
+   "desc": "The company's automated parking systems is subject to compliance with multiple international and domestic\r\ntechnical and safety standards, and any failures to maintain compliance could result in penalties,\r\nproject rejections, or legal liabilities."
+  },
+  {
+   "id": 79,
+   "desc": "The company's plans to diversify into adjacent verticals such as automated storage and retrieval systems involve\r\nsignificant execution risks and uncertainties, and any failures in these diversification efforts could\r\nadversely affect its financial performance and strategic focus."
+  },
+  {
+   "id": 80,
+   "desc": "There may be a delay in listing of the company's Equity Shares, or its Equity Shares may not be listed at all,\r\nwhich could adversely affect the liquidity of the company's Equity Shares and the ability of investors to trade in\r\nits Equity Shares."
+  },
+  {
+   "id": 81,
+   "desc": "The company has commissioned and paid for the industry report used in this Red Herring Prospectus, and\r\ninvestors should exercise caution in relying on such data as it may contain inherent inaccuracies or\r\nbiases."
+  },
+  {
+   "id": 82,
+   "desc": "The market for automated parking systems in India is still at a developing stage, and any slowerthan-\r\nanticipated adoption of such systems could adversely affect the company's business prospects, growth,\r\nfinancial condition and results of operations."
+  },
+  {
+   "id": 83,
+   "desc": "The company may not be able to utilise the installed capacity at its manufacturing facility as expected, which\r\ncould adversely affect the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 84,
+   "desc": "The company's revenue is geographically concentrated in major Indian metropolitan cities, and adverse\r\ndevelopments in these regions could adversely affect its business."
+  },
+  {
+   "id": 85,
+   "desc": "The company's insurance coverage may be inadequate to protect its against all potential losses, which could\r\nexpose the company to significant liabilities."
+  },
+  {
+   "id": 86,
+   "desc": "The Company imports components which is denominated in foreign currency. Any significant\r\nfluctuation in exchange rates may adversely impact profitability."
+  },
+  {
+   "id": 87,
+   "desc": "The company's business growth is closely linked to the demand from the real estate and infrastructure sectors.\r\nAny downturn in these sectors due to economic, regulatory, or financial factors may directly impact\r\norder inflows."
+  },
+  {
+   "id": 88,
+   "desc": "Trade receivables and inventories form a substantial part of the company's current assets and net worth.\r\nFailures to manage the same could have an adverse effect on its net sales, profitability, cash flow\r\nand liquidity."
+  },
+  {
+   "id": 89,
+   "desc": "Any future deterioration in diplomatic or trade relations between India and Switzerland could\r\nadversely affect the company's business."
+  },
+  {
+   "id": 90,
+   "desc": "The company's complex product solutions may be prone to technical errors or bugs, which could negatively\r\nimpact its customer relationships and financial performance."
+  },
+  {
+   "id": 91,
+   "desc": "The company's business is exposed to intellectual property risks arising from potential unauthorized disclosure,\r\nmisuse or infringement of its core designs and technology, which could weaken the company's competitive\r\nadvantage and adversely affect its operational and financial performance."
+  },
+  {
+   "id": 92,
+   "desc": "Dependence on technological advancement in the automated parking industry; any inability to adapt\r\nto emerging technologies or changing customer preferences could render the company's solutions less\r\ncompetitive and affect its business performance."
+  },
+  {
+   "id": 93,
+   "desc": "The company's funding requirements and proposed deployment of the Net Proceeds of the Issue has not been\r\nappraised by a bank or a financial institution, and the proposed utilization of Net Proceeds is based\r\non, amongst others, its current business plan and management estimates, and if there are any\r\ndelays or cost overruns, the company's business, cash flows, financial condition and results of operations may\r\nbe adversely affected."
+  },
+  {
+   "id": 94,
+   "desc": "The company has in this Red Herring Prospectus included certain non-GAAP financial measures and certain\r\nother industry measures related to its operations and financial performance. These non-GAAP\r\nmeasures and industry measures may vary from any standard methodology that is applicable across\r\nthe industry and therefore may not be comparable with financial or industry related statistical\r\ninformation of similar nomenclature computed and presented by other companies."
+  },
+  {
+   "id": 95,
+   "desc": "The company  has certain contingent liabilities, and if any of these liabilities materialize, its financial\r\ncondition and results of operations may be adversely affected."
+  },
+  {
+   "id": 96,
+   "desc": "The Company has availed unsecured loans which is repayable on demand. Any demand from\r\nlenders for repayment of such unsecured loans, may affect its cash flows."
+  },
+  {
+   "id": 97,
+   "desc": "The company's financing arrangements contain restrictive covenants, and any failures to comply with these\r\ncovenants or repayment obligations could limit its operational flexibility and materially and\r\nadversely affect the company's business, cash flows, results of operations and financial condition."
+  },
+  {
+   "id": 98,
+   "desc": "Any variation in the objects of the Issue or the schedule of deployment of the Net Proceeds would\r\nrequires shareholder approval by way of a special resolution, and any delay or inability to obtain such\r\napproval could adversely affect the company's business plans and financial condition."
+  },
+  {
+   "id": 99,
+   "desc": "The company's individual Promoters have provided personal guarantees and PISA International Private\r\nLimited has provided corporate guarantees, in respect of certain of its borrowings. Any invocation\r\nof such personal or corporate guarantees could adversely affect the company's Promoters and may potentially\r\nhave an adverse impact on its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 100,
+   "desc": "The company is dependent on its individual Promoters, Directors, Key managerial Personnel and members\r\nof Senior Management, including other employees with sales and marketing expertise. Any loss or\r\nthe company's inability to attract or retain such persons could adversely affect its business, results of\r\noperations, financial condition and cash flows."
+  },
+  {
+   "id": 101,
+   "desc": "The company's Promoters does not has prior experience of managing a listed entity, which may impact its \r\nability to comply with regulatory requirements and corporate governance norms."
+  },
+  {
+   "id": 102,
+   "desc": "Any delay in the completion of the Issue may result in a corresponding delay in the implementation\r\nof the Objects of the Issue, which could adversely affect the company's revenues and results of operations."
+  },
+  {
+   "id": 103,
+   "desc": "The Issue Price of the company's Equity Shares may not be indicative of the market price of its Equity Shares\r\nafter the Issue."
+  },
+  {
+   "id": 104,
+   "desc": "After this Issue, the price of the company's Equity Shares may be volatile, or an active trading market for its\r\nEquity Shares may not be sustained."
+  },
+  {
+   "id": 105,
+   "desc": "The investors will not be able to sell immediately on an Indian stock exchange any of the Equity\r\nShares they purchase in the Issue."
+  },
+  {
+   "id": 106,
+   "desc": "There are restrictions on daily movements in the price of the Equity Shares, which may adversely\r\naffect a shareholder's ability to sell, or the price at which it can sell, Equity Shares at a particular\r\npoint in time."
+  },
+  {
+   "id": 107,
+   "desc": "Any future issuance of Equity Shares may dilute the investors' shareholdings or sales of the company's Equity\r\nShares by its Promoters or Promoter Group may adversely affect the trading price of the company's Equity\r\nShares."
+  },
+  {
+   "id": 108,
+   "desc": "The Company has not paid any dividends till date, and its ability to pay dividends in the future will\r\ndepends upon the company's future earnings, financial condition, cash flows, working capital requirements,\r\ncapital expenditure and restrictive covenants in its financing arrangements."
+  },
+  {
+   "id": 109,
+   "desc": "The investors may be subject to Indian taxes arising out of capital gains on sale of Equity Shares."
+  },
+  {
+   "id": 110,
+   "desc": "Applicants to this Issue are not allowed to withdraw their Applications after the Issue Closing Date."
+  },
+  {
+   "id": 111,
+   "desc": "Foreign investors may be restricted in their ability to purchase or sell Equity Shares."
+  },
+  {
+   "id": 112,
+   "desc": "Rights of shareholders under Indian law may be more limited than under the laws of other\r\njurisdictions."
+  },
+  {
+   "id": 113,
+   "desc": "The investors may be restricted in their ability to exercise pre-emptive rights under Indian law and\r\nmay be adversely affected by future dilution of their ownership position."
+  },
+  {
+   "id": 114,
+   "desc": "The company's Equity Shares is quoted in Indian Rupees in India, and therefore investors may be subject to\r\npotential losses arising out of exchange rate risk on the Indian Rupee and risks associated with the\r\nconversion of Indian Rupee proceeds into foreign currency."
+  }
+ ],
+ "about": "We are engaged in the business of providing mechanised and automated parking solutions, delivering comprehensive turnkey services. Our offerings integrate advanced automated parking technologies with the requisite supporting infrastructure to ensure seamless, end-to-end. execution for our customers. As of March 31, 2026, we have successfully completed more than 55 projects and are in the process of executing more than 30\r\nprojects across multiple locations in India s well as in international markets including the United States and Dubai, reflecting our growing global presence and execution capability.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 1200,
+   "amt": 224400
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 1200,
+   "amt": 224400
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 1800,
+   "amt": 336600
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 8,
+   "shares": 4800,
+   "amt": 897600
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 9,
+   "shares": 5400,
+   "amt": 1009800
+  }
+ ],
+ "slug": "sotefin-bharat-ltd"
+}

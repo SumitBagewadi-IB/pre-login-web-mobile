@@ -1,0 +1,339 @@
+{
+ "compDetails": {
+  "ipoId": 94285,
+  "compName": "Amtech Esters Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0RMA01019",
+  "slug": "amtech-esters-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-09-09",
+  "endDt": "2026-09-11",
+  "listedDt": "2026-09-17",
+  "allotDt": "2026-09-15",
+  "creditOfShares": "2026-09-16",
+  "initiationOfRefunds": "2026-09-15",
+  "compCategory": "SME",
+  "lowLt": 71,
+  "uppLt": 75,
+  "lotSize": 1600,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 17.88
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 34.47,
+    "totalProfit": 4.22,
+    "totalRevenue": 40.67
+   },
+   {
+    "year": 2025,
+    "totalAssets": 27.85,
+    "totalProfit": 3.72,
+    "totalRevenue": 36.89
+   },
+   {
+    "year": 2024,
+    "totalAssets": 24.79,
+    "totalProfit": 2.84,
+    "totalRevenue": 24.6
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2023,
+    "totalAssets": 12.73,
+    "totalProfit": 0.56,
+    "totalRevenue": 22.23
+   },
+   {
+    "year": 2022,
+    "totalAssets": 11.18,
+    "totalProfit": 0.62,
+    "totalRevenue": 21.52
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-09-09",
+   "qib": 15.0671378091873,
+   "nii": 24.1666666666667,
+   "employee": 0,
+   "retail": 28.9274193548387,
+   "total": 23.97
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Diversified Product Portfolio Catering to a Broad Customer Base."
+  },
+  {
+   "id": 2,
+   "desc": "Strong Quality Assurance ensuring consistent and standardized product excellence."
+  },
+  {
+   "id": 3,
+   "desc": "Experienced Promoter and Senior Management Supported by a Knowledgeable Sales Team."
+  },
+  {
+   "id": 4,
+   "desc": "Synergetic collaboration with subsidiary."
+  },
+  {
+   "id": 5,
+   "desc": "Good track record."
+  },
+  {
+   "id": 6,
+   "desc": "Cordial relations with our clients."
+  },
+  {
+   "id": 7,
+   "desc": "Quality of products."
+  }
+ ],
+ "risks": [
+  {
+   "id": 47,
+   "desc": "A significant portion of the company's revenue is derived from unsaturated polyester resins. Such significant dependence on a single product category exposes it to concentration risk, whereby any adverse change in demand, pricing pressure, supply of raw materials etc. could have an adverse effect on the company's business, financial condition, and results of operations."
+  },
+  {
+   "id": 48,
+   "desc": "Majority of the company's revenue from operations is derived from its manufacturing vertical. Further all of the company's manufacturing facilities are situated at Haryana, which exposes it to operational risks in relation to the company's manufacturing process. Any disruption, slowdown, or shutdown in its manufacturing operations, could adversely affect the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 49,
+   "desc": "The company's business is manpower intensive, and any significant increase in employee attrition could adversely affect its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 50,
+   "desc": "The company's business is manpower intensive. It may be adversely affected by work stoppages, increased wage demands by its employees, or an increase in minimum wages, and if the company is unable to engage new employees at commercially attractive terms, it could adversely affect the company's business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 51,
+   "desc": "There have been certain instances of non-compliances/ discrepancies, including with respect to certain secretarial/ regulatory filings for corporate actions taken by the Company in the past. Such non-compliance may attract penalties against the Company which could impact the financial position of it to that extent."
+  },
+  {
+   "id": 52,
+   "desc": "The Company had negative cash flow from investing and financing activities in the past and may continue to have negative cash flows in the future."
+  },
+  {
+   "id": 53,
+   "desc": "The company has availed certain cash credit and working capital facilities, and its propose to utilise a portion of the Net Proceeds towards repayment of certain borrowings. Any inability to comply with the terms of such facilities or any future indebtedness may adversely affect the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 54,
+   "desc": "The company has significant receivables on its books from the company's customers. Such receivables not realized and turned NPA or any delay in the receivables can have significant impact on the working capital cycle and the overall financial health of the company."
+  },
+  {
+   "id": 55,
+   "desc": "The company's manufacturing process involves the use of hazardous and inflammable industrial chemicals which entails significant risks and could also result in enhanced compliance obligations. Failures to adhere to stringent environmental regulations governing hazardous waste, VOC emissions, and pollution control could disrupt operations and result in penalties."
+  },
+  {
+   "id": 56,
+   "desc": "One of the objects of the Issue is to utilise the net proceeds towards investment in the form of loan to the company Wholly Owned Subsidiary for purchase and installation of plant and machinery at its existing manufacturing facility. Any delay or inability in completing the said capital expenditure within the anticipated timelines may adversely affect the company's financial projections, business operations, and results of operations."
+  },
+  {
+   "id": 57,
+   "desc": "Any shortages, delay or disruption in the supply of the raw materials or increase in the cost of raw materials, the company use in its manufacturing process due to factors beyond the company's control may have a material adverse effect on its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 58,
+   "desc": "The Company is dependent on a few suppliers for purchases of raw material used in its operations. The loss of any of these large suppliers may affect its business operations. Further, the company does not have long-term agreements with several of its suppliers."
+  },
+  {
+   "id": 59,
+   "desc": "A substantial portion of the company's revenue from operations is dependent upon a limited number of its customers. Any failures to maintain the company's relationship with these customers or any adverse changes affecting their financial condition will have an adverse effect on its business, results of operations, financial condition and cash flow."
+  },
+  {
+   "id": 60,
+   "desc": "The company generates a significant portion of its revenue from the company operations from the states of Haryana, Delhi and Uttar Pradesh. Any adverse developments affecting its operations in these regions could have an adverse impact on the company's revenue and results of operations."
+  },
+  {
+   "id": 61,
+   "desc": "There have been instances of delays in payment of statutory dues, i.e. GST by the Company. In case of any delay in payment of statutory due in future by the Company, the Regulatory Authorities may impose monetary penalties on it or take certain punitive actions against the Company in relation to the same which may have adverse impact on its business, financial condition and results of operations."
+  },
+  {
+   "id": 62,
+   "desc": "In addition to the existing indebtedness, the Company, may incur further indebtedness during the course of business. Its cannot assure that the Company would be able to service the existing and/ or additional indebtedness."
+  },
+  {
+   "id": 63,
+   "desc": "The company has one outstanding litigation against its director, any adverse outcome of which can affect the company's business, reputation and results of operations."
+  },
+  {
+   "id": 64,
+   "desc": "Information relating to the installed manufacturing capacity, actual production and capacity utilization of the company's manufacturing units included in this Red Herring Prospectus are based on various assumptions and estimates by chartered engineer and the capacity may vary. Under-utilization of its manufacturing capacity and an inability to effectively utilize the company's expanded manufacturing capacity could have an adverse effect on its business, future prospects, and financial performance."
+  },
+  {
+   "id": 65,
+   "desc": "The Company has recently established a new manufacturing facility at Asoda, Haryana and any failures to successfully ramp up operations, achieve optimal capacity utilisation, or generates adequate demand for the additional capacity may adversely affect its business, financial condition, cash flows, and results of operations."
+  },
+  {
+   "id": 66,
+   "desc": "The Company in the past has entered into related party transactions and may continue to do so in the future, which may potentially involve conflicts of interest with the equity shareholders."
+  },
+  {
+   "id": 67,
+   "desc": "The property used by the Company for the purpose of its Registered Office is not owned by it. Any termination of the relevant lease agreement in connection with such property or the company failures to renew the same could adversely affect its operations."
+  },
+  {
+   "id": 68,
+   "desc": "A portion of the Net Proceeds is proposed to be deployed in the company's Wholly Owned Subsidiary, Croda Pigments Private Limited, and any failures by the Wholly Owned Subsidiary to effectively utilise and deploy such funds or perform as expected may adversely affect its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 69,
+   "desc": "Any conflict of interest which could occur between the company's business and Bawa Resins Private Limited could have a material adverse effect on its business and results of operations."
+  },
+  {
+   "id": 70,
+   "desc": "The company's inability to effectively implement its growth strategies or manage the company's growth could have an adverse effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 71,
+   "desc": "The company may be required to enters into strategic partnerships and acquisitions in the future, in relation to its growth strategy. If the company is unable to successfully identify and integrate acquisitions, its growth strategy and prospects may be adversely affected."
+  },
+  {
+   "id": 72,
+   "desc": "Several expenses incurred in the company operations are relatively fixed in nature, and its inability to effectively manage such expenses may have an adverse effect on the company's business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 73,
+   "desc": "The company is subject to certain covenants under its financing and novation agreements and in case of any breach of covenants in the future, such non-compliance, if not waived, could adversely affect the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 74,
+   "desc": "Orders placed by customers may be delayed, modified or cancelled, which may have an adverse effect on the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 75,
+   "desc": "The company is subject to strict quality requirements and any product defect issues or failures by the company or its raw material suppliers to comply with quality standards may lead to the cancellation of existing and future orders, recalls and exposure to potential product liability claims."
+  },
+  {
+   "id": 76,
+   "desc": "Any failures to obtain, retain and renew approvals, permits and licenses or changes in applicable regulations or their implementation could have an adverse effect on the company's business."
+  },
+  {
+   "id": 77,
+   "desc": "The Intellectual Property Rights used by the company are registered in the name of its and Wholly Owned Subsidiary, respectively. However, any infringement of third-party intellectual property rights or failures to protect the company's intellectual property rights may adversely affect its business."
+  },
+  {
+   "id": 78,
+   "desc": "The company is dependent on third party transportation providers for delivery of raw materials to the company from its suppliers and delivery of the company's finished products to its customers. The company has not entered into any formal contracts with its transport providers and any failures on part of such service providers to meet their obligations could adversely affect the company's business, financial condition and results of operation."
+  },
+  {
+   "id": 79,
+   "desc": "Failures or disruption of the company's information technology systems may adversely affect its business, financial condition, results of operations, cash flows and prospects."
+  },
+  {
+   "id": 80,
+   "desc": "The company's business is capital intensive and may requires additional financing to meet those requirements, which could have an adverse effect on its results of operations, cash flows and financial conditions."
+  },
+  {
+   "id": 81,
+   "desc": "Any employee misconduct or errors that are difficult to detect and any such incidences could adversely affect the company's financial condition, results of operations and reputation."
+  },
+  {
+   "id": 82,
+   "desc": "The company's insurance policies may not be adequate to cover all losses incurred in its business. An inability to maintain adequate insurance cover to protect the company from material adverse incidents in connection with its business may adversely affect the company operations and profitability."
+  },
+  {
+   "id": 83,
+   "desc": "The average cost of acquisition of Equity shares by the company's Promoters may be lower than the Issue price."
+  },
+  {
+   "id": 84,
+   "desc": "Changing regulations in India could lead to new compliance requirements that are uncertain. The regulatory environment in which the company operates is evolving and is subject to change."
+  },
+  {
+   "id": 85,
+   "desc": "The company funding requirements and proposed deployment of the Net Proceeds have not been appraised by a credit rating agency registered with the Board and if there are any delays or cost overruns, its may have to incur additional cost to fund the objects of the Issue because of which the company's business, financial condition and results of operations may be adversely affected."
+  },
+  {
+   "id": 86,
+   "desc": "In addition to normal remuneration or benefits and reimbursement of expenses, some of its directors and key managerial personnel are interested in the Company to the extent of their shareholding and dividend entitlement in the Company."
+  },
+  {
+   "id": 87,
+   "desc": "The Objects of the Offer for which funds are being raised have not been appraised by any bank or financial institution. The deployment of funds is entirely at the discretion of the company's management and as per the details mentioned in the section titled \"Objects of the Offer\". Any revision in the estimates may requires it to reschedule the company's expenditure and may have a bearing on its expected revenues and earnings."
+  },
+  {
+   "id": 88,
+   "desc": "The company's success largely depends on its Promoter and Management and the company's ability to attract and retain them. Any loss of its director and key managerial personnel could adversely affect the company's business, operations and financial condition."
+  },
+  {
+   "id": 89,
+   "desc": "There is no guarantee that the company's Equity Shares will be listed on the BSE in a timely manner or at all."
+  },
+  {
+   "id": 90,
+   "desc": "The company's continued success is dependent upon its ability to hire, retain and utilize qualified personnel."
+  },
+  {
+   "id": 91,
+   "desc": "Industry information included in this Red Herring Prospectus has been derived from independent reports and information available on various third-party websites. As such, the company cannot guarantee the accuracy or completeness of facts and other statistics with respect to the industry information contained in this Red Herring Prospectus and reliability on the same could adversely impact its operations."
+  },
+  {
+   "id": 92,
+   "desc": "The company has not made any alternate arrangements for meeting its capital requirements for the Objects of the Offer. Further the company has not identified any alternate source of financing the \"Objects of the Offer\". Any shortfall in raising / meeting the same could adversely affect its growth plans, operations and financial performance."
+  },
+  {
+   "id": 93,
+   "desc": "The company's Promoters, together with its Promoter Group, will continue to retain majority shareholding in the Company after the proposed Initial Public Offer, which will allow them to exercise significant control over the company. Its cannot assure you that the company's Promoters and Promoter Group members will always act in the best interests of the Company."
+  },
+  {
+   "id": 94,
+   "desc": "The company's ability to pay dividends in the future will depends upon its future earnings, financial condition, cash flows, working capital requirements, capital expenditure and restrictive covenants in the company's financing arrangements."
+  },
+  {
+   "id": 95,
+   "desc": "Any future issuance of Equity Shares may dilute the shareholding of individual investors, and sales of the Equity Shares by the company's major shareholders may adversely affect the trading price of its Equity Shares."
+  },
+  {
+   "id": 96,
+   "desc": "The price of the company's Equity Shares may be volatile, and an active trading market for its Equity Shares may not develop following the listing of the company's Equity Shares on the Stock Exchanges."
+  }
+ ],
+ "about": "The Company is engaged in the B2B business of manufacturing of Unsaturated Polyester Resins (referred as \"UPR\" or \"UPRs\") and trading in their complementary products like fiber resin, hardners &amp; silicons and other ancillary products. By offering these complementary products along with our manufactured UPRs, we are able to provide customers with an integrated sourcing solution rather than a single-product offering. It also enables us to serve customers across different stages of the resin and FRP value chain, from base resin requirements to curing, reinforcement, finishing and applicationspecific consumables.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 3200,
+   "amt": 240000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 3200,
+   "amt": 240000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 4800,
+   "amt": 360000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 8,
+   "shares": 12800,
+   "amt": 960000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 9,
+   "shares": 14400,
+   "amt": 1080000
+  }
+ ],
+ "slug": "amtech-esters-ltd"
+}

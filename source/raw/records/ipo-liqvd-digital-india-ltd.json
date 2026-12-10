@@ -1,0 +1,365 @@
+{
+ "compDetails": {
+  "ipoId": 95952,
+  "compName": "Liqvd Digital India Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0CJT01025",
+  "slug": "liqvd-digital-india-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-09-23",
+  "endDt": "2026-09-25",
+  "listedDt": "2026-09-30",
+  "allotDt": "2026-09-28",
+  "creditOfShares": "2026-09-29",
+  "initiationOfRefunds": "2026-09-29",
+  "compCategory": "SME",
+  "lowLt": 51,
+  "uppLt": 54,
+  "lotSize": 2000,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 39.01
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 57.83,
+    "totalProfit": 6.79,
+    "totalRevenue": 60.24
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 49.26,
+    "totalProfit": 4.43,
+    "totalRevenue": 24.34
+   },
+   {
+    "year": 2025,
+    "totalAssets": 33.34,
+    "totalProfit": 2.25,
+    "totalRevenue": 24.87
+   },
+   {
+    "year": 2024,
+    "totalAssets": 13.83,
+    "totalProfit": 1.9,
+    "totalRevenue": 18.05
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-09-23",
+   "qib": 1,
+   "nii": 21.0177595628415,
+   "employee": 0,
+   "retail": 1.43145161290323,
+   "total": 5.08
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Full Service digital marketing solutions from performance media buying to creative content creation, influencer marketing, Search Engine Optimization & Performance Marketing."
+  },
+  {
+   "id": 2,
+   "desc": "Experienced promoters and management team with strong domain expertise, supported by a well-trained and skilled workforce."
+  },
+  {
+   "id": 3,
+   "desc": "A diversified and loyal client portfolio, spanning multiple industries and verticals."
+  },
+  {
+   "id": 4,
+   "desc": "In-house technology and optimized operational workflows to deliver scalable, data-driven campaigns with precision and speed."
+  }
+ ],
+ "risks": [
+  {
+   "id": 63,
+   "desc": "The company continue to derives a material portion of its revenues from the company's Corporate Promoter - Concept Communication\r\nLimited. Its derived 12.62% of the company's revenue (on a consolidated basis) from Concept Communication in Fiscal\r\n2026, and 44.12% and 14.48% of its revenue (on a standalone basis) in Fiscal 2025 and Fiscal 2024, respectively.\r\nIf Concept Communication were to suffer a deterioration of their business, cease doing business with the company or\r\nsubstantially reduce their dealings with it, the company's revenue could decline, which may have a material adverse effect\r\non its business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 64,
+   "desc": "The company continue to derives a material portion of its revenues from the company's top 10 clients by revenue generated in each of\r\nthe Fiscals 2026, 2025 and 2024 (\"Top 10 Clients\"). The company derived 52.12%, 85.95%, & 73.46% of its revenue from\r\nthe company's Top 10 clients in Fiscal 2026, 2025 & 2024 respectively. If any or all of its Top 10 Clients were to suffer a\r\ndeterioration of their business, cease doing business with the company or substantially reduce their dealings with it, the company's\r\nrevenue could decline, which may have a material adverse effect on its business, results of operations, cash\r\nflows and financial condition."
+  },
+  {
+   "id": 65,
+   "desc": "The company's Registered Office is situated in Maharashtra and its derives a significant portion of the company's revenue from state\r\nof Maharashtra, making it vulnerable to geographical concentration risk. Any adverse developments affecting\r\nthe company operations in Maharashtra could have an adverse impact on its revenue and results of operations. The company\r\nderived 29.58%, 80.82%, & 70.80% of its revenue from the state of Maharashtra in Fiscal 2026, 2025 & 2024\r\nrespectively."
+  },
+  {
+   "id": 66,
+   "desc": "The company has had negative cash flows from operating activities and investing activities in the past and may, in the\r\nfuture, experience similar negative cash flows."
+  },
+  {
+   "id": 67,
+   "desc": "There are certain instances of delays in and non-payment of statutory dues by the company. Any further delay in and non payment\r\nof statutory dues may attract financial penalties from the respective government authorities and in turn\r\nmay have an adverse impact on the company's financial condition and cash flows."
+  },
+  {
+   "id": 68,
+   "desc": "The company's revenue is highly dependent on certain key industries which include IT & Communication, FMCG &\r\nFinancial Services. Over the last 3 years the company derived 66.85%, 83.80%, & 75.82% for Fiscal 2026, 2025 & 2024\r\nrespectively from companies in these industries. Any decrease in demand for marketing services in these industry\r\nverticals could reduce the company's revenue and adversely affect its business, financial condition and results of\r\noperations."
+  },
+  {
+   "id": 69,
+   "desc": "The Company proposes to uses a portion of the Net Proceeds from the Fresh Issue to acquire the remaining\r\nshareholding of AdLift Marketing. The company may faces difficulties in completing the acquisition of additional stake\r\nwithin the terms mentioned in share purchase agreement, affecting its future plans and prospects."
+  },
+  {
+   "id": 70,
+   "desc": "The company operations are dependent on a limited number of key suppliers. Contribution of its top 10 suppliers was\r\n62.88% (on a consolidated basis), 74.47%, & 80.02% (on a standalone basis) in Fiscal 2026, 2025 & 2024\r\nrespectively. Any disruption or change in terms with these suppliers could impact the company's ability to deliver services,\r\naffecting its business, financial condition, and results of operations."
+  },
+  {
+   "id": 71,
+   "desc": "Any changes in trends, decrease in digital advertisement-spend by the company's clients could have a material adverse effect\r\non its business, revenue growth and results of operations and financial condition."
+  },
+  {
+   "id": 72,
+   "desc": "Companies may move their advertising projects, market research and data analysis functions inhouse and set up\r\ndedicated departments to service their marketing needs, thus reducing the company's prospective customer base. This may\r\nadversely affect its revenues and growth prospects."
+  },
+  {
+   "id": 73,
+   "desc": "Negative public reaction to content the company create for its clients which could harm the company's reputation and business."
+  },
+  {
+   "id": 74,
+   "desc": "The company's strategy includes inorganic growth through acquisitions. However, there can be no assurance that its will\r\nbe able to identify suitable targets, complete such transactions on favorable terms, or successfully integrate\r\nacquired businesses. Any failures in these areas could adversely affect the company's business, financial condition, and\r\nresults of operations."
+  },
+  {
+   "id": 75,
+   "desc": "The company proposed uses of Net Proceeds for establishing the Full Scale Video Content Production Hub is subject to\r\nimplementation, operational, and market risks."
+  },
+  {
+   "id": 76,
+   "desc": "The company's business is working capital intensive, and its inability to accurately estimate, arrange, or obtain adequate\r\nworking capital in a timely manner and on favourable terms could materially and adversely affect the company operations,\r\ncash flows, profitability, and growth prospects."
+  },
+  {
+   "id": 77,
+   "desc": "The company is yet to identify a final location for its proposed studio set ups. Consequently, there is a risk that the company may\r\nnot be able to lease the facilities suitable for its needs within the projected timeline and budget. This could lead\r\nto delays in the company planned expansion and an increase in expenditure costs, which would adversely affect its\r\nbusiness, prospects, and financial results."
+  },
+  {
+   "id": 78,
+   "desc": "There are outstanding legal proceedings involving the Company, Promoters, Senior Management, and its\r\nSubsidiaries. Any adverse outcome in such proceedings may adversely affect the company's reputation, business, results of\r\noperations, cash flows and financial condition."
+  },
+  {
+   "id": 79,
+   "desc": "The company's Promoter and Managing Director,  Arnab Mitra, has signed its financial statements during the period\r\nof his disqualification under section 164 of the Companies Act, 2013, for being director of M/s. Binaryedge\r\nEducation and Research Private Limited, a company which failed to file its Annual returns and Financial\r\nStatements for a continuous period of 3 years."
+  },
+  {
+   "id": 80,
+   "desc": "The marketing and advertising industry is characterized by low barriers to entry, resulting in ongoing competition\r\nfrom new market participants, including firms providing boutique and specialized services. There can be no\r\nassurance that the company will be able to effectively compete with such entrants. Failures to respond to increased\r\ncompetition could adversely affect its market share, reputation, and revenues."
+  },
+  {
+   "id": 81,
+   "desc": "Any failures to protect the company in-house technologies or information or its intellectual property rights may have an\r\nadverse effect on the company's business, financial condition, and results of operations."
+  },
+  {
+   "id": 82,
+   "desc": "The Company's logo is not registered and is in the process of registration with the Registrar of Trademarks; any\r\ninfringement of its brand name or failures to obtain registration may adversely affect the company's business."
+  },
+  {
+   "id": 83,
+   "desc": "The success of the company's business depends substantially on its Promoters, Directors, Senior Management personnel\r\nand operational workforce. The company's inabilty to retain them could adversely affect its business."
+  },
+  {
+   "id": 84,
+   "desc": "The company's employee benefit expense is one of the larger components of its fixed operating costs and for Fiscal 2026,\r\nFiscal 2025 and Fiscal 2024, the company's employee benefit expense was Rs. 2,324.07 lakhs (on consolidated basis), Rs. 449.92\r\nlakhs, and Rs. 540.01 lakhs (on standalone basis) which contributes to 46.13 %, 20.62 %, and 35.83% of its total\r\nexpenses, respectively. If the company is unable to manage the expenses of its employees it may adversely affect the company's\r\nbusiness, financial condition and results of operations."
+  },
+  {
+   "id": 85,
+   "desc": "The company does not have long-term commitments with its customers (except the retainer business where the company enters into 1-\r\n2 years agreements with customers), and its customers may terminate contracts before completion, negotiate\r\nadverse terms of the contract or choose not to renew contracts, which could materially adversely affect the company's\r\nbusiness, financial condition and results of operations."
+  },
+  {
+   "id": 86,
+   "desc": "Trade receivables form a part of the company's current assets. Failures to manage its trade receivables could have an\r\nadverse effect on the company profitability, cash flow and liquidity. Its may not be able to collect receivables due from the company's\r\ncustomers, in a timely manner, or at all, which may adversely affect its business, financial condition, results of\r\noperations and cash flows."
+  },
+  {
+   "id": 87,
+   "desc": "The company trade payables form a part of its current liabilities. Any significant variation in the company trade payable days could\r\nhave an effect on its working capital, cash flow and liquidity."
+  },
+  {
+   "id": 88,
+   "desc": "The company 's Group Company, members of its Promoter Group, and the Company has common pursuits and any\r\nconflicts of interest may affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 89,
+   "desc": "The company does not have long-term contracts with its suppliers i.e. platform owners, website owners, application owners\r\netc., where the company advertise and/or publish its digital marketing campaigns. There is no assurance that the company will get\r\ninventory of advertising space and at favourable terms. Unavailability of platforms or spaces where the company advertise\r\nits content, which may adversely affect the company's business operations and financial position."
+  },
+  {
+   "id": 90,
+   "desc": "The Unaudited Proforma Consolidated Financial Information included in this Red Herring Prospectus is\r\npresented solely for illustrative purposes only and may not accurately reflect the company's future financial condition,\r\nfinancial position and results of operations."
+  },
+  {
+   "id": 91,
+   "desc": "The company's inability to anticipate and respond to evolving industry trends, client requirements, consumer preferences,\r\nand technological advancements may adversely affect the demand for its services, revenue, profitability, and\r\nfinancial condition."
+  },
+  {
+   "id": 92,
+   "desc": "The Company and AdLift Marketing have availed unsecured borrowings, certain of which may be recalled by the\r\nlender at any time, which may have an adverse impact on its cash flows, business and financial condition."
+  },
+  {
+   "id": 93,
+   "desc": "The Company has entered into related party transactions in the past and may continue to enters into related party\r\ntransactions in the future, which may potentially involve conflicts of interest with the equity shareholders."
+  },
+  {
+   "id": 94,
+   "desc": "The company operates in highly competitive markets and its inability to compete effectively may lead to lower market share\r\nor reduced operating margins, and adversely affect the company's results of operations."
+  },
+  {
+   "id": 95,
+   "desc": "The company's business operations are highly dependent on information technology systems, and cybersecurity breaches or\r\nIT system failures could materially and adversely affect its business, financial condition, and reputation."
+  },
+  {
+   "id": 96,
+   "desc": "The company's Registered Office is leased. If the company is unable to renew existing leases or relocate its operations on\r\ncommercially reasonable terms, there may be an adverse effect on the company's business, financial condition, results of\r\noperations and cash flows."
+  },
+  {
+   "id": 97,
+   "desc": "The company's inability to successfully implement its business strategies or effectively manage growth and expansion could\r\nmaterially and adversely affect the company's business, financial performance, and prospects."
+  },
+  {
+   "id": 98,
+   "desc": "The company has not made any alternate arrangements for meeting its capital requirements for the Objects of the Offer.\r\nFurther the company has not identified any alternate source of financing the `Objects of the Offer. Any shortfall in raising\r\n/ meeting the same could adversely affect its growth plans, operations and financial performance."
+  },
+  {
+   "id": 99,
+   "desc": "Any inability to comply with advertising laws and other regulatory requirements in relation to the company's Digital\r\nMarketing offering and other functions may adversely affect its business, financial condition, and results of\r\noperations."
+  },
+  {
+   "id": 100,
+   "desc": "The company has contingent liabilities and its financial condition could be adversely affected if any of these contingent\r\nliabilities materialize."
+  },
+  {
+   "id": 101,
+   "desc": "The company has indebtedness which requires significant cash flows to service and limits its ability to operates freely.\r\nAny breach of terms under the company's financing arrangements or its inability to meet the company's obligations, including\r\nfinancial and other covenants under its debt financing arrangements could adversely affect the company's business and\r\nfinancial condition."
+  },
+  {
+   "id": 102,
+   "desc": "The company's Promoter,  Arnab Mitra has provided personal guarantees to certain loan facilities availed by the company, which\r\nif revoked may requires alternative arrangements guarantees, repayments of amounts due or termination of the\r\nfacilities."
+  },
+  {
+   "id": 103,
+   "desc": "Non-Availability of Credit Rating may influence Financing and Market Standing."
+  },
+  {
+   "id": 104,
+   "desc": "Brand recognition is important to the success of the company's business, and its inability to build and maintain the company's brand\r\nnames will harm its business, financial condition and results of operation."
+  },
+  {
+   "id": 105,
+   "desc": "Absence of comprehensive insurance coverage for the company operations may expose it to certain risks, which could\r\nhave a material adverse impact on the company's business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 106,
+   "desc": "Majority of the company's Directors possess experience of being on the board of any listed company."
+  },
+  {
+   "id": 107,
+   "desc": "The company's ability to invest in foreign subsidiaries is constrained by applicable restrictions under Indian overseas\r\ninvestment laws as well as laws of the relevant international jurisdictions, which could adversely affect its\r\nbusiness prospects and international growth strategy."
+  },
+  {
+   "id": 108,
+   "desc": "The company funding requirements and proposed deployment of the Net Proceeds are based on management estimates\r\nand may be subject to change based on various factors, some of which are beyond its control."
+  },
+  {
+   "id": 109,
+   "desc": "Increasing employee compensation in India may erode some of the company's competitive advantage and may reduce its\r\nprofit margins, which may have a material adverse effect on the company's business, financial condition, cash flows and\r\nresults of operations."
+  },
+  {
+   "id": 110,
+   "desc": "Employee misconduct could adversely affect the company's business, financial condition, cash flows and results of\r\noperations."
+  },
+  {
+   "id": 111,
+   "desc": "The company funding requirements and the proposed deployment of Net Proceeds have not been appraised by any bank\r\nor financial institution or any other independent agency and the company's management will have broad discretion over the\r\nuses of the Net Proceeds."
+  },
+  {
+   "id": 112,
+   "desc": "The company is exposed to foreign exchange rate fluctuations on account of its export and import transactions as well\r\nas consolidation with the company's step down subsidiary, AdLift Inc., which may adversely affect its financial\r\nperformance."
+  },
+  {
+   "id": 113,
+   "desc": "The average cost of acquisition of Equity Shares by the company's Promoters could be lower than the Offer price."
+  },
+  {
+   "id": 114,
+   "desc": "Certain sections of this Red Herring Prospectus contain information from the Ken Research Report which the company\r\ncommissioned and purchased and any reliance on such information for making an investment decision in the\r\nOffer is subject to inherent risks."
+  },
+  {
+   "id": 115,
+   "desc": "The company's future funds requirements, in the form of issue of capital or securities and/or loans taken by the company, may be\r\nprejudicial to the interest of the shareholders depending upon the terms on which they are eventually raised."
+  },
+  {
+   "id": 116,
+   "desc": "The company's ability to pay dividends in the future will depends on its earnings, financial condition, working capital\r\nrequirements, capital expenditures and restrictive covenants of the company's financing arrangements."
+  },
+  {
+   "id": 117,
+   "desc": "The company's Promoters, who also serve as directors, hold Equity Shares in the Company and are therefore interested in\r\nits performance in addition to their remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 118,
+   "desc": "The company is subject to transfer pricing regulations in respect of transactions with its foreign Subsidiary."
+  },
+  {
+   "id": 119,
+   "desc": "The Company has issued Equity Shares during the last one year at a price that may be below the Offer Price."
+  },
+  {
+   "id": 120,
+   "desc": "The requirements of being a publicly listed company may strain its resources."
+  },
+  {
+   "id": 121,
+   "desc": "The company's Equity Shares may faces delays in listing or may not be listed on the SME Platform of BSE Limited."
+  },
+  {
+   "id": 122,
+   "desc": "The Company will not receive any proceeds from the Offer for Sale portion of the Offer."
+  },
+  {
+   "id": 123,
+   "desc": "The determination of the Price Band is based on various factors and assumptions and the Offer Price of the\r\nEquity Shares may not be indicative of the market price of the Equity Shares after the Offer."
+  }
+ ],
+ "about": "Within the Digital Marketing landscape, our Company (Founded in 2013) is positioned as a creative-first agency offering end-to-end marketing solutions. Its services encompass content creation and production, media buying, content marketing, and performance reporting. Following the acquisition of AdLift, the agency has expanded its capabilities to include performance monitoring, SEO, and AI-driven content creation, positioning itself as a one-stop solution for clients seeking integrated marketing services. Our Company develops and manages a range of digital marketing content, through services like social media management, media planning and buying across platforms, online reputation management, creative and content production, influencer marketing operated through a in house creator network, and web and application development.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 4000,
+   "amt": 216000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 4000,
+   "amt": 216000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 6000,
+   "amt": 324000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 9,
+   "shares": 18000,
+   "amt": 972000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 10,
+   "shares": 20000,
+   "amt": 1080000
+  }
+ ],
+ "slug": "liqvd-digital-india-ltd"
+}

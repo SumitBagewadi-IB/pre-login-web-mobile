@@ -1,0 +1,381 @@
+{
+ "compDetails": {
+  "ipoId": 95473,
+  "compName": "Workmates Core2cloud Solution Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1I1301016",
+  "slug": "workmates-core2cloud-solution-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2025-11-11",
+  "endDt": "2025-11-13",
+  "listedDt": "2025-11-18",
+  "allotDt": "2025-11-14",
+  "creditOfShares": "2025-11-17",
+  "initiationOfRefunds": "2025-11-14",
+  "compCategory": "SME",
+  "lowLt": 200,
+  "uppLt": 204,
+  "lotSize": null,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 69.84
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 107.66,
+    "totalProfit": 15.92,
+    "totalRevenue": 143.82
+   },
+   {
+    "year": 2025,
+    "totalAssets": 57.61,
+    "totalProfit": 13.99,
+    "totalRevenue": 107.65
+   },
+   {
+    "year": 2024,
+    "totalAssets": 24.56,
+    "totalProfit": 5.35,
+    "totalRevenue": 53.23
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 108.11,
+    "totalProfit": 16.38,
+    "totalRevenue": 143.69
+   },
+   {
+    "year": 2025,
+    "totalAssets": 57.64,
+    "totalProfit": 14.06,
+    "totalRevenue": 104.69
+   },
+   {
+    "year": 2024,
+    "totalAssets": 22.46,
+    "totalProfit": 5.39,
+    "totalRevenue": 53.23
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2025-11-11",
+   "qib": 147.03,
+   "nii": 150.55,
+   "employee": 0,
+   "retail": 111.64,
+   "total": 131.6
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Recognized as one of the fastest-growing AWS Premier Consulting Partners in India, specializing in managed services,\r\ncloud migration, and implementation of value-added services on the cloud."
+  },
+  {
+   "id": 2,
+   "desc": "All infrastructure team members are AWS certified and industry experts, ensuring high-quality service delivery."
+  },
+  {
+   "id": 3,
+   "desc": "Offers round-the-clock support to clients, ensuring continuous assistance and problem resolution."
+  },
+  {
+   "id": 4,
+   "desc": "Focuses on innovation, providing services in emerging technologies like AI, IoT, VR, and AR, transforming businesses\r\nthrough advanced solutions."
+  },
+  {
+   "id": 5,
+   "desc": "Emphasizes understanding client business needs deeply, ensuring tailored solutions that align with their objectives."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company is dependent on a few customers for a major part of its revenues. Further the company does not have any long-term\r\ncommitments from customers and any failures to continue the company existing arrangements could adversely affect its\r\nbusiness and results of operations."
+  },
+  {
+   "id": 2,
+   "desc": "The company is primarily dependent on few key suppliers for procurement of products and services. Any delay,\r\ninterruption or reduction in the supply of products and services may adversely affect its business, results of\r\noperations, cash flows and financial conditions."
+  },
+  {
+   "id": 3,
+   "desc": "The company operations is heavily dependent on the company technology partnership."
+  },
+  {
+   "id": 4,
+   "desc": "The company is dependent on its ability to develop new services and products, and enhance the company existing services and\r\nproducts. If its products and services does not gain market acceptance, its operating results may be negatively\r\naffected."
+  },
+  {
+   "id": 5,
+   "desc": "Failures to obtain or renew approvals, licenses, registrations and permits to operate the company business in a timely\r\nmanner, or at all, may adversely affect its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 6,
+   "desc": "The company's ability to anticipate changes in consumer preference, and industry trends and to meet customers' demands\r\nis a significant factor to remain competitive, any failures to identify and understand the trends may materially\r\nadversely affect its business."
+  },
+  {
+   "id": 7,
+   "desc": "The length of its sales cycle may fluctuate significantly and depends on several external factors which may result\r\nin significant fluctuations in the company revenues."
+  },
+  {
+   "id": 8,
+   "desc": "The company's lenders have charge over our movable and immovable properties in respect of finance availed by it."
+  },
+  {
+   "id": 9,
+   "desc": "The Company's success depends largely upon its skilled professionals and its ability to attract and retain these\r\npersonnel. The industry where the Company operates is a highly skilled and technical employee intensive\r\nindustry."
+  },
+  {
+   "id": 10,
+   "desc": "The Company had negative cash flow in recent fiscals, details of which are given below. Sustained negative cash\r\nflow could adversely impact its business, financial condition and results of operations."
+  },
+  {
+   "id": 11,
+   "desc": "Its success depends on usage of cloud space. Disruption of on usage of cloud space services could impair the\r\nability of the company suppliers to deliver materials or its ability to deliver materials to the company customers and/ or increase\r\nits transportation costs, which may adversely affect the company operations."
+  },
+  {
+   "id": 12,
+   "desc": "The company's Directors, Promoters and Group Companies are parties to certain legal proceedings. Any adverse decision\r\nin such proceedings may have a material adverse effect on its business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 13,
+   "desc": "The Promoter Selling Shareholders, will receive the entire proceeds from the Offer for Sale. The Company will\r\nnot receive or benefit from any proceeds from the Offer for Sale."
+  },
+  {
+   "id": 14,
+   "desc": "Expansion into new geographic regions and markets may subject it to various challenges."
+  },
+  {
+   "id": 15,
+   "desc": "The intellectual Property Rights used by the company are registered in the name of the company, but any\r\ninfringement of third-party intellectual property rights or failures to protect its intellectual property rights may\r\nadversely affect the company business."
+  },
+  {
+   "id": 16,
+   "desc": "The company's Trade Receivables as a Percentage of Revenue from Operations Have Fluctuated and May Continue to\r\nFluctuate, Which Could Adversely Impact the company Cash Flows and Financial Position."
+  },
+  {
+   "id": 17,
+   "desc": "The company has issued Equity Shares in the last 12 (twelve) months at a price which may lower than the Issue Price."
+  },
+  {
+   "id": 18,
+   "desc": "The average cost of acquisition of Equity Shares by its Promoters may be lower than the Issue Price."
+  },
+  {
+   "id": 19,
+   "desc": "Its Branch Offices are located in the states of Telangana, Odissa, Uttar Pradesh and Maharashtra. Any\r\ndisruption or shutdown of its Branch Office may have a material adverse effect on the company business, financial\r\ncondition, results of operations and cash flow."
+  },
+  {
+   "id": 20,
+   "desc": "Its revenues are highly dependent on clients located in India. Any decline in the economic health of India could\r\nadversely affect the company business, financial condition and results of operations."
+  },
+  {
+   "id": 21,
+   "desc": "There have been instances of delays in payment of statutory dues, i.e. ESIC by the Company. In case of any delay\r\nin payment of statutory due in future by the Company, the Regulatory Authorities may impose monetary penalties\r\non it or take certain punitive actions against the Company in relation to the same which may have adverse\r\nimpact on its business, financial condition and results of operations."
+  },
+  {
+   "id": 22,
+   "desc": "There have been instances of delays in filings of certain forms which were required to be filed as per the reporting\r\nrequirements under the Companies Act, 2013 to ROC."
+  },
+  {
+   "id": 23,
+   "desc": "Its may not be able to successfully manage the growth of the company operations and execute its growth strategies which\r\nmay have an adverse effect on its business, financial condition, results of operations and future prospects."
+  },
+  {
+   "id": 24,
+   "desc": "Its continued success is dependent on the company senior management and skilled manpower. Its inability to attract\r\nand retain key personnel may have an adverse effect on the company business prospects."
+  },
+  {
+   "id": 25,
+   "desc": "If the company is unable to manage/arrange funds to meet its working capital requirements, there may be an adverse\r\neffect on its results of operations."
+  },
+  {
+   "id": 26,
+   "desc": "The company is dependent upon the business experience and skill of its promoters, key managerial personnel and senior\r\nmanagement personnel. Loss of the company Senior Management or its inability to attract or retain such qualified\r\npersonnel, could adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 27,
+   "desc": "The company has in past entered into related party transactions and we may continue to do so in the future."
+  },
+  {
+   "id": 28,
+   "desc": "The company's management will have broad discretion in how the company apply the Net Proceeds, including interim use of the Net\r\nProceeds, and there is no assurance that the objects of the Offer will be achieved within the time frame expected\r\nor at all, or that the deployment of the Net Proceeds in the manner intended by the company will result in any increase in\r\nthe value of your investment."
+  },
+  {
+   "id": 29,
+   "desc": "In addition to its existing indebtedness for the company operations, its may be required to obtain further loan during the\r\ncourse of business. There can be no assurance that its would be able to service the company existing and/or additional\r\nindebtedness."
+  },
+  {
+   "id": 30,
+   "desc": "The company's customers may claim against it and/or terminate the company services in whole or in part prematurely, if its fails to\r\nsatisfy their requirements and expectations or for any other reason."
+  },
+  {
+   "id": 31,
+   "desc": "Shortage or non-availability of essential utilities such as electricity could affect its operations and have an\r\nadverse effect on the company business, results of operations and financial condition."
+  },
+  {
+   "id": 32,
+   "desc": "If the company is unable to source business opportunities effectively, its may not achieve the company financial objectives."
+  },
+  {
+   "id": 33,
+   "desc": "The company could be harmed by employee misconduct or errors that are difficult to detect and any such incidences could\r\nadversely affect its financial condition, results of operations and reputation."
+  },
+  {
+   "id": 34,
+   "desc": "The company's Promoters and some of its Directors are interested in the Company, in addition to regular remuneration or\r\nbenefits and reimbursement of expenses."
+  },
+  {
+   "id": 35,
+   "desc": "The company  has incurred borrowings from commercial banks and an inability to comply with repayment and other\r\ncovenants in its financing agreements could adversely affect the company business and financial condition. The company has\r\nentered into agreements with a bank for short-term and long-term borrowings."
+  },
+  {
+   "id": 36,
+   "desc": "Major fraud, lapses of internal control or system failures could adversely impact the company's business."
+  },
+  {
+   "id": 38,
+   "desc": "Its may not be successful in implementing the company business strategies."
+  },
+  {
+   "id": 39,
+   "desc": "Some of the approvals are required to be updated consequent to the change in the name of the Company."
+  },
+  {
+   "id": 40,
+   "desc": "Its business requires it to obtain and renew certain licenses and permits from government, regulatory\r\nauthorities and other national/ international corporations and the failure to obtain or renew them in a timely\r\nmanner may adversely affect its business operations."
+  },
+  {
+   "id": 41,
+   "desc": "The intellectual Property Rights used by the company are registered in the name of the company, but any\r\ninfringement of third-party intellectual property rights or failures to protect its intellectual property rights may\r\nadversely affect the company business."
+  },
+  {
+   "id": 42,
+   "desc": "The company's insurance coverage may not be adequate to protect it against certain operating hazards and this may have\r\na material adverse effect on the company business."
+  },
+  {
+   "id": 43,
+   "desc": "Its inability to effectively manage project execution and milestone schedules may lead to project delays which\r\nmay adversely affect its business and the result of operations."
+  },
+  {
+   "id": 44,
+   "desc": "An inability to manage its growth could disrupt our business and reduce the company profitability."
+  },
+  {
+   "id": 45,
+   "desc": "The Promoter and Promoter Group will continue to exercise control post completion of the Issue and will have\r\nconsiderable influence over the outcome of matters."
+  },
+  {
+   "id": 46,
+   "desc": "The future operating results are difficult to predict and may fluctuate or adversely vary from the past\r\nperformance."
+  },
+  {
+   "id": 47,
+   "desc": "The requirements of being a public listed company may strain its resources and impose additional\r\nrequirements."
+  },
+  {
+   "id": 48,
+   "desc": "In the event there is any delay in the completion of the Issue, there would be a corresponding delay in the\r\ncompletion of the objects of this Issue which would in turn affect its revenues and results of operations."
+  },
+  {
+   "id": 49,
+   "desc": "There is no guarantee that its Equity Shares will be listed on the SME Platform of BSE Limited in a timely\r\nmanner or at all."
+  },
+  {
+   "id": 50,
+   "desc": "The Issue Price of its Equity Shares may not be indicative of the market price of the company Equity Shares after the\r\nIssue."
+  },
+  {
+   "id": 51,
+   "desc": "After this Issue, the price of its Equity Shares may be volatile, or an active trading market for the company Equity Shares\r\nmay not be sustained."
+  },
+  {
+   "id": 52,
+   "desc": "The investors will not be able to sell immediately on an Indian stock exchange any of the Equity Shares they\r\npurchase in the Issue."
+  },
+  {
+   "id": 53,
+   "desc": "There are restrictions on daily movements in the price of the Equity Shares, which may adversely affect a\r\nshareholder's ability to sell, or the price at which it can sell, Equity Shares at a particular point in time."
+  },
+  {
+   "id": 54,
+   "desc": "Any future issuance of Equity Shares may dilute the investors' shareholdings or sales of its Equity Shares by\r\nthe company Promoters or Promoter Group may adversely affect the trading price of its Equity Shares."
+  },
+  {
+   "id": 55,
+   "desc": "The Company has not paid any dividends till now and there can be no assurance that the company will pay dividends in\r\nfuture."
+  },
+  {
+   "id": 56,
+   "desc": "Its ability to pay dividends in the future will depends upon the company future earnings, financial condition, cash flows,\r\nworking capital requirements, capital expenditure and restrictive covenants in its financing arrangements."
+  },
+  {
+   "id": 57,
+   "desc": "The Investors may be subject to Indian taxes arising out of capital gains on sale of Equity Shares."
+  },
+  {
+   "id": 58,
+   "desc": "Applicants to this Issue are not allowed to withdraw their Applications after the Issue Closing Date."
+  },
+  {
+   "id": 59,
+   "desc": "Foreign investors may be restricted in their ability to purchase or sell Equity Shares."
+  },
+  {
+   "id": 60,
+   "desc": "Rights of shareholders under Indian law may be more limited than under the laws of other jurisdictions."
+  },
+  {
+   "id": 61,
+   "desc": "The investors may be restricted in their ability to exercise pre-emptive rights under Indian law and may be\r\nadversely affected by future dilution of their ownership position."
+  },
+  {
+   "id": 62,
+   "desc": "The company's  Equity Shares are quoted in Indian Rupees in India, and therefore investors may be subject to potential\r\nlosses arising out of exchange rate risk on the Indian Rupee and risks associated with the conversion of Indian\r\nRupee proceeds into foreign currency."
+  }
+ ],
+ "about": "Workmates is a cloud and digital transformation company, dedicated to helping enterprises modernize, secure, and scale their digital core. In just six years, we have grown from a startup to a Premier Tier AWS Partner a distinction recognised for only a select group globally by AWS. This status reflects our deep technical expertise, proven customer success, and our ability to deliver complex cloud projects at scale. Completely bootstrapped and built with unwavering passion and grit, Workmates is led by a dynamic and visionary team of co-founders and professionals who have successfully steered the company to date. We were recently recognized as the AWS Consulting Partner of the Year 2025, a testament to our excellence in delivery, innovation, and customer satisfaction.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 1200,
+   "amt": 244800
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 1200,
+   "amt": 244800
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 1800,
+   "amt": 367200
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 8,
+   "shares": 4800,
+   "amt": 979200
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 9,
+   "shares": 5400,
+   "amt": 1101600
+  }
+ ],
+ "slug": "workmates-core2cloud-solution-ltd"
+}

@@ -1,0 +1,362 @@
+{
+ "compDetails": {
+  "ipoId": 83464,
+  "compName": "Tenneco Clean Air India Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE19RI01016",
+  "slug": "tenneco-clean-air-india-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2025-11-12",
+  "endDt": "2025-11-14",
+  "listedDt": "2025-11-19",
+  "allotDt": "2025-11-17",
+  "creditOfShares": "2025-11-18",
+  "initiationOfRefunds": "2025-11-17",
+  "compCategory": "Mainboard",
+  "lowLt": 378,
+  "uppLt": 397,
+  "lotSize": null,
+  "exchange": [
+   "NSE",
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 3600
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 2555.64,
+    "totalProfit": 603.58,
+    "totalRevenue": 5403.98
+   },
+   {
+    "year": 2025,
+    "totalAssets": 2875.77,
+    "totalProfit": 552.06,
+    "totalRevenue": 4890.43
+   },
+   {
+    "year": 2024,
+    "totalAssets": 2179.29,
+    "totalProfit": 416.66,
+    "totalRevenue": 5467.61
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 6663.34,
+    "totalProfit": 1202.84,
+    "totalRevenue": 2288.52
+   },
+   {
+    "year": 2025,
+    "totalAssets": 6398.49,
+    "totalProfit": 306.08,
+    "totalRevenue": 2236.76
+   },
+   {
+    "year": 2024,
+    "totalAssets": 894.87,
+    "totalProfit": 243.5,
+    "totalRevenue": 3056.67
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2025-11-12",
+   "qib": 166.42,
+   "nii": 40.74,
+   "employee": 0,
+   "retail": 5.11,
+   "total": 58.83
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Market leading supplier of critical, highly engineered and technology intensive clean air, powertrain\r\nand suspension solutions to leading Indian and global OEMs."
+  },
+  {
+   "id": 2,
+   "desc": "Strategically diversified portfolio of proprietary products and solutions well positioned to capture\r\nmarket and industry trends."
+  },
+  {
+   "id": 3,
+   "desc": "Innovation-focused approach aided by our ability to leverage Tenneco Group's global R&D\r\ninitiatives to cross-deploy global technologies for proprietary, modular and customized products\r\nat Indian price points."
+  },
+  {
+   "id": 4,
+   "desc": "Flexible and automated manufacturing footprint of 12 strategically located plants well-supported\r\nby a localized supply chain."
+  },
+  {
+   "id": 5,
+   "desc": "Strong financial performance supported by growth, profitability and efficient use of capital."
+  },
+  {
+   "id": 6,
+   "desc": "Qualified and experienced board of directors and management team supported by skilled work\r\nforce."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company depends on entities in the Tenneco Group for its operations, such as the license to use Tenneco\r\nGroup's brands and patented designs, technical know-how, purchase of certain parts and materials,\r\nand R&D. Any adverse change in its relationship, including the termination of the company License\r\nAgreement, could have an adverse impact on its business, reputation, financial condition, and results\r\nof operations."
+  },
+  {
+   "id": 2,
+   "desc": "The company derived a significant portion of its revenue from operations, i.e. 81.35%, 83.44%, 82.04%, 83.87%\r\nand 83.06% in the three months ended June 30, 2025 and June 30, 2024 and in Fiscal 2025, Fiscal\r\n2024 and Fiscal 2023, respectively, from the passenger vehicle (\"PV\") and commercial vehicle (\"CV\")\r\nsectors in India. Any adverse changes in these sectors in India could adversely impact its business,\r\nresults of operations and financial condition."
+  },
+  {
+   "id": 3,
+   "desc": "The company is dependent on its top ten customers. Its top ten customers (based on Fiscal 2025) contributed\r\n80.57%, 82.32%, 81.54%, 83.92% and 77.79% of our revenue from operations in the three months\r\nended June 30, 2025 and 2024 and Fiscals 2025, 2024 and 2023, respectively. If one or more of these\r\ncustomers chooses not to source products from it, the company business, financial condition and results of\r\noperations may be adversely affected."
+  },
+  {
+   "id": 4,
+   "desc": "Its may be unable to realize sales represented by the company awarded programs as the company does not have firm volume\r\ncommitments in customer agreements, which could materially and adversely impact its financial\r\ncondition and results of operations."
+  },
+  {
+   "id": 5,
+   "desc": "The company's business is heavily influenced by government policies and regulations regarding emission\r\nstandards, which significantly impact its industry. Delays in the implementation of emission\r\nstandards may affect the growth of the company business."
+  },
+  {
+   "id": 6,
+   "desc": "The company's operations and profitability are substantially dependent on the availability and cost of raw\r\nmaterials, including steel and components such as pressed parts, electrodes and bimetal strips. In the\r\nthree months ended June 30, 2025 and 2024 and Fiscals 2025, 2024 and 2023, cost of materials\r\nconsumed accounted for 64.42%, 66.69%, 65.05%, 70.15% and 70.37% of its revenue from\r\noperations, and any volatility in the prices of these materials may adversely impact the company business.\r\nresults of operations and financial condition."
+  },
+  {
+   "id": 7,
+   "desc": "The company is dependent on Motocare India Private Limited (\"Motocare\"), an indirect subsidiary of Tenneco\r\nLLC and one of its Group Companies for sales to the aftermarket. The compay also enter into other relatedparty\r\ntransactions with entities in the Tenneco Group in the ordinary course and may continue to do\r\nso in the future. The company cannot assure you that its could not have achieved more favorable terms had\r\nsuch transactions not been entered into with related parties, which may adversely affect its business\r\nand results of operations."
+  },
+  {
+   "id": 8,
+   "desc": "In the past there have been instances of non-compliances with certain provisions of the Companies\r\nAct and FEMA Regulations by the Company and certain Subsidiaries, which have been compounded\r\nor in relation to which the company has filed compounding applications. There can be no assurance that the company\r\nwill not experience similar or other instances of non-compliance in the future."
+  },
+  {
+   "id": 9,
+   "desc": "The company's statutory auditors have identified certain emphasis of matters, matters pertaining to internal\r\nfinancial controls and Companies (Auditor's Report) Order, 2020 (CARO 2020) in their reports as of\r\nand for the three months period ended June 30, 2025 and 2024 and Fiscal 2025, 2024 and 2023."
+  },
+  {
+   "id": 10,
+   "desc": "The company's ability to pay dividends in the future will depends on its earnings, financial condition, working\r\ncapital requirements, capital expenditures and restrictive covenants of the company financing arrangements."
+  },
+  {
+   "id": 11,
+   "desc": "The company's may not be successful in implementing the company growth strategies, including its export strategy, due\r\nto global headwinds and tariff structure changes, which could have an adverse effect on the company business,\r\nfinancial condition, cash flows and results of operations."
+  },
+  {
+   "id": 12,
+   "desc": "The company Clean Air & Powertrain Solutions division contributed 56.28%, 60.60%, 57.51%, 65.90%, and\r\n62.98% of its revenue from operations for the three months ended June 30, 2025 and 2024 and\r\nFiscals 2025, 2024 and 2023, respectively, and is subject to electrification risks that affect the\r\nautomotive industry generally, which could reduce the demand for internal combustion engine\r\nvehicles and in turn the demand for its products."
+  },
+  {
+   "id": 13,
+   "desc": "The company depends on a limited number of suppliers to procure its raw materials and certain components\r\n(such as pressed parts, electrodes and bimetal strips). In the three months ended June 30, 2025 and\r\n2024 and Fiscals 2025, 2024 and 2023 its purchases of raw materials from the company top ten suppliers for\r\nthe respective periods/Fiscals contributed to 31.54%, 31.22%, 30.18%, 39.52%, and 42.47% of its raw\r\nmaterial purchases (net), respectively. For certain of our components such as pressed parts, electrodes\r\nand bimetal strips, the company is dependent on a single supplier. Interruptions in the supply of raw materials\r\nand components could adversely affect its ability to manufacture the company products, execute its projects\r\nand consequently its business and results."
+  },
+  {
+   "id": 14,
+   "desc": "In the three months ended June 30, 2025 and 2024 and Fiscals 2025, 2024 and 2023, its cost of raw\r\nmaterials consumed from imported sources contributed to 16.95%, 26.36%, 16.46%, 29.59%, and\r\n26.46% of its cost of raw material consumed, respectively. The company is therefore exposed to international\r\nsupply chain risks and any changes in the political relationship between India and such countries or\r\nthe implementation of laws and policies affecting supplier relationships could adversely affect its\r\nability to manufacture the company products, execute its projects and consequently the company business and results."
+  },
+  {
+   "id": 15,
+   "desc": "The company Registered Office, Corporate Office and manufacturing facilities (except for the Chakan Sealings\r\nFacility), warehouses and R&D centers are located on leased land. If the company is unable to renew or extend\r\nsuch leases, its business operations may be adversely affected. Further, land title in India can be\r\nuncertain and the company may not be able to identify or correct defects or irregularities in title to certain land\r\nwhich its own."
+  },
+  {
+   "id": 16,
+   "desc": "There are outstanding legal proceedings involving the Company, Subsidiaries and Directors. Any\r\nadverse outcome in such proceedings may have an adverse impact on its reputation, business,\r\nfinancial condition, results of operations and cash flows."
+  },
+  {
+   "id": 17,
+   "desc": "The company's Promoters will continue to retain a majority shareholding in the Company after the Offer and\r\nwill continue to exercise significant influence and control over it."
+  },
+  {
+   "id": 18,
+   "desc": "The company Promoters and certain of its Group Companies are in a similar line of business as it which may\r\ninvolve conflict of interests, which could adversely impact the company business."
+  },
+  {
+   "id": 19,
+   "desc": "The company and its Promoters are potentially subject to laws related to anti-corruption, anti-bribery, antimoney\r\nlaundering, financial and applicable primary and secondary economic sanctions and similar\r\nlaws of the US and EU or other jurisdictions, and non-compliance with such laws can subject it to\r\nadministrative, civil and criminal fines and penalties, all of which could adversely affect its business,\r\nprospects, financial condition, results of operations, and cash flows."
+  },
+  {
+   "id": 20,
+   "desc": "Changes in international trade policies, geopolitics and trade tariffs, export controls, economic or\r\ntrade sanctions may materially and adversely affect its business, financial condition and results of\r\noperations."
+  },
+  {
+   "id": 21,
+   "desc": "Pricing pressure from its customers or the company inability to pass on costs to its customers, may materially\r\nand adversely impact the company revenue from operations and profitability."
+  },
+  {
+   "id": 22,
+   "desc": "The company is subject to strict performance requirements, including, but not limited to, the quality of its\r\nproducts and delivery schedules, and failing to comply (including due to problems with its component\r\nsuppliers) may lead to cancellation of orders, product recalls, product liability claims, warranty claims,\r\nlitigation and other disputes and claims."
+  },
+  {
+   "id": 23,
+   "desc": "The company outsource certain business operations such as transport, logistics, and certain manufacturing\r\nprocesses to third parties. Any failures by such third parties to deliver their services could have an\r\nadverse impact on its business, results of operations, financial condition and prospects."
+  },
+  {
+   "id": 24,
+   "desc": "If the company is classified as a passive foreign investment company for U.S. federal income tax purposes,\r\nU.S. investors in Equity Shares may be subject to adverse U.S. federal income tax consequences."
+  },
+  {
+   "id": 26,
+   "desc": "If a U.S. investor is treated as owning at least 10% of the Equity Shares, such holder may be subject\r\nto adverse U.S. federal income tax consequences."
+  },
+  {
+   "id": 27,
+   "desc": "The company has received several whistleblower complaints in the past and may receive additional complaints\r\nin the future. Certain of these complaints are currently under investigation and could reveal\r\ndeficiencies in its internal controls and financial reporting processes. If any of these allegations are\r\nsubstantiated, such as misstatements, fraud, or control deficiencies, they could adversely impact its\r\nreputation, the company business, results of operations and financial condition."
+  },
+  {
+   "id": 28,
+   "desc": "Any unscheduled, unplanned or prolonged disruption to its manufacturing and R&D operations\r\ncould materially and adversely affect the company business, financial condition and results of operations."
+  },
+  {
+   "id": 29,
+   "desc": "The development of technologically advanced products involves a lengthy and expensive process with\r\nuncertain timelines and outcomes. Some of its product or process development decisions, including\r\nR&D investments, or investments in technologies, may not meet its expectations, and our investment\r\nin such projects may be unprofitable."
+  },
+  {
+   "id": 30,
+   "desc": "The company's Bhiwadi Facility, Hosur Facility and Puducherry Facility currently operate at high-capacity\r\nutilization levels and the company may not be able to meet additional demand for its products until the company is able\r\nto increase its capacity. Further, if the company underestimate or overestimate the demand for its products,\r\nthe capacity utilization of the company manufacturing plants may be under-utilized or over-utilized,\r\nrespectively, which could adversely affect its profitability and manufacturing schedules."
+  },
+  {
+   "id": 31,
+   "desc": "Its insurance coverage may not be adequate to protect it against all potential losses, which may have\r\nan adverse effect on the company results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 32,
+   "desc": "There are certain delays in payment of statutory dues by the Company and Subsidiaries. Any failures\r\nor delay in payment of statutory dues in the future may expose us to statutory and regulatory action,\r\nas well as significant penalties, and may adversely affect its business, results of operations, cash flows\r\nand financial condition."
+  },
+  {
+   "id": 33,
+   "desc": "Nine out of its 12 manufacturing facilities operate on industrial land allotted to the company by industrial\r\ndevelopment corporations. Failures to comply with the conditions of use of such land could result in\r\nan adverse effect on the company business, results of operations and financial condition."
+  },
+  {
+   "id": 34,
+   "desc": "The company depends on contract labor for carrying out operations at its manufacturing facilities and any\r\ndisruption to the availability of contract labor for the company manufacturing facilities or its inability to\r\ncontrol the cost of the company contract labor could adversely affect its operations. Further, the company may be held\r\nresponsible for paying wages of such workers, if independent contractors through whom such workers\r\nare hired default on their obligations, and such obligations could have an adverse effect on its results\r\nof operations and financial condition."
+  },
+  {
+   "id": 35,
+   "desc": "Its may be subject to industrial unrest, unionization, slowdowns and increased employee costs, which\r\nmay adversely affect the company business and results of operations."
+  },
+  {
+   "id": 36,
+   "desc": "Its success largely depends upon the knowledge and experience of the company Directors, Key Managerial\r\nPersonnel and Senior Management as well as its ability to attract and retain personnel with technical\r\nexpertise. The company inability to attract and retain them along with other personnel with technical expertise\r\ncould adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 37,
+   "desc": "Its inability to maintain appropriate levels of inventory to meet the demands of its customers may\r\nhave an adverse effect on the company results of operations and financial condition."
+  },
+  {
+   "id": 38,
+   "desc": "Its may not be able to achieve the anticipated synergies from the company recent corporate reorganization or\r\nfuture technical collaborations, joint ventures, strategic investments, alliances and acquisitions."
+  },
+  {
+   "id": 39,
+   "desc": "The company has substantial capital expenditure and working capital requirements and may require additional\r\nfinancing to meet those requirements, which could have an adverse effect on its results of operations\r\nand financial condition."
+  },
+  {
+   "id": 40,
+   "desc": "The company is exposed to counterparty credit risk. Its inability to collect receivables on time or at all and\r\ndefaults in payment from its customers could reduce our profits and affect the company cash flows."
+  },
+  {
+   "id": 41,
+   "desc": "The company requires power, fuel and water for its operations and any disruption to the supply of power, fuel\r\nor water could disrupt its manufacturing operations and increase the company production costs, which could\r\nadversely affect its results of operations."
+  },
+  {
+   "id": 42,
+   "desc": "The company requires certain licenses, permits and approvals in the ordinary course of business, and failures to\r\nobtain or retain them in a timely manner may have a material adverse effect on its business and\r\nresults of operations."
+  },
+  {
+   "id": 43,
+   "desc": "The company is exposed to foreign currency exchange rate fluctuations which may have an adverse effect on\r\nits results of operations."
+  },
+  {
+   "id": 44,
+   "desc": "The company has certain contingent liabilities that have not been provided for in its financial statements, and\r\nits financial condition could be adversely affected if any of these contingent liabilities materialize.\r\nThe company also have certain contractual commitments, which may entail cash outflow."
+  },
+  {
+   "id": 45,
+   "desc": "The company faces competition from both domestic as well as multinational corporations and there is no\r\nassurance that the company will be able to successfully compete in the markets its currently operates in or those\r\nthat the company plan to expand into. Its inability to compete effectively could result in the loss of customers\r\nand its market share, which could have an adverse effect on the company business, financial condition, results\r\nof operations and prospects."
+  },
+  {
+   "id": 46,
+   "desc": "A deterioration in the reputation and market perception of its licensed brands, particularly the\r\nTenneco, Champion and Monroe brands, or the company quality control systems or any of our sales and\r\nmarketing efforts which are ineffective, could adversely affect its sales, profitability and the\r\nimplementation of the company growth strategy."
+  },
+  {
+   "id": 47,
+   "desc": "Its inability to protect or use the company intellectual property rights and its failures to keep the company technical\r\nknowledge confidential may adversely affect its business."
+  },
+  {
+   "id": 48,
+   "desc": "If the company inadvertently infringe upon the intellectual property rights of others, its business and results of\r\noperations may be adversely affected."
+  },
+  {
+   "id": 49,
+   "desc": "The company regularly work with hazardous materials, and heavy machinery at its manufacturing facilities\r\nand activities in its operations can be dangerous, which could cause injuries to people or damage\r\nproperty."
+  },
+  {
+   "id": 50,
+   "desc": "Any future indebtedness and the conditions and restrictions imposed by its financing arrangements\r\nmay limit the company ability to grow its business and adversely impact the company business, results of operations,\r\nfinancial condition, and cash flows."
+  },
+  {
+   "id": 51,
+   "desc": "Failures or disruption of its Information Technology (\"IT\") systems may adversely affect the company\r\nbusiness, financial condition, results of operations and prospects."
+  },
+  {
+   "id": 52,
+   "desc": "This Red Herring Prospectus contains information from an industry report, prepared by an\r\nindependent third-party research agency, CRISIL, which the company has commissioned and paid for\r\npurposes of confirming its understanding of the industry exclusively in connection with the Offer\r\nand reliance on such information for making an investment decision in the Offer is subject to certain\r\ninherent risks."
+  },
+  {
+   "id": 53,
+   "desc": "Information relating to its operational capacities and the historical capacity utilization of the company\r\nmanufacturing facilities included in this Red Herring Prospectus is based on various assumptions and\r\nestimates and future production and capacity utilization may vary."
+  },
+  {
+   "id": 54,
+   "desc": "This Red Herring Prospectus contains certain non-GAAP financial measures and other statistical\r\ninformation related to its operations and financial performance. These non-GAAP measures and\r\nstatistical information may vary from any standard methodology that is applicable across the industry,\r\nand therefore may not be comparable with financial or statistical information of similar nomenclature\r\ncomputed and presented by other companies."
+  },
+  {
+   "id": 55,
+   "desc": "Proceeds from the Offer for Sale portion of the Offer will not be available to it. The Promoter Selling\r\nShareholder in the Offer for Sale will receive the proceeds of the Offer."
+  },
+  {
+   "id": 56,
+   "desc": "Pursuant to the listing of the Equity Shares, its may be subject to pre-emptive surveillance measures,\r\nsuch as Additional Surveillance Measures and Graded Surveillance Measures by the Stock Exchanges\r\nin order to enhance the integrity of the market and safeguard the interest of investors."
+  }
+ ],
+ "about": "We manufacture and supply critical, highly engineered and technology intensive clean air, powertrain and suspension solutions tailored for Indian original equipment manufacturers (\"OEMs\") and export markets. Our customer base spans OEMs who use our products in: (i) passenger vehicles (\"PVs\"), (ii) commercial vehicles (\"CVs\"), which comprises commercial trucks (\"CTs\") and off-highway vehicles (\"OHs\"), and (iii) industrial and other applications, which comprises generator sets, small commercial vehicles with gross vehicle weight of less than 3.5 tons, two wheelers and three wheelers (\"Industrial/Others\"). We also sell to the aftermarket primarily\r\nthrough Motocare India Private Limited (\"Motocare\"), a subsidiary of Tenneco LLC and our Group Company.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 37,
+   "amt": 14689
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 481,
+   "amt": 190957
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 518,
+   "amt": 205646
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 68,
+   "shares": 2516,
+   "amt": 998852
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 69,
+   "shares": 2553,
+   "amt": 1013541
+  }
+ ],
+ "slug": "tenneco-clean-air-india-ltd"
+}

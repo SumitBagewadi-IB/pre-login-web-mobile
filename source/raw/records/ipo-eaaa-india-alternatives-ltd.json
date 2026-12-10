@@ -1,0 +1,470 @@
+{
+ "compDetails": {
+  "ipoId": 65115,
+  "compName": "EAAA India Alternatives Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE528L01027",
+  "slug": "eaaa-india-alternatives-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-10-26",
+  "endDt": "2026-10-28",
+  "listedDt": "2026-11-02",
+  "allotDt": "2026-10-29",
+  "creditOfShares": "2026-10-30",
+  "initiationOfRefunds": "2026-10-30",
+  "compCategory": "Mainboard",
+  "lowLt": 1585,
+  "uppLt": 1665,
+  "lotSize": 9,
+  "exchange": [
+   "NSE",
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 1200
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 2203.15,
+    "totalProfit": 265.2,
+    "totalRevenue": 963.76
+   },
+   {
+    "year": 2025,
+    "totalAssets": 2115.62,
+    "totalProfit": 229.78,
+    "totalRevenue": 786.54
+   },
+   {
+    "year": 2024,
+    "totalAssets": 1769.65,
+    "totalProfit": 175.16,
+    "totalRevenue": 584.25
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 2021.55,
+    "totalProfit": 432.62,
+    "totalRevenue": 836.06
+   },
+   {
+    "year": 2025,
+    "totalAssets": 1734.14,
+    "totalProfit": 186.2,
+    "totalRevenue": 650.5
+   },
+   {
+    "year": 2024,
+    "totalAssets": 1423.52,
+    "totalProfit": 111.21,
+    "totalRevenue": 408.77
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-10-26",
+   "qib": 13.13,
+   "nii": 4.58,
+   "employee": 0,
+   "retail": 1.03,
+   "total": 5.25
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Scaled and experienced player in the large and expanding Indian real assets and private credit market."
+  },
+  {
+   "id": 2,
+   "desc": "Diversified, multi-strategy platform offering a wide range of alternative investments products, with a\r\nconsistent track record."
+  },
+  {
+   "id": 3,
+   "desc": "Diverse and longstanding client base with significant potential to scale their commitments."
+  },
+  {
+   "id": 4,
+   "desc": "Technology-enabled institutional platform."
+  },
+  {
+   "id": 5,
+   "desc": "Dedicated portfolio operating and management platform."
+  },
+  {
+   "id": 6,
+   "desc": "Comprehensive risk management systems."
+  },
+  {
+   "id": 7,
+   "desc": "Led by a seasoned management team with extensive industry experience."
+  }
+ ],
+ "risks": [
+  {
+   "id": 77,
+   "desc": "Our Variable Additional Return constitutes 32.41%, 27.54%, 30.14%, 24.25% and 16.19% of our Total\r\nIncome for the three months period ended June 30, 2026, June 30, 2025 and Financial Years 2026,\r\n2025 and 2024, respectively. Further, the realized Variable Additional Return may be different from\r\nour Variable Additional Return recognized on a year-on-year basis and the timing and receipt of\r\nVariable Additional Return are unpredictable and contribute to volatility in our cash flows."
+  },
+  {
+   "id": 78,
+   "desc": "Our revenue and profit are dependent on our Management and Advisory Fees, GP Income and the\r\nVariable Additional Return we earn with respect to the funds managed by us, and any adverse factors\r\naffecting our Management and Advisory Fees, GP Income or our Variable Additional Return may\r\nresult in a decline in our income and profit."
+  },
+  {
+   "id": 79,
+   "desc": "Our historical growth rates may not be indicative of our future growth and if we do not manage our\r\ngrowth effectively, our financial performance could be adversely affected."
+  },
+  {
+   "id": 80,
+   "desc": "Valuation methodologies for certain assets can be subject to significant subjectivity, and the values of\r\nassets may never be realized."
+  },
+  {
+   "id": 81,
+   "desc": "We do not have any directly comparable Indian listed peers, which may affect investor perception and\r\nvaluation of our business."
+  },
+  {
+   "id": 82,
+   "desc": "Our clients may not honor their capital calls, which could adversely affect our ability to invest, and in\r\nturn affect our fund's operations and performance. Further, we are exposed to concentration risks\r\nrelated to our clients, which could impact the performance and stability of our funds."
+  },
+  {
+   "id": 83,
+   "desc": "Our Group Companies and Promoters are subject to purview of various authorities such as SEBI,\r\nRBI and tax authorities which may result in financial penalties, additional compliances and\r\nregulatory restrictions."
+  },
+  {
+   "id": 84,
+   "desc": "We have experienced negative cash flows in the past and prolonged negative cash flow could adversely\r\naffect our financial condition and business operations."
+  },
+  {
+   "id": 85,
+   "desc": "The timing and receipt of Variable Additional Return are unpredictable and contribute to volatility in\r\nour cash flows."
+  },
+  {
+   "id": 86,
+   "desc": "We are subject to certain risks associated with the actions of our distributors or placement agents. Any\r\nmismanagement in handling our relationships with our distributors or placement agents could have\r\na material adverse effect on our business, financial condition and results of operations."
+  },
+  {
+   "id": 87,
+   "desc": "We are subject to specific risks associated with our Private Credit vertical and if any of these risks\r\nwere to materialize, it could adversely affect our revenue, results of operations and business prospects."
+  },
+  {
+   "id": 88,
+   "desc": "We are subject to specific risks with respect to our Real Assets vertical and if any of these risks were\r\nto materialize, it could adversely affect our revenue, results of operations and business prospects."
+  },
+  {
+   "id": 89,
+   "desc": "Our commercial real estate yield funds are subject to the risks inherent in the ownership, development,\r\nand operation of real estate, which could have a material adverse effect on our business, financial\r\ncondition and results of operations."
+  },
+  {
+   "id": 90,
+   "desc": "The investments by certain of our funds in infrastructure assets may expose us to increased risks and\r\nliabilities, which could have a material adverse effect on our business, financial condition and results\r\nof operations."
+  },
+  {
+   "id": 91,
+   "desc": "Significant dividends have been paid out in Financial Year 2026 and our ability to pay dividends in\r\nthe future will depend on our earnings, financial condition, working capital requirements, capital\r\nexpenditures and restrictive covenants of our financing arrangements."
+  },
+  {
+   "id": 92,
+   "desc": "Our Promoters will continue to retain a significant shareholding in our Company after the Offer,\r\nwhich will allow them to exercise influence over us. Any substantial change in our Promoters'\r\nshareholding, or change in their shareholding in our Company, may have an impact on the trading\r\nprice of our Equity Shares."
+  },
+  {
+   "id": 93,
+   "desc": "Significant interest rate fluctuations could have a material impact on our financial condition and\r\nresults of operations."
+  },
+  {
+   "id": 94,
+   "desc": "On realizing Variable Additional Return, employees are paid additional bonus. Any future change in\r\nfavor of employees could reduce our income, or any future change not in favor of employees could\r\naffect our employee retention."
+  },
+  {
+   "id": 95,
+   "desc": "We are subject to extensive laws, rules, and regulatory requirements which may impact our business,\r\nincluding resulting in financial penalties, loss of business, adverse, financial impact and/or damage\r\nto our reputation in instances of non-compliance."
+  },
+  {
+   "id": 96,
+   "desc": "Stronger competition in the market and changes in our fee structure could affect our Management\r\nand Advisory Fees, which may result in a decline in our income and profit."
+  },
+  {
+   "id": 97,
+   "desc": "Our insurance coverage may not be adequate to protect us against all potential losses, which may have\r\na material adverse effect on our business, financial condition and results of operations."
+  },
+  {
+   "id": 98,
+   "desc": "Foreign exchange fluctuation may affect the value of our investments."
+  },
+  {
+   "id": 99,
+   "desc": "Certain of our non-convertible debentures are listed on BSE and we are subject to rules and\r\nregulations with respect to such non-convertible debentures. If we fail to comply with such rules and\r\nregulations, we may be subject to certain penal actions, which may have an adverse effect on our\r\nbusiness, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 100,
+   "desc": "We may need additional capital in the future, and we cannot assure you that we will be able to obtain\r\nsuch capital on acceptable terms, or at all, which in turn could adversely affect our business, financial\r\ncondition and results of operation."
+  },
+  {
+   "id": 101,
+   "desc": "The auditors examination report on the company's Restated Consolidated Financial Information disclose\r\nemphasis of matter paragraphs and its cannot assure that the company's financial information for future periods\r\nwill not contain emphasis of matters."
+  },
+  {
+   "id": 102,
+   "desc": "The company is exposed to risks associated with raising capital from overseas and investing in overseas\r\nmarkets, which could adversely affect its business, financial condition, results of operations and\r\nprospects."
+  },
+  {
+   "id": 103,
+   "desc": "growth depends on the company's ability to successfully launch new funds, and its inability to raise capital,\r\nidentify suitable investment opportunities or achieve successful exits for any new fund could adversely\r\naffect the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 104,
+   "desc": "The Company had declared a significant amount of Rs.32.00 per Equity Share (aggregating to Rs.2,056.97\r\nmillion) as interim dividend in Fiscal 2026 and the company's ability to pay dividends in the future will depends\r\non its earnings, financial condition, working capital requirements, capital expenditures and\r\nrestrictive covenants of the company's financing arrangements."
+  },
+  {
+   "id": 105,
+   "desc": "The company is subject to risks relating to end user computing (\"EUC\"), which involves critical business\r\nprocesses and decision-making activities that depends on user-developed applications such as\r\nspreadsheets and databases. Inadequate management of EUC can result in data inaccuracies,\r\nunauthorized access, operational inefficiencies, and compliance issues."
+  },
+  {
+   "id": 106,
+   "desc": "Adverse changes to applicable tax laws or regulations which could potentially affect the company's setting up of\r\nfuture funds could affect its Management and Advisory Fees, GP Income and Variable Additional\r\nReturn, and consequently affect the company's business operations, financial condition and cash flows."
+  },
+  {
+   "id": 107,
+   "desc": "Introducing new business verticals, sub-verticals, or products may expose it to challenges and risks\r\nthat may adversely affect the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 108,
+   "desc": "Underperformance of the company's funds would cause a decline in its revenue, profitability and cash flow and\r\nmay also adversely affect the company's ability to raise capital in the future."
+  },
+  {
+   "id": 109,
+   "desc": "The Company manages several sector specific and agnostic funds which might be dependent on the\r\nperformance of the industries in which the investee companies of the funds operates. Managing new\r\nfunds including any adverse movement in the performance of the company's funds and fluctuation in the value\r\nof investments by its funds could affect the company's Management and Advisory Fees, GP Income and\r\nVariable Additional Return, which may expose it to challenges and risks that may adversely affect\r\nthe company's business, financial condition and results of operations."
+  },
+  {
+   "id": 111,
+   "desc": "The company's ability to raise capital commitments for the new funds could be adversely affected if the appeal of\r\nalternative investments were to decline in the market."
+  },
+  {
+   "id": 112,
+   "desc": "Failing to detect and deter misconduct of our employees, distribution partners or other third-party\r\nproviders or any potential error in product information or marketing material that we provide to our\r\nclients, or any false or misleading information provided by our distributors, relationship managers or\r\ninvestment professionals, may adversely affect our business, reputation, financial condition and\r\nresults of operations."
+  },
+  {
+   "id": 113,
+   "desc": "The company's business, financial condition, results of operations, and development prospects may be materially\r\nand adversely affected if the company encounters challenges in the processes of client onboarding, offboarding,\r\nand client maintenance, including documentation and potential inaccuracies and compliance issues\r\nincluding with respect to its investor reports. Any failures to provide the company's clients with key updates may\r\nresult in regulatory, contractual and reputational consequences, which may have an adverse impact\r\non its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 114,
+   "desc": "Diminution in the value and delay in realization of the company's investments may adversely affect its business,\r\nfinancial condition, and results of operations."
+  },
+  {
+   "id": 115,
+   "desc": "The company's operations depends on its management and employees and the company's business may be materially and\r\nadversely affected if the company is unable to recruit, train or retain a sufficient number of qualified\r\nemployees."
+  },
+  {
+   "id": 116,
+   "desc": "Departure of any \"key advisors\" of the company's funds may lead to a suspension of capital calls or even\r\nterminate the investment period of its funds."
+  },
+  {
+   "id": 117,
+   "desc": "The Company will not receive any proceeds from the Offer for Sale."
+  },
+  {
+   "id": 118,
+   "desc": "Inherent and ongoing exposure to potential legal, tax and regulatory liabilities from divested or\r\ndiscontinued entities and businesses exposes it to adverse effects on the company's financial position, results of\r\noperations and business prospects."
+  },
+  {
+   "id": 119,
+   "desc": "The company has operations in multiple jurisdictions through its subsidiaries in Singapore and the company's branch\r\noffice in GIFT City, which exposes it to risks inherent to operations in other jurisdictions."
+  },
+  {
+   "id": 120,
+   "desc": "The due diligence process that the company undertakes in connection with investments by its funds may not\r\nreveal all facts that may be relevant in connection with an investment."
+  },
+  {
+   "id": 121,
+   "desc": "The company's funds are subject to concentration risks related to its investee companies or assets, which could\r\nimpact the performance and stability of the company's funds."
+  },
+  {
+   "id": 122,
+   "desc": "The company is exposed to additional risks associated with engaging foreign clients which comprise 33.80%\r\nof its total AUM, as of June 30, 2026."
+  },
+  {
+   "id": 123,
+   "desc": "The Company, Subsidiaries, Directors, Promoters, Key Managerial Personnel and Senior\r\nManagement are or may be involved in certain legal and regulatory proceedings. Any adverse decision\r\nin such proceedings may have an adverse effect on its business, financial condition, reputation, cash\r\nflows and results of operations."
+  },
+  {
+   "id": 124,
+   "desc": "The company may not be able to prevent others from unauthorized use of its intellectual property and may in\r\nthe future become subject to patent, trademark and/or other intellectual property infringement claims."
+  },
+  {
+   "id": 125,
+   "desc": "The company may faces operational issues while deploying its fund, which could negatively impact the company's \r\ninvestments and returns."
+  },
+  {
+   "id": 126,
+   "desc": "The company enters into certain related party transactions in the ordinary course of its business, and the company cannot\r\nassure you that such transactions will not have an adverse effect on its results of operation and\r\nfinancial condition."
+  },
+  {
+   "id": 127,
+   "desc": "The company is subject to clawbacks or contingent repayment obligations under its investment agreements in\r\ncertain cases, and any requirement to repay these amounts may affect the company's ability to make distributions\r\nto its clients or finance the company's operations, including future fund investments."
+  },
+  {
+   "id": 128,
+   "desc": "The company's funds may not have complete control over their investee companies, and any actions taken by the\r\ninvestee and/or the third parties involved in the company's investment projects may adversely affect its funds\r\nperformance."
+  },
+  {
+   "id": 129,
+   "desc": "Inadequate or inconsistent monitoring of the company's fund's investments can lead to undetected performance\r\nissues, compliance risks, and missed opportunities for value enhancement."
+  },
+  {
+   "id": 130,
+   "desc": "A significant decrease in the company's internal or external liquidity, or potential lack of access to credit could\r\nadversely affect its business and reduce client confidence in the company."
+  },
+  {
+   "id": 131,
+   "desc": "The company's Promoters and certain of its Directors may be involved in ventures which are engaged in the\r\nsame line of activity or business as that of the Company and this may result in conflicts of interest\r\nwith it. The company's Directors, Key Managerial Personnel and Senior Management may have interests in the\r\nCompany in addition to their remuneration and reimbursement of expenses. Further, certain of its\r\nGroup Companies operates in a similar line of business, which may lead to competition with these\r\nentities and could potentially result in a loss of business opportunity for the Company."
+  },
+  {
+   "id": 132,
+   "desc": "Any significant business disruptions and failures to maintain an effective business continuity\r\nmanagement plan, could result in the company's business, financial condition, results of operations, and\r\ndevelopment prospects being adversely affected."
+  },
+  {
+   "id": 133,
+   "desc": "The company has, from time to time, availed certain secured and unsecured borrowings. If the company is unable to\r\ncomply with repayment and other covenants in the company's financing agreements, its business, financial\r\ncondition, cash flows and credit rating could be adversely affected."
+  },
+  {
+   "id": 134,
+   "desc": "The company does not own its Registered Office, and the Branch Offices from which the company operates."
+  },
+  {
+   "id": 135,
+   "desc": "The higher sponsor commitment under the Securities and Exchange Board of India (Alternative\r\nInvestment Funds) Regulations 2012, as amended may increase the company's exposure to risks associated with\r\nalternate investment fund investments."
+  },
+  {
+   "id": 136,
+   "desc": "Limited liquidity and long-term nature of the investments made by the funds managed by the \r\nCompany and its subsidiaries may result in a significant time lag between deployment of funds and\r\nrealization of returns."
+  },
+  {
+   "id": 137,
+   "desc": "An investment in the company's Equity Shares is not the same as an investment in the alternative investment\r\nfunds managed by it and any adverse development affecting the company's asset management business, could\r\nmaterially and adversely affect the value of the investment in the company's Equity Shares."
+  },
+  {
+   "id": 138,
+   "desc": "If the company's credit ratings are downgraded in the future, interest rates for its future borrowings may\r\nincrease, adversely affecting the company's ability to borrow and renew maturing debt on competitive terms."
+  },
+  {
+   "id": 139,
+   "desc": "The company's business operation is exposed to market risk, and its may not be able to manage the risks to which\r\nthe company is exposed, which could have a material adverse effect on its business, financial condition and\r\nresults of operations."
+  },
+  {
+   "id": 140,
+   "desc": "The company's risk management policies and procedures, and internal controls may not be adequate or effective\r\nin identifying or managing risks to which the company is exposed, and this could have a material adverse effect\r\non its business, financial condition and results of operations."
+  },
+  {
+   "id": 141,
+   "desc": "The company relies on third-party service providers and other intermediaries in several areas of its operations\r\nand may not have full control over the services provided by them to the company or to its clients; and\r\noutsourcing some of these activities may expose it to potential risks and liabilities that could have a\r\nmaterial adverse impact on the company's business, financial condition, results of operations and prospects.\r\nFurther, its operations are heavily dependent on information technology systems, including those\r\nmanaged or operated by third parties, and any system failures, cyber security breach, virus attack or\r\nprolonged disruption to such systems could have a material adverse impact on the company's business, financial\r\ncondition, results of operations and prospects."
+  },
+  {
+   "id": 142,
+   "desc": "Changes in data privacy laws, rules and regulations could have a material adverse effect on the company's \r\nbusiness, financial condition and results of operations."
+  },
+  {
+   "id": 143,
+   "desc": "The company customizes several technological applications for its business operations. Deficiencies in\r\napplication development, testing, maintenance, and operations may adversely affect the company's business,\r\nfinancial condition, and results of operations."
+  },
+  {
+   "id": 144,
+   "desc": "Risks associated with emerging technologies may adversely affect the company's business, financial condition,\r\nand results of operations."
+  },
+  {
+   "id": 145,
+   "desc": "The reputation of the company's brand and those of its Subsidiaries plays a crucial role in attracting and\r\nretaining clients, and stakeholders. Any mismanagement of the company's brand and media presence, including\r\nnegative publicity, inconsistent messaging, or ineffective marketing strategies, can have significant\r\nadverse effects."
+  },
+  {
+   "id": 146,
+   "desc": "The company failures to comply with anti-money laundering, insider trading, anti-terrorist financing rules,\r\nregulations, circulars and guidelines applicable to it issued by various regulatory and government\r\nauthorities could result in criminal and regulatory fines and severe reputational damage."
+  },
+  {
+   "id": 147,
+   "desc": "Any delay or failures to receive new, renew or maintain necessary regulatory approvals or submit\r\nregulatory reports could adversely affect the company's business and operations."
+  },
+  {
+   "id": 148,
+   "desc": "Information barriers may give rise to certain conflicts and risks and investment teams managing the\r\nactivities of businesses that operates on opposite sides of an information barrier will not be aware of,\r\nand will not have the ability to manage, such conflicts and risks."
+  },
+  {
+   "id": 149,
+   "desc": "Ineffective or inadequate management of environmental, sustainability and governance issues, or\r\nhealth and safety programs, could damage the company's reputation and, in turn, its business, financial\r\ncondition and results of operations."
+  },
+  {
+   "id": 150,
+   "desc": "The company is subject to various labor laws and regulations governing its relationships with the company's employees\r\nand contractors."
+  },
+  {
+   "id": 151,
+   "desc": "The company has certain contingent liabilities and capital commitments, which, if they materialize, may affect\r\nits results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 152,
+   "desc": "The Company's sponsor commitment in the alternative investment funds managed by the company has ranged\r\nfrom 0.93% to 4.61% of the respective fund sizes for the funds launched during the three months\r\nended June 30, 2026 and Financial Years ended March 31, 2026, March 31, 2025 and March 31,\r\n2024, respectively, which is equal to or exceeds the minimum threshold specified under the Securities\r\nand Exchange Board of India (Alternative Investment Funds) Regulations 2012, as amended. Such\r\nhigher sponsor commitment may increase the company's exposure to risks associated with alternate investment\r\nfund investments."
+  },
+  {
+   "id": 153,
+   "desc": "The company may not be able to successfully launch and scale new funds, which may adversely affect its\r\ngrowth, reputation and financial performance."
+  },
+  {
+   "id": 154,
+   "desc": "The company has commissioned an industry report from CARE which has been used for industry related data\r\nin this Red Herring Prospectus and such data has not been independently verified by it."
+  },
+  {
+   "id": 155,
+   "desc": "The Company is not, and does not intend to become, regulated as an investment company under the\r\nU.S. Investment Company Act and related rules."
+  },
+  {
+   "id": 156,
+   "desc": "U.S. regulation of investment activities may negatively affect the ability of banking entities to purchase\r\nits Equity Shares."
+  },
+  {
+   "id": 157,
+   "desc": "Transfer restrictions for Shareholders in the United States may make it difficult to resell the Equity\r\nShares or may have an adverse impact on the market price of the Equity Shares."
+  },
+  {
+   "id": 158,
+   "desc": "One of the company's Directors does not has prior experience of directorship in companies listed on recognized\r\nstock exchanges, therefore, their guidance in relation to the affairs of the Company post listing may\r\nbe limited."
+  }
+ ],
+ "about": "$2c",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 9,
+   "amt": 14985
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 117,
+   "amt": 194805
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 126,
+   "amt": 209790
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 66,
+   "shares": 594,
+   "amt": 989010
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 67,
+   "shares": 603,
+   "amt": 1003995
+  }
+ ],
+ "slug": "eaaa-india-alternatives-ltd"
+}

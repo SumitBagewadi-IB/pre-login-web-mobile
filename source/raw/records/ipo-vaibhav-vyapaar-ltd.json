@@ -1,0 +1,326 @@
+{
+ "compDetails": {
+  "ipoId": 97157,
+  "compName": "Vaibhav Vyapaar Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1KAA01025",
+  "slug": "vaibhav-vyapaar-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-10-13",
+  "endDt": "2026-10-15",
+  "listedDt": "2026-10-21",
+  "allotDt": "2026-10-16",
+  "creditOfShares": "2026-10-19",
+  "initiationOfRefunds": "2026-10-19",
+  "compCategory": "SME",
+  "lowLt": 51,
+  "uppLt": 54,
+  "lotSize": 2000,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 42.1
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 84.38,
+    "totalProfit": 1.97,
+    "totalRevenue": 36.96
+   },
+   {
+    "year": 2025,
+    "totalAssets": 55.22,
+    "totalProfit": 1.48,
+    "totalRevenue": 25.34
+   },
+   {
+    "year": 2024,
+    "totalAssets": 61.32,
+    "totalProfit": 0.45,
+    "totalRevenue": 25.46
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-10-13",
+   "qib": 1.60508701472557,
+   "nii": 5.1859229747676,
+   "employee": 0,
+   "retail": 2.6979969183359,
+   "total": 3.07576840600429
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Ground-Level Market Understanding and Customer Insights."
+  },
+  {
+   "id": 2,
+   "desc": "Digital Lending Platform with In-House Technology"
+  },
+  {
+   "id": 3,
+   "desc": "Experienced Leadership and Management Team"
+  },
+  {
+   "id": 4,
+   "desc": "Underwriting Framework and Risk Management Systems"
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company's business is exposed to interest rate volatility, which may adversely affect its lending and treasury operations, Net\r\nInterest Income, Net Interest Margin and results of operations."
+  },
+  {
+   "id": 2,
+   "desc": "The company's success depends on retaining and expanding its customer base. If the company is unable to attract new customers or are\r\nunable to retain and grow its relationships with the company's existing customers, its business, financial condition, cash flows,\r\nresults of operations and prospects would be materially and adversely affected."
+  },
+  {
+   "id": 3,
+   "desc": "A significant portion of the company's Assets Under Management (\"AUM\") is concentrated in certain states and regions of\r\nIndia. Any adverse economic, regulatory, political, climatic, social or business developments in such states or regions\r\ncould have a material adverse effect on its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 4,
+   "desc": "The company's lending operations primarily involve unsecured loans to borrowers with a relatively higher risk profile, and\r\nany increase in defaults or the company's inability to recover outstanding dues may have a material adverse effect on its\r\nbusiness, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 5,
+   "desc": "The company's business operations are highly dependent on the continuous availability, reliability, scalability and security of\r\nits mobile application and underlying information technology infrastructure. Any disruption, failures or security\r\nbreach affecting the company's technology systems could adversely affect its business, financial condition, results of\r\noperations, cash flows and prospects."
+  },
+  {
+   "id": 6,
+   "desc": "The company's digital lending operations are significantly dependent on third-party software vendors and service providers for\r\ncritical functions such as customer onboarding, identity and document verification, credit bureau checks, account\r\naggregation, payments, disbursals, communications and collections. Any disruption, failures, security breach,\r\nregulatory non-compliance or unavailability of such services could adversely affect the company operations, delay loan processing and materially impact its business and financial performance."
+  },
+  {
+   "id": 7,
+   "desc": "The company's customer onboarding and end-to-end lending operations are substantially dependent on the recognition and\r\ncontinued uses of the \"LoanFront\" trademark. Any loss, infringement, dilution, adverse publicity or inability to\r\nprotect or uses the \"LoanFront\" brand could impair customer trust, disrupt the company operations and materially and\r\nadversely affect its business and financial performance."
+  },
+  {
+   "id": 8,
+   "desc": "The restated financial statements have been provided by peer reviewed chartered accountants who is not statutory\r\nauditor of the company."
+  },
+  {
+   "id": 9,
+   "desc": "The company has witnessed negative operating cash flows in the past."
+  },
+  {
+   "id": 10,
+   "desc": "The company's inability to maintain its capital adequacy ratio could adversely affect the company's business, financial condition, cash\r\nflows, results of operations and prospects."
+  },
+  {
+   "id": 11,
+   "desc": "Inadequate payment of stamp duty on a previously executed Business Transfer Agreement with its holding\r\ncompany."
+  },
+  {
+   "id": 12,
+   "desc": "There have been certain procedural delays in relation to compliances associated with the Non-Convertible\r\nDebentures issued by the Company, and any continued non-compliance may subject the Company to regulatory\r\nobservations and may have an adverse effect on its business, financial condition and reputation."
+  },
+  {
+   "id": 13,
+   "desc": "Any acquisition of 26% or more of the company's paid-up equity share capital requires prior approval of the Reserve Bank of\r\nIndia."
+  },
+  {
+   "id": 14,
+   "desc": "Any inappropriate conduct or misconduct by the company's employees, collection personnel or recovery agents may expose it\r\nto legal and regulatory action, reputational harm and other liabilities, which could materially and adversely affect\r\nthe company's business, financial condition, results of operations and prospects."
+  },
+  {
+   "id": 15,
+   "desc": "The company does not maintain certain insurance policies in its own name, and any uninsured loss may adversely affect the company's\r\nbusiness, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 16,
+   "desc": "A significant portion of the company's Assets Under Management (\"AUM\") comprises loans extended to self-employed\r\nborrowers. Any adverse developments affecting such borrowers or changes in the composition of its loan portfolio\r\nmay adversely affect the company's business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 17,
+   "desc": "The company's business may be adversely affected by the actions or conduct of its recovery agents, which could expose the company to\r\ncustomer complaints, litigation, regulatory action and reputational risk."
+  },
+  {
+   "id": 18,
+   "desc": "The company's end-to-end customer onboarding, credit assessment and loan disbursement process is substantially dependent\r\non its proprietary digital lending platform, \"LoanFront\". Any disruption, malfunction or failures of the platform\r\nor its integrated technology infrastructure could materially and adversely affect the company's business, financial condition,\r\nresults of operations and cash flows."
+  },
+  {
+   "id": 19,
+   "desc": "Any failures or significant weakness in the company's internal processes or systems could result in operational errors or\r\nincidents of fraud, which may adversely affect its business, profitability and reputation."
+  },
+  {
+   "id": 20,
+   "desc": "The company's business is dependent on digital distribution platforms, including mobile application marketplaces, and any\r\ndisruption or adverse changes in the policies of such platforms may adversely affect its customer acquisition and\r\nbusiness operations."
+  },
+  {
+   "id": 21,
+   "desc": "The Company is exposed to risks associated with its loan assignment and co-lending arrangements with banks and\r\nother financial institutions, including changes in applicable regulations and reduced demand for such transactions."
+  },
+  {
+   "id": 22,
+   "desc": "The company's digital lending operations are significantly dependent on third-party software vendors and service providers\r\nfor critical functions such as customer onboarding, identity and document verification, credit bureau checks,\r\naccount aggregation, payments, disbursals, communications and collections. Any disruption, failures, security\r\nbreach, regulatory non-compliance or unavailability of such services could adversely affect the company operations, delay\r\nloan processing and materially impact its business and financial performance."
+  },
+  {
+   "id": 23,
+   "desc": "The company's acquisition of loan portfolios from other NBFCs, HFCs or other eligible entities may expose it to credit and\r\nasset quality risks, including higher-than-anticipated delinquencies and defaults, which could adversely affect the company's\r\nbusiness, financial condition and results of operations."
+  },
+  {
+   "id": 24,
+   "desc": "The bankruptcy code in India may affect its right to recover loans from the company's customers."
+  },
+  {
+   "id": 25,
+   "desc": "The company's digital lending operations relies on the continued permission granted by its holding company, Capfront\r\nTechnologies Private Limited, to use a domain name registered in its name for the company's business purposes. Any\r\nrevocation, non-renewal, dispute, change in control or failures to maintain or transfer such domain rights could\r\ndisrupt the company's digital platform, affect customer engagement and materially and adversely impact its business,\r\noperations and financial performance."
+  },
+  {
+   "id": 26,
+   "desc": "The company depends on the accuracy and completeness of information provided by its borrowers. Any misleading\r\ninformation provided to the company by its borrowers may affect the company's judgement of their credit worthiness, which could have\r\nan adverse effect on its business, cash flows, results of operations, financial condition."
+  },
+  {
+   "id": 27,
+   "desc": "The company requires substantial capital for its business. Any disruption in the company's sources of capital or its inability to meet the company's\r\nobligations, including financial and other covenants under its debt financing arrangements could adversely affect\r\nthe company's business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 28,
+   "desc": "The company may faces asset-liability mismatches, which could adversely affect its liquidity and consequently affect the company\r\nprofitability, business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 29,
+   "desc": "The company has entered into lending arrangements with certain third-party NBFCs for a certain portion of its total AUM\r\nwhich was attributable to the company off-book loans. Any premature termination of such lending arrangements may\r\nadversely affect its business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 30,
+   "desc": "The company may not be able to identify, monitor and manage risks or effectively implement its risk management policies,\r\nwhich may adversely affect the company's business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 31,
+   "desc": "Any non-compliance with applicable statutory and regulatory requirements may expose the company to penalties and\r\nregulatory action, which could adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 32,
+   "desc": "The company does not have access to records and data pertaining to certain historical legal and secretarial information in relation\r\nto certain disclosures. Further, there are certain discrepancies in the records available with the company."
+  },
+  {
+   "id": 33,
+   "desc": "Risk relating to Non-Compliance of RBI Direction, regulatory supervision by RBI, reporting inaccuracies, and NPA\r\nprovisioning errors."
+  },
+  {
+   "id": 34,
+   "desc": "The company's success depends in large part upon its Promoters, KMPs and certain other employees and the company's inability to\r\nattract, train and retain such persons could adversely affect its business, financial condition, cash flows, results of\r\noperations and prospects."
+  },
+  {
+   "id": 35,
+   "desc": "Certain non-GAAP financial measures and other selected statistical and operational information included in the\r\nRed Herring Prospectus may differ from standard methodologies applicable across the financial services industry\r\nand may not be comparable with similarly described measures presented by other companies."
+  },
+  {
+   "id": 36,
+   "desc": "Annualized financial data included in this Red Herring Prospectus may not be indicative of the company's actual financial\r\nperformance for the relevant financial year."
+  },
+  {
+   "id": 37,
+   "desc": "The company's ability to attract and retain customers and maintain relationships with its lenders, business partners and other\r\nstakeholders is dependent, to some extent, on the confidence and trust placed in the company."
+  },
+  {
+   "id": 38,
+   "desc": "The company has certain contingent liabilities that have not been provided for in its Restated Consolidated Financial\r\nInformation, which if they materialize, may adversely affect the company's financial condition."
+  },
+  {
+   "id": 39,
+   "desc": "The loans provided to the company's customers can be used for various purposes and its may not have any control over such\r\nuse. This may result in a failures by customers to repay the loans in a timely manner or at all and this may have a\r\nmaterial adverse effect on the company's business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 40,
+   "desc": "The company's Promoter will continue to hold a majority shareholding in the Company after the Offer and will be able to\r\nexercise significant influence over its business and management."
+  },
+  {
+   "id": 41,
+   "desc": "There are outstanding legal proceedings on the date of this Red Herring Prospectus involving the Company,\r\nPromoters, Directors, KMP/SMP and Group Company however there may be possible litigation which may adversely\r\naffect its business, financial condition and results of operations."
+  },
+  {
+   "id": 42,
+   "desc": "The company has in the past entered into related party transactions and may continue to do so in the future. There can be no\r\nassurance that such transactions, individually or in the aggregate, will not have an adverse effect on the Company's\r\nfinancial condition and results of operations."
+  },
+  {
+   "id": 43,
+   "desc": "The average cost of acquisition of Equity Shares by the company's Promoters could be lower than the Issue Price."
+  },
+  {
+   "id": 44,
+   "desc": "There is no monitoring agency appointed by the Company to monitor the utilization of the Issue proceeds."
+  },
+  {
+   "id": 45,
+   "desc": "The company may requires further equity issuance, which will lead to dilution of equity and may affect the market price of its\r\nEquity Shares or additional funds through incurring debt to satisfy the company's capital needs, which its may not be able to\r\nprocure and any future equity offerings by the company."
+  },
+  {
+   "id": 46,
+   "desc": "Qualified Institutional Buyers (\"QIBs\") and Non-Institutional Investors are not permitted to withdraw or lower\r\ntheir Bids (either quantity of Equity Shares or the Bid Amount) at any stage after submitting a Bid."
+  },
+  {
+   "id": 47,
+   "desc": "Any future issuance of Equity Shares, or convertible securities or other equity linked instruments by the company may dilute\r\nshareholding and sale of Equity Shares by the Promoters, members of its Promoter Group and other significant\r\nshareholders may adversely affect the trading price of the Equity Shares."
+  },
+  {
+   "id": 48,
+   "desc": "Under Indian law, foreign investors are subject to investment restrictions that limit the company's ability to attract foreign\r\ninvestors, which may adversely affect the trading price of the Equity Shares."
+  },
+  {
+   "id": 49,
+   "desc": "The company's Equity Shares have never been publicly traded, and after the Offer, the Equity Shares may experience price\r\nand volume fluctuations, and an active trading market for the Equity Shares may not develop. Further, the Offer\r\nPrice may not be indicative of the market price of the Equity Shares after the Offer."
+  },
+  {
+   "id": 50,
+   "desc": "Requirements of being a listed company may strain its resources and impose additional requirements."
+  },
+  {
+   "id": 51,
+   "desc": "Investors may be subject to Indian taxes arising from income earned on the sale of the company's Equity Shares."
+  },
+  {
+   "id": 52,
+   "desc": "There is no guarantee that the Equity Shares will be listed, or continue to be listed, on the Stock Exchanges in a\r\ntimely manner, or at all, and such that the prospective investors will not be able to immediately sell their Equity\r\nShares."
+  },
+  {
+   "id": 53,
+   "desc": "There are restrictions on daily movements in the price of the Equity Shares, which may adversely affect a\r\nshareholder's ability to sell, or the price at which it can sell, the Equity Shares at a particular point in time."
+  }
+ ],
+ "about": "Our Company is a Non-Banking Financial Company (NBFC) registered with the Reserve Bank of India (RBI). We provide\r\nunsecured personal loans to salaried individuals and self-employed individuals through our fully digital lending platform, both on a direct lending and co-lending basis. In parallel, we also generate revenue by offering our application and technology services to other NBFCs. Our operating model enables credit access, particularly first-time borrowers, including lower-income salaried professionals.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 4000,
+   "amt": 216000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 4000,
+   "amt": 216000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 6000,
+   "amt": 324000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 9,
+   "shares": 18000,
+   "amt": 972000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 10,
+   "shares": 20000,
+   "amt": 1080000
+  }
+ ],
+ "slug": "vaibhav-vyapaar-ltd"
+}

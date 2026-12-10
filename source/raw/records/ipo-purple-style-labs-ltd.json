@@ -1,0 +1,334 @@
+{
+ "compDetails": {
+  "ipoId": 95898,
+  "compName": "Purple Style Labs Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0I1B01016",
+  "slug": "purple-style-labs-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-08-31",
+  "endDt": "2026-09-02",
+  "listedDt": "2026-09-07",
+  "allotDt": "2026-09-03",
+  "creditOfShares": "2026-09-04",
+  "initiationOfRefunds": "2026-09-04",
+  "compCategory": "Mainboard",
+  "lowLt": 546,
+  "uppLt": 575,
+  "lotSize": 26,
+  "exchange": [
+   "NSE",
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 680
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 829.61,
+    "totalProfit": -285.4,
+    "totalRevenue": 557.84
+   },
+   {
+    "year": 2025,
+    "totalAssets": 497.05,
+    "totalProfit": -188.38,
+    "totalRevenue": 489.91
+   },
+   {
+    "year": 2024,
+    "totalAssets": 459.75,
+    "totalProfit": -47.71,
+    "totalRevenue": 504.37
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 401,
+    "totalProfit": -77.36,
+    "totalRevenue": 98.17
+   },
+   {
+    "year": 2025,
+    "totalAssets": 352.67,
+    "totalProfit": -99.59,
+    "totalRevenue": 86.02
+   },
+   {
+    "year": 2024,
+    "totalAssets": 194.55,
+    "totalProfit": 12.18,
+    "totalRevenue": 106.06
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-08-31",
+   "qib": 1.42581412876606,
+   "nii": 0.840737614225127,
+   "employee": 0,
+   "retail": 1.57141400377864,
+   "total": 1.29
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "According to the 1Lattice Report, we are one of the largest and fastest growing multi-brand luxury omni-channel fashion platform in India in terms of revenue in Financial Year ended 2025, serving customers in India and abroad."
+  },
+  {
+   "id": 2,
+   "desc": "We have implemented an omnichannel model that seamlessly integrates our online platform with physical Experience Centers."
+  },
+  {
+   "id": 3,
+   "desc": "We have established a strong and growing international presence, serving a diverse global customer base across multiple countries."
+  },
+  {
+   "id": 4,
+   "desc": "We have established ourselves as a premier luxury fashion destination for Indian Designer Brands."
+  },
+  {
+   "id": 5,
+   "desc": "We have a robust management team and an experienced Board."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company has in the past incurred losses, negative retained earnings amounting to Rs. 7,102.86 million as of March 31, 2026 and negative net cash flows from operating activities. If its continue to faces an increase in the company's losses or negative retained earnings or have negative cash flows over extended periods, it could have an adverse impact on the company's results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 2,
+   "desc": "The company derives a substantial portion of Total PPUS GMV from the womenswear category (77.70%, 75.66% and 77.88% of its Total PPUS GMV in Fiscals 2026, 2025 and 2024). Any variations in demand and changes in consumer preference for the company's womenswear collection could have a material adverse effect on its business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 3,
+   "desc": "The company depends on its Experience Centers for a significant portion of the company's Total PPUS GMV (its PPUS GMV derived from the company's Indian Experience Centers was 74.72%, 66.41% and 56.20% of the Total PPUS GMV for Fiscals 2026, 2025 and 2024, respectively1). Any disruptions to the operations of these Experience Centers or limitations on its ability to expand and grow these Experience Centers may adversely affect the company's business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 4,
+   "desc": "The company depends on its website and mobile application for the company's online sales (its PPUS GMV derived from the company's online channels was 9.05%, 10.75% and 15.68% of the Total PPUS GMV for Fiscals 2026, 2025 and 2024, respectively2) and relies on mobile operating systems and application marketplaces to make the company's applications available to participants that utilize its platform. Any disruption to the company's website or mobile application, including due to technical issues, cyber-attacks, changes in consumer behavior, or adverse changes in mobile operating system policies or application marketplace placements, could adversely affect its business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 5,
+   "desc": "Changes in international trade policies, geopolitics and trade tariffs, export controls, economic or trade sanctions may materially and adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 6,
+   "desc": "Any inability on the company's part to enhance its presence, increase the company customer base, retain existing customers, increase sales to the company's customers and expand its footprint may adversely impact the company's business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 7,
+   "desc": "The company depends on its top Designer Brands for a significant portion of the company's Total PPUS GMV (Its top 10 Designer Brands contributed 30.24%, 26.54% and 23.44% of the company's Total PPUS GMV in Fiscals 2026, 2025 and 2024). If the company fails to retain its existing Designer Brands or add new designer brands to the company's portfolio in a cost-effective manner, or if the company Designer Brands fails to supply quality products, its business, financial condition, cash flows, results of operations and prospects may be adversely affected."
+  },
+  {
+   "id": 8,
+   "desc": "The company's Designer Brands set their own prices for products that are sold on its online platform. Additionally, the company faces contractual risks relating to the non-exclusive agreements with its Designer Brands, which could affect the company's  ability to respond to consumer preferences and trends."
+  },
+  {
+   "id": 9,
+   "desc": "The company may be unable to adequately maintain, protect and enforce its intellectual property rights, and may not be able to prevent others from unauthorized use of the company's intellectual property and other proprietary rights, which could harm its business and competitive position."
+  },
+  {
+   "id": 10,
+   "desc": "The company has incurred indebtedness in the past. Its inability to obtain further financing or meet the company's obligations, including financial and restrictive covenants under its debt financing arrangements and to maintain a high debt service coverage ratio (the company's debt service coverage ratio was 0.08, 0.37, and 0.27 for the Fiscals 2026, 2025 and 2024, respectively) could adversely affect its business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 11,
+   "desc": "The company derives a significant portion of its Total PPUS GMV from outside India (20.29%, 28.38% and 35.07% of the company's Total PPUS GMV in Fiscals 2026, 2025 and 2024) which exposes it to risks inherent to operations in these foreign jurisdictions. Any adverse developments in the international markets that the company operates or intend to expand to, including but not limited to foreign currency exchange rate fluctuations, could have an adverse effect on its business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 12,
+   "desc": "The premises of all the company's Experience Centers are either licensed or leased. If the company fails to renew these leases on competitive terms or at all or if the company is unable to manage its lease rental costs, the company's business, financial condition, cash flows, results of operations and prospects would be materially and adversely affected."
+  },
+  {
+   "id": 13,
+   "desc": "The company's business is highly concentrated on Indian wedding and occasion wear and vulnerable to changes in consumer preferences which could have an adverse effect on its business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 14,
+   "desc": "The company's Designer Brands manufacture the products that its sell through PPUS Omni-channel and any failure in their quality control processes may damage the company's reputation, and adversely affect its business, financial condition, cash flows, results of operations and prospects. The company may faces reputational harm or proceedings if the quality of the products does not meet its customers expectations."
+  },
+  {
+   "id": 15,
+   "desc": "The company has in the past faced an increase in its finance costs from Rs.407.57 million in Fiscal 2024 to Rs.529.73 million in Fiscal 2025 and further to Rs.970.87 million in Fiscal 2026. Any further increase in the company's finance costs could adversely affect its business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 16,
+   "desc": "The company's industry is competitive in both the offline and the online channels, with the potential to adversely affect its sales and the company's ability to work at high margins. Its inability to compete effectively may adversely affect the company's business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 17,
+   "desc": "The wide variety of payment methods that the company accepts subjects it to third-party payment processing-related risks, which if materialized could adversely affect its business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 18,
+   "desc": "The company's Statutory Auditors have included certain emphasis of matters, and observations prescribed under the Companies (Auditor's Report) Order, 2020 in the audit reports of the Company, in the Restated Consolidated Financial Information of the Company."
+  },
+  {
+   "id": 19,
+   "desc": "There are outstanding litigation involving the Company, Its Directors and Subsidiaries. An adverse outcome in any of these proceedings may affect Its reputation or standing or may impact the company's future business or could have a material adverse effect on its business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 20,
+   "desc": "The company is dependent on its Designer Brands to maintain and enhance the popularity of their respective brands, in the absence of which, the company may suffer an adverse impact on its business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 21,
+   "desc": "The company's inability to successfully sustain its recent growth and implement the company's business plan and strategies could adversely affect Its business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 22,
+   "desc": "The company has in the past faced an increase in its employee benefits expense from Rs.586.86 million in Fiscal 2024 to Rs.662.08 million in Fiscal 2025 and further to Rs.819.96 million in Fiscal 2026. Any further increase in the company's employee benefits expense could adversely affect its business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 23,
+   "desc": "The company has in the past entered into related party transactions and will continue to do so in the future and the company cannot assure you that its could not have achieved more favorable terms if such transactions had not been entered into with related parties."
+  },
+  {
+   "id": 24,
+   "desc": "The company's business depends on the growth of the online commerce industry globally and its ability to effectively respond to changing user behavior on digital platforms."
+  },
+  {
+   "id": 25,
+   "desc": "There has been delays and errors in completing certain of the company statutory and regulatory filings. Its cannot assure you that regulatory proceedings or actions will not be initiated against it in the future, and the company will not be subject to any penalty imposed by the competent regulatory authority in this regard."
+  },
+  {
+   "id": 26,
+   "desc": "If its unable to accurately identify customer preferences and trends and maintain an optimal level of inventory in the company Experience Centers, our business, financial condition, cash flows, results of operations and prospects may be adversely affected."
+  },
+  {
+   "id": 27,
+   "desc": "Its rely on certain third-party transportation providers for the transportation and delivery of the company products to its customers. Any failure on the part of such transportation providers to meet their obligations could adversely affect its business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 28,
+   "desc": "The company has faced attrition of its permanent employees (attrition rate of permanent employees was 46.13%, 41.52% and 46.15% for Fiscals 2026, 2025 and 2024, respectively) in the past. The company success depends in large part upon the efforts of its KMPs, SMPs and certain other employees and the company inability to attract, train and retain such persons could adversely affect its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 29,
+   "desc": "Its exposed to losses dues to fraud, negligence, theft or similar incidents by the company employees or customers which may has an adverse impact on its business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 30,
+   "desc": "The Company proposes to utilize the Net Proceeds towards (i) investment in the company wholly owned Subsidiary, PSL Retail for expenditure towards lease liabilities of Experience Centers, and back-end offices in India; (ii) funding towards sales and marketing expenses to be incurred by the Company; and (iii) general corporate purposes. The usage of its Net Proceeds towards these Objects will not result in the creation of any identifiable assets."
+  },
+  {
+   "id": 31,
+   "desc": "Its subject to governmental regulation and the company may incur material liabilities under, or costs in order to comply with, existing or future laws and regulation, and the company failure to comply may result in enforcements, recalls, and other adverse actions."
+  },
+  {
+   "id": 32,
+   "desc": "The company insurance coverage may not be sufficient or may not adequately protect it against risks and unexpected events, which may adversely affect its business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 33,
+   "desc": "The company online marketing listings or reviews may constitute internet advertisements, which subject it to laws, rules and regulations applicable to advertising, non-compliance of which could lead to additional costs and penalties which may adversely affect its business, results of operations, and cash flows."
+  },
+  {
+   "id": 34,
+   "desc": "The company has in the past undertaken impairment of goodwill of Its in-house brands such as `Hemant Trevedi' and `Wendell Rodricks'. Any future impairment of goodwill or other intangible assets may adversely affect its business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 35,
+   "desc": "There were certain instances of delays in payment of statutory dues by it. Future delays in payment of statutory dues could attract financial penalties or other regulatory actions from the respective government authorities and in turn adversely affect the company financial condition and cash flows."
+  },
+  {
+   "id": 36,
+   "desc": "Its exposed to labor shortages, strikes, work stoppages or increased wage demands or other disputes with the company employees which may adversely affect its business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 37,
+   "desc": "The Company does not has any comparable listed peer companies in India and internationally for comparison of performance and therefore, investors must rely on their own examinations of accounting ratios of the Company for the purposes of investment in this Issue."
+  },
+  {
+   "id": 38,
+   "desc": "The company required to obtain, renew or maintain statutory and regulatory permits, licenses and approvals to operate its business, and any delay or inability in obtaining, renewing or maintaining such permits, licenses and approvals could result in an adverse effect on its business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 39,
+   "desc": "Certain of the company Directors, Key Managerial Personnel and members of Senior Management has interests in the Company and its Subsidiaries in addition to their remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 40,
+   "desc": "Its cannot assure payment of dividends on the Equity Shares in the future and the company ability to pay dividends in the future will depend on its earnings, financial condition, cash flows, working capital requirements, capital expenditures and restrictive covenants of the company financing arrangements and its may not be able to pay dividends in future."
+  },
+  {
+   "id": 41,
+   "desc": "An inability to establish and maintain effective internal controls could lead to an adverse effect on its business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 42,
+   "desc": "The company funding requirements and deployment of the Net Proceeds of the Issue are based on management estimates and has not been independently appraised."
+  },
+  {
+   "id": 43,
+   "desc": "Its may grow the company business through acquisitions, joint ventures, joint development or consortiums, which may prove to be difficult to integrate and manage or may not be successful."
+  },
+  {
+   "id": 44,
+   "desc": "Certain sections of this Red Herring Prospectus disclose information from the 1Lattice Report which has been prepared exclusively for the Issue and commissioned and paid for by it exclusively in connection with the Issue and any reliance on such information for making an investment decision in the Issue is subject to inherent risks."
+  },
+  {
+   "id": 45,
+   "desc": "Damage to and/or malfunction of any of the company operating systems or cyber security risks could disrupt the company operations and adversely affect its business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 46,
+   "desc": "The company's inability to effectively collect receivables and default in payment from its customers could result in the reduction of the company's profits and adversely affect its business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 47,
+   "desc": "Any variation in the utilization of the Net Proceeds would be subject to certain compliance requirements, including prior Shareholders approval."
+  },
+  {
+   "id": 48,
+   "desc": "The company's management has noted exceptional items in the company's Restated Consolidated Financial Information (exceptional items - expense/(income) were Rs.1,179.28 million in Fiscal 2026 and Rs.1,227.68 million in Fiscal 2025). Any future exceptional items may lead to an increase in the company's losses and adversely affect its business, financial condition, cash flows, results of operations and prospects."
+  },
+  {
+   "id": 49,
+   "desc": "The company has in this Red Herring Prospectus included certain non-GAAP financial measures and certain other industry measures related to its operations and financial performance that may vary from any standard methodology that is applicable across the industry the company operates."
+  }
+ ],
+ "about": "According to the 1Lattice Report, Pernia's Pop-Up Shop (\"PPUS\") is one of the largest and fastest growing multi-brand luxury omni-channel fashion platform in India in terms of revenue in FY 2025, serving customers in India and abroad. Our omni-channel platform includes Experience Centers, the online platforms of PPUS including website, mobile application, other telephonic and digital sales channels and events and exhibitions, among others. In Fiscal 2026, the PPUS Average Order Value (\"PPUS AOV\") was Rs.75,504.88. We provide carefully curated selections in luxury fashion, sourced from 1,109 Active Designer Brands, as of March 31, 2026. The Designer Brands for which products are available on our platform, include well-known Designer Brands such as Seema Gujral, Anushree Reddy, Amit Aggarwal, Rohit Gandhi &amp; Rahul Khanna and our product categories span across womenswear, menswear, and others including jewelry, accessories and kidswear, with a focus on wedding and occasion wear.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 26,
+   "amt": 14950
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 338,
+   "amt": 194350
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 364,
+   "amt": 209300
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 66,
+   "shares": 1716,
+   "amt": 986700
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 67,
+   "shares": 1742,
+   "amt": 1001650
+  }
+ ],
+ "slug": "purple-style-labs-ltd"
+}

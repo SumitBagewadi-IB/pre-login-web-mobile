@@ -1,0 +1,358 @@
+{
+ "compDetails": {
+  "ipoId": 96457,
+  "compName": "Rays of Belief Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1FCO01014",
+  "slug": "rays-of-belief-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-09-01",
+  "endDt": "2026-09-03",
+  "listedDt": "2026-09-08",
+  "allotDt": "2026-09-04",
+  "creditOfShares": "2026-09-07",
+  "initiationOfRefunds": "2026-09-07",
+  "compCategory": "Mainboard",
+  "lowLt": 227,
+  "uppLt": 239,
+  "lotSize": 62,
+  "exchange": [
+   "NSE",
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 125
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 59.62,
+    "totalProfit": 4.96,
+    "totalRevenue": 81.66
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 37.93,
+    "totalProfit": 1.6,
+    "totalRevenue": 47.58
+   },
+   {
+    "year": 2025,
+    "totalAssets": 26.96,
+    "totalProfit": 5.68,
+    "totalRevenue": 36.42
+   },
+   {
+    "year": 2024,
+    "totalAssets": 13.6,
+    "totalProfit": 0.85,
+    "totalRevenue": 30.61
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-09-01",
+   "qib": 9.05673355879605,
+   "nii": 279.11491140854,
+   "employee": 0,
+   "retail": 195.865468451243,
+   "total": 107.71
+  }
+ ],
+ "strength": [
+  {
+   "id": 6,
+   "desc": "India's Largest For Profit Social Enterprise for Neurodevelopmental Disorders Intervention Centres, based on\r\nthe number of centres."
+  },
+  {
+   "id": 7,
+   "desc": "Focus on Accessibility."
+  },
+  {
+   "id": 8,
+   "desc": "Comprehensive, Multidisciplinary and Client-Focused Care."
+  },
+  {
+   "id": 9,
+   "desc": "Research and Development focused approach and digital adaptability."
+  },
+  {
+   "id": 10,
+   "desc": "\r\nProfessional and experienced management team."
+  }
+ ],
+ "risks": [
+  {
+   "id": 60,
+   "desc": "The company's centres operates on leased premises with lease tenures ranging from 11 months to 3 years, and a significant\r\nportion of its capital expenditure comprises immovable fit-outs on such leased properties, which may not be\r\nrecoverable if a lease is not renewed or if a centre is closed or moved to some other location."
+  },
+  {
+   "id": 61,
+   "desc": "During Fiscal 2026, 15.36% of the company's Revenue from Operations was derived from its centres located in the states of\r\nUttar Pradesh and Karnataka and union territory of Delhi. Additionally, 17.58% of the company's Revenue from Operations\r\nwas derived from centres in Tier 2 cities. Any loss of business from these regions may adversely affect its revenues\r\nand profitability."
+  },
+  {
+   "id": 62,
+   "desc": "In Fiscal 2026, the company derived 25.56% of the company's Revenue from Operations from the export of support services to Carving\r\nFutures Pte. Ltd., its Holding Company, who is also the company's Corporate Promoter, and Carving Futures Inc., its \r\nPromoter Group entity. Any adverse change in, or termination of, this agreement, or any conflict of interest arising\r\nfrom such related party arrangements, could adversely affect the company's business, financial condition, results of\r\noperations and cash flows. Further, 50.21% of its Revenue from Operations for Fiscal 2025, as reflected in the company's \r\nPro Forma Consolidated Financial Information, was derived from 3 (three) newly acquired centres in the United\r\nStates. Any loss of business from these centres may adversely affect its revenues and profitability."
+  },
+  {
+   "id": 63,
+   "desc": "The company's Registered Office, Corporate Office, 91 out of 136 of its centres in India and the company's newly acquired centres in\r\nthe United States are in premises not owned by it and the company has only leasehold rights. Lease amount paid for its \r\ncentres was Rs. 46.61 million as on March 31, 2026. Additionally, monies from the company's net issue under capital\r\nexpenditure object will be utilized towards leased premises rent payment, for premises having leased for tenure of\r\n11 months - 3 years. The company's landlords may not renew leases of existing centres with it or renegotiate terms of its \r\nleases, which could adversely affect the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 64,
+   "desc": "The company operates in a highly specialized and sensitive domain, providing care to children with Neurodevelopmental\r\nDisorders. Till date, the company has served upwards of 58,000 children since commencement of its operations in 2018.\r\nThe company's business depends on its continued ability to maintain standardised and reliable quality of services at all the company's \r\ncentres. Any disruption, limitation, or deficiency in the delivery of its services may adversely affect the company's reputation,\r\nbusiness operations and financial performance."
+  },
+  {
+   "id": 65,
+   "desc": "During the Fiscal 2026, the company derived 73.79% of its revenue from the company's centre operations, of which, 26.52% was\r\nderived from the company's centre type - \"Company Learning Centres in partnership with Licensed Professionals\". Under\r\nthis model, the company is dependent on the arrangements with these Licensed Professionals, and its business would be\r\nharmed, and revenue would be affected if the company's arrangements with these Licensed Professionals are terminated or\r\nsuspended."
+  },
+  {
+   "id": 66,
+   "desc": "As of March 31, 2026, the company's operated 34 Early Intervention Centres (\"EICs\") under the centre type - \"Company\r\nLearning Centres in partnership with Licensed Professionals\" model. Its ability to provide effective early\r\nintervention services through this model is highly dependent on the availability, cooperation, continued\r\nrelationship with as well as the best practices adopted by such Licensed Professionals. Lapses in coordination or\r\ntermination of such partnerships could impact service quality, and adversely affect the company's reputation, business, and\r\ngrowth."
+  },
+  {
+   "id": 68,
+   "desc": "Any variation in the utilization of the Net Proceeds would be subject to certain compliance requirements, including\r\nprior shareholders' approval."
+  },
+  {
+   "id": 69,
+   "desc": "The company is yet to identify the exact locations or properties for the setting up its centres in India, for which the company intends to\r\nutilize the amount from Net Proceeds."
+  },
+  {
+   "id": 70,
+   "desc": "The company's funding requirements and the proposed deployment of Net Proceeds are not appraised by any bank, financial\r\ninstitution, or any other independent agency, and the company has not entered into definitive agreements in relation to the\r\nobjects of its Issue, which may affect the company's business and results of operations. Further, any variations in the company's funding\r\nrequirements and the proposed deployment of Net Proceeds may affect its business and results of operations."
+  },
+  {
+   "id": 71,
+   "desc": "The Net Proceeds will be deployed over a long period of time and any delay may impact the company's operations and\r\nprofitability. In the event there is any delay in the completion of the Issue, or delay in schedule of implementation,\r\nthere would be a corresponding delay in the completion of the objects of this Issue which would in turn affect its \r\nrevenues and results of operations."
+  },
+  {
+   "id": 72,
+   "desc": "In the Fiscals 2026, 2025, and 2024, the company served 9,205, 8,585, and 9,344 children, respectively. Failures to retain\r\nexisting clients, attract new clients, or maintain relationships with referral sources may adversely impact its \r\nrevenues and growth."
+  },
+  {
+   "id": 73,
+   "desc": "The Company has faced losses in the past and may incur losses in the future, which may adversely impact its \r\nbusiness and the value of the Equity Shares. Additionally, the company has had negative cash flows in the past including\r\nnegative cash flow from operating activities of Rs. 19.41 million and from investing activities of Rs. 61.83 million in\r\nFiscal 2026, and may continue to have negative cash flows in the future."
+  },
+  {
+   "id": 74,
+   "desc": "The company's growth strategy involves opening new centres that may typically take 8-12 months to achieve breakeven, which\r\ncould result in continued negative cash flows."
+  },
+  {
+   "id": 75,
+   "desc": "The company's inability to continue recruiting and/or retaining its clinical professionals and qualified personnel at the company's \r\ncentres could impact its business and financial results."
+  },
+  {
+   "id": 76,
+   "desc": "Inability to build brand awareness and achieve market acceptance may adversely affect client acquisition,\r\nretention, and revenue generation."
+  },
+  {
+   "id": 77,
+   "desc": "The company's operations are subject to the compliance of certain applicable statutes. In the event the company fails to obtain, maintain\r\nor renew its statutory and regulatory licenses, permits and approvals under the relevant statutes, its business,\r\ncash flows and results of operations may be adversely affected."
+  },
+  {
+   "id": 78,
+   "desc": "The company's new centres are subject to risks of unanticipated delays in set-up and cost overruns, and may not achieve the\r\nsynergies and other benefits the company expects from such New Centres. Any delay in the stabilization of operations or\r\nrelocation or renovation of such centres could adversely affect its business, financial condition, results of\r\noperations and cash flows."
+  },
+  {
+   "id": 79,
+   "desc": "Some of the company's previously implemented centre business models have been discontinued in the past. As its continue\r\nto expand, the company may introduce more such models, which may also be unsuccessful or requires to be discontinued,\r\nadversely affecting its business, results of operations and revenues."
+  },
+  {
+   "id": 80,
+   "desc": "If the company fails to manage its growth or implement the company's growth strategies (which includes expansion of its centres\r\nthrough both organic and inorganic growth opportunities, driving cost efficiencies and introducing new service\r\nofferings), the company's business, financial condition and results of operations may suffer."
+  },
+  {
+   "id": 81,
+   "desc": "The company has recently acquired Mom's Belief US, Inc. and Allergy & Immunology, Virginia LLC. to further its \r\nstrategic objectives, and will continue to pursue strategic acquisitions for inorganic growth. The company's inability to\r\nsuccessfully integrate the operations of Mom's Belief US, Inc. and Allergy & Immunology, Virginia LLC or the\r\noperations of any entities that the company may acquire in the future could adversely impact its business, financial\r\ncondition, results of operations, cash flows and prospects."
+  },
+  {
+   "id": 82,
+   "desc": "Low public awareness, limited target age group, and social stigma associated with NDDs may restrict demand for\r\nthe company's services and limit its growth."
+  },
+  {
+   "id": 83,
+   "desc": "Low enrolment rates, program discontinuation, and payment constraints may adversely impact the company's operational\r\nefficiency, revenues, and profitability."
+  },
+  {
+   "id": 84,
+   "desc": "The company's \"Upskilling Academy\" initiative currently does not generate direct revenue from operations and may continue\r\nto operates as a cost center, which could adversely affect its margins and results of operations."
+  },
+  {
+   "id": 85,
+   "desc": "None of the directors of the Company possess formal qualifications or specialized expertise directly related to the\r\nspecific business activities and industry in which the Company operates."
+  },
+  {
+   "id": 86,
+   "desc": "Absence of Listed Industry Peers may affect investor benchmarking and valuation."
+  },
+  {
+   "id": 87,
+   "desc": "The Company may be unable to adapt to reforms and developments in the industry which the company operates in, and the\r\nuncertainty associated with such reforms could adversely affect the pricing and demand for its products."
+  },
+  {
+   "id": 88,
+   "desc": "The company has been delayed in paying certain statutory dues in the past. Any failures or delay in payment of such statutory\r\ndues in the future may expose it to statutory and regulatory action, as well as significant penalties, and may\r\nadversely affect its business, results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 90,
+   "desc": "The company's clinical professionals, employees and members of the staff may engage in misconduct or other improper or\r\nillegal activities which could have an adverse effect on its business, results of operations, and financial condition."
+  },
+  {
+   "id": 91,
+   "desc": "The company's business and ability to provide its services is highly dependent upon the recruitment, training and retention\r\nof employees. Thus, employee benefit expense constitute a major portion of the company's expenses contributing up to\r\n52.48% from its total expenses in Fiscal 2026. Such a significant increase in this cost could lead to lower\r\nprofitability."
+  },
+  {
+   "id": 92,
+   "desc": "The Pro Forma Consolidated Financial Information included in this Red Herring Prospectus are not indicative\r\nof the company's future financial condition or results of operations. As the Pro Forma Consolidated Financial Information\r\nis prepared for illustrative purposes only, it is, by its nature, subject to change and may not give an accurate picture\r\nof the actual financial results that would have occurred had such transactions by it been effected on the dates\r\nthey are assumed to have been effected."
+  },
+  {
+   "id": 93,
+   "desc": "The degree certificates of the educational qualifications of the company's Key Managerial Personnels are not traceable."
+  },
+  {
+   "id": 94,
+   "desc": "The company's success depends significantly on its ability to continue to innovate and implement technological advances. If\r\nthe company is unable to keep pace with evolving technology and user preferences, its business, results of operations and\r\nprospects may be adversely affected."
+  },
+  {
+   "id": 95,
+   "desc": "A cyber-security breach could adversely affect the company's operations."
+  },
+  {
+   "id": 96,
+   "desc": "Any disruption in the company's information technology systems may adversely affect its business, results of operations and\r\nprospects."
+  },
+  {
+   "id": 97,
+   "desc": "The company witnessed a surge in enrolments for its services over the digital mode during the COVID-19 pandemic, which\r\nhas since declined significantly. The contribution of such services to the company's Revenue from Operations stood at\r\n0.48% in the Fiscal 2026. There is no assurance that the company will be able to grow or maintain enrolment levels of its \r\nonline program and e-therapy sessions in the future."
+  },
+  {
+   "id": 98,
+   "desc": "The company's recently acquired Subsidiaries, Mom's Belief US, Inc. and Allergy & Immunology, Virginia, LLC. have\r\noperations in the USA. These international operations expose it to complex management, legal, tax, economic\r\nand regulatory risks, which could adversely affect the company's business, financial condition and results of operations.\r\nFurther, its operations may be governed by the laws of foreign jurisdictions and disputes arising from contracts\r\nin such jurisdictions may be subject to the exclusive jurisdiction of foreign courts."
+  },
+  {
+   "id": 99,
+   "desc": "There could be infringement of its intellectual property rights by third parties, which could damage the company's reputation\r\nand brand identity and harm its business and results of operations."
+  },
+  {
+   "id": 100,
+   "desc": "Failures to maintain confidential information of the company's clients could adversely affect its results of operations and/\r\nor, damage the company's reputation."
+  },
+  {
+   "id": 101,
+   "desc": "The Company, Subsidiaries, Directors, Key Managerial Personnel, Senior Management Personnel and its \r\nPromoters are or may be involved in certain legal and regulatory proceedings. Any adverse decision in such\r\nproceedings may have a material adverse effect on the company's business, financial condition, cash flows and results of\r\noperations."
+  },
+  {
+   "id": 102,
+   "desc": "There have been certain statutory and regulatory non-compliances and delays by the Company in the past,\r\nincluding delays in filings with the RoC and non-compliance with SEBI regulations in connection with the\r\nadoption of a Stock Appreciation Rights Scheme (\"SAR Scheme\"), which could have an adverse effect on its\r\nbusiness, reputation, and financial condition to that extent."
+  },
+  {
+   "id": 103,
+   "desc": "The company has incurred indebtedness of Rs. 36.07 million as on March 31, 2026, in the form of an unsecured loan and\r\nmight have to do so in the future. An inability to comply with repayment and other covenants in the company's financing\r\nagreements could adversely affect its business and financial condition."
+  },
+  {
+   "id": 104,
+   "desc": "The company relies on third-party contractors for the renovation and general setting up of its centres. Any lapse by such\r\nthird-party service contractors may have adverse consequences on the company's business, reputation, results of operations\r\nand cash flows."
+  },
+  {
+   "id": 105,
+   "desc": "The company is dependent on a number of key personnel, including certain of its Promoters, the company's Key Managerial\r\nPersonnel and its Senior Management Personnel, and the loss of or the company's inability to attract or retain such persons\r\ncould adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 106,
+   "desc": "The company's business could get adversely affected on account of factors beyond its control that may affect the company's cash flows\r\nand business operations."
+  },
+  {
+   "id": 107,
+   "desc": "The impact of outbreaks of diseases on the company's business and operations is uncertain, and may have an adverse effect\r\non its business, operations and the company's future financial performance."
+  },
+  {
+   "id": 108,
+   "desc": "The company has entered into related party transactions in past and may continue to do so in the future, which may\r\npotentially involve conflict of interest."
+  },
+  {
+   "id": 109,
+   "desc": "The company's Directors and Key Managerial Personnel are entitled to certain benefits in addition to their normal\r\nremuneration such as dividend entitlement by virtue of their shareholding in the Company."
+  },
+  {
+   "id": 110,
+   "desc": "The company may not have insurance coverage to cover its operations, and this may have an adverse effect on the company's business."
+  },
+  {
+   "id": 111,
+   "desc": "The requirements of being a listed company may strain its resources."
+  },
+  {
+   "id": 112,
+   "desc": "The company's ability to pay dividends in the future will depends on its earnings, financial condition, cash flow, working\r\ncapital requirements, capital expenditure and restrictive covenants of the company's financing arrangements."
+  },
+  {
+   "id": 113,
+   "desc": "If the company fails to maintain an effective system of internal controls, its may not be able to successfully manage, or\r\naccurately report, the company's financial risks."
+  },
+  {
+   "id": 114,
+   "desc": "Grants of stock options under the Company's ESOP Plan may result in a charge to its profit and loss account\r\nand will, to that extent, reduce the company's profits."
+  },
+  {
+   "id": 115,
+   "desc": "The company's Promoters and members of the Promoter Group will continue to retain substantial shareholding in the company after\r\nthe Issue, which will allow them to exercise significant influence over it."
+  },
+  {
+   "id": 116,
+   "desc": "This Red Herring Prospectus contains information from an industry report prepared by CARE, which the company has \r\ncommissioned and paid for solely for the purposes of the Issue. Accordingly, prospective investors are advised not\r\nto base their investment decision solely on such information."
+  },
+  {
+   "id": 117,
+   "desc": "As the securities of the Company is listed on a stock exchange in India, the Company and its Promoters are\r\nsubject to certain obligations and reporting requirements under SEBI Insider Trading Regulations, SEBI\r\nTakeover Regulations and SEBI Listing Regulations. Any non-compliances/delay in complying with such\r\nobligations and reporting requirements in the future may render it/the company's Promoters liable to prosecution and/or\r\npenalties."
+  },
+  {
+   "id": 119,
+   "desc": "The Objects of the Issue include expansion of the company's business by setting up New Centres across India. Its may not be\r\nable to successfully implement this, or may faces delays in the implementation schedule, causing a material adverse\r\neffect on its business, financial condition, and results of operations."
+  },
+  {
+   "id": 121,
+   "desc": "If the company does not receive payments on time from its clients, the company's financial condition, cash flows and results of operations \r\nmay be materially and adversely affected. "
+  }
+ ],
+ "about": "Our Company is a For-Profit Social Enterprise providing intervention plans for children with Neurodevelopmental\r\nDisorders (\"NDDs\"). Such plans are personalised based on each child's unique needs and condition severity. NDDs include\r\nAutism Spectrum Disorder (\"ASD\"), Attention-Deficit/ Hyperactivity Disorder (\"ADHD\"), Down Syndrome (\"DS\"),\r\nCerebral Palsy (\"CP\"), Intellectual Disability (\"ID\"), Learning Disabilities (\"LD\"), and Global Developmental Delays (\"GDD\").",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 62,
+   "amt": 14818
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 806,
+   "amt": 192634
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 868,
+   "amt": 207452
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 67,
+   "shares": 4154,
+   "amt": 992806
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 68,
+   "shares": 4216,
+   "amt": 1007624
+  }
+ ],
+ "slug": "rays-of-belief-ltd"
+}

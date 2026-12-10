@@ -1,0 +1,529 @@
+{
+ "compDetails": {
+  "ipoId": 96486,
+  "compName": "Green Asia Impex Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1WDS01018",
+  "slug": "green-asia-impex-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-09-24",
+  "endDt": "2026-10-01",
+  "listedDt": "2026-10-07",
+  "allotDt": "2026-10-05",
+  "creditOfShares": "2026-10-06",
+  "initiationOfRefunds": "2026-10-06",
+  "compCategory": "SME",
+  "lowLt": 84,
+  "uppLt": 89,
+  "lotSize": 1600,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 59.34
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 254.88,
+    "totalProfit": 15.61,
+    "totalRevenue": 383.8
+   },
+   {
+    "year": 2025,
+    "totalAssets": 192.04,
+    "totalProfit": 10.35,
+    "totalRevenue": 337.62
+   },
+   {
+    "year": 2024,
+    "totalAssets": 135.23,
+    "totalProfit": 6.66,
+    "totalRevenue": 317.39
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 254.88,
+    "totalProfit": 15.61,
+    "totalRevenue": 383.8
+   },
+   {
+    "year": 2025,
+    "totalAssets": 192.04,
+    "totalProfit": 10.08,
+    "totalRevenue": 337.62
+   },
+   {
+    "year": 2024,
+    "totalAssets": 134.91,
+    "totalProfit": 6.86,
+    "totalRevenue": 316.91
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-09-24",
+   "qib": 2.05625655210741,
+   "nii": 0.695787474256961,
+   "employee": 0,
+   "retail": 0.560075242066992,
+   "total": 0
+  }
+ ],
+ "strength": [
+  {
+   "id": 5,
+   "desc": "Export-grade processing facilities compliant with global standards."
+  },
+  {
+   "id": 6,
+   "desc": "We have strong long-standing relationships with customers both in India and abroad."
+  },
+  {
+   "id": 7,
+   "desc": "Trader-cum-commission agent network supporting procurement."
+  },
+  {
+   "id": 8,
+   "desc": "Diversification across shrimp and chilli businesses with different product cycles."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company intend to utilize a portion of the Net proceeds for setting up the Proposed Seafood Processing\r\nFacility at Chinnayagudem, Andhra Pradesh. The company is yet to place orders for the machinery for the\r\nexpansion of the proposed seafood processing facility. Any delay in placing orders or procurement of\r\nsuch machinery may delay the schedule of implementation and possibly increase the cost of\r\ncommencing operations."
+  },
+  {
+   "id": 2,
+   "desc": "The company does not have a formal hedging policy and accordingly, faces foreign exchange risks that could\r\nadversely affect its results of operations and cash flows."
+  },
+  {
+   "id": 3,
+   "desc": "The company is subject to strict quality requirements, and regulatory and customer inspections. Any failures to\r\ncomply with quality standards may lead to cancellation of existing and future orders and could have\r\na material adverse effect on the company's business, financial condition, results of operations and prospects."
+  },
+  {
+   "id": 4,
+   "desc": "The company has had negative cash flows in the past and may have negative cash flows in the future."
+  },
+  {
+   "id": 5,
+   "desc": "The Company, Director(s), Promoter(s) and Key Managerial Personnel and Senior Management are\r\nparties to certain legal proceedings. Any adverse decision in such proceedings may have a material\r\nadverse effect on the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 6,
+   "desc": "The company has certain contingent liabilities, which if they materialise, may adversely affect its financial\r\ncondition, cash flows and results of operations."
+  },
+  {
+   "id": 7,
+   "desc": "The company's contingent liability relating to an income tax demand is material in relation to the company's net worth and,\r\nif it crystallizes, may adversely affect its financial position"
+  },
+  {
+   "id": 8,
+   "desc": "A substantial portion of the company's current assets comprises trade receivables, and any delay in collection or\r\nfailures to recover such receivables may adversely affect its cash flows, working capital and\r\nprofitability."
+  },
+  {
+   "id": 9,
+   "desc": "The company's business operations require significant working capital. If the company experiences insufficient cash flows\r\nto meet required payments on the company's working capital requirements, there may be an adverse effect on the\r\nresults of its operations."
+  },
+  {
+   "id": 10,
+   "desc": "The company's business is working capital intensive and dependent on external borrowings, which expose the company to\r\nliquidity and interest rate risks."
+  },
+  {
+   "id": 11,
+   "desc": "The company's financial statements are prepared in accordance with Accounting Standards and involve\r\nsignificant management judgments and estimates."
+  },
+  {
+   "id": 12,
+   "desc": "The company's financing agreements impose certain restrictions on the company's operations, and our failures to comply\r\nwith operational and financial covenants may adversely affect its business and financial condition."
+  },
+  {
+   "id": 13,
+   "desc": "The company's success depends upon its ability to attract, train and retain skilled and unskilled manpower while\r\nalso maintaining low labour costs."
+  },
+  {
+   "id": 14,
+   "desc": "The company operates in a competitive organised and unorganised industry with low barriers to entry and may\r\nbe unable to compete with a range of unorganized players."
+  },
+  {
+   "id": 15,
+   "desc": "Fraud or misconduct by the company's employees could adversely affect its reputation, business, results of\r\noperations and financial condition."
+  },
+  {
+   "id": 16,
+   "desc": "The company's operations are labour intensive and the company's manufacturing operations may be subject to unionization,\r\nwork stoppages or increased labour costs, which could adversely affect its business and results of\r\noperations."
+  },
+  {
+   "id": 17,
+   "desc": "The company is dependents on information technology systems in carrying out the company's business activities and it\r\nforms an integral part of the company's business. Further, if the company is unable to adapt to technological changes\r\nand successfully implement new technologies or if the company faces failures of the company's information technology\r\nsystems, the company may not be able to compete effectively which may result in higher costs and would\r\nadversely affect its business and results of operations"
+  },
+  {
+   "id": 18,
+   "desc": "The company's ability to pay dividends in the future may be affected by any material adverse effect on the company's future\r\nearnings, financial condition or cash flows."
+  },
+  {
+   "id": 19,
+   "desc": "There have been certain delays in payment of statutory dues in the past. Any delay in payment of\r\nstatutory dues in future, may result in the imposition of penalties and in return may have an adverse\r\neffect on the company's business, financial condition and results of operations"
+  },
+  {
+   "id": 20,
+   "desc": "The company requires a number of approvals, licenses, registration and permits for the company's business and failures to\r\nobtain or renew them in a timely manner may adversely affect its operations."
+  },
+  {
+   "id": 21,
+   "desc": "The company is dependents upon the experience and skill of the company's Promoters, Key Managerial Personnel and\r\nSenior Management for conducting its business and undertaking the company's day to day operations. The loss\r\nof or the company's inability to retain, such persons could materially and adversely affect its business\r\nperformance."
+  },
+  {
+   "id": 22,
+   "desc": "The company's Directors does not have any prior experience of being a director in any other listed company in\r\nIndia and this may present certain potential challenges for the Company and in the event of any\r\nmaterial non-compliance where the company's Directors are held liable and responsible, the company may have to appoint\r\nnew directors"
+  },
+  {
+   "id": 23,
+   "desc": "The company's insurance coverage may not be adequate or the company may incur uninsured losses or losses in excess of\r\nthe company's insurance coverage which a materially and adversely affect its business, financial condition,\r\ncash flows and results of operations."
+  },
+  {
+   "id": 24,
+   "desc": "There are certain delays in the secretarial filings which may be subject to regulatory actions and\r\npenalties."
+  },
+  {
+   "id": 25,
+   "desc": "Third party industry and statistical information in this Red Herring Prospectus may be incomplete or\r\nunreliable."
+  },
+  {
+   "id": 26,
+   "desc": "The Company has undertaken an issuance of bonus Equity Shares in the past. However, the company cannot\r\nassure you that the Company will be able to undertake an issuance of bonus Equity Shares in the\r\nfuture."
+  },
+  {
+   "id": 27,
+   "desc": "The Company has in the past entered into related party transactions and may continue to do so in the\r\nfuture. There can be no assurance that such transactions, individually or in the aggregate, will not\r\nhave an adverse effect on the Company's financial condition and results of operations."
+  },
+  {
+   "id": 28,
+   "desc": "The company has availed unsecured loans that may be recalled at any time."
+  },
+  {
+   "id": 29,
+   "desc": "The company's Promoters and members of the company's Promoter Group will be able to exercise significant influence and\r\ncontrol over the company after the Offer and may have interests that are different from or conflict with those of\r\nthe company's other shareholders."
+  },
+  {
+   "id": 30,
+   "desc": "The Company's future funding requirements, in the form of further issue of capital or other securities\r\nand/or loans taken by the company, may turn out to be prejudicial to the interest of the shareholders depending\r\nupon the terms and conditions on which they are raised."
+  },
+  {
+   "id": 31,
+   "desc": "The Company has during the preceding one year from the date of the Draft Red Herring Prospectus\r\nhave allotted Equity Shares at a price which is lower than the Offer Price."
+  },
+  {
+   "id": 32,
+   "desc": "Significant differences exist between Indian GAAP and other accounting principles, such as Ind AS,\r\nIFRS and U.S.GAAP, which may be material to investors' assessments of the company's financial condition,\r\nresult of operations and cash flows."
+  },
+  {
+   "id": 33,
+   "desc": "Any increase in interest rates would have an adverse effect on the company's results of operations and will expose\r\nthe Company to interest rate risks."
+  },
+  {
+   "id": 34,
+   "desc": "Non-Compliance with, and changes in, safety, health and environmental laws and regulations may\r\nadversely affect its business, prospects, financial condition and results of operations."
+  },
+  {
+   "id": 35,
+   "desc": "The company has not independently verified certain data in this Draft Red Herring Prospectus."
+  },
+  {
+   "id": 36,
+   "desc": "The requirements of being a listed company may strain its resources."
+  },
+  {
+   "id": 37,
+   "desc": "Delay in raising funds from the IPO could adversely impact the implementation schedule"
+  },
+  {
+   "id": 38,
+   "desc": "The company's Equity Shares have never been publicly traded, and may experience price and volume fluctuations\r\nfollowing the completion of the Offer. Further, the company's Equity Shares may not result in an active or liquid\r\nmarket and the price of the company's Equity Shares may be volatile and you may be unable to resell your Equity\r\nShares at or above the Offer Price or at all.."
+  },
+  {
+   "id": 39,
+   "desc": "Any variation in the utilisation of the Net Proceeds or in the terms of any contract as disclosed in the\r\nDraft Red herring Prospectus would be subject to certain compliance requirements, including prior\r\nshareholders' approval."
+  },
+  {
+   "id": 40,
+   "desc": "You will not be able to sell immediately on the Stock Exchange any of the Equity Shares you purchase\r\nin the Issue"
+  },
+  {
+   "id": 41,
+   "desc": "There is no guarantee that the Equity Shares will be listed on the NSE Emerge in a timely manner or\r\nat all"
+  },
+  {
+   "id": 42,
+   "desc": "The company derives a significant portion of its revenue from exports to China, which exposes the company to risks associated with economic, regulatory and geopolitical developments in China. Any adverse changes in China may have a material adverse impact on its business, financial condition and results of operations."
+  },
+  {
+   "id": 43,
+   "desc": "The company intends to utilize a portion of the Net proceeds for setting up the Proposed Seafood Processing Facility at Chinnayagudem, Andhra Pradesh. The company is yet to place orders for the machinery for the expansion of the proposed seafood processing facility. Any delay in placing orders or procurement of such machinery may delay the schedule of implementation and possibly increase the cost of commencing operations."
+  },
+  {
+   "id": 44,
+   "desc": "The company operates in an environmentally sensitive industry and is subject to biosecurity risks at shrimp farms, shrimp hatchery, landing areas, its processing and other facilities and during the transportation of raw and processed shrimp, which could have a material adverse effect on the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 45,
+   "desc": "The company derives a significant portion of its revenue from domestic sales in India, from shrimp segment, which exposes the company to risks associated with economic, regulatory and market developments in India. Any adverse changes in India may have a material adverse impact on its business, financial condition and results of operations."
+  },
+  {
+   "id": 46,
+   "desc": "The company does not have a formal hedging policy and accordingly, faces foreign exchange risks that could adversely affect its results of operations and cash flows."
+  },
+  {
+   "id": 47,
+   "desc": "The company's business is working capital intensive and dependent on external borrowings, and any inability to meet its working capital requirements or service the company's debt obligations may adversely affect its financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 48,
+   "desc": "The company has certain contingent liabilities, including a material income tax demand, which, if they materialise, may adversely affect its financial condition, cash flows, results of operations and net worth."
+  },
+  {
+   "id": 49,
+   "desc": "The company is subject to strict quality requirements, and regulatory and customer inspections. Any failures to comply with quality standards may lead to cancellation of existing and future orders and could have a material adverse effect on the company's business, financial condition, results of operations and prospects."
+  },
+  {
+   "id": 50,
+   "desc": "The company does not have contractual agreements with suppliers for its raw materials, and an increase in the cost of or a shortfall in the availability of shrimp and dried chillies could have an adverse effect on the company's business and results of operations."
+  },
+  {
+   "id": 51,
+   "desc": "The company's financing agreements impose certain restrictions on its operations, and the company failures to comply with operational and financial covenants may adversely affect its business and financial condition."
+  },
+  {
+   "id": 52,
+   "desc": "The company has had negative cash flows in the past and may have negative cash flows in the future."
+  },
+  {
+   "id": 53,
+   "desc": "A significant portion of the company's revenue is generated from its limited number of large customers and if the company is unable to maintain its relationship with such customers or if there is a reduction in their demand for the company's products, its business, results of operations and financial condition will be materially and adversely affected."
+  },
+  {
+   "id": 54,
+   "desc": "The company's current & proposed manufacturing facilities are currently concentrated in the state of Andhra Pradesh in India. Any significant social, political, economic or seasonal disruption, natural calamities or civil disruptions within the state of Andhra Pradesh could have an adverse effect on the company's business, results of operations, financial condition and cash flow."
+  },
+  {
+   "id": 55,
+   "desc": "If the company is unable to optimally utilise its existing and proposed processing capacities, the company's business, results of operations and financial condition could be adversely affected."
+  },
+  {
+   "id": 56,
+   "desc": "Any downgrade of India's sovereign debt rating by domestic or international rating agencies could adversely affect the company's business."
+  },
+  {
+   "id": 57,
+   "desc": "The company's business is subject to seasonality in the procurement of key raw materials such as shrimps and dried chillies, which may adversely affect its operations, margins and results of operations."
+  },
+  {
+   "id": 58,
+   "desc": "A significant portion of the company's revenue is derived from the sale of shrimps, and any adverse developments in this segment may have a material adverse effect on its business, financial condition and results of operations."
+  },
+  {
+   "id": 59,
+   "desc": "Shelf-life constraints and cold chain dependency may adversely impact the company's business."
+  },
+  {
+   "id": 60,
+   "desc": "The Company commenced manufacturing, grading and processing activities prior to the inclusion of the specific enabling object clause in its Memorandum of Association."
+  },
+  {
+   "id": 61,
+   "desc": "The orders placed by customers may be delayed, modified or cancelled, which may have an adverse effect on the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 62,
+   "desc": "The Company will not receive any proceeds from the Offer for Sale portion of the Offer."
+  },
+  {
+   "id": 63,
+   "desc": "If the company is unable to sustain or effectively manage its growth, the company's business, results of operations and financial condition may be adversely affected."
+  },
+  {
+   "id": 64,
+   "desc": "Its dried chillies processing facility is not owned by the Company."
+  },
+  {
+   "id": 65,
+   "desc": "The Company has a highly leveraged capital structure, which exposes it to increased financial risks and may adversely affect the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 66,
+   "desc": "The Company, Director(s), Promoter(s) and Key Managerial Personnel and Senior Management are parties to certain legal proceedings. Any adverse decision in such proceedings may have a material adverse effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 67,
+   "desc": "The company's Promoter, who are also the Selling Shareholders, have subscribed to, and purchased, Equity Shares, at a price which could be below the Offer Price. The average cost of acquisition of Equity Shares by the company's Promoters could also be lower than the Offer Price."
+  },
+  {
+   "id": 68,
+   "desc": "A substantial portion of the company's current assets comprises trade receivables, and any delay in collection or failures to recover such receivables may adversely affect its cash flows, working capital and profitability."
+  },
+  {
+   "id": 69,
+   "desc": "The company is unable to trace the original Tax Deduction and Collection Account Number (\"TAN\") allotment letter."
+  },
+  {
+   "id": 70,
+   "desc": "The company's financial statements are prepared in accordance with Accounting Standards and involve significant management judgments and estimates."
+  },
+  {
+   "id": 71,
+   "desc": "The company's success depends upon its ability to attract, train and retain skilled and unskilled manpower while also maintaining low labour costs."
+  },
+  {
+   "id": 72,
+   "desc": "The company operates in a competitive organised and unorganised industry with low barriers to entry and may be unable to compete with a range of unorganized players."
+  },
+  {
+   "id": 73,
+   "desc": "Fraud or misconduct by the company's employees could adversely affect its reputation, business, results of operations and financial condition."
+  },
+  {
+   "id": 74,
+   "desc": "The company operations are labour intensive and its manufacturing operations may be subject to unionization, work stoppages or increased labour costs, which could adversely affect the company's business and results of operations."
+  },
+  {
+   "id": 75,
+   "desc": "The company is dependent on information technology systems in carrying out the company's business activities and it forms an integral part of its business. Further, if the company is unable to adapt to technological changes and successfully implement new technologies or if the company faces failures of its information technology systems, the company may not be able to compete effectively which may result in higher costs and would adversely affect its business and results of operations."
+  },
+  {
+   "id": 76,
+   "desc": "The company's ability to pay dividends in the future may be affected by any material adverse effect on its future earnings, financial condition or cash flows."
+  },
+  {
+   "id": 77,
+   "desc": "There have been certain delays in payment of statutory dues in the past. Any delay in payment of statutory dues in future, may result in the imposition of penalties and in return may have an adverse effect on the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 78,
+   "desc": "The company requires a number of approvals, licenses, registration and permits for its business and failures to obtain or renew them in a timely manner may adversely affect the company operations."
+  },
+  {
+   "id": 79,
+   "desc": "The company is dependent upon the experience and skill of its Promoters, Key Managerial Personnel and Senior Management for conducting the company's business and undertaking its day to day operations. The loss of or the company's inability to retain, such persons could materially and adversely affect its business performance."
+  },
+  {
+   "id": 80,
+   "desc": "The company's Directors does not have any prior experience of being a director in any other listed company in India and this may present certain potential challenges for the Company and in the event of any material non-compliance where its Directors are held liable and responsible, the company may have to appoint new directors."
+  },
+  {
+   "id": 81,
+   "desc": "The company's insurance coverage may not be adequate or its may incur uninsured losses or losses in excess of the company's insurance coverage which a materially and adversely affect its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 82,
+   "desc": "There are certain delays in the secretarial filings which may be subject to regulatory actions and penalties."
+  },
+  {
+   "id": 83,
+   "desc": "Third party industry and statistical information in this Red Herring Prospectus may be incomplete or unreliable."
+  },
+  {
+   "id": 84,
+   "desc": "The Company has undertaken an issuance of bonus Equity Shares in the past. However, its cannot assure you that the Company will be able to undertake an issuance of bonus Equity Shares in the future."
+  },
+  {
+   "id": 85,
+   "desc": "The Company has in the past entered into related party transactions and may continue to do so in the future. There can be no assurance that such transactions, individually or in the aggregate, will not have an adverse effect on the Company's financial condition and results of operations."
+  },
+  {
+   "id": 86,
+   "desc": "The company  has availed unsecured loans that may be recalled at any time."
+  },
+  {
+   "id": 87,
+   "desc": "The company's Promoters and members of its Promoter Group will be able to exercise significant influence and control over the company after the Offer and may have interests that are different from or conflict with those of its other shareholders."
+  },
+  {
+   "id": 88,
+   "desc": "The Company's future funding requirements, in the form of further issue of capital or other securities and/or loans taken by the company, may turn out to be prejudicial to the interest of the shareholders depending upon the terms and conditions on which they are raised."
+  },
+  {
+   "id": 89,
+   "desc": "The Company has issued specified securities during the preceding twelve months from the date of the Red Herring Prospectus at a price which is lower than the Offer Price."
+  },
+  {
+   "id": 90,
+   "desc": "Significant differences exist between Indian GAAP and other accounting principles, such as Ind AS, IFRS and U.S.GAAP, which may be material to investors assessments of the company's financial condition, result of operations and cash flows."
+  },
+  {
+   "id": 91,
+   "desc": "Any increase in interest rates would have an adverse effect on its results of operations and will expose the Company to interest rate risks."
+  },
+  {
+   "id": 92,
+   "desc": "Non-Compliance with, and changes in, safety, health and environmental laws and regulations may adversely affect the company's business, prospects, financial condition and results of operations."
+  },
+  {
+   "id": 93,
+   "desc": "The company has not independently verified certain data in this Red Herring Prospectus."
+  },
+  {
+   "id": 94,
+   "desc": "The requirements of being a listed company may strain its resources."
+  },
+  {
+   "id": 95,
+   "desc": "Delay in raising funds from the IPO could adversely impact the implementation schedule."
+  },
+  {
+   "id": 96,
+   "desc": "The company's Equity Shares have never been publicly traded, and may experience price and volume fluctuations following the completion of the Offer. Further, the company's Equity Shares may not result in an active or liquid market and the price of its Equity Shares may be volatile and you may be unable to resell your Equity Shares at or above the Offer Price or at all."
+  },
+  {
+   "id": 97,
+   "desc": "Any variation in the utilisation of the Net Proceeds or in the terms of any contract as disclosed in the Red herring Prospectus would be subject to certain compliance requirements, including prior shareholders approval."
+  },
+  {
+   "id": 98,
+   "desc": "You will not be able to sell immediately on the Stock Exchange any of the Equity Shares you purchase in the Issue."
+  },
+  {
+   "id": 99,
+   "desc": "There is no guarantee that the Equity Shares will be listed on the NSE Emerge in a timely manner or at all."
+  }
+ ],
+ "about": "Green Asia Impex Limited is an integrated processor and exporter of frozen shrimps and dried chillies, incorporated in 2014 and headquartered in Tadepalligudem, Andhra Pradesh. Recognized as a Two Star Export House by the Directorate General of Foreign Trade under the Ministry of Commerce &amp; Industry, the Company serves B2B customers including importers, distributors, and food processors across domestic and international markets. Its business model encompasses procurement of raw materials, processing through company-operated or licensed facilities, stringent quality control, and export of finished products in compliance with applicable food\r\nsafety and regulatory standards of importing countries.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 3200,
+   "amt": 284800
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 3200,
+   "amt": 284800
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 4800,
+   "amt": 427200
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 11200,
+   "amt": 996800
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 12800,
+   "amt": 1139200
+  }
+ ],
+ "slug": "green-asia-impex-ltd"
+}

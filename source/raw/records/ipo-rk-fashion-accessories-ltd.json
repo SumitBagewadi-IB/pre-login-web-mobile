@@ -1,0 +1,350 @@
+{
+ "compDetails": {
+  "ipoId": 96973,
+  "compName": "R.K. Fashion Accessories Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE2O2Y01016",
+  "slug": "rk-fashion-accessories-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-10-05",
+  "endDt": "2026-10-07",
+  "listedDt": "2026-10-12",
+  "allotDt": "2026-10-08",
+  "creditOfShares": "2026-10-09",
+  "initiationOfRefunds": "2026-10-09",
+  "compCategory": "SME",
+  "lowLt": 77,
+  "uppLt": 82,
+  "lotSize": 1600,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 34.99
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 28.4,
+    "totalProfit": 6.29,
+    "totalRevenue": 30.36
+   },
+   {
+    "year": 2025,
+    "totalAssets": 21.26,
+    "totalProfit": 2,
+    "totalRevenue": 17.77
+   },
+   {
+    "year": 2024,
+    "totalAssets": 16.31,
+    "totalProfit": 0.95,
+    "totalRevenue": 13.28
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-10-05",
+   "qib": 14.1111111111111,
+   "nii": 1.68189806678383,
+   "employee": 0,
+   "retail": 3.11185086551265,
+   "total": 2.61304836895388
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Organizational stability along with management expertise."
+  },
+  {
+   "id": 2,
+   "desc": "Established reputation and customer relationships."
+  },
+  {
+   "id": 3,
+   "desc": "Focus on consistently meeting quality standards."
+  },
+  {
+   "id": 5,
+   "desc": "Experienced Management Team and a motivated and efficient workforce."
+  }
+ ],
+ "risks": [
+  {
+   "id": 59,
+   "desc": "Significant portion of the company's revenue has been generated from Eastern part of India, any loss of business from these states may adversely affect its revenues and profitability."
+  },
+  {
+   "id": 60,
+   "desc": "The company's business is substantially dependent on certain key customers, from whom the company derives a significant portion of its revenues. The loss of any significant customers may have a material and adverse effect on the company's business and results of operations."
+  },
+  {
+   "id": 61,
+   "desc": "The company's manufacturing relies on contract manufacturers who operates independently, which could introduce the company to potential risks stemming from any challenges or changes affecting their operations."
+  },
+  {
+   "id": 62,
+   "desc": "The Company operations requires significant amount of working capital for a continuing growth. The company's inability to meet its working capital requirements may adversely affect the company's results of operations."
+  },
+  {
+   "id": 63,
+   "desc": "The Company has negative cash flows from its operating activities, investing activities and financing activities majorly in the prior period, details of which are given below. Sustained negative cash flow could impact the company's growth and business."
+  },
+  {
+   "id": 64,
+   "desc": "The company is dependent on its suppliers for uninterrupted supply of Raw-Materials. Any shortfall in the supply of the company's raw materials, or an increase in its raw material costs and other input costs, may adversely affect the pricing and supply of the company's products with subsequently having an adverse effect on the business, results of operations and financial conditions of the company."
+  },
+  {
+   "id": 65,
+   "desc": "As a company involved in wholesale distribution, the company may faces credit risks if its retail partners fails to meet payment obligations. Delays or defaults in payments could affect the company's cash flow and financial stability."
+  },
+  {
+   "id": 66,
+   "desc": "The company's business is both manpower and machine intensive. The company's business may be adversely affected by strikes, work stoppages, increased wage demands by the company's employees, or any other kind of disputes with its  employees, and if the company is unable to engages with new contractual workers at commercially attractive terms."
+  },
+  {
+   "id": 67,
+   "desc": "Fluctuations in the prices of key raw materials such as gold and copper may impact the Company's cost structure, as these metals are widely used in the manufacturing of artificial jewellery."
+  },
+  {
+   "id": 68,
+   "desc": "The Company has proposed to acquire a property for setting up a new showroom, however definitive agreements in relation to such acquisition have not yet been executed."
+  },
+  {
+   "id": 69,
+   "desc": "The Company does not operates on the basis of confirmed customer order books and manufactures products based on anticipated market demand."
+  },
+  {
+   "id": 70,
+   "desc": "Inferior quality of raw material sourced by the contract manufacturers can significantly affect the company's business."
+  },
+  {
+   "id": 71,
+   "desc": "Trade Receivables and Inventories forms a significant part of the company's current assets. Failures to manage its trade receivables could have an adverse effect on the company's sales, profitability, cash flow and liquidity."
+  },
+  {
+   "id": 72,
+   "desc": "The company's insurance coverage may not adequately protect it against all material hazards, which may adversely affect the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 73,
+   "desc": "If the company is unable to continue to develop innovative, fashionable and popular designs, demand for the company's jewellery may decrease, adversely affecting its revenues and financial condition."
+  },
+  {
+   "id": 74,
+   "desc": "False or fraudulent returns in online sales may result in loss of inventory, increased logistics and processing costs, and operational inefficiencies."
+  },
+  {
+   "id": 75,
+   "desc": "The company has limited experience in the manufacturing of fashion jewellery and related products. Any challenges in managing manufacturing operations, quality control, procurement, or production processes may affect its business operations and financial performance."
+  },
+  {
+   "id": 76,
+   "desc": "The company operations may be adversely affected by unforeseen incidents such as fire or other accidents at markets, which could result in damage to inventory, disruption of business activities, and financial losses."
+  },
+  {
+   "id": 77,
+   "desc": "The company is dependent on e-commerce platforms for the sale and distribution of its products. Accordingly, any disruptions in these platforms, changes in their policies, increases in platform fees, or reduced visibility on these platforms could adversely affect the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 78,
+   "desc": "The company's Declining Debtors Turnover Ratio and longer collection periods may lead to restricted cash flows and an increased dependence on working capital loans affecting its business operations, cash flows, and financial health also delays or defaults in customer payments could adversely affect the company's financial condition."
+  },
+  {
+   "id": 79,
+   "desc": "The Company's inventory turnover ratio has decreased significantly which may lead to stock pile up and may affect its overall profitability and results of operations."
+  },
+  {
+   "id": 80,
+   "desc": "The company has certain outstanding litigation against the company, an adverse outcome of which may adversely affect the company's business, reputation and results of operations."
+  },
+  {
+   "id": 81,
+   "desc": "The highly competitive nature of the jewellery industry, particularly due to the presence of numerous unorganized players, may result in pricing pressure, market share loss, and impact the company profitability."
+  },
+  {
+   "id": 82,
+   "desc": "The company has in the past entered into related party transactions and may continue to do so in the future."
+  },
+  {
+   "id": 83,
+   "desc": "Shop-in-Shop (SIS) Model- Loss of some control, direct competition with the competitors, revenue is dependent on the footfall and performance of the retail partners."
+  },
+  {
+   "id": 84,
+   "desc": "The average cost of acquisition of Equity Shares by the company's Promoters could also be lower than the Offer Price."
+  },
+  {
+   "id": 85,
+   "desc": "The company's Promoters, Directors, Key Managerial Personnel and Members of Senior Management are interested in the Company other than reimbursement of expenses or normal remuneration or benefits which may result in a conflict of interest with the company."
+  },
+  {
+   "id": 86,
+   "desc": "Any damage to the company's brand image or goodwill arising from quality issues, customer dissatisfaction, adverse publicity, or market perception could negatively impact customer trust, business relationships, and overall revenue generation."
+  },
+  {
+   "id": 87,
+   "desc": "The company is dependent on its promoters and senior management and other key personnel, and the loss of, or the company's inability to attract or retain, such persons could affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 88,
+   "desc": "The Company may introduce new designs and product lines that may not achieve commercial success, which could adversely affect the company's results of operations and financial condition."
+  },
+  {
+   "id": 89,
+   "desc": "Industry information included in this Red Herring Prospectus (DRHP) has been derived from various websites. The reliability on the forecasts of the reports could be incorrect and would significantly impact the company operation."
+  },
+  {
+   "id": 90,
+   "desc": "The company's contingent liabilities as stated in its Restated Financial Statements could adversely affect the company's financial condition."
+  },
+  {
+   "id": 91,
+   "desc": "The company's business requires it to obtain and renew certain licenses and permits from government, regulatory authorities and the failures to obtain or renew them in a timely manner may adversely affect the company's business operations."
+  },
+  {
+   "id": 92,
+   "desc": "The company may be exposed to risks of fraud, theft, accidents and/or loss of products during transit, which could adversely impact its operations and financial performance."
+  },
+  {
+   "id": 93,
+   "desc": "If the company fails to cost-effectively turn existing customers into repeat customers or to acquire new customers, it will affect the company's business, financial condition and result of operations."
+  },
+  {
+   "id": 94,
+   "desc": "The company's business is subject to seasonal fluctuations in demand, which can result in periods of low sales and underutilization of production capacity."
+  },
+  {
+   "id": 95,
+   "desc": "The company's ability to introduce new designs and update its collections in line with evolving customer preferences is critical to the company's business success. If its fails to anticipate or respond effectively to changing trends, the company's business prospects, results of operations, and cash flows could be adversely affected."
+  },
+  {
+   "id": 96,
+   "desc": "The company faces competitive pressures from existing players and new entrants in the jewellery industry, which may adversely impact the company's business, financial condition, and results of operations."
+  },
+  {
+   "id": 97,
+   "desc": "The company's ability to retain customer confidence and maintain its reputation is critical to the company's business operations and future growth."
+  },
+  {
+   "id": 98,
+   "desc": "Delays or defaults in payments to vendors can lead to strained relationships and supply chain disruptions, ultimately affecting operational continuity and financial stability."
+  },
+  {
+   "id": 99,
+   "desc": "If the company is unable to accurately identify customer demand and maintain an optimal level of inventory, its business, results of operations and cash flows may be adversely affected."
+  },
+  {
+   "id": 100,
+   "desc": "The price of securities issued by the company in the past 12 months may be lower than the offer price."
+  },
+  {
+   "id": 101,
+   "desc": "The company could faces customer complaints or negative publicity about its customer service. This could materially and adversely affect the company's reputation, results of operations and financial condition."
+  },
+  {
+   "id": 102,
+   "desc": "The company's estimates and forward-looking statements may prove to be inaccurate, which could adversely affect investors perception and decision-making."
+  },
+  {
+   "id": 103,
+   "desc": "The company's ability to pay dividends in the future will depends on its earnings, financial condition, working capital requirements, capital expenditures and restrictive covenants of the company's financing arrangements."
+  },
+  {
+   "id": 104,
+   "desc": "The Offer Price of the company's Equity Shares may not be indicative of the market price of its Equity Shares after the Offer and may not be a reliable indicator of the company's future performance."
+  },
+  {
+   "id": 105,
+   "desc": "Product returns and customer complaints arising from quality concerns, design variations, or delivery issues may lead to additional costs, strained customer relationships, and adverse impact on the company's reputation and revenues."
+  },
+  {
+   "id": 106,
+   "desc": "The company is dependent on third party transport providers and courier services for the delivery of its Jewellery Mountings and Finished products."
+  },
+  {
+   "id": 107,
+   "desc": "The Company is required to comply with applicable ESIC contribution requirements. Any delay or non-compliance may result in penalties or regulatory actions."
+  },
+  {
+   "id": 108,
+   "desc": "The company's business prospects and results of operations may be adversely affected if the company is unable to grow business in additional geographic regions."
+  },
+  {
+   "id": 109,
+   "desc": "The company does not hold any intellectual property protection in relation to its in-house designs and those can be copied by the company's competitors."
+  },
+  {
+   "id": 110,
+   "desc": "The company's business is operating under various laws which requires it to obtain approvals from the concerned statutory/regulatory authorities in the ordinary course of business and the company's inability to obtain, maintain or renew requisite statutory and regulatory permits and approvals for its business operations could materially and adversely affect the company's business, prospects, results of operations and financial condition."
+  },
+  {
+   "id": 111,
+   "desc": "Significant failures or disruption of the company's information technology systems could adversely impact its business, results of operations and financial condition."
+  },
+  {
+   "id": 112,
+   "desc": "The company's future success depends on its ability to build and promote the company's brands and protect its reputation. Any failures in these areas may affect the company's growth prospects."
+  },
+  {
+   "id": 113,
+   "desc": "The Objects of the Offer for which funds are being raised have not been appraised by any bank or financial institution."
+  },
+  {
+   "id": 114,
+   "desc": "NSE may not grant in- principle approval for listing of equity shares of the Company."
+  },
+  {
+   "id": 115,
+   "desc": "The company may not be successful in improving certain inadequacies in its information and reporting systems, which could adversely affect the company operations, internal controls, and financial reporting processes."
+  },
+  {
+   "id": 116,
+   "desc": "The manufacturing facilities or showrooms are dependent on uninterrupted supply of electricity, water, and fuel. Any disruption or shortage in such utilities may adversely affect production operations and financial performance."
+  },
+  {
+   "id": 117,
+   "desc": "The company may faces challenges in implementing its growth strategies, including broadening the company's product offerings, which may impact its competitive position and performance."
+  }
+ ],
+ "about": "RK Fashion Accessories Ltd. is a Kolkata-based company involved in the manufacturing through contract manufacturers and wholesale distribution of imitation jewellery, along with the trading of branded cosmetics. Our company produces and distributes a variety of handcrafted jewellery items that incorporate elements of traditional design alongside contemporary styles. Its operations focus on supplying products to various market segments through both wholesale channels and direct sales, supporting a diversified business model within the fashion and personal care sectors.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 3200,
+   "amt": 262400
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 3200,
+   "amt": 262400
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 4800,
+   "amt": 393600
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 11200,
+   "amt": 918400
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 12800,
+   "amt": 1049600
+  }
+ ],
+ "slug": "rk-fashion-accessories-ltd"
+}

@@ -1,0 +1,383 @@
+{
+ "compDetails": {
+  "ipoId": 95976,
+  "compName": "SOBO Films Holding Ltd",
+  "ind": null,
+  "logoUrl": "http://complogosapi.cmots.com/complogodata/SOBOFILMSHOLDINGLIMITED_87135503_95976.png",
+  "isin": "INE1NXX01015",
+  "slug": "sobo-films-holding-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-12-09",
+  "endDt": "2026-12-11",
+  "listedDt": "2026-12-16",
+  "allotDt": "2026-12-14",
+  "creditOfShares": "2026-12-15",
+  "initiationOfRefunds": "2026-12-15",
+  "compCategory": "SME",
+  "lowLt": 81,
+  "uppLt": 81,
+  "lotSize": 1600,
+  "exchange": [],
+  "discount": null,
+  "issueSize": 27.8
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2025,
+    "totalAssets": 30.33,
+    "totalProfit": 4.21,
+    "totalRevenue": 68.3
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2025,
+    "totalAssets": 27.35,
+    "totalProfit": 4.21,
+    "totalRevenue": 60.33
+   },
+   {
+    "year": 2024,
+    "totalAssets": 26.18,
+    "totalProfit": 1.74,
+    "totalRevenue": 17.88
+   },
+   {
+    "year": 2023,
+    "totalAssets": 27.12,
+    "totalProfit": 7.35,
+    "totalRevenue": 31.29
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-12-09",
+   "qib": null,
+   "nii": null,
+   "employee": null,
+   "retail": null,
+   "total": null
+  }
+ ],
+ "strength": [
+  {
+   "id": 4,
+   "desc": "Leveraging experience of our promoter."
+  },
+  {
+   "id": 5,
+   "desc": "Long standing relationship in the industry."
+  },
+  {
+   "id": 6,
+   "desc": "Experience of executing International / Domestic projects in both Fiction and Non-fiction space."
+  }
+ ],
+ "risks": [
+  {
+   "id": 65,
+   "desc": "The company's Revenue from Operations Declined Significantly During FY 2025-26 as Compared to FY 2024-25."
+  },
+  {
+   "id": 66,
+   "desc": "The company's business is highly dependent on a limited number of customers and losing them or experiencing a significant reduction in contracts could have a detrimental effect on its operations."
+  },
+  {
+   "id": 67,
+   "desc": "The company's Business is dependent upon the taste and preferences of the audience. Any shift in consumer taste and preference will have a negative impact on its business."
+  },
+  {
+   "id": 68,
+   "desc": "The company's financial condition and business prospects could be materially and adversely affected if the company does not complete the project as planned or if they experience delays or cost overruns."
+  },
+  {
+   "id": 69,
+   "desc": "The Company relies on Broadcasters, TV Channels, OTT and media platforms including digital media platforms for display of the shows and any delay in payment from the broadcasters, TV Channels, OTT and media platforms including digital media platforms might significantly affect the company's revenues and profitability."
+  },
+  {
+   "id": 70,
+   "desc": "The success of the company's business is highly dependent on the skills, creativity, and availability of key individuals. Any loss of these individuals, or their unavailability, could have a significant negative impact on the business and its operations, potentially leading to increased costs, decreased revenue, and damage to the business reputation."
+  },
+  {
+   "id": 71,
+   "desc": "The objects of the Issue include funding working capital requirements of the Company, which are based on certain assumptions and estimates."
+  },
+  {
+   "id": 72,
+   "desc": "The immediate relatives of the company's promoters, who are deemed to be a part of the Promoter Group under the SEBI ICDR Regulations have not provided consent, information or any confirmations or undertakings pertaining to themselves which are required to be disclosed as part of the Promoter Group in this Prospectus."
+  },
+  {
+   "id": 73,
+   "desc": "The company's trade receivables have fluctuated in the past, and any significant increase in such trade receivables may adversely affect its business, financial condition and operations."
+  },
+  {
+   "id": 74,
+   "desc": "The company's business is dependent on the contractual arrangements entered into by the company. Many of its client contracts can be terminated with or without cause by providing notice and without termination-related penalties."
+  },
+  {
+   "id": 75,
+   "desc": "The Company has negative cash flows from its operating, investing and the company's financing activities in the current and past years, details of which are given below. Sustained negative cash flow could impact its growth and business."
+  },
+  {
+   "id": 76,
+   "desc": "The company depends on its relationships with production house, channels, Directors and other industry participants to exploit the company's Serial content."
+  },
+  {
+   "id": 77,
+   "desc": "The company may not be paid the amount in full by the Broadcasters / TV Channel, OTT and media platforms including digital media platforms to which the company is entitled."
+  },
+  {
+   "id": 78,
+   "desc": "Some viewers or civil society organizations may find the company's serial content objectionable."
+  },
+  {
+   "id": 79,
+   "desc": "If the company is unable to attract new clients or its existing clients does not renew their contract, the growth of the company's business and cash flows will be adversely affected."
+  },
+  {
+   "id": 80,
+   "desc": "Non-issuance of respective NOC from Secured Lender for the proposed IPO of the Company considering absence of restrictive covenants pertaining to Secured Loan from this Secured Lender."
+  },
+  {
+   "id": 81,
+   "desc": "The risk of losing viewers due to strong competition from other Producers and a growing range of other entertainment options."
+  },
+  {
+   "id": 82,
+   "desc": "The company operates in an industry which is highly sensitive with regard to maintenance of secrecy of the projects and its contents. Any failures on the company's part to maintain secrecy of its projects, will have an adverse effect on the company's results of operations and financial condition."
+  },
+  {
+   "id": 83,
+   "desc": "In the future, its production Company intends to expand into film production as well."
+  },
+  {
+   "id": 84,
+   "desc": "Common pursuits exists between the Company, its Subsidiary and the company's Group Company."
+  },
+  {
+   "id": 85,
+   "desc": "The company's business heavily relies on the expertise and guidance of its Promoters, Directors and Key Managerial Personnel to ensure sustained success. The company's inability to attract and retain them could adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 86,
+   "desc": "The company's business operations are dependent on securing appropriate shooting locations through various agreements, and any disruption in these arrangements could adversely affect its production schedules and costs."
+  },
+  {
+   "id": 87,
+   "desc": "There are certain discrepancies/errors/delay filings noticed in some of the company's corporate records relating to forms filed with the Registrar of Companies and other provisions of Companies Act, 1956/2013. Any penalty or action taken by any regulatory authorities in future, for non-compliance with provisions of corporate or any other law could impact the financial position of the Company to that extent."
+  },
+  {
+   "id": 88,
+   "desc": "Any delay in payment of statutory dues in future, may result in the imposition of interest, late fines and penalties which in turn may have an adverse effect on the company's business, financial condition, results of operation and cash flows."
+  },
+  {
+   "id": 89,
+   "desc": "The company funding requirements and proposed deployment of Net Proceeds are not appraised by any independent agency and is based on management estimates and there is no assurance that the objects of the Issue will be achieved within the time frame expected or at all, or that the deployment of the Net Proceeds in the manner intended by the company will result in any increase in the value of your investment."
+  },
+  {
+   "id": 90,
+   "desc": "Any variation in the utilisation of Net Proceeds would be subject to certain compliance requirements, including prior shareholders approval."
+  },
+  {
+   "id": 91,
+   "desc": "The company requires working capital funds for content acquisition and the failures to obtain additional financing in the form of debt or equity in a timely manner or on terms commercially favorable to it or at all, may adversely affect the company's content acquisition and its future profitability."
+  },
+  {
+   "id": 92,
+   "desc": "The Company does not own the premises through which its conduct the company's business operations."
+  },
+  {
+   "id": 93,
+   "desc": "The Company and its Directors are involved in certain tax proceeding. Any adverse decision in such proceedings may have a material adverse effect on the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 94,
+   "desc": "The company's Promoter was disqualified to act as director due to non-filing of Financial statements and Annual returns."
+  },
+  {
+   "id": 95,
+   "desc": "The company has not identified any alternate source of funding and hence any failures or delay on its part to mobilize the required resources or any shortfall in the issue proceeds may delay the implementation schedule."
+  },
+  {
+   "id": 96,
+   "desc": "The company's financial position and results of operations fluctuate from period to period due to show/film delivery schedule and other factors and may not be indicative of results for future periods."
+  },
+  {
+   "id": 97,
+   "desc": "The company is subject to concentration risks relating to its group of customers in the Broadcasters / TV Channel, OTT and media platforms including digital media platforms. Any significant adverse changes in this customer group's buying patterns may have a material and adverse effect on the company's business and the results of operation."
+  },
+  {
+   "id": 98,
+   "desc": "Intensified competition may restrict the company's ability to access content and/or talent."
+  },
+  {
+   "id": 99,
+   "desc": "The company's revenue and profitability are directly linked to the exploitation and growth of its Content Library and any failures to source content could adversely affect the company's profitability and business growth."
+  },
+  {
+   "id": 100,
+   "desc": "Piracy of the company's content may adversely impact its revenues and business."
+  },
+  {
+   "id": 101,
+   "desc": "The company may be unable to sufficiently obtain, maintain, protect, or enforce its intellectual property and other proprietary rights including on account of the objection raised by the Trade Marks Registry to one of the company's trademark applications, and all its trademark applications are presently pending."
+  },
+  {
+   "id": 102,
+   "desc": "The average cost of acquisition of Equity Shares by the company's Promoters could be lower than the issue price."
+  },
+  {
+   "id": 103,
+   "desc": "The Company has not appointed a monitoring agency to monitor the utilization of the Issue proceeds, which may impact transparency oversight of fund deployment."
+  },
+  {
+   "id": 104,
+   "desc": "The company's films are required to be certified by the Central Board of Film Certification (CBFC)."
+  },
+  {
+   "id": 105,
+   "desc": "The Company does not have succession policy it may be exposing the company to significant risks, especially in the event of unexpected leadership transitions, such as the departure, illness, or retirement of key executives or employees. A lack of succession planning can create uncertainty, disrupt operations, and impact the Company's long-term stability and growth."
+  },
+  {
+   "id": 106,
+   "desc": "All the Directors (except the independent director, Sanjay Kumar Rasiklal Doshi) of the Company does not have prior experience of directorship in any of the companies listed on recognized stock exchanges, therefore, they will be able to provide only a limited guidance in relation to the affairs of the Company post listing."
+  },
+  {
+   "id": 107,
+   "desc": "If the company fails to maintain an effective system of internal controls, its may not be able to successfully manage or accurately report the company's financial risk.\r\n"
+  },
+  {
+   "id": 108,
+   "desc": "The company has in the past entered into related party transactions and may continue to do so in the future."
+  },
+  {
+   "id": 109,
+   "desc": "Unsecured loans taken by the Company can be recalled by the lenders at any time."
+  },
+  {
+   "id": 110,
+   "desc": "The company's Promoters and Directors may have interests in it other than reimbursement of expenses incurred or normal remuneration or benefits."
+  },
+  {
+   "id": 111,
+   "desc": "The company's inability to adapt to rapidly changing post-production technology in a timely manner or at all may adversely affect its profitability and results of operation."
+  },
+  {
+   "id": 112,
+   "desc": "The company is required to obtain, renew or maintain statutory and regulatory permits, licenses and approvals to operates the company's business, and any delay or inability in obtaining, renewing or maintaining such permits, licenses and approvals could result in an adverse effect on its results of operations."
+  },
+  {
+   "id": 113,
+   "desc": "The company cannot be certain that its services and products does not infringe upon the intellectual property rights of third parties."
+  },
+  {
+   "id": 114,
+   "desc": "Strikes by writers, actors or other participants in the audio-visual entertainment industry could negatively affect the company's revenues."
+  },
+  {
+   "id": 115,
+   "desc": "The Experience proof of the company's Promoters & Directors may not be available."
+  },
+  {
+   "id": 116,
+   "desc": "The company's insurance coverage may prove inadequate to satisfy future claims against the company."
+  },
+  {
+   "id": 117,
+   "desc": "Post listing of Equity Shares of the Company, the Promoter will continue to hold majority control in the Company, which will allow them to determine the outcome of shareholder resolutions / board resolutions."
+  },
+  {
+   "id": 118,
+   "desc": "The company may not regularly be in a position to distribute dividends, and its ability to pay dividends in the future will depends upon future earnings, financial condition, cash flows, working capital requirements and capital expenditures."
+  },
+  {
+   "id": 119,
+   "desc": "The company cannot guarantee the accuracy or completeness of the facts and other statistics with respect to disclosures made in the section titled \"Industry Overview\" in this Prospectus."
+  },
+  {
+   "id": 120,
+   "desc": "The company may not be able to sustain effective implementation of its business and growth strategy."
+  },
+  {
+   "id": 121,
+   "desc": "Regulatory compliance and litigation risk can cause business disruptions and increase in compliance costs."
+  },
+  {
+   "id": 122,
+   "desc": "The requirements of being a public listed Company may strain its resources and impose additional requirements."
+  },
+  {
+   "id": 123,
+   "desc": "The company could be harmed by employee misconduct or errors that are difficult to detect and any such incidence could adversely affect its financial condition, results of operations and reputation."
+  },
+  {
+   "id": 124,
+   "desc": "If the company is unable to source business opportunities effectively, its may not achieve the company's financial objectives."
+  },
+  {
+   "id": 125,
+   "desc": "The company cannot predict or forecast the success of its business."
+  },
+  {
+   "id": 126,
+   "desc": "Certain agreements may not be adequately stamped or may not have been registered as a result of which the company operations may be impaired."
+  },
+  {
+   "id": 127,
+   "desc": "Traditional television networks faces a growing challenge as they remain heavily reliant on advertising revenue, which has historically been their primary source of income."
+  },
+  {
+   "id": 128,
+   "desc": "Failures to upgrade the company's business with the Technological Advancements due to Infrastructure Limitations may affect its operations and profitability."
+  },
+  {
+   "id": 129,
+   "desc": "Failures or disruption of the company's IT, automation systems may adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 130,
+   "desc": "Long production timelines often delay project completion, extending the time before any revenue is generated. This increases uncertainty in returns, making it harder to predict profitability and secure investor confidence."
+  },
+  {
+   "id": 131,
+   "desc": "Success and stability of the company's business depends on various factors, and the company may faces challenges in effectively implementing its business and growth strategy."
+  }
+ ],
+ "about": "We are a multimedia content production Company that specializes in end-to-end content creation, from initial concept development to final delivery to the Broadcasters, TV Channels, OTT and media platforms including digital media platforms. Our core services include creative ideation through our writers' room model, casting talent, managing complete production operations including shooting and post-production, and coordinating with our clients for content delivery. We operate through a balanced dual approach i.e. Commissioned Productions and IP retained content productions where we maintain creativity and cost control. Our comprehensive production ecosystem also encompasses allied services such as campaign development, promotional content creation, and multi-platform coordination across television, OTT, and digital media channels. This integrated approach allows us to serve clients across the entire content value chain for long-term growth.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 3200,
+   "amt": 259200
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 3200,
+   "amt": 259200
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 4800,
+   "amt": 388800
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 11200,
+   "amt": 907200
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 12800,
+   "amt": 1036800
+  }
+ ],
+ "slug": "sobo-films-holding-ltd"
+}

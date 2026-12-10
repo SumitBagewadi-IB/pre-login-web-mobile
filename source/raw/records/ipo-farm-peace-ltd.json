@@ -1,0 +1,346 @@
+{
+ "compDetails": {
+  "ipoId": 95916,
+  "compName": "Farm Peace Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0W2E01010",
+  "slug": "farm-peace-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-09-01",
+  "endDt": "2026-09-03",
+  "listedDt": "2026-09-08",
+  "allotDt": "2026-09-04",
+  "creditOfShares": "2026-09-07",
+  "initiationOfRefunds": "2026-09-07",
+  "compCategory": "SME",
+  "lowLt": 59,
+  "uppLt": 59,
+  "lotSize": 2000,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 32
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 99.85,
+    "totalProfit": 7.53,
+    "totalRevenue": 90.83
+   },
+   {
+    "year": 2025,
+    "totalAssets": 69.32,
+    "totalProfit": 6.66,
+    "totalRevenue": 79.24
+   },
+   {
+    "year": 2024,
+    "totalAssets": 31.76,
+    "totalProfit": 6.16,
+    "totalRevenue": 62.55
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-09-01",
+   "qib": 0,
+   "nii": 0,
+   "employee": 0,
+   "retail": 0,
+   "total": 0
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Contract Farming Model with 100% Buy-Back Assurance."
+  },
+  {
+   "id": 2,
+   "desc": "Agro-Climatic Advantage of Gujarat for Processing-Grade Potato Cultivation."
+  },
+  {
+   "id": 3,
+   "desc": "Strong and Expanding Farmer Network and Building long lasting relationship."
+  },
+  {
+   "id": 4,
+   "desc": "End-to-End Farming Support covering planning to post-harvest."
+  },
+  {
+   "id": 5,
+   "desc": "Experienced Promoters and Management Team."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The Company does not enter into formal contracts with farmers and operates through verbal arrangements. Absence of\r\nformal contracts with farmers and reliance on informal arrangements may result in non-performance, disputes, or\r\nsupply shortfalls, which could affect its business, financial condition, and results of operations."
+  },
+  {
+   "id": 2,
+   "desc": "Dependence on seasonal and climatic conditions for processed-grade potato cultivation may expose it to risks of reduced\r\nyield, which could affect the company's operations, financial performance, and results of business."
+  },
+  {
+   "id": 3,
+   "desc": "Concentration of the company's operations in Gujarat exposes it to regional risks, and any loss of business in this region could\r\nadversely affect its business, results of operations, and financial condition."
+  },
+  {
+   "id": 4,
+   "desc": "Any significant dependence on third-party suppliers for seeds may expose it to risks relating to availability, quality, and\r\ntimely supply of inputs, and any disruption could adversely affect the company's operations, financial condition, and results of\r\nbusiness."
+  },
+  {
+   "id": 5,
+   "desc": "The company's dependence on frozen potato manufacturers and snack producers for the sale of processed-grade potatoes may\r\nexpose it to risks arising from limited market coverage and reliance on a few buyers, and any disruption in such\r\nrelationships could adversely affect its financial condition, business. and results of operations."
+  },
+  {
+   "id": 6,
+   "desc": "Exposure to price fluctuations in seed procurement and processed-grade potato sales may adversely affect the company's cost\r\nstructure, margins, financial performance, and overall results of operations."
+  },
+  {
+   "id": 7,
+   "desc": "The company's dependence on a limited product portfolio may restrict growth and expose it to sector-specific risks."
+  },
+  {
+   "id": 8,
+   "desc": "The company has experienced negative cash flows in previous Fiscals and may continue to have negative cash flows in the future."
+  },
+  {
+   "id": 9,
+   "desc": "Seasonality in the company's business and dependence on specific cropping cycles could result in fluctuations in the company's results of\r\noperations."
+  },
+  {
+   "id": 10,
+   "desc": "The Restated Financial Information provided in this Prospectus has been provided by the Peer Reviewed Chartered\r\nAccountants who are not the Statutory Auditors of the Company."
+  },
+  {
+   "id": 11,
+   "desc": "There are outstanding legal proceedings involving the Company, Promoters, Directors, Key Managerial Personnel,\r\nSenior Managerial Personnel and Group Companies. Any adverse decision in such proceedings may have a material\r\nadverse effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 12,
+   "desc": "Fluctuations in demand, pricing, or export policies for processed potato products, including frozen products, chips and\r\ndehydrated potato segments may impact the company's business, financial condition, and results of operations."
+  },
+  {
+   "id": 13,
+   "desc": "The company has not implemented the audit trail feature in past, which may increase the risk of inadequate tracking of changes\r\nin accounting records, unauthorized modifications, and potential challenges in ensuring data integrity, internal\r\ncontrols, and compliance with applicable statutory requirements."
+  },
+  {
+   "id": 14,
+   "desc": "Differences identified in lender submissions and related statutory reconciliations may expose the Company to financing,\r\ntax and regulatory risks."
+  },
+  {
+   "id": 15,
+   "desc": "The Company does not have any listed peer operating in the same line of business, and industry comparisons may not\r\naccurately reflect its performance."
+  },
+  {
+   "id": 16,
+   "desc": "Failures to maintain quality standards in crop procurement, storage, and distribution, or any non-compliance with\r\nregulatory and certification requirements, may lead to disputes, liabilities, and reputational impact."
+  },
+  {
+   "id": 17,
+   "desc": "The company has applied for registration of its logo under the Trademarks Act, 1999. However, the same has not yet been\r\nregistered. Failures to protect its intellectual property rights may adversely affect the company's competitive business position,\r\nfinancial condition and profitability."
+  },
+  {
+   "id": 18,
+   "desc": "There has been delay in filing of forms with the Registrar of Companies as per the stipulated timelines prescribed under\r\nthe Companies Act, 2013. Any penalty or action taken by any regulatory authorities in future, for delay in such\r\ncompliances could impact the reputation and financial position of the Company to that extent."
+  },
+  {
+   "id": 19,
+   "desc": "Absence of insurance coverage for the company's cold storage operations and produce may expose it to significant risks and\r\npotential losses."
+  },
+  {
+   "id": 20,
+   "desc": "Any future penalties or demands raised by statutory authorities may adversely impact the financial position of the\r\nCompany."
+  },
+  {
+   "id": 21,
+   "desc": "Farmer dissatisfaction, disputes, or competing alternatives could reduce participation in future crop cycles and affect\r\ncontinuity of supply."
+  },
+  {
+   "id": 22,
+   "desc": "Losses incurred by the company's Group Companies may have an indirect adverse impact on its business and financial condition."
+  },
+  {
+   "id": 23,
+   "desc": "The company's business is working-capital intensive and dependent on timely availability of financing; failures to maintain adequate\r\nworking capital may adversely affect its business, financial condition, and results of operations."
+  },
+  {
+   "id": 24,
+   "desc": "High inventory holding periods could strain the company's liquidity, increase working capital requirements, and adversely affect\r\nits financial condition and result of operations."
+  },
+  {
+   "id": 25,
+   "desc": "A significant share of the company's current assets is tied up in trade receivables. Any delay in customer payments may lead to\r\nworking capital mismatches and affect the short-term financial position of the company."
+  },
+  {
+   "id": 26,
+   "desc": "The company has incurred indebtedness which exposes it to various risks which may have an adverse effect on the company's business,\r\nresults of operations and financial conditions. Conditions and restrictions imposed on it by the agreements governing\r\nits indebtedness could adversely affect the company's ability to operates its business."
+  },
+  {
+   "id": 27,
+   "desc": "The company has unsecured loans outstanding from its Directors and Promoters, which may be recalled at any time and could\r\nadversely affect the company's financial condition."
+  },
+  {
+   "id": 28,
+   "desc": "The company's revenue and profitability is subject to fluctuations due to agricultural cycles, climatic variations, and seasonality,\r\nwhich may adversely impact its financial results."
+  },
+  {
+   "id": 29,
+   "desc": "Non-compliance with and changes in any of the applicable laws, rules or regulations may adversely affect the company's business,\r\nresults of operations and financial condition and cash flows."
+  },
+  {
+   "id": 30,
+   "desc": "The company requires certain approvals, licenses, registrations and permits for conducting its business and the company's inability to obtain,\r\nretain or renew them in a timely manner, or at all, may adversely affect its business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 31,
+   "desc": "The Objects of the Issue for which the funds are being raised have not been appraised by any bank or financial\r\ninstitutions. Any variation in the utilization of the company's Net Proceeds as disclosed in this Prospectus would be subject to\r\ncertain compliance requirements, including prior Shareholders approval."
+  },
+  {
+   "id": 32,
+   "desc": "The Objects of the Issue include funding incremental working capital requirements, which is based on certain\r\nassumptions and estimates. Any failures in arranging adequate working capital for the company's operations may adversely affect\r\nits business, results of operations, cash flows and financial conditions."
+  },
+  {
+   "id": 33,
+   "desc": "Heavy reliance on farmers and their agricultural practices may expose it to operational risks, which could affect the company's\r\nbusiness, financial condition, and results of operations."
+  },
+  {
+   "id": 34,
+   "desc": "Post-harvest losses due to inadequate handling, logistics, or storage may adversely affect the company's results of operations."
+  },
+  {
+   "id": 35,
+   "desc": "Dependence on third-party logistics and potential disruptions in transportation may materially affect the timely\r\nmovement of processed-grade potatoes and impact the company's business, financial condition, and results of operations."
+  },
+  {
+   "id": 36,
+   "desc": "Dependence on leased cold storage facilities could affect continuity of operations, results of business, and financial\r\ncondition."
+  },
+  {
+   "id": 37,
+   "desc": "Dependence on climatic conditions and exposure to natural risks may materially affect crop yields, operations, and\r\nfinancial performance."
+  },
+  {
+   "id": 38,
+   "desc": "The industry in which the company operates possess various risks and challenges as provided in the Industry Report titled \"Report\r\non Contract Farming (Focus: Processed Variety of Potato) in India\" dated September 19, 2025, which is exclusively\r\nprepared for the purposes of the Offer and issued by D&B and is commissioned and paid for by the Company (\"D&B\r\nReport\")."
+  },
+  {
+   "id": 39,
+   "desc": "The company's business depends on sustaining long-term relationships with farmers, and any dissatisfaction over pricing, seed\r\nsupply, or crop outcomes may reduce their participation. A decline in farmer engagement could disrupt its sourcing\r\nmodel, leading to supply shortfalls and an adverse impact on the company's operations and financial performance."
+  },
+  {
+   "id": 40,
+   "desc": "The company's business is highly dependent on the seamless functioning of an integrated supply chain covering procurement of\r\nseeds and agri-inputs, distribution to farmers, post-harvest storage, and transportation of produce to customers. Any\r\ndisruption or inefficiency in this supply chain could materially and adversely affect its business operations, financial\r\ncondition, and results of operations."
+  },
+  {
+   "id": 41,
+   "desc": "If the company fails to maintain an effective system of internal controls, the company may not be able to successfully manage, or accurately\r\nreport, its financial risks. Despite the company's internal control systems, its may be exposed to operational risks, including fraud,\r\npetty theft and embezzlement, which may adversely affect the company's reputation, business, financial condition, results of\r\noperations and cash flows."
+  },
+  {
+   "id": 42,
+   "desc": "Inadequate adoption of recommended modern farming practices by farmers may affect crop yields, quality, and supply \r\nconsistency may impact the company's operations. "
+  },
+  {
+   "id": 43,
+   "desc": "Failures of IT systems, data security breaches, or loss of data may disrupt operational monitoring and decision-making\r\nprocesses."
+  },
+  {
+   "id": 44,
+   "desc": "The company's registered office is owned by its Group company, Hcube Impex LLP. The company's inability to continue operating from such\r\npremises, or to seek renewal or extension of such lease may adversely affect its business and results of operations."
+  },
+  {
+   "id": 45,
+   "desc": "Any withdrawal, modification or discontinuation of special tax benefits available to the Company may adversely affect\r\nits profitability and financial position if such benefits are availed by it in the future."
+  },
+  {
+   "id": 46,
+   "desc": "Any inability to expand the company's business into new regions and markets in India or the sub-optimal performance of its new\r\nfacilities could adversely affect the company's business, prospects, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 47,
+   "desc": "The company's insurance coverage may not be adequate to protect it against all potential losses, which may have a material adverse\r\neffect on the company's business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 48,
+   "desc": "The company has commissioned an industry report from Dun & Bradstreet Information Services India Private Limited, which\r\nhas been used for industry related data in this Prospectus."
+  },
+  {
+   "id": 49,
+   "desc": "The company's Promoters and Promoter Group exercise significant influence over the management and policies of the Company,\r\nwhich may not always align with the interests of minority shareholders. Any adverse developments relating to their\r\nreputation, financial standing, or withdrawal of support could materially impact its business operations and investor\r\nconfidence."
+  },
+  {
+   "id": 50,
+   "desc": "The company's success depends largely upon the knowledge and experience of its Promoters."
+  },
+  {
+   "id": 51,
+   "desc": "The company's Promoters and Promoter Group will continue to retain a majority shareholding in the Company after the Issue,\r\nwhich will allow them to exercise significant influence over it."
+  },
+  {
+   "id": 52,
+   "desc": "The company's Directors and Promoters may enter into ventures which are in businesses similar to its."
+  },
+  {
+   "id": 53,
+   "desc": "The company has entered, and will continue to enter, into related party transactions which may involve conflicts of interest.\r\nFurther, its Promoters, Directors and Key Managerial Personnel may have interests in it other than reimbursement\r\nof expenses incurred and normal remuneration or benefits."
+  },
+  {
+   "id": 54,
+   "desc": "The determination of the Issue Price is based on various factors and assumptions and the Issue Price of the Equity\r\nShares may not be indicative of the market price of the Equity Shares upon listing on the Stock Exchange."
+  },
+  {
+   "id": 55,
+   "desc": "The company has presented certain supplemental information of its performance and liquidity which is not prepared under or\r\nrequired under AS."
+  },
+  {
+   "id": 56,
+   "desc": "Significant differences exist between Indian GAAP and other accounting principles, such as U.S. GAAP and IFRS,\r\nwhich investors may be more familiar with and may consider material to their assessment of the company's financial condition."
+  },
+  {
+   "id": 57,
+   "desc": "Pursuant to listing of the Equity Shares, the company may be subject to pre-emptive surveillance measures like Additional\r\nSurveillance Measure (ASM) and Graded Surveillance Measures (GSM) by the Stock Exchange in order to enhance\r\nmarket integrity and safeguard the interest of investors."
+  }
+ ],
+ "about": "$2c",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 4000,
+   "amt": 236000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 4000,
+   "amt": 236000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 6000,
+   "amt": 354000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 8,
+   "shares": 16000,
+   "amt": 944000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 9,
+   "shares": 18000,
+   "amt": 1062000
+  }
+ ],
+ "slug": "farm-peace-ltd"
+}

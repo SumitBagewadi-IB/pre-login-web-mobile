@@ -1,0 +1,330 @@
+{
+ "compDetails": {
+  "ipoId": 92665,
+  "compName": "Astron Multigrain Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0RUY01012",
+  "slug": "astron-multigrain-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2025-12-01",
+  "endDt": "2025-12-03",
+  "listedDt": "2025-12-08",
+  "allotDt": "2025-12-04",
+  "creditOfShares": "2025-12-05",
+  "initiationOfRefunds": "2025-12-05",
+  "compCategory": "SME",
+  "lowLt": 63,
+  "uppLt": 63,
+  "lotSize": 2000,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 18.4
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 36.64,
+    "totalProfit": 3.45,
+    "totalRevenue": 48.4
+   },
+   {
+    "year": 2025,
+    "totalAssets": 21.8,
+    "totalProfit": 2.32,
+    "totalRevenue": 33.91
+   },
+   {
+    "year": 2024,
+    "totalAssets": 17.72,
+    "totalProfit": 1.98,
+    "totalRevenue": 25.9
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2025-12-01",
+   "qib": 0,
+   "nii": 0,
+   "employee": 0,
+   "retail": 0,
+   "total": 0
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Experienced Promoters and Management Team."
+  },
+  {
+   "id": 2,
+   "desc": "Affordable Pricing."
+  },
+  {
+   "id": 3,
+   "desc": "Well established Brand Name."
+  },
+  {
+   "id": 4,
+   "desc": "Quality Compliance."
+  },
+  {
+   "id": 5,
+   "desc": "Widespread Sales and Distribution Network."
+  },
+  {
+   "id": 6,
+   "desc": "Cordial Relationship between Management and Labour."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company relies on a limited number of customers for its sales, and the loss of any major customer could\r\nadversely impact the company's revenue and profitability."
+  },
+  {
+   "id": 2,
+   "desc": "The company relies on a limited number of suppliers for product procurement, and the loss of any key supplier could\r\nimpact its business operations."
+  },
+  {
+   "id": 3,
+   "desc": "The Company, Promoter, Directors, KMP, SMP and Group Company are involved in certain legal proceedings. Any\r\nadverse decision in such proceedings may render it/them liable to liabilities/penalties and may adversely affect its\r\nbusiness and results of operations."
+  },
+  {
+   "id": 4,
+   "desc": "The company's business is primarily dependent upon a continuing relationship with super stockist for sales of the company products.\r\nAny reduction or interruption in the business of these super stockists or a substantial decrease in orders placed by\r\nthese super stockists may have an adverse impact on the revenues and operations of the Company."
+  },
+  {
+   "id": 5,
+   "desc": "The inappropriate handling, processing or storage of its raw materials or products, or spoilage of and damage to\r\nsuch raw materials and products, or any real or perceived contamination in its products, could subject the company to regulatory action, damage its reputation and have an adverse effect on the company business, results of operations and financial condition."
+  },
+  {
+   "id": 6,
+   "desc": "Failures to maintain stringent quality and safety standards may result in regulatory action, product recalls, or\r\nreputational damage."
+  },
+  {
+   "id": 7,
+   "desc": "The company depends on a limited number of States for a significant portion of its revenue from operations. The loss of any\r\nof its major customer in these States due to any adverse development or significant reduction in business from the company\r\nmajor customer may adversely affect its business, financial condition, results of operations and future prospects."
+  },
+  {
+   "id": 8,
+   "desc": "If the Company is unable to protect its intellectual property, or if the Company infringes on the intellectual property\r\nrights of others, its business may be adversely affected."
+  },
+  {
+   "id": 9,
+   "desc": "The Company has reported certain negative cash flows from its investing activity and financing activity, details of\r\nwhich are given below. Sustained negative cash flows could impact its growth and business."
+  },
+  {
+   "id": 10,
+   "desc": "Its Registered Office and Manufacturing Unit from where the company operate is not owned by it but taken on Lease basis.\r\nthe company inability to renew the lease agreement or any adverse impact on the title or ownership rights of its\r\nowner/landlord in relation to these premises may impede its operations."
+  },
+  {
+   "id": 12,
+   "desc": "The Instant Noodle Industry is dominated by large established brands with significant financial and marketing\r\nresources, and its may face difficulty in capturing or maintaining market share."
+  },
+  {
+   "id": 14,
+   "desc": "The company's Manufacturing facility relies on specialized machinery and any significant breakdown or delay in maintenance\r\ncould disrupt the company production."
+  },
+  {
+   "id": 15,
+   "desc": "Its business operations are subject to fluctuations in raw material prices."
+  },
+  {
+   "id": 16,
+   "desc": "Dependance on Instant Noodle Manufacturing for majority of revenue could impact the operations of the Company."
+  },
+  {
+   "id": 17,
+   "desc": "The company has working capital requirements. If its experience insufficient cash flows to make required payments on the company\r\ndebt or fund working capital requirements, there may be an adverse effect on its results of operations."
+  },
+  {
+   "id": 18,
+   "desc": "There are certain discrepancies/errors which have occurred in some of its corporate secretarial records relating to\r\nforms filed with the RoC and other provisions of Companies Act, 2013. Any penalty or action taken by any regulatory\r\nauthorities in future."
+  },
+  {
+   "id": 19,
+   "desc": "There are certain discrepancies and non-compliances noticed in some of its corporate records relating to forms\r\nfiled with taxation authorities and other public authorities."
+  },
+  {
+   "id": 21,
+   "desc": "The Company is yet to place orders for 100% of the plant & machineries for its proposed object, as specified in the\r\nObjects of the Issue. Any delay in placing orders, procurement of plant & machineries may delay its implementation schedule and may also lead to increase in price of these plant & machineries, further affecting our revenue and\r\nprofitability."
+  },
+  {
+   "id": 22,
+   "desc": "The company is dependent on its Promoters, Directors and Key Managerial Personnel for their continuing services, strategic\r\nguidance and financial support. The company success depends upon the continuing services of Promoters, Directors and Key\r\nManagerial Personnel who are the natural person in control of the Company."
+  },
+  {
+   "id": 23,
+   "desc": "The company's manufacturing facility undergoes periodic inspections and audits by regulatory authorities and clients. Any\r\nregulatory action taken against it could harm the company reputation and negatively impact its business, operational\r\nresults, financial condition, and cash flows."
+  },
+  {
+   "id": 24,
+   "desc": "Strikes, work stoppages or increased wage demands by our employees or any other kind of disputes with its\r\nemployees/workmen in future could adversely affect the company business and results of operations."
+  },
+  {
+   "id": 25,
+   "desc": "If the company is unable to effectively address the increased competition its anticipate, the company may lose market share and\r\nexperience a decline in profits, which could negatively impact its business, operational results, and financial\r\ncondition."
+  },
+  {
+   "id": 26,
+   "desc": "Its business requires it to obtain and renew certain registrations, licenses and permits from government and\r\nregulatory authorities and the failures to obtain and renew them in a timely manner may adversely affect its business\r\noperations. The company requires a number of approvals, NOCs, licenses, registrations and permits in the ordinary course of\r\nits business. Some of the approvals are required to be obtained by the company Issuer Company and any failures or delay in\r\nobtaining the same in a timely manner may adversely affect its operations."
+  },
+  {
+   "id": 27,
+   "desc": "The company's failures to accurately forecast and manage inventory could result in an unexpected shortfall and/or surplus of\r\nproducts, which could harm the company business."
+  },
+  {
+   "id": 28,
+   "desc": "Failures to effectively execute its business strategy could negatively impact the company operations and hinder its growth."
+  },
+  {
+   "id": 29,
+   "desc": "Industry information included in this Prospectus has been derived from an industry sources. There can be no\r\nassurance that such third-party statistical, financial and other industry information is complete, reliable or accurate."
+  },
+  {
+   "id": 30,
+   "desc": "The company's certain members of the company promoter group have not filed Income Tax Returns (\"ITR\")."
+  },
+  {
+   "id": 31,
+   "desc": "The company's insurance coverage may not be adequate to protect the company against all potential losses to which its may be subject to,\r\nand this may have a material adverse effect on its business."
+  },
+  {
+   "id": 32,
+   "desc": "The company has certain contingent liabilities which have been disclosed in its Restated Financial Information, which if\r\nthey materialize, may adversely affect its results of operations, cash flows and financial condition."
+  },
+  {
+   "id": 33,
+   "desc": "If the company is unable to establish and maintain an effective system of internal controls and compliances, its business\r\nand reputation could be adversely affected."
+  },
+  {
+   "id": 34,
+   "desc": "There is no monitoring agency appointed by the Company to monitor the utilization of the Issue proceeds."
+  },
+  {
+   "id": 35,
+   "desc": "Its Promoter and the Promoter Group will jointly continue to retain majority shareholding in the Company after\r\nthe Issue, which will allow them to determine the outcome of the matters requiring the approval of shareholders."
+  },
+  {
+   "id": 36,
+   "desc": "Employee misconduct or errors, which can be difficult to detect, could negatively impact its financial condition,\r\noperational results, and reputation."
+  },
+  {
+   "id": 37,
+   "desc": "The Company has entered into certain related party transactions and may continue to do so in the future."
+  },
+  {
+   "id": 38,
+   "desc": "The average cost of acquisition of Equity shares by its Promoters is lower than the Issue price."
+  },
+  {
+   "id": 39,
+   "desc": "The capacity of its current plant unit is not fully utilized. Consequently, if there is also any under-utilization of the company\r\ncapacities in future, it could affect its ability to fully absorb fixed costs and thus may adversely impact the company financial\r\nperformance."
+  },
+  {
+   "id": 40,
+   "desc": "The Company relies on third-party transportation for product delivery, and any disruption in their operations or\r\ndecline in the quality of their services could impact its reputation and operational performance."
+  },
+  {
+   "id": 41,
+   "desc": "Failures to maintain product quality standards or keep up with technological advancements could negatively affect\r\nits business, financial performance, and operational results."
+  },
+  {
+   "id": 42,
+   "desc": "In addition to receiving regular remuneration, other benefits, and expense reimbursements, its Promoters and\r\nDirectors have interests in the Company through their shareholding and entitlement to dividends. They are also\r\ninterested in transactions conducted between the Company and themselves."
+  },
+  {
+   "id": 43,
+   "desc": "A shortage or non-availability of electricity or water may adversely affect its manufacturing operations and have\r\nan adverse effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 45,
+   "desc": "Majority of its Directors does not have any prior experience of being a director in any other listed company in India."
+  },
+  {
+   "id": 46,
+   "desc": "Compliance with and changes in safety, health and environmental laws and various labour, workplace and related\r\nlaws and regulations impose additional costs and may increase its compliance costs and a such adversely affect\r\nthe company results of operations and its financial condition."
+  },
+  {
+   "id": 47,
+   "desc": "If the company is unable to service its debt obligations in a timely manner or to comply with various financial and other\r\ncovenants and other terms and conditions of the company financing agreements, it may adversely affect its business,\r\nprospects, results of operations and financial condition."
+  },
+  {
+   "id": 48,
+   "desc": "Changes in technology may render its current technologies obsolete or require it to make substantial\r\ninvestments."
+  },
+  {
+   "id": 49,
+   "desc": "Its ability to pay any dividends will depends upon future earnings, financial condition, cash flows, working capital\r\nrequirements and capital expenditures."
+  },
+  {
+   "id": 50,
+   "desc": "Any variation in the utilization of the Net Proceeds as disclosed in this Prospectus shall be subject to certain\r\ncompliance requirements, including prior approval of the shareholders of the Company."
+  },
+  {
+   "id": 51,
+   "desc": "The Issue price of its Equity Shares may not be indicative of the market price of the company Equity Shares after the Issue\r\nand the market price of the company Equity Shares may decline below the Issue Price and you may not be able to sell your\r\nEquity Shares at or above the Issue Price."
+  },
+  {
+   "id": 52,
+   "desc": "The Objects of the Issue for which funds are being raised, are based on its management estimates and the same\r\nhave not been appraised by any bank or financial institution or any independent agency. The deployment of funds\r\nin the project is entirely at our discretion, based on the parameters as mentioned in the chapter titled as \"Objects\r\nof the Issue\"."
+  },
+  {
+   "id": 53,
+   "desc": "In the event there is any delay in the completion of the Issue, or delay in schedule of implementation, there would\r\nbe a corresponding delay in the completion of the objects of this Issue which would in turn affect its revenues\r\nand results of operations."
+  },
+  {
+   "id": 54,
+   "desc": "The company has not identified any alternate source of raising the funds required for the object of the Issue and the\r\ndeployment of funds is entirely at its discretion and as per the details mentioned in the chapter titled \"Objects of\r\nthe Issue\"."
+  },
+  {
+   "id": 55,
+   "desc": "The requirements of being a public listed company may strain its resources and impose additional requirements."
+  },
+  {
+   "id": 56,
+   "desc": "There is no guarantee that its Equity Shares will be listed on the relevant stock exchange in a timely manner or\r\nat all."
+  }
+ ],
+ "about": "Established in year 2018, the company is into manufacturing of instant noodles. We manufacture noodles on contract manufacturing basis for marketer who sells the product manufactured by us under their trade name. We also manufacture noodles for own brand sales which is sold under trade name \"Astron's Swagy Noodles\". Our instant noodles is available in one variant - 1. Mast Masala (Classic flavour). Our Company is also engaged in manufacturing of noodle bhujiya and papad. Instant Noodles are pre-cooked noodles, sold in dried blocks with flavouring powder and/or seasoning oil. The\r\n\"instant\" aspect comes from the fact that they only require hot water to rehydrate and cook, significantly reducing preparation time compared to traditional noodles. Ready to eat noodles are making a niche for itself based on its popularity for being tasty and quick to make.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 4000,
+   "amt": 252000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 4000,
+   "amt": 252000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 6000,
+   "amt": 378000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 14000,
+   "amt": 882000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 16000,
+   "amt": 1008000
+  }
+ ],
+ "slug": "astron-multigrain-ltd"
+}

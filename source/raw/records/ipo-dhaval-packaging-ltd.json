@@ -1,0 +1,666 @@
+{
+ "compDetails": {
+  "ipoId": 81876,
+  "compName": "Dhaval Packaging Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE1HX301016",
+  "slug": "dhaval-packaging-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-07-30",
+  "endDt": "2026-08-03",
+  "listedDt": "2026-08-06",
+  "allotDt": "2026-08-04",
+  "creditOfShares": "2026-08-05",
+  "initiationOfRefunds": "2026-08-05",
+  "compCategory": "SME",
+  "lowLt": 92,
+  "uppLt": 97,
+  "lotSize": 1200,
+  "exchange": [
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 36.31
+ },
+ "financials": {
+  "consolidated": [],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 66.43,
+    "totalProfit": 8.04,
+    "totalRevenue": 65.03
+   },
+   {
+    "year": 2025,
+    "totalAssets": 47.92,
+    "totalProfit": 6.04,
+    "totalRevenue": 52.26
+   },
+   {
+    "year": 2024,
+    "totalAssets": 33.71,
+    "totalProfit": 1.55,
+    "totalRevenue": 47.99
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-07-30",
+   "qib": 56.3787085514834,
+   "nii": 55.4965986394558,
+   "employee": 0,
+   "retail": 40.2848605577689,
+   "total": 46.56
+  }
+ ],
+ "strength": [
+  {
+   "id": 4,
+   "desc": "Long standing relationships with a diversified customer base."
+  },
+  {
+   "id": 5,
+   "desc": "Business Model focused on customized solutions and strong customer relationships."
+  },
+  {
+   "id": 6,
+   "desc": "Experienced Promoters and management team."
+  }
+ ],
+ "risks": [
+  {
+   "id": 2,
+   "desc": "The company depends on a limited number of suppliers for its raw material requirements of the company's business. Further, the company does not have\r\ndefinitive agreements or fixed terms of trade with most of its suppliers. Failures to successfully leverage the company's relationships\r\nwith existing suppliers or to identify new suppliers could adversely affect its business operations."
+  },
+  {
+   "id": 3,
+   "desc": "Any disruptions to the supply, or increases in the pricing, of the raw materials and finished products that the company procure,\r\nmay adversely affect the supply and pricing of its products and, in turn, adversely affect the company's business, cash flows,\r\nfinancial condition and results of operations."
+  },
+  {
+   "id": 4,
+   "desc": "The company revenues are significantly dependent on certain geographical regions, and any adverse developments in these regions\r\ncould adversely impact its business, financial condition and results of operations."
+  },
+  {
+   "id": 5,
+   "desc": "The company's manufacturing facilities are located only in the state of Gujarat. Any adverse developments affecting its operations\r\nin the Gujarat could have an adverse impact on the company's revenue and results of operations."
+  },
+  {
+   "id": 6,
+   "desc": "The company's business is operating under various laws which require it to obtain approvals from the concerned\r\nstatutory/regulatory authorities in the ordinary course of business, and if the company is unable to obtain these approvals and the\r\nrenewals, the company's business operations could be adversely affected thereby impacting its revenues and profitability."
+  },
+  {
+   "id": 7,
+   "desc": "The company's business operations are highly dependent on the efficient functioning of its manufacturing machinery, and any\r\nbreakdown, malfunction or technical failure may adversely affect the company's production and profitability."
+  },
+  {
+   "id": 8,
+   "desc": "The company operates the company's business from leased premises, including certain premises held under short-term lease arrangements,\r\nand any disruption or non-renewal of such leases may adversely affect the company's business."
+  },
+  {
+   "id": 9,
+   "desc": "The company has not yet placed orders in relation to the capital expenditure to be incurred for the proposed purchase of equipment\r\n/ machineries. In the event of any delay in placing the orders, or in the event the vendors are not able to provide the\r\nequipment / machineries in a timely manner, or at all, the same may result in time and cost over-runs."
+  },
+  {
+   "id": 10,
+   "desc": "The company has experienced growth in recent years and may be unable to sustain its growth or manage it effectively. The company cannot\r\nassure you that the company will be able to successfully execute its growth strategies, which could affect the company's business, prospects,\r\nresults of operations and financial condition."
+  },
+  {
+   "id": 11,
+   "desc": "Any shortage, delay, in the procurement of Raw Materials and other Inputs in these materials could materially and\r\nadversely affect its business operations, financial performance, and profitability."
+  },
+  {
+   "id": 12,
+   "desc": "Any inability to pass on increased price of key raw material, polymer, used for manufacturing its products may affect the company's profitability."
+  },
+  {
+   "id": 13,
+   "desc": "Sustainability-driven material shifts and regulation may lower demand for plastic IML/End Caps and adversely affect\r\nthe company's business, financial condition, and results of operations."
+  },
+  {
+   "id": 14,
+   "desc": "The company has certain outstanding litigation against the Company, Directors and Promoters an adverse outcome of which may\r\nadversely affect its business, reputation and results of operations."
+  },
+  {
+   "id": 15,
+   "desc": "The company intend to utilise a portion of the Net Proceeds for funding our capital expenditure requirements. This includes\r\nConstruction of shed of proposed set up of unit at Plot no. 552 at GIDC, Sanand, Ahmedabad and which may be subject\r\nto risk of unanticipated delays in implementation, cost overruns and other project risks and uncertainties."
+  },
+  {
+   "id": 16,
+   "desc": "The company has significant capital expenditure requirements and may require additional funding in the future.The company's inability to\r\nobtain such funding on time or on acceptable terms may adversely affect its business, financial condition, results of\r\noperations and cash flows."
+  },
+  {
+   "id": 17,
+   "desc": "There have been certain instances of delays in payment of certain statutory dues by it. Any further delays in payment of\r\nstatutory dues may attract financial penalties from the respective government authorities and in turn may have a material\r\nadverse impact on its financial condition and cash flows."
+  },
+  {
+   "id": 18,
+   "desc": "The restated financial statements have been provided by peer reviewed chartered accountants who is not statutory auditor\r\nof the Company."
+  },
+  {
+   "id": 19,
+   "desc": "There have been instances of delays in filings of certain forms which were required to be filed as per the reporting\r\nrequirements as well as discrepancies in the forms submitted to the Registrar of Companies (ROC)/Central Registration\r\nCentre (CRC) in accordance with the Companies Act, 2013."
+  },
+  {
+   "id": 20,
+   "desc": "Any defect, contamination, or non-conformity in the company's packaging products used for food applications could result in\r\nreputational loss and potential regulatory action."
+  },
+  {
+   "id": 21,
+   "desc": "The company has entered into and may enter into related party transactions in the future also, which may have an adverse effect\r\non its business, prospects, results of operations and financial condition."
+  },
+  {
+   "id": 22,
+   "desc": "The company's business is dependent on the growth and performance of the FMCG, food, dairy, and SAW pipe manufacturing\r\nindustries, and any slowdown or adverse developments in these industries may adversely affect its business, financial\r\ncondition, and results of operations."
+  },
+  {
+   "id": 23,
+   "desc": "The company faces intense competition from domestic and international players with larger resources and advanced technological\r\ncapabilities, which may adversely affect its market share, pricing, and growth prospects."
+  },
+  {
+   "id": 24,
+   "desc": "Entry of low-cost imported products in the Indian market may adversely impact its pricing, margins, and market share."
+  },
+  {
+   "id": 25,
+   "desc": "The company's dependence on electronic and automation components used in its manufacturing machinery may adversely affect\r\nthe company's production and delivery schedules."
+  },
+  {
+   "id": 26,
+   "desc": "Any defect or quality issue in the company's products may adversely impact its reputation, customer trust, and financial\r\nperformance."
+  },
+  {
+   "id": 27,
+   "desc": "The company's revenues are concentrated in a few end-use industries, and any slowdown or shift in those industries could adversely\r\naffect its business, results of operations, financial condition, and cash flows."
+  },
+  {
+   "id": 28,
+   "desc": "Effective inventory management is crucial to avoid overstocking or stockouts, and any failures may adversely impact its\r\nbusiness, financial condition, and results of operations."
+  },
+  {
+   "id": 29,
+   "desc": "If the company is unable to effectively manage or expand its sales and service network or pursue the company's growth strategy, the company's\r\nbusiness prospects, financial condition, and results of operations may be adversely affected."
+  },
+  {
+   "id": 30,
+   "desc": "The company is seeking to diversify its product portfolio; however, there can be no assurance that such initiatives will achieve\r\nthe intended results or reduce our dependence on the company's existing products."
+  },
+  {
+   "id": 31,
+   "desc": "The company's manufacturing operations are subject to environmental, and safety regulations, and any non-compliance could\r\nadversely affect its business operations and reputation."
+  },
+  {
+   "id": 32,
+   "desc": "The company's inability to keep pace with changing packaging design trends or customer preferences may adversely affect its\r\ncompetitiveness and business growth."
+  },
+  {
+   "id": 33,
+   "desc": "The company is dependents on its Promoters and Directors, the company's other key managerial personnel, senior management personnel\r\nand employees (including qualified and skilled personnel with technical expertise) for the continued success of its\r\nbusiness through their continuing services and strategic guidance and support and if the company is unable to recruit and retain\r\nsuch personnel, the company's business, results of operations, financial condition and cash flows may be adversely affected."
+  },
+  {
+   "id": 34,
+   "desc": "Certain immediate relatives of the company's Promoters, who are deemed to be part of the Promoter Group under the SEBI ICDR\r\nRegulations, have not provided their consent, information, or confirmations, and the Company has accordingly sought\r\nexemption from SEBI under Regulation 300 of the SEBI ICDR Regulations."
+  },
+  {
+   "id": 35,
+   "desc": "The company is subject to counterparty credit risk, and delays or defaults in payments from its customers may adversely affect\r\nthe company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 36,
+   "desc": "The company has certain outstanding borrowings which require significant cash flows to service and are subject to conditions and\r\nrestrictions under its financing arrangements, which may limit the company's operational flexibility. Any failures to comply with\r\nfinancial and other covenants under these borrowings could adversely affect the company's business, financial condition, and\r\nresults of operations."
+  },
+  {
+   "id": 37,
+   "desc": "The may face several risks associated with the construction of the building of the Proposed Facility, which could hamper\r\nits growth, prospects, cash flows and business and financial condition"
+  },
+  {
+   "id": 38,
+   "desc": "Currency fluctuations pose a financial risk by increasing the cost of imported products, creating uncertainty in pricing\r\nand margins, and potentially eroding profitability if not effectively managed."
+  },
+  {
+   "id": 39,
+   "desc": "If the company is unable to protect, maintain, or obtain registrations for its intellectual property, including trademarks and\r\npatents, or if such rights are infringed, the company's business, reputation, and financial condition may be adversely affected."
+  },
+  {
+   "id": 40,
+   "desc": "Failures to meet the company's production timelines may impact its reputation and could also lead to cancellation of the company's orders."
+  },
+  {
+   "id": 41,
+   "desc": "The company's insurance coverage may not be adequate to protect it against all potential losses to which the company may be subject and\r\nthis may have a material effect on its business and financial condition."
+  },
+  {
+   "id": 42,
+   "desc": "The company's net cash flows have been negative in some years in the past. Any negative cash flow in the future may affect its\r\nliquidity and financial condition."
+  },
+  {
+   "id": 43,
+   "desc": "The company is dependents on the availability of timely and cost-efficient third-party transportation and logistics service providers\r\nfor the delivery of its products to customer locations."
+  },
+  {
+   "id": 44,
+   "desc": "Any variation in the utilization of the Net Proceeds as disclosed in this Draft Red Herring Prospectus shall be subject to\r\ncertain compliance requirements, including prior approval of the shareholders of the Company."
+  },
+  {
+   "id": 45,
+   "desc": "Misconduct or errors by manpower engaged by it could expose us to business risks or losses that could affect the company's business\r\nprospects, results of operations and financial condition."
+  },
+  {
+   "id": 46,
+   "desc": "The company's Promoter Directors do not have any prior experience of being a director in any other listed company in India and\r\nthis may present certain potential challenges for the Company."
+  },
+  {
+   "id": 47,
+   "desc": "The company is subject to the risk of failures of, or a material weakness in, the company's internal control systems, may result in a material\r\neffect on its business, financial condition and results of operations."
+  },
+  {
+   "id": 48,
+   "desc": "The company has not made any alternate arrangements for meeting its capital requirements for the Objects of the Issue. Further\r\nthe company has not identified any alternate source of financing the Objects of the Issue. Any shortfall in raising / meeting the\r\nsame could adversely affect its growth plans, business operations and financial condition."
+  },
+  {
+   "id": 49,
+   "desc": "The company's funding requirements and the proposed deployment of Net Proceeds have not been appraised by any bank or\r\nfinancial institution or any other independent agency and its management will have broad discretion over the use of the\r\nNet Proceeds."
+  },
+  {
+   "id": 50,
+   "desc": "The company's Promoters hold Equity Shares in the Company and are therefore interested in the Company's performance in\r\naddition to their remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 51,
+   "desc": "The company's funding requirements and the proposed deployment of Net Proceeds are not appraised by any independent agency,\r\nwhich may affect its business and results of operations."
+  },
+  {
+   "id": 52,
+   "desc": "The company's Promoters have given personal guarantees in relation to certain debt facilities provided to the Company by its\r\nlenders. In the event of default on the debt obligations, the personal guarantees may be invoked thereby adversely\r\naffecting the company's Promoters ability to manage the affairs of the Company and consequently this may impact its business,\r\nprospects, financial condition and results of operations."
+  },
+  {
+   "id": 53,
+   "desc": "The company has relied on third party reports and not independently verified certain data in this Draft Red Herring Prospectus,\r\nand any errors or discrepancies in the same may."
+  },
+  {
+   "id": 54,
+   "desc": "Any inability to maintain customer satisfaction, service quality and product standards, or to retain and expand the company's\r\ncustomer base, could adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 55,
+   "desc": "The company's business operations may be disrupted by an interruption in power supply which may impact its business operations."
+  },
+  {
+   "id": 56,
+   "desc": "The company has certain contingent liabilities and its financial condition and profitability may be adversely affected if any of\r\nthese contingent liabilities materialize."
+  },
+  {
+   "id": 57,
+   "desc": "The average cost of acquisition of Equity Shares by its Promoters could be lower than the Issue Price."
+  },
+  {
+   "id": 58,
+   "desc": "The company has not paid any dividends in the last three Financial Years. The company's ability to pay dividends in the future will depend\r\nupon future earnings, financial condition, cash flows, working capital requirements and capital expenditures."
+  },
+  {
+   "id": 59,
+   "desc": "The company's Promoters' shareholding before and after the completion of the Issue, is substantial which will allow them to\r\ninfluence the outcome of matters submitted for approval of its shareholders."
+  },
+  {
+   "id": 60,
+   "desc": "The company's Equity Shares have never been publicly traded and may experience price and volume fluctuations following the\r\ncompletion of the Issue, an active trading market for the Equity Shares may not develop, the price of its Equity Shares\r\nmay be volatile and the Investors may be unable to resell their Equity Shares at or above the Issue Price or at all."
+  },
+  {
+   "id": 61,
+   "desc": "The requirements of being a listed company may strain the company's resources and distract management."
+  },
+  {
+   "id": 62,
+   "desc": "The company may require further equity issuance, which will lead to dilution of equity and may affect the market price of its Equity\r\nShares."
+  },
+  {
+   "id": 63,
+   "desc": "The company may raise additional funds through incurring debt to satisfy its capital needs, which the company may not be able to procure."
+  },
+  {
+   "id": 64,
+   "desc": "The company has in the last 12 months issued Equity Shares at a price that may be at lower than the Issue Price."
+  },
+  {
+   "id": 65,
+   "desc": "Investors may be subject to taxes arising out of capital gains on the sale of its Equity Shares."
+  },
+  {
+   "id": 66,
+   "desc": "Holders of Equity Shares could be restricted in their ability to exercise pre-emptive rights under Indian law and could\r\nthereby suffer future dilution of their ownership position."
+  },
+  {
+   "id": 67,
+   "desc": "Under Indian law, foreign investors are subject to investment restrictions that limit its ability to attract foreign investors,\r\nwhich may adversely affect the trading price of the Equity Shares."
+  },
+  {
+   "id": 68,
+   "desc": "Rights of shareholders under Indian laws may be more limited than under the laws of other jurisdictions."
+  },
+  {
+   "id": 69,
+   "desc": "QIBs and NIBs are not permitted to withdraw or lower their Bids (in terms of quantity of Equity Shares or the Bid\r\nAmount) at any stage after submitting a Bid, and Individual Bidders are not permitted to withdraw their Bids after the\r\nBid/ Issue Closing date."
+  },
+  {
+   "id": 134,
+   "desc": "A majority of the company's revenue from operations is from its top 10 customers (which accounted for 51.27%, 46.37% and\r\n49.76% of the company revenue from operations for Fiscal Year ended March 31, 2026, March 31, 2025 and March 31, 2024).\r\nAdditionally, a significant portion of its revenue from operations is derived from the company existing customers. Loss of any\r\nsuch customers or reduction in business or demand from such customers will have a significant adverse impact on its\r\nbusiness and results of operation."
+  },
+  {
+   "id": 135,
+   "desc": "The company depends on a limited number of suppliers for its raw material requirements of the company's business. Further, its does not have\r\ndefinitive agreements or fixed terms of trade with most of the company suppliers. Failures to successfully leverage its relationships\r\nwith existing suppliers or to identify new suppliers could adversely affect the company's business operations."
+  },
+  {
+   "id": 136,
+   "desc": "Pending NCLT proceedings for revision of Financial Statements and Board's Reports may result in regulatory action\r\nand penalties."
+  },
+  {
+   "id": 137,
+   "desc": "There have been certain instances of delays in payment of certain statutory dues by the company. Any further delays in payment of\r\nstatutory dues may attract financial penalties from the respective government authorities and in turn may have a material\r\nadverse impact on its financial condition and cash flows."
+  },
+  {
+   "id": 138,
+   "desc": "There have been instances of delays in filings of certain forms which were required to be filed as per the reporting\r\nrequirements as well as discrepancies in the forms submitted to the Registrar of Companies (ROC)/Central Registration\r\nCentre (CRC) in accordance with the Companies Act, 2013."
+  },
+  {
+   "id": 139,
+   "desc": "Any disruptions to the supply, or increases in the pricing, of the raw materials and finished products that the company procure,\r\nmay adversely affect the supply and pricing of its products and, in turn, adversely affect the company's business, cash flows,\r\nfinancial condition and results of operations."
+  },
+  {
+   "id": 140,
+   "desc": "The company's revenues are significantly dependent on certain geographical regions, and any adverse developments in these regions\r\ncould adversely impact its business, financial condition and results of operations."
+  },
+  {
+   "id": 141,
+   "desc": "The company's manufacturing facilities are located only in the state of Gujarat. Any adverse developments affecting its operations\r\nin the Gujarat could have an adverse impact on the company's revenue and results of operations."
+  },
+  {
+   "id": 142,
+   "desc": "The company's business is operating under various laws which requires it to obtain approvals from the concerned\r\nstatutory/regulatory authorities in the ordinary course of business, and if the company is unable to obtain these approvals and the\r\nrenewals, its business operations could be adversely affected thereby impacting the company's revenues and profitability."
+  },
+  {
+   "id": 143,
+   "desc": "The company's business operations are highly dependent on the efficient functioning of its manufacturing machinery, and any\r\nbreakdown, malfunction or technical failures may adversely affect the company's production and profitability."
+  },
+  {
+   "id": 144,
+   "desc": "The company operates its business from leased premises, including certain premises held under short-term lease arrangements,\r\nand any disruption or non-renewal of such leases may adversely affect the company's business."
+  },
+  {
+   "id": 145,
+   "desc": "The company has not yet placed orders in relation to the capital expenditure to be incurred for the proposed purchase of equipment\r\n/ machineries. In the event of any delay in placing the orders, or in the event the vendors are not able to provide the\r\nequipment / machineries in a timely manner, or at all, the same may result in time and cost over-runs."
+  },
+  {
+   "id": 146,
+   "desc": "The company has experienced growth in recent years and may be unable to sustain its growth or manage it effectively. The company cannot\r\nassure you that its will be able to successfully execute the company growth strategies, which could affect its business, prospects,\r\nresults of operations and financial condition."
+  },
+  {
+   "id": 147,
+   "desc": "Any shortage, delay, in the procurement of Raw Materials and other Inputs in these materials could materially and\r\nadversely affect the company's business operations, financial performance, and profitability."
+  },
+  {
+   "id": 148,
+   "desc": "The company's net cash flows have been negative in some years in the past. Any negative cash flow in the future may affect its\r\nliquidity and financial condition."
+  },
+  {
+   "id": 149,
+   "desc": "Any inability to pass on increased price of key raw material, polymer, used for manufacturing the company products may affect\r\nits profitability."
+  },
+  {
+   "id": 150,
+   "desc": "Sustainability-driven material shifts and regulation may lower demand for plastic IML/End Caps and adversely affect\r\nthe company's business, financial condition, and results of operations."
+  },
+  {
+   "id": 151,
+   "desc": "The company has certain outstanding litigation against the Company, Directors and Promoters an adverse outcome of which may\r\nadversely affect its business, reputation and results of operations."
+  },
+  {
+   "id": 152,
+   "desc": "The company's intend to utilise a portion of the Net Proceeds for funding its capital expenditure requirements. This includes\r\nConstruction of shed of proposed set up of unit at Plot no. 552 at GIDC, Sanand, Ahmedabad and which may be subject\r\nto risk of unanticipated delays in implementation, cost overruns and other project risks and uncertainties."
+  },
+  {
+   "id": 153,
+   "desc": "The company has significant capital expenditure requirements and may requires additional funding in the future. Its inability to\r\nobtain such funding on time or on acceptable terms may adversely affect the company's business, financial condition, results of\r\noperations and cash flows."
+  },
+  {
+   "id": 154,
+   "desc": "The restated financial statements have been provided by peer reviewed chartered accountants who is not statutory auditor\r\nof the Company."
+  },
+  {
+   "id": 155,
+   "desc": "Any defect, contamination, or non-conformity in the company packaging products used for food applications could result in\r\nreputational loss and potential regulatory action."
+  },
+  {
+   "id": 156,
+   "desc": "The company has entered into and may enter into related party transactions in the future also, which may have an adverse effect\r\non its business, prospects, results of operations and financial condition."
+  },
+  {
+   "id": 157,
+   "desc": "The company's business is dependent on the growth and performance of the FMCG, food, dairy, and SAW pipe manufacturing\r\nindustries, and any slowdown or adverse developments in these industries may adversely affect its business, financial\r\ncondition, and results of operations."
+  },
+  {
+   "id": 158,
+   "desc": "The company faces intense competition from domestic and international players with larger resources and advanced technological\r\ncapabilities, which may adversely affect its market share, pricing, and growth prospects."
+  },
+  {
+   "id": 159,
+   "desc": "Entry of low-cost imported products in the Indian market may adversely impact the company pricing, margins, and market share."
+  },
+  {
+   "id": 160,
+   "desc": "The company's dependence on electronic and automation components used in its manufacturing machinery may adversely affect\r\nthe company production and delivery schedules."
+  },
+  {
+   "id": 161,
+   "desc": "Any defect or quality issue in the company products may adversely impact its reputation, customer trust, and financial\r\nperformance."
+  },
+  {
+   "id": 162,
+   "desc": "The company's revenues are concentrated in a few end-use industries, and any slowdown or shift in those industries could adversely\r\naffect its business, results of operations, financial condition, and cash flows."
+  },
+  {
+   "id": 163,
+   "desc": "Effective inventory management is crucial to avoid overstocking or stockouts, and any failures may adversely impact the company's\r\nbusiness, financial condition, and results of operations."
+  },
+  {
+   "id": 164,
+   "desc": "If the company is unable to effectively manage or expand its sales and service network or pursue the company growth strategy, its\r\nbusiness prospects, financial condition, and results of operations may be adversely affected."
+  },
+  {
+   "id": 165,
+   "desc": "The company is seeking to diversify its product portfolio; however, there can be no assurance that such initiatives will achieve\r\nthe intended results or reduce the company dependence on its existing products."
+  },
+  {
+   "id": 166,
+   "desc": "The company's manufacturing operations are subject to environmental, and safety regulations, and any non-compliance could\r\nadversely affect its business operations and reputation."
+  },
+  {
+   "id": 167,
+   "desc": "The company's inability to keep pace with changing packaging design trends or customer preferences may adversely affect its\r\ncompetitiveness and business growth."
+  },
+  {
+   "id": 168,
+   "desc": "The company new manufacturing facility at Sanand-II, upon commissioning, will significantly increase its installed\r\nmanufacturing capacity. In the event that demand for the company products does not grow proportionately, its new facility may\r\nbe underutilised. Low-capacity utilisation would increase the company fixed cost per unit, reduce its EBITDA margins, and\r\nadversely affect the company's business, financial condition and revenue from operations. There can be no assurance that its will\r\nbe able to achieve the projected utilisation levels at the new facility within the anticipated timeframe."
+  },
+  {
+   "id": 169,
+   "desc": "The company is dependent on its Promoters and Directors, the company other key managerial personnel, senior management personnel\r\nand employees (including qualified and skilled personnel with technical expertise) for the continued success of its\r\nbusiness through their continuing services and strategic guidance and support and if the company is unable to recruit and retain\r\nsuch personnel, its business, results of operations, financial condition and cash flows may be adversely affected."
+  },
+  {
+   "id": 170,
+   "desc": "Certain immediate relatives of the company Promoters, who are deemed to be part of the Promoter Group under the SEBI ICDR\r\nRegulations, have not provided their consent, information, or confirmations, and the Company's application to SEBI seeking exemption from such disclosure requirements has been rejected. It may result in perceived disclosure gaps that\r\ncould adversely affect investor confidence, its reputation, and the marketability of the Issue."
+  },
+  {
+   "id": 171,
+   "desc": "The company is subject to counterparty credit risk, and delays or defaults in payments from its customers may adversely affect\r\nthe company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 172,
+   "desc": "The company has certain outstanding borrowings which requires significant cash flows to service and are subject to conditions and\r\nrestrictions under its financing arrangements, which may limit the company operational flexibility. Any failures to comply with\r\nfinancial and other covenants under these borrowings could adversely affect its business, financial condition, and\r\nresults of operations."
+  },
+  {
+   "id": 173,
+   "desc": "The company may faces several risks associated with the construction of the building of the Proposed Facility, which could hamper\r\nits growth, prospects, cash flows and business and financial condition."
+  },
+  {
+   "id": 174,
+   "desc": "Currency fluctuations pose a financial risk by increasing the cost of imported products, creating uncertainty in pricing\r\nand margins, and potentially eroding profitability if not effectively managed."
+  },
+  {
+   "id": 175,
+   "desc": "If the company is unable to protect, maintain, or obtain registrations for its intellectual property, including trademarks and\r\npatents, or if such rights are infringed, the company's business, reputation, and financial condition may be adversely affected."
+  },
+  {
+   "id": 176,
+   "desc": "Failures to meet the company production timelines may impact its reputation and could also lead to cancellation of the company orders."
+  },
+  {
+   "id": 177,
+   "desc": "The company's insurance coverage may not be adequate to protect it against all potential losses to which the company may be subject and\r\nthis may have a material effect on its business and financial condition."
+  },
+  {
+   "id": 178,
+   "desc": "The company is dependent on the availability of timely and cost-efficient third-party transportation and logistics service providers\r\nfor the delivery of its products to customer locations."
+  },
+  {
+   "id": 179,
+   "desc": "Any variation in the utilization of the Net Proceeds as disclosed in this Red Herring Prospectus shall be subject to certain\r\ncompliance requirements, including prior approval of the shareholders of the Company."
+  },
+  {
+   "id": 180,
+   "desc": "Misconduct or errors by manpower engaged by the company could expose it to business risks or losses that could affect the company's business\r\nprospects, results of operations and financial condition."
+  },
+  {
+   "id": 181,
+   "desc": "The company's Promoter Directors does not have any prior experience of being a director in any other listed company in India and\r\nthis may present certain potential challenges for the Company."
+  },
+  {
+   "id": 182,
+   "desc": "The company is subject to the risk of failures of, or a material weakness in, its internal control systems, may result in a material\r\neffect on the company's business, financial condition and results of operations."
+  },
+  {
+   "id": 183,
+   "desc": "The company has not made any alternate arrangements for meeting its capital requirements for the Objects of the Issue. Further\r\nthe company has not identified any alternate source of financing the Objects of the Issue. Any shortfall in raising / meeting the\r\nsame could adversely affect its growth plans, business operations and financial condition."
+  },
+  {
+   "id": 184,
+   "desc": "The company funding requirements and the proposed deployment of Net Proceeds have not been appraised by any bank or\r\nfinancial institution or any other independent agency and its management will have broad discretion over the use of the\r\nNet Proceeds."
+  },
+  {
+   "id": 185,
+   "desc": "Its Promoters hold Equity Shares in the Company and are therefore interested in the Company's performance in\r\naddition to their remuneration and reimbursement of expenses."
+  },
+  {
+   "id": 186,
+   "desc": "The company's funding requirements and the proposed deployment of Net Proceeds are not appraised by any independent agency,\r\nwhich may affect its business and results of operations."
+  },
+  {
+   "id": 187,
+   "desc": "The company's Promoters have given personal guarantees in relation to certain debt facilities provided to the Company by its\r\nlenders. In the event of default on the debt obligations, the personal guarantees may be invoked thereby adversely\r\naffecting its Promoters ability to manage the affairs of the Company and consequently this may impact its business,\r\nprospects, financial condition and results of operations."
+  },
+  {
+   "id": 188,
+   "desc": "The company has relied on third party reports and not independently verified certain data in this Red Herring Prospectus, and any\r\nerrors or discrepancies in the same may."
+  },
+  {
+   "id": 189,
+   "desc": "Any inability to maintain customer satisfaction, service quality and product standards, or to retain and expand the company\r\ncustomer base, could adversely affect its business, financial condition and results of operations."
+  },
+  {
+   "id": 190,
+   "desc": "The company's business operations may be disrupted by an interruption in power supply which may impact its business operations."
+  },
+  {
+   "id": 191,
+   "desc": "The company has certain contingent liabilities and its financial condition and profitability may be adversely affected if any of\r\nthese contingent liabilities materialize."
+  },
+  {
+   "id": 192,
+   "desc": "The average cost of acquisition of Equity Shares by the company Promoters could be lower than the Issue Price."
+  },
+  {
+   "id": 193,
+   "desc": "The company has not paid any dividends in the last three Financial Years. Its ability to pay dividends in the future will depends\r\nupon future earnings, financial condition, cash flows, working capital requirements and capital expenditures."
+  },
+  {
+   "id": 194,
+   "desc": "The company 's Promoters' shareholding before and after the completion of the Issue, is substantial which will allow them to\r\ninfluence the outcome of matters submitted for approval of its shareholders."
+  },
+  {
+   "id": 195,
+   "desc": "The company's Equity Shares have never been publicly traded and may experience price and volume fluctuations following the\r\ncompletion of the Issue, an active trading market for the Equity Shares may not develop, the price of its Equity Shares\r\nmay be volatile and the Investors may be unable to resell their Equity Shares at or above the Issue Price or at all."
+  },
+  {
+   "id": 196,
+   "desc": "The requirements of being a listed company may strain its resources and distract management."
+  },
+  {
+   "id": 197,
+   "desc": "Its may requires further equity issuance, which will lead to dilution of equity and may affect the market price of the company Equity\r\nShares."
+  },
+  {
+   "id": 198,
+   "desc": "Its may raise additional funds through incurring debt to satisfy the company capital needs, which its may not be able to procure."
+  },
+  {
+   "id": 199,
+   "desc": "The company has in the last 12 months issued Equity Shares at a price that may be at lower than the Issue Price."
+  },
+  {
+   "id": 200,
+   "desc": "Investors may be subject to taxes arising out of capital gains on the sale of the company Equity Shares."
+  },
+  {
+   "id": 201,
+   "desc": "Holders of Equity Shares could be restricted in their ability to exercise pre-emptive rights under Indian law and could\r\nthereby suffer future dilution of their ownership position."
+  },
+  {
+   "id": 202,
+   "desc": "Under Indian law, foreign investors are subject to investment restrictions that limit the company ability to attract foreign investors,\r\nwhich may adversely affect the trading price of the Equity Shares."
+  },
+  {
+   "id": 203,
+   "desc": "Rights of shareholders under Indian laws may be more limited than under the laws of other jurisdictions."
+  },
+  {
+   "id": 204,
+   "desc": "QIBs and NIBs are not permitted to withdraw or lower their Bids (in terms of quantity of Equity Shares or the Bid\r\nAmount) at any stage after submitting a Bid, and Individual Bidders are not permitted to withdraw their Bids after the\r\nBid/ Issue Closing date."
+  }
+ ],
+ "about": "Our Company, Dhaval Packaging Limited, was incorporated as a private limited company on November 02, 2015 at Sanand, Gujarat and was subsequently converted into a public limited company on October 08, 2025. Our Registered office is situated at Plot No. E 411, GIDC, Sanand, Ahmedabad, Sanand, Gujarat, India - 382110. We design, manufacture, and supply plastic packaging solutions for domestic and international markets. Our core philosophy is to translate brand intent into manufacturable and scalable packaging solutions for food and FMCG categories such as sweets, dairy, dry fruits, bakery and other related items. We position ourselves as a solutions partner that aligns design, materials, labelling, and tooling with production realities so that packaging enhances shelf presence, protects product integrity, and supports reliable throughput on customer lines.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 232800
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2400,
+   "amt": 232800
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3600,
+   "amt": 349200
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 8,
+   "shares": 9600,
+   "amt": 931200
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 9,
+   "shares": 10800,
+   "amt": 1047600
+  }
+ ],
+ "slug": "dhaval-packaging-ltd"
+}

@@ -1,0 +1,621 @@
+{
+ "compDetails": {
+  "ipoId": 95814,
+  "compName": "Yaap Digital Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0U0J01015",
+  "slug": "yaap-digital-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-02-25",
+  "endDt": "2026-02-27",
+  "listedDt": "2026-03-05",
+  "allotDt": "2026-03-02",
+  "creditOfShares": "2026-03-04",
+  "initiationOfRefunds": "2026-03-04",
+  "compCategory": "SME",
+  "lowLt": 138,
+  "uppLt": 145,
+  "lotSize": 1000,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 80.11
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 216.49,
+    "totalProfit": 18.46,
+    "totalRevenue": 184.89
+   },
+   {
+    "year": 2025,
+    "totalAssets": 115.74,
+    "totalProfit": 11.22,
+    "totalRevenue": 152.54
+   },
+   {
+    "year": 2024,
+    "totalAssets": 90.79,
+    "totalProfit": 2.51,
+    "totalRevenue": 112.55
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 178.85,
+    "totalProfit": 9.06,
+    "totalRevenue": 106.26
+   },
+   {
+    "year": 2025,
+    "totalAssets": 116.23,
+    "totalProfit": 8.7,
+    "totalRevenue": 125.15
+   },
+   {
+    "year": 2024,
+    "totalAssets": 87.84,
+    "totalProfit": 5.23,
+    "totalRevenue": 94.92
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-02-25",
+   "qib": 8.28884652049571,
+   "nii": 3.98593859854699,
+   "employee": 0,
+   "retail": 1.57428843796813,
+   "total": 4.00733805668016
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Digital by Design, not by Transition."
+  },
+  {
+   "id": 2,
+   "desc": "Focus on trio of Data, Content and Technology."
+  },
+  {
+   "id": 3,
+   "desc": "We are \"Built for Now\"."
+  },
+  {
+   "id": 4,
+   "desc": "Experienced Promoters and professional Senior Management."
+  },
+  {
+   "id": 5,
+   "desc": "Well diversified customer base with long standing relationships."
+  },
+  {
+   "id": 6,
+   "desc": "Established internal infrastructure for efficient delivery of services."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company's business is concentrated around key clients, which account for a significant amount of its revenue. If the company fails to\r\nretain these clients, or diversify its client base or if the company's key clients reduce their marketing budgets,  the company's business, revenue\r\ngrowth, results of operations, cash flows and financial condition may be materially and adversely affected."
+  },
+  {
+   "id": 2,
+   "desc": " The company's operations are dependent on a limited number of key suppliers. Any disruption or change in terms with these\r\nsuppliers could impact its ability to deliver services, affecting  the company's business, financial condition, and results of\r\noperations."
+  },
+  {
+   "id": 3,
+   "desc": " The company's revenues are highly dependent on certain key industries. Any decrease in demand for marketing services in these\r\nindustry verticals could reduce its revenues and adversely affect our business, financial condition and results of\r\noperations."
+  },
+  {
+   "id": 4,
+   "desc": "Digital marketing forms a substantial part of its offerings and hence is  the company's major source of income. Any changes in\r\ntrend, decrease in digital advertisement-spend by its clients could have a material adverse effect on  the company's business,\r\nrevenue growth and results of operations and financial condition."
+  },
+  {
+   "id": 5,
+   "desc": " The company's inability to consistently upgrade its data analytics capabilities in line with the latest technologies or if  the company's databased\r\npredictions are wrong because its technology hasn't evolved enough or due to any other reasons, it may adversely\r\naffect  the company's quality of services and clients' satisfaction. The cost of implementing any new technologies could adversely\r\naffect its business and financial condition."
+  },
+  {
+   "id": 6,
+   "desc": "Companies may undertake their advertising projects, market research and data analysis functions inhouse and setting\r\nup dedicated departments to service their marketing needs, thus reducing  the company's prospective customer base. This may\r\nadversely affect its revenues and growth prospects."
+  },
+  {
+   "id": 7,
+   "desc": " The company's results of operations and its key business measures are subject to quarterly variations that could cause fluctuations\r\nin  the company's results of operations."
+  },
+  {
+   "id": 8,
+   "desc": " The company's inability to maintain and enhance its brand name and reputation can have a material adverse effect on  the company's revenue\r\nof operations."
+  },
+  {
+   "id": 9,
+   "desc": " The company's efforts to diversify its service portfolio through new initiatives may adversely affect  the company's business operations,\r\nexpenses and customer satisfaction."
+  },
+  {
+   "id": 10,
+   "desc": "The company does not have long-term agreements with its customers. Any changes or cancellations to  the company's orders may adversely\r\naffect its business, results of operations and financial condition."
+  },
+  {
+   "id": 11,
+   "desc": " The company's growth and profitability may be affected due to intense competition and market disruptions."
+  },
+  {
+   "id": 12,
+   "desc": " The company's efforts to expand into international markets and new service verticals could strain its resources and affect  the company's\r\nperformance."
+  },
+  {
+   "id": 13,
+   "desc": "The company is routinely engaged to create advertisement campaigns and social media campaigns with persuasive messaging\r\nthat may become subject to negative backlash from its client's target audience and may become a topic of negative\r\ndebate on social media platforms."
+  },
+  {
+   "id": 14,
+   "desc": "Global market, economic and geopolitical conditions may adversely affect its business, results of operations, liquidity\r\nand financial condition and those of  the company's customers."
+  },
+  {
+   "id": 15,
+   "desc": "The company has undertaken, and may continue to undertake strategic acquisitions, which the company may fails to integrate efficiently\r\nand which may not perform in line with its expectations or may be prone to other contingencies."
+  },
+  {
+   "id": 16,
+   "desc": "The industry in which we operate possess various risks and challenges as provided in the Industry Report titled \"Industry\r\nReport on Digital Marketing\" dated August 01, 2025, which is exclusively prepared for the purposes of the Issue and\r\nissued by D&B and is commissioned and paid for by the Company (\"D&B Report\")."
+  },
+  {
+   "id": 17,
+   "desc": "The Unaudited Proforma Consolidated Financial Information included in this Draft Red Herring Prospectus is\r\npresented solely for illustrative purposes only and may not accurately reflect its future financial condition, financial\r\nposition and results of operations."
+  },
+  {
+   "id": 18,
+   "desc": "The company reported a net loss of Rs.259.89 lakhs in Fiscal 2023. Although the company achieved profitability in Fiscals 2024 and 2025\r\nwith net profits of Rs.250.66 lakhs and Rs.1,193.34 lakhs respectively, however there can be no assurance that the company will be\r\nable to maintain profitability in the future."
+  },
+  {
+   "id": 19,
+   "desc": " The company's Subsidiaries, FFC Information Private Limited, INTNT Asia Pacific Pte. Ltd. and Yaap Digital FZE, have incurred\r\nlosses in the past and may incur losses in the future, which could have an adverse effect on its business, financial\r\ncondition and results of operations."
+  },
+  {
+   "id": 20,
+   "desc": "The company has experienced negative cash flows in previous Fiscals and may continue to have negative cash flows in the future."
+  },
+  {
+   "id": 21,
+   "desc": "The company has contingent liabilities and its financial condition could be adversely affected if any of these contingent liabilities\r\nmaterialize."
+  },
+  {
+   "id": 22,
+   "desc": " The company's revenue depends on project-based contracts, and the company does not have long-term commitments from its clients."
+  },
+  {
+   "id": 23,
+   "desc": "The company is subject to transfer pricing regulations in respect of transactions with its foreign Subsidiaries."
+  },
+  {
+   "id": 24,
+   "desc": "Exchange rate fluctuations may adversely affect its results of operations as some portion of  the company's revenues and\r\nexpenditures are denominated in foreign currencies."
+  },
+  {
+   "id": 25,
+   "desc": "The company has unsecured loans outstanding from its Directors and Promoters, which may be recalled at any time and could\r\nadversely affect  the company's financial condition."
+  },
+  {
+   "id": 26,
+   "desc": "The company may have to be dependent on debt financing from Banks, and any inability to raise funds could impact its financial\r\nstability."
+  },
+  {
+   "id": 27,
+   "desc": "Any future penalties or demands raised by statutory authorities may adversely impact the financial position of the\r\nCompany."
+  },
+  {
+   "id": 28,
+   "desc": "There are outstanding legal proceedings involving the Company, Promoters, Directors, Key Managerial Personnel,\r\nSenior Managerial Personnel and Subsidiaries. Any adverse decision in such proceedings may have a material adverse\r\neffect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 29,
+   "desc": "There has been delay in filing of forms with the Registrar of Companies as per the stipulated timelines prescribed under\r\nthe Companies Act, 2013. Any penalty or action taken by any regulatory authorities in future, for delay in such\r\ncompliances could impact the reputation and financial position of the Company to that extent."
+  },
+  {
+   "id": 30,
+   "desc": " The company's inability to protect or use its intellectual property rights may adversely affect  the company's business."
+  },
+  {
+   "id": 31,
+   "desc": "Non-compliance with and changes in any of the applicable laws, rules or regulations may adversely affect its business,\r\nresults of operations and financial condition and cash flows."
+  },
+  {
+   "id": 32,
+   "desc": "The company requires certain approvals, licenses, registrations and permits for conducting its business and  the company's inability to obtain,\r\nretain or renew them in a timely manner, or at all, may adversely affect its business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 33,
+   "desc": "The Objects of the Issue for which the funds are being raised have not been appraised by any bank or financial\r\ninstitutions. Any variation in the utilization of its Net Proceeds as disclosed in this Draft Red Herring Prospectus would\r\nbe subject to certain compliance requirements, including prior Shareholders' approval."
+  },
+  {
+   "id": 34,
+   "desc": "The Company proposes to use a portion of the Net Proceeds from the Issue for acquisition of Gozoop Online Private\r\nLimited, following which the Company will be responsible for overseeing and managing Gozoop. The company may faces\r\ndifficulties in completing the acquisition within the terms mentioned in term sheet, affecting its future plans and\r\nprospects."
+  },
+  {
+   "id": 35,
+   "desc": " The company's proposed use of Net Proceeds for establishing the AI-led Short-Form Content Production Hub is subject to\r\nimplementation, operational, and market risks."
+  },
+  {
+   "id": 36,
+   "desc": "The objects of the Issue include funding incremental working capital requirements, which is based on certain\r\nassumptions and estimates. Any failures in arranging adequate working capital for its operations may adversely affect its business, results of operations, cash flows and financial conditions."
+  },
+  {
+   "id": 37,
+   "desc": "The company proposes to utilize a portion of the Net Proceeds to undertake inorganic growth through acquisitions for which the\r\ntarget(s) are yet to be identified, and may not be identified until the listing and trading of the Equity Shares, and which\r\nacquisitions may not be successfully concluded. As on the date of this Draft Red Herring Prospectus, the company has not entered\r\ninto any definitive arrangements or identified any targets towards any of its future acquisitions. If the Net Proceeds\r\nproposed to be utilized towards funding inorganic growth through acquisitions are insufficient for the cost of  the company's\r\nproposed acquisitions and other strategic initiative, the company may have to seek alternative forms of funding."
+  },
+  {
+   "id": 38,
+   "desc": " The company's dependence on third-party platforms poses operational and financial threat to the company."
+  },
+  {
+   "id": 39,
+   "desc": " The company's reliance on field infrastructure, workforce key personnel and creative talent poses operational risks."
+  },
+  {
+   "id": 40,
+   "desc": "Interruption or failures of the company's information technology or data backup systems could impair its ability to\r\nprovide our services effectively and in a timely manner, and could result in loss of work product, customer files or other\r\nvaluable data."
+  },
+  {
+   "id": 41,
+   "desc": " The company's business depends upon communication networks operated by third-party providers as well as the internet, the\r\ndisruption of which could negatively affect its business."
+  },
+  {
+   "id": 42,
+   "desc": "Increases in operational costs, including employee compensation and related expenses, in India and other International\r\nMarkets where the company operates currently may prevent the company from sustaining its competitive advantage and may\r\nreduce  the company's profit margin."
+  },
+  {
+   "id": 43,
+   "desc": "The company may be subject to claims of infringement of third-party intellectual property rights that are costly to defend,\r\nresult in the diversion of management's time and efforts, require the payment of damages and limit its ability to use\r\nparticular technologies in the future."
+  },
+  {
+   "id": 44,
+   "desc": "The international nature of Digital Marketing business exposes it to several risks, such as significant currency\r\nfluctuations and unexpected changes in the regulatory requirements of multiple jurisdictions."
+  },
+  {
+   "id": 45,
+   "desc": " The company's Registered Office, Corporate Office and Branch Offices are operated on either lease basis or on leave and license\r\nbasis premises and its inability to renew such lease agreements or leave and license agreements may adversely affect\r\n the company's business, results of operations and financial condition."
+  },
+  {
+   "id": 46,
+   "desc": "If the company fails to maintain an effective system of internal controls, the company may not be able to successfully manage, or accurately\r\nreport,  the company's financial risks. Despite its internal control systems, the company may be exposed to operational risks, including fraud,\r\npetty theft and embezzlement, which may adversely affect its reputation, business, financial condition, results of\r\noperations and cash flows."
+  },
+  {
+   "id": 47,
+   "desc": "The company may face the risk of becoming obsolete due to rapid technological changes and digital disruptions."
+  },
+  {
+   "id": 48,
+   "desc": " The company's insurance coverage may not be adequate to protect the company against all potential losses, which may have a material adverse\r\neffect on its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 49,
+   "desc": "The company depends on assets and operations in India, United Arab Emirates and Singapore, which are subject to\r\nregulatory, economic, social and political uncertainties."
+  },
+  {
+   "id": 50,
+   "desc": "The company has commissioned an industry report from Dun & Bradstreet Information Services India Private Limited, which\r\nhas been used for industry related data in this Draft Red Herring Prospectus."
+  },
+  {
+   "id": 51,
+   "desc": " The company's success depends largely upon the knowledge and experience of one of its Promoters, Atul Jeevandharkumar\r\nHegde."
+  },
+  {
+   "id": 52,
+   "desc": "Relevant copies of educational qualification of one of its Promoter and Managing Director, Atul Jeevandharkumar\r\nHegde is not traceable."
+  },
+  {
+   "id": 53,
+   "desc": "The company's Promoters and Promoter Group will continue to retain a majority shareholding in the Company after the Issue,\r\nwhich will allow them to exercise significant influence over the company."
+  },
+  {
+   "id": 54,
+   "desc": "The sister and the step-brother of the wife of its Promoter, Subodh Menon, who are deemed to be a part of the Promoter\r\nGroup under the SEBI ICDR Regulations, have not provided consent to be identified as a member of the Promoter\r\nGroup and have not provided any information in respect of themselves and their relevant entities as Promoter Group.\r\nConsequently, the company cannot assure you that the disclosures relating to such members of its Promoter Group are complete\r\nor up-to-date."
+  },
+  {
+   "id": 55,
+   "desc": " The company's Directors and Promoters may enter into ventures which are in businesses similar to  the company's."
+  },
+  {
+   "id": 56,
+   "desc": "The company has entered, and will continue to enter, into related party transactions which may involve conflicts of interest.\r\nFurther,  the company's Promoters, Directors and Key Managerial Personnel may have interests in the company other than reimbursement\r\nof expenses incurred and normal remuneration or benefits."
+  },
+  {
+   "id": 57,
+   "desc": "The determination of the Price Band is based on various factors and assumptions and the Issue Price of the Equity\r\nShares may not be indicative of the market price of the Equity Shares upon listing on the Stock Exchange."
+  },
+  {
+   "id": 58,
+   "desc": "The company has presented certain supplemental information of its performance and liquidity which is not prepared under or\r\nrequired under AS."
+  },
+  {
+   "id": 59,
+   "desc": "Significant differences exist between Indian GAAP and other accounting principles, such as U.S. GAAP and IFRS,\r\nwhich investors may be more familiar with and may consider material to their assessment of its financial condition."
+  },
+  {
+   "id": 60,
+   "desc": "Pursuant to listing of the Equity Shares, the company may be subject to pre-emptive surveillance measures like Additional\r\nSurveillance Measure (ASM) and Graded Surveillance Measures (GSM) by the Stock Exchange in order to enhance\r\nmarket integrity and safeguard the interest of investors."
+  },
+  {
+   "id": 61,
+   "desc": "The company's business is concentrated around key clients, which account for a significant amount of its revenue. If the company's fails to\r\nretain these clients, or diversify its client base or if the company's  key clients reduce their marketing budgets, the company's business, revenue\r\ngrowth, results of operations, cash flows and financial condition may be materially and adversely affected."
+  },
+  {
+   "id": 62,
+   "desc": "The company's operations are dependent on a limited number of key suppliers. Any disruption or change in terms with these\r\nsuppliers could impact its ability to deliver services, affecting the company's business, financial condition, and results of\r\noperations."
+  },
+  {
+   "id": 63,
+   "desc": "The company's revenues are highly dependent on certain key industries. Any decrease in demand for marketing services in these\r\nindustry verticals could reduce its revenues and adversely affect the company's business, financial condition and results of\r\noperations."
+  },
+  {
+   "id": 64,
+   "desc": "The company's Promoters are involved in certain tax litigations, and adverse outcomes in these proceedings could have a material\r\nadverse effect on them and, consequently, on the Company."
+  },
+  {
+   "id": 65,
+   "desc": "Digital marketing forms a substantial part of the company's offerings and hence is the company's major source of income. Any changes in\r\ntrend, decrease in digital advertisement-spend by its clients could have a material adverse effect on the company's  business,\r\nrevenue growth and results of operations and financial condition."
+  },
+  {
+   "id": 66,
+   "desc": "The company's inability to consistently upgrade our data analytics capabilities in line with the latest technologies or if the company's databased\r\npredictions are wrong because its technology hasn't evolved enough or due to any other reasons, it may adversely\r\naffect the company's quality of services and clients' satisfaction. The cost of implementing any new technologies could adversely\r\naffect its business and financial condition."
+  },
+  {
+   "id": 68,
+   "desc": "Companies may undertake their advertising projects, market research and data analysis functions inhouse and setting\r\nup dedicated departments to service their marketing needs, thus reducing its prospective customer base. This may\r\nadversely affect the company's revenues and growth prospects."
+  },
+  {
+   "id": 69,
+   "desc": "The company has undertaken, and may continue to undertake strategic acquisitions, which the company may fails to integrate efficiently\r\nand which may not perform in line with its expectations or may be prone to other contingencies."
+  },
+  {
+   "id": 70,
+   "desc": "The company's revenue depends on project-based contracts, and the company does not have long-term commitments from its clients."
+  },
+  {
+   "id": 71,
+   "desc": "The company's results of operations and the company's key business measures are subject to quarterly variations that could cause fluctuations\r\nin the company's results of operations."
+  },
+  {
+   "id": 72,
+   "desc": "The company's inability to maintain and enhance its brand name and reputation can have a material adverse effect on the company's revenue\r\nof operations."
+  },
+  {
+   "id": 73,
+   "desc": "The company's efforts to diversify the company's service portfolio through new initiatives may adversely affect its business operations,\r\nexpenses and customer satisfaction."
+  },
+  {
+   "id": 74,
+   "desc": "The Company proposes to use a portion of the Net Proceeds from the Issue for acquisition of Gozoop Online Private\r\nLimited, following which the Company will be responsible for overseeing and managing Gozoop. The company may face\r\ndifficulties in completing the acquisition within the terms mentioned in term sheet, affecting its future plans and\r\nprospects."
+  },
+  {
+   "id": 75,
+   "desc": "The company's proposed use of Net Proceeds for establishing the AI-led Short-Form Content Production Hub is subject to\r\nimplementation, operational, and market risks."
+  },
+  {
+   "id": 76,
+   "desc": "The objects of the Issue include funding incremental working capital requirements, which is based on certain\r\nassumptions and estimates. Any failures in arranging adequate working capital for the company's operations may adversely affect\r\nits business, results of operations, cash flows and financial conditions."
+  },
+  {
+   "id": 77,
+   "desc": "The company proposes to utilize a portion of the Net Proceeds to undertake inorganic growth through acquisitions for which the\r\ntarget(s) are yet to be identified, and may not be identified until the listing and trading of the Equity Shares, and which\r\nacquisitions may not be successfully concluded. As on the date of this Red Herring Prospectus, the company has not entered into\r\nany definitive arrangements or identified any targets towards any of the company's  future acquisitions. If the Net Proceeds\r\nproposed to be utilized towards funding inorganic growth through acquisitions are insufficient for the cost of the company's \r\nproposed acquisitions and other strategic initiative, the company may have to seek alternative forms of funding."
+  },
+  {
+   "id": 78,
+   "desc": "The Objects of the Issue for which the funds are being raised have not been appraised by any bank or financial\r\ninstitutions. Any variation in the utilization of the company's Net Proceeds as disclosed in this Red Herring Prospectus would be\r\nsubject to certain compliance requirements, including prior Shareholders' approval."
+  },
+  {
+   "id": 79,
+   "desc": "The company does not have long-term agreements with its customers. Any changes or cancellations to the company's orders may adversely\r\naffect its business, results of operations and financial condition."
+  },
+  {
+   "id": 80,
+   "desc": "The company's growth and profitability may be affected due to intense competition and market disruptions."
+  },
+  {
+   "id": 81,
+   "desc": "The company's efforts to expand into international markets and new service verticals could strain its resources and affect the company's \r\nperformance."
+  },
+  {
+   "id": 82,
+   "desc": "The company is routinely engaged to create advertisement campaigns and social media campaigns with persuasive messaging\r\nthat may become subject to negative backlash from the company's client's target audience and may become a topic of negative\r\ndebate on social media platforms."
+  },
+  {
+   "id": 83,
+   "desc": "Global market, economic and geopolitical conditions may adversely affect its business, results of operations, liquidity\r\nand financial condition and those of the company's customers."
+  },
+  {
+   "id": 84,
+   "desc": "The industry in which the company operates possess various risks and challenges as provided in the Industry Report titled \"Industry\r\nReport on Digital Marketing\" dated August 01, 2025, which is exclusively prepared for the purposes of the Issue and\r\nissued by D&B and is commissioned and paid for by the Company (\"D&B Report\")."
+  },
+  {
+   "id": 85,
+   "desc": "The Unaudited Proforma Consolidated Financial Information included in this Red Herring Prospectus is presented\r\nsolely for illustrative purposes only and may not accurately reflect its future financial condition, financial position and\r\nresults of operations."
+  },
+  {
+   "id": 86,
+   "desc": "The company reporteds a net loss of Rs.259.89 lakhs in Fiscal 2023. Although the company achieveds profitability in Fiscals 2024 and 2025\r\nwith net profits of Rs.250.66 lakhs and Rs.1,193.34 lakhs respectively, however there can be no assurance that the company will be\r\nable to maintain profitability in the future."
+  },
+  {
+   "id": 87,
+   "desc": "The company's Subsidiaries, FFC Information Private Limited, INTNT Asia Pacific Pte. Ltd. and Yaap Digital FZE, have incurred\r\nlosses in the past and may incur losses in the future, which could have an adverse effect on the company's business, financial\r\ncondition and results of operations."
+  },
+  {
+   "id": 88,
+   "desc": "The company has experienced negative cash flows in previous Fiscals and may continue to have negative cash flows in the future."
+  },
+  {
+   "id": 89,
+   "desc": "The company has contingent liabilities and our financial condition could be adversely affected if any of these contingent liabilities\r\nmaterialize."
+  },
+  {
+   "id": 90,
+   "desc": "The company is subjects to transfer pricing regulations in respect of transactions with its foreign Subsidiaries."
+  },
+  {
+   "id": 91,
+   "desc": "Exchange rate fluctuations may adversely affect its results of operations as some portion of the company's revenues and\r\nexpenditures are denominated in foreign currencies."
+  },
+  {
+   "id": 92,
+   "desc": "The company has unsecured loans outstanding from its Directors and Promoters, which may be recalled at any time and could\r\nadversely affect the company's financial condition."
+  },
+  {
+   "id": 93,
+   "desc": "The company may have to be dependent on debt financing from Banks, and any inability to raise funds could impact its financial\r\nstability."
+  },
+  {
+   "id": 94,
+   "desc": "Any future penalties or demands raised by statutory authorities may adversely impact the financial position of the\r\nCompany."
+  },
+  {
+   "id": 95,
+   "desc": "There are outstanding legal proceedings involving the Company, Promoters, Directors, Key Managerial Personnel,\r\nSenior Managerial Personnel and Subsidiaries. Any adverse decision in such proceedings may have a material adverse\r\neffect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 96,
+   "desc": "There has been delay in filing of forms with the Registrar of Companies as per the stipulated timelines prescribed under\r\nthe Companies Act, 2013. Any penalty or action taken by any regulatory authorities in future, for delay in such\r\ncompliances could impact the reputation and financial position of the Company to that extent."
+  },
+  {
+   "id": 97,
+   "desc": "The company's inability to protect or use its intellectual property rights may adversely affect the company's business.\r\n"
+  },
+  {
+   "id": 98,
+   "desc": "Non-compliance with and changes in any of the applicable laws, rules or regulations may adversely affect its business,\r\nresults of operations and financial condition and cash flows."
+  },
+  {
+   "id": 99,
+   "desc": "The company requires certain approvals, licenses, registrations and permits for conducting the company's business and the company's inability to obtain,\r\nretain or renew them in a timely manner, or at all, may adversely affect its business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 100,
+   "desc": "The company's reliance on field infrastructure, workforce key personnel and creative talent poses operational risks."
+  },
+  {
+   "id": 101,
+   "desc": "Interruption or failures of the company's information technology or data backup systems could impair its ability to\r\nprovide the company's services effectively and in a timely manner, and could result in loss of work product, customer files or other\r\nvaluable data."
+  },
+  {
+   "id": 102,
+   "desc": "The company's business depends upon communication networks operated by third-party providers as well as the internet, the\r\ndisruption of which could negatively affect its business."
+  },
+  {
+   "id": 103,
+   "desc": "Increases in operational costs, including employee compensation and related expenses, in India and other International\r\nMarkets where the company operates currently may prevent the company from sustaining its competitive advantage and may\r\nreduce its profit margin."
+  },
+  {
+   "id": 104,
+   "desc": "The company may be subject to claims of infringement of third-party intellectual property rights that are costly to defend,\r\nresult in the diversion of management's time and efforts, require the payment of damages and limit its ability to use\r\nparticular technologies in the future."
+  },
+  {
+   "id": 105,
+   "desc": "The international nature of Digital Marketing business exposes it to several risks, such as significant currency\r\nfluctuations and unexpected changes in the regulatory requirements of multiple jurisdictions."
+  },
+  {
+   "id": 106,
+   "desc": "The company's Registered Office, Corporate Office and Branch Offices are operated on either lease basis or on leave and license\r\nbasis premises and the company's inability to renew such lease agreements or leave and license agreements may adversely affect\r\nits business, results of operations and financial condition."
+  },
+  {
+   "id": 107,
+   "desc": "If the company fails to maintain an effective system of internal controls, the company may not be able to successfully manage, or accurately\r\nreport, the company's financial risks. Despite the company's internal control systems, the company may be exposed to operational risks, including fraud,\r\npetty theft and embezzlement, which may adversely affect its reputation, business, financial condition, results of\r\noperations and cash flows."
+  },
+  {
+   "id": 108,
+   "desc": "The may faces the risk of becoming obsolete due to rapid technological changes and digital disruptions."
+  },
+  {
+   "id": 109,
+   "desc": "The company's insurance coverage may not be adequate to protect the company against all potential losses, which may have a material adverse\r\neffect on the company's business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 110,
+   "desc": "The company depends on assets and operations in India, United Arab Emirates and Singapore, which are subject to\r\nregulatory, economic, social and political uncertainties."
+  },
+  {
+   "id": 111,
+   "desc": "The has commissioned an industry report from Dun & Bradstreet Information Services India Private Limited, which\r\nhas been used for industry related data in this Red Herring Prospectus."
+  },
+  {
+   "id": 112,
+   "desc": "The company's success depends largely upon the knowledge and experience of one of its Promoters, Atul Jeevandharkumar\r\nHegde."
+  },
+  {
+   "id": 113,
+   "desc": "Relevant copies of educational qualification of one of the company's Promoter and Managing Director, Atul Jeevandharkumar\r\nHegde is not traceable."
+  },
+  {
+   "id": 114,
+   "desc": "The company's Promoters and Promoter Group will continue to retain a majority shareholding in the Company after the Issue,\r\nwhich will allow them to exercise significant influence over the company."
+  },
+  {
+   "id": 115,
+   "desc": "The sister and the step-brother of the wife of the company's Promoter, Subodh Menon, who are deemed to be a part of the Promoter\r\nGroup under the SEBI ICDR Regulations, have not provided consent to be identified as a member of the Promoter\r\nGroup and have not provided any information in respect of themselves and their relevant entities as Promoter Group.\r\nConsequently, the company cannot assure you that the disclosures relating to such members of the company's Promoter Group are complete\r\nor up-to-date."
+  },
+  {
+   "id": 116,
+   "desc": "The company's Directors and Promoters may enter into ventures which are in businesses similar to the company's ."
+  },
+  {
+   "id": 117,
+   "desc": "The company has entered, and will continue to enter, into related party transactions which may involve conflicts of interest.\r\nFurther, the company's  Promoters, Directors and Key Managerial Personnel may have interests in the company other than reimbursement\r\nof expenses incurred and normal remuneration or benefits."
+  },
+  {
+   "id": 118,
+   "desc": "The determination of the Price Band is based on various factors and assumptions, and the Issue Price of the Equity\r\nShares may not be indicative of the market price of the Equity Shares upon listing on the Stock Exchange."
+  },
+  {
+   "id": 119,
+   "desc": "The company has presented certain supplemental information of the company's  performance and liquidity which is not prepared under or\r\nrequired under AS."
+  },
+  {
+   "id": 120,
+   "desc": "Significant differences exist between Indian GAAP and other accounting principles, such as U.S. GAAP and IFRS,\r\nwhich investors may be more familiar with and may consider material to their assessment of the company's  financial condition."
+  },
+  {
+   "id": 121,
+   "desc": "Pursuant to listing of the Equity Shares, the company may be subject to pre-emptive surveillance measures like Additional\r\nSurveillance Measure (ASM) and Graded Surveillance Measures (GSM) by the Stock Exchange in order to enhance\r\nmarket integrity and safeguard the interest of investors."
+  }
+ ],
+ "about": "We are a digital marketing, content, and technology services company operating in a growing segment of the marketing\r\nand advertising industry. As a purely digital business, we integrate data, AI-powered technology, and content to deliver\r\nsolutions. Our operations use digital tools and analytics to design campaigns that address the needs of audiences. We work with global, multinational, regional, and local clients, including influencer-led brands, in a continuous digital environment. Our services include digital strategy, content marketing, influencer engagement, and AI-based solutions, enabling brands to manage their marketing requirements in line with changing industry trends and audience preferences.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 290000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 2000,
+   "amt": 290000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 3000,
+   "amt": 435000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 6,
+   "shares": 6000,
+   "amt": 870000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 7,
+   "shares": 7000,
+   "amt": 1015000
+  }
+ ],
+ "slug": "yaap-digital-ltd"
+}

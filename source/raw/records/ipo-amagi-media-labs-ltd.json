@@ -1,0 +1,350 @@
+{
+ "compDetails": {
+  "ipoId": 76423,
+  "compName": "Amagi Media Labs Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE121R01077",
+  "slug": "amagi-media-labs-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2026-01-13",
+  "endDt": "2026-01-16",
+  "listedDt": "2026-01-21",
+  "allotDt": "2026-01-19",
+  "creditOfShares": "2026-01-20",
+  "initiationOfRefunds": "2026-01-20",
+  "compCategory": "Mainboard",
+  "lowLt": 343,
+  "uppLt": 361,
+  "lotSize": 41,
+  "exchange": [
+   "NSE",
+   "BSE"
+  ],
+  "discount": null,
+  "issueSize": 1788.62
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 2609.05,
+    "totalProfit": 71.67,
+    "totalRevenue": 1505.61
+   },
+   {
+    "year": 2025,
+    "totalAssets": 1690.56,
+    "totalProfit": -68.71,
+    "totalRevenue": 1162.64
+   },
+   {
+    "year": 2024,
+    "totalAssets": 1555.41,
+    "totalProfit": -245,
+    "totalRevenue": 879.16
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 1941.85,
+    "totalProfit": 26.45,
+    "totalRevenue": 949.23
+   },
+   {
+    "year": 2025,
+    "totalAssets": 1124.72,
+    "totalProfit": -122.07,
+    "totalRevenue": 666.98
+   },
+   {
+    "year": 2024,
+    "totalAssets": 1129.11,
+    "totalProfit": -213.83,
+    "totalRevenue": 445.9
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2026-01-13",
+   "qib": 33.7658603754577,
+   "nii": 37.3639892907416,
+   "employee": 0,
+   "retail": 9.31427215294044,
+   "total": 30.22
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "One-stop glass-to-glass solutions provider."
+  },
+  {
+   "id": 2,
+   "desc": "Positioned within a three-sided marketplace to leverage strong network effects."
+  },
+  {
+   "id": 3,
+   "desc": "Proprietary, award-winning technology platform with artificial intelligence capabilities."
+  },
+  {
+   "id": 4,
+   "desc": "Trusted by global customers with long-term relationships."
+  },
+  {
+   "id": 5,
+   "desc": "Visionary founders with strong leadership and a culture of innovation."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "The company has experienced losses and negative cash flows in the past and any increases in expenses, decline in revenues or negative cash flows in future periods could adversely affect its business, results of operations, financial condition and the trading price of  the company's Equity Shares."
+  },
+  {
+   "id": 2,
+   "desc": " The company's revenue from operations from the America Region and Europe (including UK) was Rs.5,161.06 million, or 73.23%, and Rs.1,217.20 million, or 17.27%, respectively, of its revenue from operations during the six months ended September 30, 2025, and Rs.8,470.70 million, or 72.86%, and Rs.2,016.58 million, or 17.34%, respectively, of  the company's revenue from operations during the Financial Year 2025, each based on Ind AS 108 (Operating Segments). Any adverse changes in the economic conditions that affect the economies of the geographies and markets in which we have a presence could adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 3,
+   "desc": "Vinculum Advisors LLP, a member of  the company's  Promoter Group, has acquired Equity Shares from certain Shareholders during the preceding year at a price that may be lower than the Offer Price."
+  },
+  {
+   "id": 4,
+   "desc": "The company depends on cloud infrastructure operated by third parties for its platform and solutions, and any disruption in the operation of such infrastructure could adversely affect  the company's business, results of operations, financial condition and cash flows, and subject the company to liability."
+  },
+  {
+   "id": 5,
+   "desc": "Technology failures or interruptions in the availability of its cloud-based solutions could have an adverse effect on  the company's  business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 6,
+   "desc": "An inability to dedicate sufficient resources to its research and development operations could erode  the company's  competitive advantage and accordingly, adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 7,
+   "desc": " The company's  business and revenue from operations are highly concentrated in the United States, and any adverse changes in the geopolitical, economic or regulatory environment of the United States could adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 8,
+   "desc": "The determination of the Price Band is based on a variety of factors and assumptions and the Offer Price of the Equity Shares, market capitalization and price to earnings ratio based on the Offer Price of the Equity Shares, may not be indicative of the market price of its Equity Shares upon listing or thereafter."
+  },
+  {
+   "id": 9,
+   "desc": " The company's utilization of the Net Proceeds for expenses towards technology and cloud infrastructure will not result in the creation of any tangible or intangible assets and will be recorded as expenses in  the company's  statement of profit and loss."
+  },
+  {
+   "id": 10,
+   "desc": "The markets for its solutions are new, unproven and evolving, and  the company's future success depends on the growth and expansion of these markets and its ability to adapt and respond effectively to evolving markets."
+  },
+  {
+   "id": 11,
+   "desc": "The company depends on certain key customers for a significant portion of its revenue from operations, with  the company's  largest, five largest and ten largest customers contributing to 14.06%, 30.94% and 40.19%, respectively, of its revenue from operations for the six months ended September 30, 2025 and 11.41%, 23.65% and 33.74%, respectively, of  the company's  revenue from operations for the Financial Year 2025. The loss of one or more of its key customers or an inability to replace such customers could adversely affect  the company's  business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 12,
+   "desc": "An inability to respond to rapid technological changes or develop new solutions and features that are attractive to its current and prospective customers could have an adverse effect on  the company's  business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 13,
+   "desc": "The company intend to utilize a portion of the Net Proceeds towards inorganic growth through unidentified acquisitions and general corporate purposes, and an inability to identify suitable targets for the deployment of such proceeds, in a timely manner, or at all, could adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 14,
+   "desc": "There has been a delay in the appointment of the Company Secretary in the past, constituting non-compliance with Section 203 of the Companies Act, 2013, which may subject the company to regulatory proceedings, actions or penalties."
+  },
+  {
+   "id": 15,
+   "desc": "There have been instances of delays in filing form ESOP with the Reserve Bank of India within the prescribed timelines under applicable law, and the company has compounded such delays under the FEMA."
+  },
+  {
+   "id": 16,
+   "desc": "52.86% and 57.14% of  the company's  revenue from operations for the six months ended September 30, 2025 and the Financial Year 2025, respectively, was attributable to its streaming unification solutions and any factors that adversely affect this business division could adversely affect  the company's business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 17,
+   "desc": " The company's business is focused on the video and media industry and any factors that adversely affect this industry could in turn have an adverse effect on its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 18,
+   "desc": " The company's employee benefits expense was Rs.3,856.88 million, or 53.40% of its total expenses and 54.72% of  the company's revenue from operations for the six months ended September 30, 2025, and was Rs.6,948.10 million, or 54.50% of our total expenses and 59.76% of its revenue from operations for the Financial Year 2025. Increases in employee costs, including on account of increased competition or other factors, could adversely affect  the company's  business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 19,
+   "desc": "A significant portion of its revenue from operations is from jurisdictions outside India and the company does not actively hedge its exposure to foreign currency, which exposes the company to foreign currency risk, which may adversely affect its business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 20,
+   "desc": "Certain of its Directors does not have experience in serving on the board of directors of a listed company in India, which could adversely affect  the company's  business."
+  },
+  {
+   "id": 21,
+   "desc": " The company's historical performance is not indicative of its future growth or financial results and if the company fails to manage its growth or implement  the company's  growth strategies effectively,  the company's business, results of operations, financial condition and cash flows may be adversely affected."
+  },
+  {
+   "id": 22,
+   "desc": "If  the company's data protection measures are insufficient or if the company experience or are perceived to have experienced any cybersecurity, data or privacy breaches, or if unauthorized access to customer data is otherwise obtained,  the company's solutions may be perceived as not being secure, customers may reduce the use of or stop using its solutions and the company may incur liabilities."
+  },
+  {
+   "id": 23,
+   "desc": "The company has pursued and will likely continue to pursue strategic acquisitions for inorganic growth. The company may not derive the anticipated benefits from its strategic investments and acquisitions and the company may not be successful in pursuing future investments and acquisitions, which could adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 24,
+   "desc": "Issues related to the use of artificial intelligence could lead to changes in  the company's customers' operations, give rise to security, privacy and regulatory concerns, damage the company reputation or otherwise harm its business. The integration of artificial intelligence in  the company's  tools and solutions also exposes the company to additional data security and privacy risks."
+  },
+  {
+   "id": 25,
+   "desc": "If  the company's pricing structures does not accurately anticipate the cost, complexity and duration of its work, then  the company's contracts could result in cost and time overruns, which could make its contracts unprofitable."
+  },
+  {
+   "id": 26,
+   "desc": " The company's  business depends on its ability to attract and retain highly skilled professionals. If the company fails to attract, retain, train and optimally utilize  the company's professionals,  the company's  business may be unable to grow and its results of operations, financial condition and profitability could be adversely affected."
+  },
+  {
+   "id": 27,
+   "desc": " The company's  monetization and marketplace business division depends on demand for CTV advertising, and any reduction in fill rates or CPMs could adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 28,
+   "desc": " The company's  monetization products are exposed to invalid traffic, SSAI-spoofing and measurement risks, which could reduce monetizable impressions and adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 29,
+   "desc": " The company's ability to increase its customer base and achieve broader market acceptance of  the company's  solutions will depend on its ability to develop and expand  the company's  sales and marketing capabilities and an inability to do so could adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 30,
+   "desc": "The company incorporate third-party open source software in connection with its cloud solutions and  the company's failures to comply with the terms of the underlying open source software licenses could adversely affect its ability to offer  the company's solutions, affect its customers and create potential liability on the company."
+  },
+  {
+   "id": 31,
+   "desc": "The company operates in a highly competitive industry and an inability to compete could adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 32,
+   "desc": "The company provides service level commitments under its customer contracts and  the company's  terms of service. If the company fails to meet these contractual commitments, the company could be obligated to provide credits for future service or allow customers to terminate their subscriptions and its business, results of operations, financial condition and cash flows could be adversely affected."
+  },
+  {
+   "id": 33,
+   "desc": " The company's Statutory Auditors have included certain modifications in their audit report on its financial statements as of and for the Financial Years 2025, 2024 and 2023, which if unaddressed, could adversely affect  the company's  business, reputation and the trading price of its Equity Shares."
+  },
+  {
+   "id": 34,
+   "desc": "The company is exposed to counterparty credit risk and delays in receiving payments or non-receipt of payments may adversely affect its business, financial condition, cash flows and results of operations."
+  },
+  {
+   "id": 35,
+   "desc": "The company primarily relies on revenue from three-year contracts, and because we recognize revenue from these contracts over the term of the relevant contract period, downturns or upturns in sales are not immediately reflected in full in  the company's results of operations. Accordingly,  the company's quarterly results published upon listing may not be indicative of its annual financial performance, results of operations and cash flows."
+  },
+  {
+   "id": 36,
+   "desc": "The company may be unable to protect its intellectual property rights and may be exposed to misappropriation and infringement claims by third parties, which could have an adverse effect on  the company's  business and reputation."
+  },
+  {
+   "id": 37,
+   "desc": "The company is dependents on its Promoters, Key Managerial Personnel and Senior Management Personnel for  the company's business and growth, and the loss of, or an inability to attract or retain such personnel could adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 38,
+   "desc": "Certain of its Subsidiaries have incurred losses in the past. If  the company's  Subsidiaries continue to incur losses, the company may be required to continue providing financial support to them and  the company's consolidated results of operations, financial condition and cash flows could be adversely affected."
+  },
+  {
+   "id": 39,
+   "desc": "The company does not own its Registered and Corporate Office or any of  the company's  other offices, and are accordingly exposed to risks associated with leasing real estate. Any adverse developments in relation to such leased offices could adversely affect its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 40,
+   "desc": "There are outstanding legal proceedings involving the Company, the company's Directors,  the company's Key Managerial Personnel and Senior Management Personnel, the company Promoters and its Subsidiaries. Failures to defend these proceedings successfully may have an adverse effect on its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 41,
+   "desc": "If the company is unable to establish and maintain effective internal financial and operational controls,  the company's business and reputation could be adversely affected."
+  },
+  {
+   "id": 42,
+   "desc": "The company has contingent liabilities, and its results of operations, financial condition and cash flows could be adversely affected if any of these contingent liabilities materialize."
+  },
+  {
+   "id": 43,
+   "desc": "The company has in the past entered into related party transactions and may continue to do so in the future. The company cannot assure you that the company could not have achieved more favorable terms had such transactions not been entered into with related parties."
+  },
+  {
+   "id": 44,
+   "desc": "The company is subject to anti-bribery, anti-corruption and sanctions laws and regulations and a failures to comply with such laws and regulations could have an adverse effect on its business, reputation, financial condition, results of operations, investor confidence and the trading price of  the company's  Equity Shares."
+  },
+  {
+   "id": 45,
+   "desc": "The company requires certain statutory and regulatory licenses and approvals to conduct  the company's  business and an inability to obtain, retain or renew such licenses and approvals could have an adverse effect on its business, results of operations, financial condition and cash flows."
+  },
+  {
+   "id": 46,
+   "desc": "This Red Herring Prospectus contains information from third parties including an industry report prepared by an independent third-party research agency, Lattice Technologies Private Limited, which the company has commissioned and paid for to confirm its understanding of the company's industry exclusively in connection with the Offer and reliance on such information for making an investment decision in the Offer is subject to inherent risks."
+  },
+  {
+   "id": 47,
+   "desc": "The company track certain operating metrics through its internal systems and tools, which may result in inaccurate data or may impair its understanding and evaluation of certain aspects of the company business in the future."
+  },
+  {
+   "id": 48,
+   "desc": "Certain non-generally accepted accounting principle financial measures and other statistical information relating to the company's operations and financial performance have been included in this Red Herring Prospectus. These non-GAAP financial measures are not measures of operating performance or liquidity defined by Ind AS and may not be comparable with those presented by other companies."
+  },
+  {
+   "id": 49,
+   "desc": "Any peers that the company may identify in the future may outperform the company in certain financial and operational metrics and ratios, which could adversely affect the trading price of its Equity Shares and  the company's  reputation, market share and business."
+  },
+  {
+   "id": 50,
+   "desc": "Certain of its Promoters, Directors, Key Managerial Personnel and Senior Management Personnel may be interested in the Company and its Subsidiaries other than in terms of remuneration, perquisites or benefits and reimbursement of expenses."
+  },
+  {
+   "id": 51,
+   "desc": "Grants of stock options under  the company's employee stock option plans may result in a charge to its statement of profit and loss and will, to that extent, reduce  the company's  profits."
+  },
+  {
+   "id": 52,
+   "desc": " The company's ability to pay dividends in the future will depends on its earnings, financial condition, cash flows, working capital requirements, capital expenditures and restrictive covenants of  the company's financing arrangements."
+  },
+  {
+   "id": 53,
+   "desc": "There have been certain instances of delays in payment of statutory dues by the Company in the past and any such delays in the future may result in the imposition of penalties."
+  }
+ ],
+ "about": "The Company is a software-as-a-service company that connects media companies to their audiences through cloud-native technology. Its platform helps content providers and distributors upload and deliver video over the internet through smart televisions, smartphones and applications, instead of traditional cable or set-top box services. It also helps monetize such content through targeted advertising services for advertisers. This platform integrates production, preparation, distribution and monetization workflows into a single window, allowing customers to reduce complexity, improve operating efficiencies and increase their content revenue.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 1,
+   "shares": 41,
+   "amt": 14801
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 13,
+   "shares": 533,
+   "amt": 192413
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 14,
+   "shares": 574,
+   "amt": 207214
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 67,
+   "shares": 2747,
+   "amt": 991667
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 68,
+   "shares": 2788,
+   "amt": 1006468
+  }
+ ],
+ "slug": "amagi-media-labs-ltd"
+}

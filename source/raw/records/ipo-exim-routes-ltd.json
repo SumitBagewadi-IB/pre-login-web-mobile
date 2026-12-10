@@ -1,0 +1,377 @@
+{
+ "compDetails": {
+  "ipoId": 95695,
+  "compName": "Exim Routes Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE19I001020",
+  "slug": "exim-routes-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2025-12-12",
+  "endDt": "2025-12-16",
+  "listedDt": "2025-12-19",
+  "allotDt": "2025-12-17",
+  "creditOfShares": "2025-12-18",
+  "initiationOfRefunds": "2025-12-18",
+  "compCategory": "SME",
+  "lowLt": 83,
+  "uppLt": 88,
+  "lotSize": 1600,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 43.73
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 107.89,
+    "totalProfit": 10.27,
+    "totalRevenue": 207.23
+   },
+   {
+    "year": 2025,
+    "totalAssets": 47.62,
+    "totalProfit": 6.74,
+    "totalRevenue": 120.67
+   },
+   {
+    "year": 2024,
+    "totalAssets": 20.53,
+    "totalProfit": 3.05,
+    "totalRevenue": 71.86
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 78.56,
+    "totalProfit": 4.49,
+    "totalRevenue": 76.4
+   },
+   {
+    "year": 2025,
+    "totalAssets": 22.23,
+    "totalProfit": 3.54,
+    "totalRevenue": 19.15
+   },
+   {
+    "year": 2024,
+    "totalAssets": 4.03,
+    "totalProfit": 0.62,
+    "totalRevenue": 5.2
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2025-12-12",
+   "qib": 19.108843537415,
+   "nii": 16.855,
+   "employee": 0,
+   "retail": 9.93822393822394,
+   "total": 14.2288669064748
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Designing and execution capabilities."
+  },
+  {
+   "id": 2,
+   "desc": "Experienced management team and a motivated and efficient work force."
+  },
+  {
+   "id": 3,
+   "desc": "Cordial relations with our consumers."
+  },
+  {
+   "id": 4,
+   "desc": "Quality assurance and control."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "Changes in technology or failures to upgrade or adapt changes may render its existing Exim Routes\r\nIntelligence System (\"ERIS\") technology obsolete and require significant investments, which may impact\r\nthe company's business and financial condition."
+  },
+  {
+   "id": 2,
+   "desc": "Regulatory restrictions on wastepaper trading, including import/export norms and environmental\r\ncompliance, may impact business operations. Changes in policy or classification standards could disrupt\r\nsupply chains and affect material availability."
+  },
+  {
+   "id": 3,
+   "desc": "The company's major revenue is sourced from trading of Paper Recyclables. The company's inability or failures to manage and\r\nattract more clients in this segment could adversely affect its business."
+  },
+  {
+   "id": 4,
+   "desc": "The demand for recyclable paper is cyclical and influenced by market trends and economic conditions. This\r\nvariability can lead to fluctuations in revenue and profit margins over time."
+  },
+  {
+   "id": 5,
+   "desc": "The company's business is subject to risks relating to high trade receivables, which may adversely affect its cash flows,\r\nresults of operations and financial condition."
+  },
+  {
+   "id": 6,
+   "desc": "The company's business is working capital intensive, and fluctuations or inadequate financing of its working capital\r\nrequirements may adversely affect the company's business, financial condition, and results of operations."
+  },
+  {
+   "id": 7,
+   "desc": "The property used by the company as its registered office is not owned by the company. Any termination of\r\nthe relevant lease/ rent agreements could adversely affect its operations."
+  },
+  {
+   "id": 8,
+   "desc": "Failures to complete the acquisition/fit outs completion on time will delay the capex etc which can adversely\r\naffect its business operations, financial results and cash flow positions."
+  },
+  {
+   "id": 9,
+   "desc": "Significant security breaches, system failures, and fraud within  the company's computer systems and network\r\ninfrastructure may adversely affect its business operations, financial condition, cash flows, and results of\r\noperations."
+  },
+  {
+   "id": 10,
+   "desc": "The company's proposed capital expenditure relating to investment in development of its product \"ERIS\" is subject to\r\nthe risk of unanticipated delays in implementation and cost overruns."
+  },
+  {
+   "id": 11,
+   "desc": "The Company's revenue dependence on customers from specific geographic locations exposes the company to risks\r\nfrom economic downturns and regional market volatility."
+  },
+  {
+   "id": 12,
+   "desc": "The Company relies on a limited number of foreign suppliers for the procurement of wastepaper. The loss\r\nof any of these suppliers may disrupt the company's business operations and adversely affect its financial stability."
+  },
+  {
+   "id": 13,
+   "desc": "The company is involved in ongoing litigation, including matters concerning the Company, Promoters, Directors,\r\nsubsidiaries and Group Company, where an adverse outcome may negatively impact its business operations,\r\nreputation, and financial performance."
+  },
+  {
+   "id": 14,
+   "desc": "The Company has entered into agreements with various business service providers within India. These\r\nagreements may not be renewed on favorable terms or could incur increased costs, which could adversely\r\naffect its operations and financial performance."
+  },
+  {
+   "id": 15,
+   "desc": "The company had negative cash flows in the past and may continue to have negative cash flows in the future. Sustained\r\nnegative cash flow could impact on the company's growth and business."
+  },
+  {
+   "id": 16,
+   "desc": "Development of a software is a time-consuming process, by the time of its launch, the need for software may\r\nhave diminished or changed."
+  },
+  {
+   "id": 17,
+   "desc": "The company's inability to effectively reduce and control the increased Purchase of stock-in-trade, if not properly\r\nmanaged or controlled, may significantly adversely affect its profitability, financial stability, and\r\noperational efficiency."
+  },
+  {
+   "id": 18,
+   "desc": "The company has not registered the copyright for its software \"ERIS\" which may expose the company to ownership disputes\r\nand legal risks."
+  },
+  {
+   "id": 19,
+   "desc": "The company's present promoters of the Company are first generation entrepreneurs."
+  },
+  {
+   "id": 20,
+   "desc": "The company's contingent liabilities as disclosed in the restated financial statements could materially affect its\r\nfinancial condition."
+  },
+  {
+   "id": 21,
+   "desc": "The Company engages with customers through purchase orders instead of long-term contracts or service\r\nagreements, which may limit revenue certainty and affect the stability of ongoing business relationships."
+  },
+  {
+   "id": 22,
+   "desc": "Any failures to meet the desired quality specifications of recyclable paper products may adversely affect its\r\nbusiness, financial condition, results of operations and reputation."
+  },
+  {
+   "id": 23,
+   "desc": "Fluctuations in the price of recyclable paper, the company's key raw material, may adversely affect its business, results\r\nof operations and financial condition."
+  },
+  {
+   "id": 24,
+   "desc": "The Company has obtained unsecured loans amounting to Rs. 733.63 Lakhs on the basis of restated\r\nconsolidated financial statements that may be recalled by the lenders at any time."
+  },
+  {
+   "id": 25,
+   "desc": "The Company is subject to restrictive covenants under loan and credit facilities, and any breach of any such\r\nrestrictive covenants may adversely affect its business operations and cash flows."
+  },
+  {
+   "id": 26,
+   "desc": "The Company has entered into certain related party transactions at arm length price in the past and may\r\ncontinue to do so in the future."
+  },
+  {
+   "id": 27,
+   "desc": "Improper handling of goods during logistics operations could damage its reputation and adversely impact\r\non the company's business, financial performance, and market position."
+  },
+  {
+   "id": 28,
+   "desc": "The Company does not have any directly listed peer companies for the purpose of performance comparison.\r\nTherefore, investors must relies on their own analysis of the Company's financial metrics and other relevant\r\nfactors when evaluating an investment in the offering."
+  },
+  {
+   "id": 29,
+   "desc": "Expansion into new market segments and diversification of product and service offerings could 'expose the company's\r\ncompany to operational challenges and adversely impact on its growth and profitability."
+  },
+  {
+   "id": 30,
+   "desc": "In the event there is any delay in the completion of the Issue, or delay in schedule of implementation, there\r\nwould be a corresponding delay in the completion of the objects of this Issue which would in turn affect its\r\nrevenues and results of operations."
+  },
+  {
+   "id": 31,
+   "desc": "Any variation in the utilization of Net Proceeds as disclosed in this Red Herring Prospectus requires prior\r\nshareholder approval, which may not be obtained timely or at all, potentially affecting business operations\r\nof the Company."
+  },
+  {
+   "id": 32,
+   "desc": "The company depends on a limited number of customers for a significant portion of its revenues. The loss of a major\r\ncustomer or significant reduction in demand from any of the company's major customers may adversely affect the company's\r\nbusiness, financial condition, results of operations and prospects."
+  },
+  {
+   "id": 33,
+   "desc": "The company's success is dependent on its Promoters, Key Management Personnel (KMP) and skilled manpower. The company's\r\ninability to attract and retain key personnel or the loss of services of its Promoters and Directors may have\r\nan adverse effect on the company's business prospects."
+  },
+  {
+   "id": 34,
+   "desc": "Risk of Incidents of fraud or theft by employees may lead to financial loss, legal issues, and damage to the\r\nCompany's reputation and operations."
+  },
+  {
+   "id": 35,
+   "desc": "There is a risk of Misconduct or negligence by employees may disrupt operations, harm the Company's\r\nreputation, and lead to financial or legal consequences."
+  },
+  {
+   "id": 36,
+   "desc": "Failures to effectively implement our business and growth strategy could adversely affect the Company's\r\nlong-term viability and profitability."
+  },
+  {
+   "id": 37,
+   "desc": "The company's Inability to protect its intellectual property or any claim that the company infringes on the intellectual property\r\nrights of others could erode the company's competitive advantage and could have a material adverse effect on the company."
+  },
+  {
+   "id": 38,
+   "desc": "Changes in privacy and data protection laws could result in claims and may adversely affect its business,\r\nfinancial condition, and growth prospects."
+  },
+  {
+   "id": 39,
+   "desc": "The company's insurance policies may be insufficient to cover all future costs and safeguard against unforeseen losses,\r\nunpredictable operating risk and may result in an adverse effect on the company's business operations and financial\r\nperformance."
+  },
+  {
+   "id": 40,
+   "desc": "The company's dependence on third-party transportation providers for the supply and delivery of recyclable paper may\r\nadversely affect its business, financial condition, and results of operations in case of service failures or to\r\nmeet their obligations."
+  },
+  {
+   "id": 41,
+   "desc": "The company's business is dependent on reliable maritime and waterway transport infrastructure. Disruptions or delays\r\ncaused by weather, port congestion, regulatory issues, or other factors could delay deliveries, increase costs,\r\nand negatively impact its reputation and financial performance."
+  },
+  {
+   "id": 42,
+   "desc": "Some of the company's Board of Directors do not have any experience of listed companies."
+  },
+  {
+   "id": 43,
+   "desc": "The Company have made certain delayed filings with respect to provisions of the GST Act, Income Tax Act,\r\nand other applicable laws in the last 5 Years."
+  },
+  {
+   "id": 44,
+   "desc": "The Company has made certain delays in compliance with certain statutory provisions of the Companies\r\nAct, 2013. Such delayed filings may attract penalties and prosecution against the Company and its directors\r\nwhich could impact the financial position of the Company to that extent."
+  },
+  {
+   "id": 45,
+   "desc": "In addition to normal remuneration, other benefits and reimbursement of expenses, our Directors,\r\n(including our Promoters) and Key Managerial Personnel are interested in the Company to the extent of\r\ntheir shareholding and dividend entitlements."
+  },
+  {
+   "id": 46,
+   "desc": "Certain Agreements, deeds or licenses and certificates may be in the previous name of the company, the company has\r\nto update the name of the company in all the statutory approvals and certificates due to the conversion of\r\nthe Company."
+  },
+  {
+   "id": 47,
+   "desc": "Fluctuation of Interest rate may adversely affect the Company's business."
+  },
+  {
+   "id": 48,
+   "desc": "The company's business operations are significantly dependent on the continued involvement of its Promoters, senior\r\nmanagement, and other key personnel. The loss of any of these individuals, or the company's inability to attract and\r\nretain qualified and experienced professionals, could adversely impact its business performance, results\r\nof operations, financial condition, and cash flows."
+  },
+  {
+   "id": 49,
+   "desc": "The company's marketing and advertising activities may not be successful in increasing the popularity of the company's\r\nCompany among customers. If its marketing or advertising initiatives are not effective, this may affect the\r\npopularity of the Company."
+  },
+  {
+   "id": 50,
+   "desc": "The average cost of acquisition of Equity Shares by the company's Promoters could be lower than the Issue Price."
+  },
+  {
+   "id": 51,
+   "desc": "The company has issued Equity Shares during the last one year at a price that may be below the Issue Price."
+  },
+  {
+   "id": 52,
+   "desc": "The company's ability to pay dividends in the future will depends on the company's earnings, financial condition, cash flows, and\r\nother factors, and there is no assurance of dividend payments."
+  },
+  {
+   "id": 53,
+   "desc": "Compliance with public listing requirements and increased regulatory scrutiny may strain the company's resources\r\nand adversely affect its business operations."
+  },
+  {
+   "id": 54,
+   "desc": "Potential Challenges to Profitability and Growth of  the company's ERIS Platform Subscription Model Due to Market\r\nCompetition and Pricing Sensitivity."
+  },
+  {
+   "id": 55,
+   "desc": "The company's Independent Directors do not possess educational qualifications relevant to the company's business operations,\r\nwhich may affect their ability to provide effective oversight."
+  },
+  {
+   "id": 56,
+   "desc": "This Red Herring Prospectus contains information from third parties, including an industry report\r\nprepared by an independent third-party research agency, Dun & Bradstreet Information Services India\r\nPrivate Limited (\"D&B\"), which the company has commissioned and paid for purposes of confirming its\r\nunderstanding of the industry exclusively in connection with the Offer."
+  },
+  {
+   "id": 57,
+   "desc": "The company operates through foreign subsidiaries, exposing the company to complex transfer pricing regulations\r\nand India's GAAR provisions. Non-compliance or adverse interpretations may lead to tax adjustments,\r\npenalties, or litigation, creating significant financial uncertainty."
+  },
+  {
+   "id": 58,
+   "desc": "The company's business handles large volumes of digital data and must comply with evolving data localization and\r\ncross-border transfer rules. Non-compliance may lead to penalties, legal issues, or reputational damage."
+  },
+  {
+   "id": 59,
+   "desc": "The company's paper recycling operations faces risks from evolving environmental regulations and compliances across\r\njurisdiction including stringent international rules. Any non-compliance could lead to penalties,\r\nreputational damage, contractual sanctions, and even suspension of business activities, collectively\r\nimpacting its operations, financial health, and growth prospects."
+  },
+  {
+   "id": 60,
+   "desc": "The company depends heavily on the continuous and scalable performance of its AI platform, ERIS. Any\r\ndisruptions, technical issues, or delays in upgrades could harm service delivery, customer experience, and\r\ngrowth."
+  },
+  {
+   "id": 61,
+   "desc": "The company's business handles large volumes of digital data and must comply with evolving data localization and\r\ncross-border transfer rules. Non-compliance may lead to penalties, legal issues, or reputational damage."
+  }
+ ],
+ "about": "Our Company operates as a global platform enabling the exchange of recyclable paper materials, offering end-toend\r\nservices to Indian Paper Mills from sourcing to logistics. Central to this, is our AI-powered B2B platform, the Exim Routes Intelligence System (ERIS). ERIS streamlines supply chain operations through global inventory matching and price discovery, enables efficient customer and communication, delivers actionable insights via integrated market intelligence, and ensures seamless logistics execution with our freight partners. By consolidating data ERIS empowers decisions, transactions, and optimized supply and demand.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 3200,
+   "amt": 281600
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 3200,
+   "amt": 281600
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 4800,
+   "amt": 422400
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 11200,
+   "amt": 985600
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 12800,
+   "amt": 1126400
+  }
+ ],
+ "slug": "exim-routes-ltd"
+}

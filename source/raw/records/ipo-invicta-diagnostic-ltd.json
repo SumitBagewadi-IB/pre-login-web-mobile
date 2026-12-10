@@ -1,0 +1,449 @@
+{
+ "compDetails": {
+  "ipoId": 93514,
+  "compName": "Invicta Diagnostic Ltd",
+  "ind": null,
+  "logoUrl": null,
+  "isin": "INE0XJ501010",
+  "slug": "invicta-diagnostic-ltd"
+ },
+ "ipoDetails": {
+  "startDt": "2025-12-01",
+  "endDt": "2025-12-03",
+  "listedDt": "2025-12-08",
+  "allotDt": "2025-12-04",
+  "creditOfShares": "2025-12-05",
+  "initiationOfRefunds": "2025-12-05",
+  "compCategory": "SME",
+  "lowLt": 80,
+  "uppLt": 85,
+  "lotSize": 1600,
+  "exchange": [
+   "NSE"
+  ],
+  "discount": null,
+  "issueSize": 28.12
+ },
+ "financials": {
+  "consolidated": [
+   {
+    "year": 2026,
+    "totalAssets": 60.29,
+    "totalProfit": 4.91,
+    "totalRevenue": 32.35
+   },
+   {
+    "year": 2025,
+    "totalAssets": 21.23,
+    "totalProfit": 4.89,
+    "totalRevenue": 30.1
+   },
+   {
+    "year": 2024,
+    "totalAssets": 15.83,
+    "totalProfit": 2.69,
+    "totalRevenue": 7.99
+   }
+  ],
+  "standalone": [
+   {
+    "year": 2026,
+    "totalAssets": 53.01,
+    "totalProfit": 5.53,
+    "totalRevenue": 20.28
+   },
+   {
+    "year": 2025,
+    "totalAssets": 17.49,
+    "totalProfit": 5.23,
+    "totalRevenue": 16.27
+   },
+   {
+    "year": 2024,
+    "totalAssets": 11.05,
+    "totalProfit": 2.4,
+    "totalRevenue": 3.5
+   }
+  ]
+ },
+ "subscription": [
+  {
+   "date": "2025-12-01",
+   "qib": 2.98279547999593,
+   "nii": 6.18704313095029,
+   "employee": 0,
+   "retail": 3.96445659603554,
+   "total": 4.05417463352454
+  }
+ ],
+ "strength": [
+  {
+   "id": 1,
+   "desc": "Expanding presence in Mumbai Metropolitan Region (\"MMR\") specifically in radiology sector."
+  },
+  {
+   "id": 2,
+   "desc": "Diagnostics provider that offers one-stop solution at affordable price."
+  },
+  {
+   "id": 3,
+   "desc": "Technical capability and technology with IT infrastructure."
+  },
+  {
+   "id": 4,
+   "desc": "Dedicated management team with significant industry experience."
+  },
+  {
+   "id": 5,
+   "desc": "Implementation of Hub and Spoke Model."
+  }
+ ],
+ "risks": [
+  {
+   "id": 1,
+   "desc": "Its business and prospects may be adversely affected if the company is unable to maintain and grow its brand name and brand image."
+  },
+  {
+   "id": 2,
+   "desc": "Any interruptions at its flagship centre and other diagnostic centres may affect the company ability to process diagnostic tests, which in turn may adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 3,
+   "desc": "Concentrated emphasis on radiology services also exposes it to substantial risks that could adversely impact its operations, financial performance, and long-term growth prospects."
+  },
+  {
+   "id": 4,
+   "desc": "The company operations are concentrated in Mumbai Metropolitan Region (\"MMR\"), and any loss of business in such region could have an adverse effect on its business, results of operations and financial condition."
+  },
+  {
+   "id": 5,
+   "desc": "Its ability to remain competitive may be adversely affected by technological advancements, innovations in diagnostic testing and its ability to access such technology."
+  },
+  {
+   "id": 6,
+   "desc": "The company operates in a highly competitive business environment, and its inability to compete effectively could have an adverse effect on the company business, results of operations and financial condition."
+  },
+  {
+   "id": 7,
+   "desc": "Failures to establish and comply with appropriate quality standards when performing imaging, testing and diagnostics services could result in litigation and liability for it and could materially and adversely affect its reputation and results of operations."
+  },
+  {
+   "id": 9,
+   "desc": "Its may be unable to successfully implement or manage the company growth strategy."
+  },
+  {
+   "id": 10,
+   "desc": "The Restated Financial Information provided in this Red Herring Prospectus have been provided by the Peer Reviewed\r\nChartered Accountants who are not the Statutory Auditors of the Company."
+  },
+  {
+   "id": 11,
+   "desc": "The industry in which the company operates possess various risks and challenges as provided in the Industry Report titled \"Industry\r\nReport on Diagnostic Industry in India\" dated July 22, 2024, which is exclusively prepared for the purposes of the Offer\r\nand issued by D&B and is commissioned and paid for by the Company (\"D&B Report\")."
+  },
+  {
+   "id": 12,
+   "desc": "If the company pursue strategic acquisitions, its may not be able to successfully consummate favourable transactions or\r\nsuccessfully integrate acquired businesses."
+  },
+  {
+   "id": 13,
+   "desc": "Its Subsidiaries, Invicta Medical LLP, Pratham MRI & CT Scan Centre and Porteus Medical LLP (Formerly known\r\nas Porteus Path Lab LLP) have incurred losses in the past and may incur losses in the future which could have an\r\nadverse effect on its business and results of operations."
+  },
+  {
+   "id": 14,
+   "desc": "Its business is capital intensive. If the company experience insufficient cash flows from its operations or are unable to borrow\r\nto meet the company capital requirements, it may materially and adversely affect its business and results of operations."
+  },
+  {
+   "id": 15,
+   "desc": "There have been instances where certain statutory forms are missing or corrupted on the records of the Ministry of Corporate Affairs (MCA) due to the technical issues of the V3 portal which poses potential risks, including penalties, legal challenges, and regulatory actions, which could impact the Company's reputation and financial stability."
+  },
+  {
+   "id": 16,
+   "desc": "Non-compliance with and changes in any of the applicable laws, rules or regulations, including pricing, safety, health and environmental laws, may adversely affect its business, results of operations and financial condition and cash flows."
+  },
+  {
+   "id": 17,
+   "desc": "The company requires certain approvals, licenses, registrations and permits for conducting its business and the company inability to obtain, retain or renew them in a timely manner, or at all, may adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 18,
+   "desc": "Its inability to protect or use the company intellectual property rights or comply with intellectual property rights of others may adversely affect its business and results of operations."
+  },
+  {
+   "id": 19,
+   "desc": "The Objects of the Issue for which the funds are being raised have not been appraised by any bank or financial institutions. Any variation in the utilization of its Net Proceeds as disclosed in this Draft Red Herring Prospectus would be subject to certain compliance requirements, including prior Shareholders' approval."
+  },
+  {
+   "id": 20,
+   "desc": "Delays in the establishment of new diagnostic centres could lead to cost overruns, which could have an adverse effect on its cash flows, business, results of operations and financial condition."
+  },
+  {
+   "id": 21,
+   "desc": "The company depends on third-parties to provide it the company testing equipment and reagents, and any failures to continue to do so or recall of existing testing equipment and reagents could adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 22,
+   "desc": "The company is dependent on a number of key personnel, including its senior management and qualified and experienced laboratory professionals, and the loss of, or its inability to attract or retain such persons could adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 23,
+   "desc": "Any inadequacy in packaging, collection of, or failures or delay in the delivery of, specimens to our diagnostic centres could compromise or destroy the integrity of such specimens, which could adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 24,
+   "desc": "The company relies on third parties for certain aspects of its operations, and any deficiency in services provided by them could adversely affect its business and reputation."
+  },
+  {
+   "id": 25,
+   "desc": "Failures or malfunction of the company equipment could adversely affect its ability to conduct the company operations."
+  },
+  {
+   "id": 26,
+   "desc": "Its may become subject to professional malpractice liability claims, which could be costly and, therefore, could negatively affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 27,
+   "desc": "The company may be unable to retain or recruit trained professionals, which may adversely impact the reputation of its brand and materially and adversely affect the company results of operations and cash flows."
+  },
+  {
+   "id": 28,
+   "desc": "The company relies on its information technology systems and the telecommunication network in India in providing its diagnostic services and managing the company operations, and any disruption to such systems or networks could adversely affect its business operations, reputation and financial performance."
+  },
+  {
+   "id": 29,
+   "desc": "The company business operations are being conducted on premises owned by and leased from third parties, including its Promoter and members of the company Promoter Group. Its inability to continue operating from such premises, or to seek renewal or extension of such leases may adversely affect its business and results of operations."
+  },
+  {
+   "id": 30,
+   "desc": "The company ability to attract individual patients is largely dependent on the disposable income and increasing general health awareness of India's general population, which could decline due to a variety of factors."
+  },
+  {
+   "id": 31,
+   "desc": "Its operations are human capital intensive and the company operations may be materially adversely affected by strikes, work stoppages or increased wage demands by its employees."
+  },
+  {
+   "id": 32,
+   "desc": "Cyber threats and non-compliance with and changes in privacy laws and regulations may adversely affect its business, results of operations and financial condition and cash flows."
+  },
+  {
+   "id": 33,
+   "desc": "If the company fails to maintain an effective system of internal controls, its may not be able to successfully manage, or accurately report, the company financial risks. Despite its internal control systems, the company may be exposed to operational risks, including fraud, petty theft and embezzlement, which may adversely affect its reputation, business, financial condition, results of operations and cash flows."
+  },
+  {
+   "id": 34,
+   "desc": "If the company pursue strategic acquisitions, its may not be able to successfully consummate favourable transactions or successfully integrate acquired businesses."
+  },
+  {
+   "id": 35,
+   "desc": "Employee misconduct or failures of its internal processes or procedures could harm the company by impairing its ability to attract and retain patients and subject it to significant legal liability and reputational harm."
+  },
+  {
+   "id": 36,
+   "desc": "The company is subject to risks associated with expansion into new geographic regions."
+  },
+  {
+   "id": 37,
+   "desc": "Its insurance coverage may not be sufficient or may not adequately protect it against all material hazards, which may adversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 38,
+   "desc": "The company has commissioned an industry report from Dun & Bradstreet Information Services India Private Limited, which has been used for industry related data in this Draft Red Herring Prospectus."
+  },
+  {
+   "id": 39,
+   "desc": "Its Promoters, Badal Kailash Naredi and Jayesh Prakash Jain, does not possess adequate experience and have not actively participated in the business activities undertaken by the Company."
+  },
+  {
+   "id": 40,
+   "desc": "Its Promoters will continue to retain a majority shareholding in the Company after the Issue, which will allow them to exercise significant influence over it."
+  },
+  {
+   "id": 41,
+   "desc": "Its Directors and Promoters may enter into ventures which are in businesses similar to its."
+  },
+  {
+   "id": 42,
+   "desc": "The company has entered, and will continue to enter, into related party transactions which may involve conflicts of interest. Further, its Individual Promoters, Directors and Key Managerial Personnel have interests in it other than reimbursement of expenses incurred and normal remuneration or benefits."
+  },
+  {
+   "id": 43,
+   "desc": "The determination of the Price Band is based on various factors and assumptions and the Issue Price of the Equity Shares may not be indicative of the market price of the Equity Shares upon listing on the Stock Exchange."
+  },
+  {
+   "id": 44,
+   "desc": "The company has presented certain supplemental information of its performance and liquidity which is not prepared under or required under AS."
+  },
+  {
+   "id": 45,
+   "desc": "Significant differences exist between Indian GAAP and other accounting principles, such as U.S. GAAP and IFRS, which investors may be more familiar with and may consider material to their assessment of its financial condition."
+  },
+  {
+   "id": 46,
+   "desc": "Pursuant to listing of the Equity Shares, its may be subject to pre-emptive surveillance measures like Additional Surveillance Measure (ASM) and Graded Surveillance Measures (GSM) by the Stock Exchange in order to enhance market integrity and safeguard the interest of investors."
+  },
+  {
+   "id": 47,
+   "desc": "Any future penalties or demands raised by statutory authorities may adversely impact the financial position of the\r\ncompany."
+  },
+  {
+   "id": 48,
+   "desc": "There are outstanding legal proceedings involving the Company, Promoters, Directors and Subsidiaries. Any adverse\r\ndecision in such proceedings may have a material adverse effect on its business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 49,
+   "desc": "There has been delay in filing of forms with the Registrar of Companies as per the stipulated timelines prescribed under\r\nthe Companies Act, 2013. Any penalty or action taken by any regulatory authorities in future, for delay in such\r\ncompliances could impact the reputation and financial position of the Company to that extent."
+  },
+  {
+   "id": 50,
+   "desc": "Non-compliance with and changes in any of the applicable laws, rules or regulations, including pricing, safety, health\r\nand environmental laws, may adversely affect its business, results of operations and financial condition and cash flows."
+  },
+  {
+   "id": 51,
+   "desc": "The company requires certain approvals, licenses, registrations and permits for conducting its business and the company inability to obtain,\r\nretain or renew them in a timely manner, or at all, may adversely affect its business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 52,
+   "desc": "Its inability to protect or use our intellectual property rights or comply with intellectual property rights of others may\r\nadversely affect the company business and results of operations."
+  },
+  {
+   "id": 53,
+   "desc": "The Objects of the Issue for which the funds are being raised have not been appraised by any bank or financial\r\ninstitutions. Any variation in the utilization of its Net Proceeds as disclosed in this Red Herring Prospectus would be\r\nsubject to certain compliance requirements, including prior Shareholders' approval."
+  },
+  {
+   "id": 54,
+   "desc": "Delays in the establishment of new diagnostic centres could lead to cost overruns, which could have an adverse effect\r\non its cash flows, business, results of operations and financial condition."
+  },
+  {
+   "id": 55,
+   "desc": "The company depends on third-parties to provide it the company testing equipment and reagents, and any failures to continue to do so or\r\nrecall of existing testing equipment and reagents could adversely affect its business, results of operations and financial\r\ncondition."
+  },
+  {
+   "id": 56,
+   "desc": "The company is dependent on a number of key personnel, including its senior management and qualified and experienced\r\nlaboratory professionals, and the loss of, or its inability to attract or retain such persons could adversely affect its\r\nbusiness, results of operations and financial condition."
+  },
+  {
+   "id": 57,
+   "desc": "Any inadequacy in packaging, collection of, or failures or delay in the delivery of, specimens to its diagnostic centres\r\ncould compromise or destroy the integrity of such specimens, which could adversely affect its business, results of\r\noperations and financial condition."
+  },
+  {
+   "id": 58,
+   "desc": "The company relies on third parties for certain aspects of its operations, and any deficiency in services provided by them could\r\nadversely affect its business and reputation."
+  },
+  {
+   "id": 59,
+   "desc": "Failures or malfunction of its equipment could adversely affect the company ability to conduct its operations."
+  },
+  {
+   "id": 60,
+   "desc": "The company may become subject to professional malpractice liability claims, which could be costly and, therefore, could\r\nnegatively affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 61,
+   "desc": "Its may be unable to retain or recruit trained professionals, which may adversely impact the reputation of the company brand\r\nand materially and adversely affect its results of operations and cash flows."
+  },
+  {
+   "id": 62,
+   "desc": "The company relies on its information technology systems and the telecommunication network in India in providing its diagnostic\r\nservices and managing the company operations, and any disruption to such systems or networks could adversely affect its\r\nbusiness operations, reputation and financial performance."
+  },
+  {
+   "id": 63,
+   "desc": "Its business operations are being conducted on premises owned by and leased from third parties, including the company\r\nPromoter and members of its Promoter Group. The company inability to continue operating from such premises, or to seek\r\nrenewal or extension of such leases may adversely affect its business and results of operations."
+  },
+  {
+   "id": 64,
+   "desc": "The company's ability to attract individual patients is largely dependent on the disposable income and increasing general health\r\nawareness of India's general population, which could decline due to a variety of factors."
+  },
+  {
+   "id": 65,
+   "desc": "Its operations are human capital intensive and the company operations may be materially adversely affected by strikes, work\r\nstoppages or increased wage demands by its employees."
+  },
+  {
+   "id": 66,
+   "desc": "Cyber threats and non-compliance with and changes in privacy laws and regulations may adversely affect its business,\r\nresults of operations and financial condition and cash flows."
+  },
+  {
+   "id": 67,
+   "desc": "If the company fails to maintain an effective system of internal controls, its may not be able to successfully manage, or accurately\r\nreport, its financial risks. Despite the company internal control systems, the company may be exposed to operational risks, including fraud,\r\npetty theft and embezzlement, which may adversely affect its reputation, business, financial condition, results of\r\noperations and cash flows."
+  },
+  {
+   "id": 68,
+   "desc": "Employee misconduct or failures of its internal processes or procedures could harm it by impairing the company ability to attract\r\nand retain patients and subject us to significant legal liability and reputational harm."
+  },
+  {
+   "id": 69,
+   "desc": "The company is subject to risks associated with expansion into new geographic regions."
+  },
+  {
+   "id": 70,
+   "desc": "The company's insurance coverage may not be sufficient or may not adequately protect the company against all material hazards, which may\r\nadversely affect its business, results of operations and financial condition."
+  },
+  {
+   "id": 71,
+   "desc": "The company has commissioned an industry report from Dun & Bradstreet Information Services India Private Limited, which\r\nhas been used for industry related data in this Red Herring Prospectus."
+  },
+  {
+   "id": 72,
+   "desc": "The company's Promoters, Badal Kailash Naredi and Jayesh Prakash Jain, does not possess adequate experience and have not\r\nactively participated in the business activities undertaken by the Company."
+  },
+  {
+   "id": 73,
+   "desc": "The company's Promoters will continue to retain a majority shareholding in the Company after the Issue, which will allow them\r\nto exercise significant influence over the company."
+  },
+  {
+   "id": 74,
+   "desc": "The company's Directors and Promoters may enter into ventures which are in businesses similar to ours."
+  },
+  {
+   "id": 75,
+   "desc": "The company has entered, and will continue to enter, into related party transactions which may involve conflicts of interest.\r\nFurther, the company's Individual Promoters, Directors and Key Managerial Personnel have interests in the company other than\r\nreimbursement of expenses incurred and normal remuneration or benefits."
+  },
+  {
+   "id": 76,
+   "desc": "The determination of the Price Band is based on various factors and assumptions and the Issue Price of the Equity\r\nShares may not be indicative of the market price of the Equity Shares upon listing on the Stock Exchange."
+  },
+  {
+   "id": 77,
+   "desc": "The company has presented certain supplemental information of its performance and liquidity which is not prepared under or\r\nrequired under AS."
+  },
+  {
+   "id": 78,
+   "desc": "Significant differences exist between Indian GAAP and other accounting principles, such as U.S. GAAP and IFRS,\r\nwhich investors may be more familiar with and may consider material to their assessment of its financial condition."
+  },
+  {
+   "id": 79,
+   "desc": "Pursuant to listing of the Equity Shares, the company may be subject to pre-emptive surveillance measures like Additional\r\nSurveillance Measure (ASM) and Graded Surveillance Measures (GSM) by the Stock Exchange in order to enhance\r\nmarket integrity and safeguard the interest of investors."
+  }
+ ],
+ "about": "We are a diagnostic chain in Mumbai Metropolitan Region (\"MMR\") offering radiology and pathology solutions. We offer\r\nradiology and pathology testing services such as imaging (including radiology) and pathology/clinical laboratory to\r\ncustomers under the brand name \"PC Diagnostics\" through our operational network, which consists of 7 diagnostic centres\r\nand 1 centralised laboratory across MMR in the state of Maharashtra either directly or through our subsidiaries.",
+ "ipoLotSize": [
+  {
+   "application": "Retail (Min)",
+   "lots": 2,
+   "shares": 3200,
+   "amt": 272000
+  },
+  {
+   "application": "Retail (MAX)",
+   "lots": 2,
+   "shares": 3200,
+   "amt": 272000
+  },
+  {
+   "application": "S-HNI (Min)",
+   "lots": 3,
+   "shares": 4800,
+   "amt": 408000
+  },
+  {
+   "application": "S-HNI (Max)",
+   "lots": 7,
+   "shares": 11200,
+   "amt": 952000
+  },
+  {
+   "application": "B-HNI (Min)",
+   "lots": 8,
+   "shares": 12800,
+   "amt": 1088000
+  }
+ ],
+ "slug": "invicta-diagnostic-ltd"
+}
